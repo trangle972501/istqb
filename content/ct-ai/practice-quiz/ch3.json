@@ -1,0 +1,184 @@
+{
+  "3.1.1": {
+    "practice": {
+      "en": {
+        "task": "Given five business problems, such as spam filtering, customer segmentation, sales forecasting, product recommendation and a game-playing agent, label each with its ML type and say whether labelled data is needed.",
+        "checklist": ["Labels each of the five problems as supervised, unsupervised or reinforcement learning", "Gives the sub-type (classification, regression, clustering or association) where it applies", "States whether labelled data is needed for each problem"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which ML approach learns from rewards and penalties during interaction with an environment?", "options": ["Supervised learning", "Unsupervised learning", "Reinforcement learning", "Association learning"], "answer": 2, "explain": "Reinforcement learning agents learn from positive and negative feedback received from their environment."},
+        {"q": "Which task is an example of ML regression?", "options": ["Estimating a person's age from lifestyle data", "Classifying emails as spam or not spam", "Grouping customers by similar behaviour", "Finding products that are bought together"], "answer": 0, "explain": "Regression predicts a continuous numerical value, such as an age estimate."}
+      ]
+    }
+  },
+  "3.1.2": {
+    "practice": {
+      "en": {
+        "task": "Map a simple ML project, such as predicting house prices, to the ML workflow activities. Write one sentence per activity describing what the team does at that step.",
+        "checklist": ["Covers the activities from Understand the Objectives through Monitor and Tune the Model", "Identifies which activity uses the independent test dataset", "Notes that the workflow is applied iteratively rather than in a strict straight line"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "In the ML workflow, which activity tests the tuned model using an independent test dataset?", "options": ["Evaluate the Model", "Test the Model", "Tune the Model", "Train the Model"], "answer": 1, "explain": "Test the Model uses an independent test dataset to confirm the agreed performance criteria are met."},
+        {"q": "What does the Monitor and Tune the Model activity address?", "options": ["Choosing the initial framework", "Setting the acceptance criteria", "Collecting raw data from sensors", "Detecting and managing model drift after deployment"], "answer": 3, "explain": "Monitoring checks that the operational model has not drifted away from its intended performance."}
+      ]
+    }
+  },
+  "3.1.3": {
+    "practice": {
+      "en": {
+        "task": "Train a classification model with supervised learning on a labelled sample dataset, such as the one in AI/ct-ai/3.1.3. Record the accuracy on the validation set and on the test set, and explain any difference.",
+        "checklist": ["Trains a classification model on labelled training data", "Reports validation accuracy and test accuracy separately", "Explains in one or two sentences the difference between evaluating/tuning and testing"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is the main purpose of the test dataset compared with the validation dataset?", "options": ["To tune hyperparameters repeatedly", "To give an independent final check of the tuned model", "To provide the labels used during training", "To replace the training data entirely"], "answer": 1, "explain": "The test dataset is held back and used once to verify the tuned model independently."},
+        {"q": "Why might test accuracy be significantly lower than validation accuracy?", "options": ["The model may have overfitted to the data used during tuning", "The test dataset was used to train the model", "Validation data always contains errors", "Hyperparameters are not used when testing"], "answer": 0, "explain": "A large drop on independent test data suggests the model was tuned too closely to the validation data."}
+      ]
+    }
+  },
+  "3.1.4": {
+    "practice": {
+      "en": {
+        "task": "Take a pretrained image classifier and describe how you would fine-tune it for a small new task, such as adapting a cat breed classifier to dog breeds. Alternatively, plan how RAG would help an LLM answer questions from a set of glossary documents.",
+        "checklist": ["Chooses fine-tuning, RAG or both, and justifies the choice", "Explains how similarity between the original and new task affects the chance of success", "Notes that biases or vulnerabilities of the pretrained model must be tested"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is the main benefit of fine-tuning a pretrained model?", "options": ["It removes the need for any testing", "It guarantees the model will be unbiased", "It requires much less training data and effort than building from scratch", "It requires no changes to the model at all"], "answer": 1, "explain": "Fine-tuning reuses a pretrained network, so it needs far less data and training effort than training from scratch."},
+        {"q": "How does Retrieval-Augmented Generation differ from fine-tuning?", "options": ["RAG changes the pretrained model's weights", "RAG is only used for image models", "RAG replaces the need for any data source", "RAG supplies task-specific data in the prompt without changing the pretrained model"], "answer": 3, "explain": "With RAG, relevant documents are added to the prompt and the pretrained model itself is unchanged."}
+      ]
+    }
+  },
+  "3.2.1": {
+    "practice": {
+      "en": {
+        "task": "Take a small raw dataset, such as a customer CSV with a few missing values, duplicates and an outlier. Apply and document the data preparation steps: cleaning, imputation, transformation, feature selection and exploratory data analysis.",
+        "checklist": ["Documents at least three cleaning steps, such as removing duplicates or imputing missing values", "Records at least one exploratory data analysis finding, such as an outlier or a trend", "Notes how personal information was anonymised or removed, or states that none was present"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which data preparation step fills missing values using the mean, median or mode?", "options": ["Imputation", "Augmentation", "Sampling", "Anonymization"], "answer": 0, "explain": "Imputation replaces missing values with statistics such as the mean, median or mode to keep data complete."},
+        {"q": "What is the purpose of exploratory data analysis (EDA)?", "options": ["To train the final model on all available data", "To remove all outliers automatically", "To replace feature engineering", "To discover trends, patterns and anomalies using plots and charts"], "answer": 3, "explain": "EDA runs alongside data preparation to reveal trends, patterns and anomalies in the data."}
+      ]
+    }
+  },
+  "3.2.2": {
+    "practice": {
+      "en": {
+        "task": "Using the provided ML development framework and dataset, apply data preparation steps such as cleaning, encoding, scaling and feature selection. Save the prepared dataset and list each step with its reason.",
+        "checklist": ["Applies at least three preparation steps from section 3.2.1", "Produces a prepared dataset that can be used to train a classifier", "Lists each step with the reason it was needed"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Why is data augmentation used during data preparation?", "options": ["To reduce the total number of samples", "To increase sample size and robustness, for example with adversarial examples", "To remove personal information from the data", "To convert text into images"], "answer": 1, "explain": "Augmentation increases the sample size and can add adversarial examples to improve robustness."},
+        {"q": "Which activity selects the features that contribute most to model performance?", "options": ["Data acquisition", "Labelling", "Feature engineering", "Sampling"], "answer": 2, "explain": "Feature engineering selects relevant, non-redundant features that help model performance."}
+      ]
+    }
+  },
+  "3.2.3": {
+    "practice": {
+      "en": {
+        "task": "Take a dataset of about 500 labelled rows and split it into training, validation and hold-out test sets, for example 60/20/20 with stratified sampling. Then run 5-fold cross-validation on the training and validation pool and record the mean and spread of the scores.",
+        "checklist": ["Creates three non-overlapping subsets and documents the split ratio", "Runs k-fold cross-validation, states k, and reports the averaged metric", "Uses the hold-out test set only once, for the final evaluation"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is the role of the hold-out test set in the workflow?", "options": ["To tune hyperparameters during each fold", "To give a final unbiased assessment of the final model, evaluated once", "To provide the training labels for all data", "To replace k-fold cross-validation"], "answer": 1, "explain": "The hold-out test set is evaluated once on the final model to give an unbiased performance estimate."},
+        {"q": "In 5-fold cross-validation, how many times is each fold used as the validation set?", "options": ["Five times", "Zero times", "Four times", "Once"], "answer": 3, "explain": "Each fold serves as the validation set exactly once while the model trains on the other k-1 folds."}
+      ]
+    }
+  },
+  "3.3.1": {
+    "practice": {
+      "en": {
+        "task": "Given a confusion matrix from 100 predictions with TP=40, FP=10, FN=5 and TN=45, calculate accuracy, precision, recall and F1-score by hand. Then check your answers with a spreadsheet.",
+        "checklist": ["Calculates accuracy as 85 percent and precision as 80 percent", "Calculates recall as about 88.9 percent", "Calculates F1-score as the harmonic mean of precision and recall, about 84.2 percent"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Using TP=40, FP=10, FN=5 and TN=45, what is the precision?", "options": ["80 percent", "88.9 percent", "85 percent", "90 percent"], "answer": 0, "explain": "Precision is TP / (TP + FP) = 40 / 50 = 80 percent."},
+        {"q": "Which metric measures the proportion of actual positives that are correctly predicted?", "options": ["Precision", "Accuracy", "F1-score", "Recall"], "answer": 3, "explain": "Recall, also called sensitivity, is TP / (TP + FN)."}
+      ]
+    }
+  },
+  "3.3.2": {
+    "practice": {
+      "en": {
+        "task": "Using the classification model from exercise 3.1.3, calculate and display accuracy, precision, recall and F1-score, using framework library functions where available. Compare the results with a hand calculation from the confusion matrix.",
+        "checklist": ["Displays all four metrics for the trained model", "Uses framework library functions, or documents why they were not used", "Shows that the metrics match the values in the confusion matrix"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which metric matters most when missing a true positive is very costly?", "options": ["Precision", "Recall", "Accuracy alone", "Training time"], "answer": 1, "explain": "Recall shows how confidently positives are caught, so it matters most when missed positives are costly."},
+        {"q": "What does a high F1-score indicate?", "options": ["The model trains very quickly", "The model uses few parameters", "The model has high precision and high recall", "The model has no false negatives"], "answer": 2, "explain": "The F1-score is the harmonic mean of precision and recall, so it is high only when both are high."}
+      ]
+    }
+  },
+  "3.3.3": {
+    "practice": {
+      "en": {
+        "task": "Train two different classification models, such as a decision tree and a random forest, on two dataset combinations, such as the full dataset and a 50 percent sample. Record training time and F1-score for all four combinations in a table.",
+        "checklist": ["Records training time and metrics for all four combinations", "Notes at least one effect of dataset size on training time or performance", "States which model and dataset combination performs best, and why"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is a likely effect of reducing the training dataset size?", "options": ["Training time usually decreases, with possible loss of performance", "Training time always increases", "Accuracy is always improved", "The model becomes unbiased"], "answer": 0, "explain": "Smaller datasets train faster but may reduce the model's performance."},
+        {"q": "Why should testers compare several models on the same dataset?", "options": ["To show the same metrics for every model", "To avoid calculating any metrics", "To remove the need for a test dataset", "To see how the algorithm choice affects training and behaviour"], "answer": 3, "explain": "Comparing models shows how the algorithm affects training time, metrics and final behaviour."}
+      ]
+    }
+  },
+  "3.4.1": {
+    "practice": {
+      "en": {
+        "task": "Draw a small neural network with two inputs, one hidden layer of three neurons and one output. Label the weights, bias and activation function, then write the calculation for one hidden neuron's output.",
+        "checklist": ["Labels the input, hidden and output layers correctly", "Shows the weighted sum plus bias passed through an activation function", "Explains how the training error is fed back to adjust weights and biases"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What does each neuron compute before the activation function is applied?", "options": ["A weighted sum of previous-layer activations plus a bias", "Only the raw input pixel values", "A random number for initialisation", "The final classification label"], "answer": 0, "explain": "Each neuron takes a weighted sum of the previous layer's activations and adds its own bias."},
+        {"q": "What is one epoch in neural network training?", "options": ["A single neuron update", "One pass through the entire training dataset", "The time taken to deploy the model", "A single hidden layer"], "answer": 1, "explain": "An epoch is one full pass of the training data through the network."}
+      ]
+    }
+  },
+  "3.4.2": {
+    "practice": {
+      "en": {
+        "task": "Using a spreadsheet, step through a perceptron learning the AND function. Start with chosen weights and bias, update them after each error in every epoch, and record the epoch in which the error reaches zero.",
+        "checklist": ["Uses the four input combinations of the AND truth table", "Records weights and bias for each epoch until the error is zero", "States the final weights and bias that classify all four inputs correctly"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What does a perceptron do in each epoch while learning?", "options": ["Adds new hidden layers", "Modifies its weights and bias values to reduce the error", "Stores all training examples in memory", "Uses a different dataset each time"], "answer": 1, "explain": "The perceptron adjusts its weights and bias after errors until the error is minimised to zero."},
+        {"q": "Which simple function is used in the perceptron exercise?", "options": ["XOR", "Language translation", "AND", "Image recognition"], "answer": 2, "explain": "The lesson uses the AND function as the simple example for the perceptron."}
+      ]
+    }
+  },
+  "3.4.3": {
+    "practice": {
+      "en": {
+        "task": "Using a small trained network or a sample Keras or PyTorch model, record neuron activations for a test set. Calculate neuron coverage for a chosen threshold and neuron boundary coverage against the training minimum and maximum.",
+        "checklist": ["Calculates neuron coverage for a stated threshold", "Calculates neuron boundary coverage using the training minimum and maximum", "Notes which neurons or layers were never activated and suggests an extra test input for them"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What does Neuron Coverage measure?", "options": ["The proportion of neurons whose output exceeds a threshold during testing", "The proportion of training examples used", "The number of hidden layers", "The speed of the activation function"], "answer": 0, "explain": "Neuron Coverage is the share of neurons whose output passes a specified threshold during testing."},
+        {"q": "What does Neuron Boundary Coverage (NBC) measure?", "options": ["Neurons that were pruned during training", "The number of sections in each neuron's output range", "The accuracy of the model on the test set", "Neurons whose outputs go beyond the training maximum or below the training minimum"], "answer": 3, "explain": "NBC counts neurons whose outputs fall outside the minimum and maximum seen during training."}
+      ]
+    }
+  }
+}

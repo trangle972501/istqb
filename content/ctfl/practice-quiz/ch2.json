@@ -1,0 +1,142 @@
+{
+  "2.1.1": {
+    "practice": {
+      "en": {
+        "task": "Compare a sample sequential plan and a sample agile sprint plan for the same feature. Mark when testers start requirement reviews, test design and the first dynamic test in each plan.",
+        "checklist": ["Both plans show a timeline", "The start of each test activity is marked in both plans", "The plans note where dynamic testing first becomes possible"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "In a sequential development model, when is dynamic testing typically first possible?", "options": ["At the start of requirements review", "In the later phases, once executable code exists", "During the first iteration planning", "Before any test analysis has been done"], "answer": 1, "explain": "In sequential models executable code is usually created in the later phases, so dynamic testing typically cannot be performed early."},
+        {"q": "Which practice is favoured in agile projects?", "options": ["Extensive documentation before coding starts", "Manual testing only, with no regression tests", "Lightweight documentation and extensive test automation", "Testing only after the release"], "answer": 2, "explain": "Agile projects favour lightweight work product documentation and extensive test automation to make regression testing easier."}
+      ]
+    }
+  },
+  "2.1.2": {
+    "practice": {
+      "en": {
+        "task": "Draw a simple chart that maps three development activities (requirements, design and coding) to their corresponding test activities. Show when test analysis for each test level starts.",
+        "checklist": ["Each development activity has a matching test activity", "Test analysis start is shown during the matching development phase", "Reviews of drafts are included in the chart"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which is a good testing practice that applies regardless of the SDLC model?", "options": ["Start test analysis only after development ends", "Each development activity has a corresponding test activity", "Use one test level for all testing", "Skip reviews of drafts to save time"], "answer": 1, "explain": "For every development activity there is a corresponding test activity, so all development activities are subject to quality control."},
+        {"q": "Why are testers involved in reviewing drafts of work products early?", "options": ["To support shift left and detect defects earlier", "To delay the start of development", "To replace the developers' design work", "To avoid writing test cases"], "answer": 0, "explain": "Early reviews of drafts support shift left and allow defects to be detected earlier in the SDLC."}
+      ]
+    }
+  },
+  "2.1.3": {
+    "practice": {
+      "en": {
+        "task": "Write three Given/When/Then scenarios for a sample login feature. State which scenario you would automate first and why.",
+        "checklist": ["Each scenario uses the Given, When and Then structure", "Each scenario describes observable behavior", "One scenario is chosen for automation with a reason"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "In test-driven development (TDD), what is the correct order of steps?", "options": ["Write code, then write tests, then refactor", "Write tests first, then code to satisfy them, then refactor", "Write requirements, then deploy, then test", "Write a Given/When/Then scenario, then design the architecture"], "answer": 1, "explain": "In TDD tests are written first, then the code is written to satisfy the tests, and then the tests and code are refactored."},
+        {"q": "Which description matches behavior-driven development (BDD)?", "options": ["Code is directed by extensive software design documents", "Tests are written after the code and never kept", "Tests are derived from acceptance criteria during system design", "Behavior is written in natural language, usually Given/When/Then, and can be automated"], "answer": 3, "explain": "BDD expresses the desired behavior with test cases in a simple natural language form, usually Given/When/Then, that can be translated into executable tests."}
+      ]
+    }
+  },
+  "2.1.4": {
+    "practice": {
+      "en": {
+        "task": "Using a sample CI pipeline, such as a described pipeline or a sample workflow file, list the stages that run automated tests. Identify the stage where manual testing from the user's perspective still happens.",
+        "checklist": ["At least two automated test stages are listed", "A manual or user-perspective testing step is identified", "The fast feedback point in the pipeline is shown"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which is a benefit of DevOps for testing?", "options": ["Testing is moved to the end of the pipeline only", "Fast feedback on code quality and on whether changes affect existing code", "Manual testing is no longer needed at all", "Developers no longer need to write component tests"], "answer": 1, "explain": "DevOps gives fast feedback on code quality and on whether changes adversely affect existing code."},
+        {"q": "Which is a risk or challenge of DevOps for testing?", "options": ["Automated tests remove all need for test environments", "CI tools never need maintenance", "The DevOps delivery pipeline must be defined and established", "Test automation requires no additional resources"], "answer": 2, "explain": "The delivery pipeline must be defined and established, and CI/CD tools must be introduced and maintained."}
+      ]
+    }
+  },
+  "2.1.5": {
+    "practice": {
+      "en": {
+        "task": "Pick a sample user story. Write three shift-left actions you would take before any code exists, such as reviewing acceptance criteria or drafting test cases.",
+        "checklist": ["Three actions are listed", "Each action happens before coding starts", "At least one action targets a defect type such as ambiguity or inconsistency"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What does shift left mean in testing?", "options": ["Moving all testing to after release", "Performing testing earlier in the SDLC", "Testing only the left-hand side of the user interface", "Reducing testing at later stages to zero"], "answer": 1, "explain": "Shift left means testing is performed earlier in the SDLC, without neglecting testing later in the SDLC."},
+        {"q": "Which practice illustrates shift left?", "options": ["Performing all non-functional testing only on the complete production system", "Starting static analysis only after dynamic testing ends", "Waiting for integration before writing any test case", "Reviewing the specification from a tester's perspective to find ambiguities"], "answer": 3, "explain": "Reviewing specifications from a tester's perspective often finds ambiguities, incompleteness and inconsistencies early."}
+      ]
+    }
+  },
+  "2.1.6": {
+    "practice": {
+      "en": {
+        "task": "Run a 20-minute mock retrospective on a sample sprint using the three questions: what was successful, what could be improved and how to incorporate the improvements. Record one improvement with an owner and a follow-up date.",
+        "checklist": ["All three retrospective questions are addressed", "At least one improvement has an owner", "A follow-up on the improvement is scheduled"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which three questions does a retrospective typically ask?", "options": ["What was successful, what was not, and how to improve", "Who should be blamed, when to release, what to test", "What budget remains, what tools to buy, who to hire", "What defects remain, what tests failed, what code to delete"], "answer": 0, "explain": "Retrospectives ask what was successful and should be retained, what was not and could be improved, and how to incorporate the improvements."},
+        {"q": "Who should take part in a retrospective?", "options": ["Testers only, to protect test quality", "Only the product owner", "Participants from testing, development, architecture, product ownership and business analysis", "Only managers who approve the release"], "answer": 2, "explain": "Participants are not only testers but also developers, architects, the product owner and business analysts."}
+      ]
+    }
+  },
+  "2.2.1": {
+    "practice": {
+      "en": {
+        "task": "For a sample web app with login, cart and payment modules, write one example test for each of the five test levels. Name the test object and the test basis for each example.",
+        "checklist": ["Each of the five test levels has one example test", "Each example names a test basis such as a design or requirement", "Each example names the test object"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which test level focuses on testing the interfaces between components?", "options": ["Component testing", "Component integration testing", "System testing", "Acceptance testing"], "answer": 1, "explain": "Component integration testing focuses on the interfaces and interactions between components."},
+        {"q": "Which test level is usually performed by developers in their development environment?", "options": ["System testing", "Acceptance testing", "System integration testing", "Component testing"], "answer": 3, "explain": "Component testing focuses on components in isolation and is normally performed by developers in their development environments."}
+      ]
+    }
+  },
+  "2.2.2": {
+    "practice": {
+      "en": {
+        "task": "Take a sample login page and write one functional test, one usability test and one performance test. Mark which tests are black-box and which could also be white-box.",
+        "checklist": ["Three test types are written", "The non-functional test refers to a quality characteristic from ISO/IEC 25010", "Each test is classified as black-box or white-box"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which test type checks how well the system behaves, for example its performance or usability?", "options": ["Functional testing", "White-box testing", "Non-functional testing", "Confirmation testing"], "answer": 2, "explain": "Non-functional testing evaluates quality characteristics such as performance efficiency and usability, which is how well the system behaves."},
+        {"q": "Which statement correctly describes white-box testing?", "options": ["It checks only security characteristics", "It is performed only by end users", "It derives tests from requirements without reference to structure", "It derives tests from the internal structure, such as code and data flows"], "answer": 3, "explain": "White-box testing is structure-based and derives tests from the implementation or internal structure, such as code, architecture, work flows and data flows."}
+      ]
+    }
+  },
+  "2.2.3": {
+    "practice": {
+      "en": {
+        "task": "For a sample bug fix in a calculator app, write a confirmation test that reproduces the original failure. Then perform an impact analysis and list the regression tests for the affected functions.",
+        "checklist": ["The confirmation test reproduces the original failure steps", "The impact analysis identifies the affected areas", "The regression list includes related components"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is the purpose of confirmation testing?", "options": ["Checking that a fixed defect is no longer present", "Checking that no side effects were introduced anywhere", "Checking the interface between two systems", "Measuring performance under load"], "answer": 0, "explain": "Confirmation testing confirms that an original defect has been successfully fixed."},
+        {"q": "What is the main purpose of regression testing?", "options": ["To confirm the original defect is fixed", "To write new automated scripts from scratch", "To estimate the project budget", "To confirm that a change has caused no adverse consequences"], "answer": 3, "explain": "Regression testing confirms that no adverse consequences have been caused by a change, including a fix that has already been confirmation tested."}
+      ]
+    }
+  },
+  "2.3.1": {
+    "practice": {
+      "en": {
+        "task": "For a sample app migrating from one database to another, list the maintenance testing you would perform. Include change verification, regression checks for unchanged parts, and data conversion checks.",
+        "checklist": ["Change verification tests are listed", "Regression checks for unchanged parts are included", "Data conversion or migration tests are included"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which of the following is a trigger for maintenance testing?", "options": ["A planned enhancement, a corrective change or a hot fix", "A new project kickoff meeting", "Writing the initial requirements specification", "A new test technique being published"], "answer": 0, "explain": "Modifications such as planned enhancements, corrective changes and hot fixes are triggers for maintenance and maintenance testing."},
+        {"q": "What typically determines the scope of maintenance testing?", "options": ["The colour scheme of the user interface", "The number of team members only", "The degree of risk, the size of the existing system and the size of the change", "The age of the test team"], "answer": 2, "explain": "The scope of maintenance testing depends on the degree of risk of the change, the size of the existing system and the size of the change."}
+      ]
+    }
+  }
+}

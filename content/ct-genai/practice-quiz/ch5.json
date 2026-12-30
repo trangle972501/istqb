@@ -1,0 +1,352 @@
+{
+  "5.1.1": {
+    "practice": {
+      "vi": {
+        "task": "Khảo sát (giả lập) nhóm của bạn: liệt kê ba công cụ AI mà thành viên có thể đang dùng mà chưa được tổ chức phê duyệt (Shadow AI). Đề xuất cách đưa chúng vào quản lý.",
+        "checklist": [
+          "Có danh sách ba công cụ giả định",
+          "Nêu rủi ro của từng công cụ chưa được phê duyệt",
+          "Đề xuất quy trình đăng ký và duyệt công cụ"
+        ]
+      },
+      "en": {
+        "task": "Run a simulated survey in your team: list three AI tools members might already be using without organizational approval (Shadow AI). Propose how to bring them under management.",
+        "checklist": [
+          "A list of three hypothetical tools is provided",
+          "The risks of each unapproved tool are named",
+          "A registration and approval process is proposed"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Shadow AI là gì?",
+          "options": ["Một thuật toán nén ảnh", "Việc sử dụng công cụ AI mà tổ chức không biết hoặc chưa phê duyệt", "Một loại bộ nhớ đệm", "Một phiên bản của mô hình học sâu"],
+          "answer": 1,
+          "explain": "Shadow AI gây rủi ro về dữ liệu, bảo mật và chất lượng vì nằm ngoài kiểm soát."
+        },
+        {
+          "q": "Biện pháp nào giúp giảm rủi ro Shadow AI?",
+          "options": ["Cấm mọi hoạt động và không đào tạo", "Có danh mục công cụ được duyệt, chính sách rõ ràng và đào tạo nhân viên", "Bỏ qua quản trị", "Chia sẻ mật khẩu"],
+          "answer": 1,
+          "explain": "Quản trị và đào tạo giúp đưa việc sử dụng AI vào khuôn khổ an toàn."
+        }
+      ],
+      "en": [
+        {
+          "q": "What is Shadow AI?",
+          "options": ["An image compression algorithm", "Use of AI tools that the organization does not know about or has not approved", "A type of cache memory", "A version of a deep learning model"],
+          "answer": 1,
+          "explain": "Shadow AI creates data, security and quality risks because it sits outside control."
+        },
+        {
+          "q": "Which measure helps reduce Shadow AI risk?",
+          "options": ["Banning all activity without training", "An approved tool catalogue, a clear policy and staff training", "Ignoring governance", "Sharing passwords"],
+          "answer": 1,
+          "explain": "Governance and training bring AI use within a safe framework."
+        }
+      ]
+    }
+  },
+  "5.1.2": {
+    "practice": {
+      "vi": {
+        "task": "Viết bản nháp chiến lược AI tạo sinh cho kiểm thử của một nhóm giả định, gồm mục tiêu đo được (ví dụ: giảm thời gian viết ca kiểm thử 30%), tương thích hạ tầng và yêu cầu về khả năng mở rộng.",
+        "checklist": [
+          "Có ít nhất hai mục tiêu đo được",
+          "Nêu cách lựa chọn LLM phù hợp với mục tiêu",
+          "Có mục về tương thích hạ tầng và khả năng mở rộng"
+        ]
+      },
+      "en": {
+        "task": "Draft a generative AI strategy for testing for a hypothetical team, including measurable test objectives (for example, reduce test case writing time by 30%), compatibility with existing infrastructure, and scalability requirements.",
+        "checklist": [
+          "At least two measurable objectives are stated",
+          "The approach to selecting an LLM aligned with the objectives is described",
+          "Infrastructure compatibility and scalability are covered"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Khi xác định chiến lược AI tạo sinh cho kiểm thử, điều nào nên được đặt ra trước tiên?",
+          "options": ["Chọn màu giao diện", "Mục tiêu kiểm thử đo được (ví dụ: năng suất, thời gian chu kỳ, chất lượng)", "Mua phần cứng đắt nhất", "Xóa tài liệu cũ"],
+          "answer": 1,
+          "explain": "Mục tiêu đo được định hướng việc chọn mô hình, hạ tầng và cách đánh giá."
+        },
+        {
+          "q": "Vì sao việc chọn LLM cần phù hợp với mục tiêu kiểm thử?",
+          "options": ["Vì mô hình lớn nhất luôn tốt nhất", "Để đáp ứng mục tiêu, tương thích hạ tầng hiện có và khả năng mở rộng", "Vì không có tiêu chí nào", "Để tránh đánh giá"],
+          "answer": 1,
+          "explain": "Lựa chọn mô hình cần cân bằng mục tiêu, chi phí và khả năng tích hợp."
+        }
+      ],
+      "en": [
+        {
+          "q": "When defining a GenAI strategy for testing, what should be set first?",
+          "options": ["The interface colour", "Measurable test objectives (for example productivity, cycle time, quality)", "The most expensive hardware", "Deleting old documents"],
+          "answer": 1,
+          "explain": "Measurable objectives guide model, infrastructure and evaluation choices."
+        },
+        {
+          "q": "Why should the choice of LLM fit the testing objectives?",
+          "options": ["Because the largest model is always best", "To meet objectives, fit existing infrastructure and scale", "Because there are no criteria", "To avoid evaluation"],
+          "answer": 1,
+          "explain": "Model selection must balance objectives, cost and integration."
+        }
+      ]
+    }
+  },
+  "5.1.3": {
+    "practice": {
+      "vi": {
+        "task": "Cho ba tác vụ kiểm thử (sinh ca đơn giản, phân tích nhật ký lỗi, tóm tắt báo cáo dài). Với mỗi tác vụ, chọn LLM hoặc SLM và giải thích dựa trên độ phức tạp, độ nhạy cảm dữ liệu và chi phí.",
+        "checklist": [
+          "Mỗi tác vụ có lựa chọn LLM hoặc SLM",
+          "Lý do dựa trên độ phức tạp, dữ liệu và chi phí",
+          "Nêu khi nào SLM là lựa chọn tốt hơn"
+        ]
+      },
+      "en": {
+        "task": "For three test tasks (simple test case generation, defect log analysis, summarizing a long report), choose an LLM or an SLM and justify each choice based on complexity, data sensitivity and cost.",
+        "checklist": [
+          "Each task has an LLM or SLM choice",
+          "Reasons are based on complexity, data and cost",
+          "State when an SLM is the better choice"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Mô hình ngôn ngữ nhỏ (SLM) thường phù hợp với điều gì?",
+          "options": ["Tác vụ gọn, tập trung, cần chạy nhẹ và chi phí thấp", "Mọi tác vụ phức tạp nhất", "Chỉ xử lý video 4K", "Không bao giờ dùng được"],
+          "answer": 0,
+          "explain": "SLM có ít tham số hơn, được thiết kế cho giải pháp nhẹ và tập trung vào một việc cụ thể."
+        },
+        {
+          "q": "Yếu tố nào nên ảnh hưởng đến việc chọn LLM hay SLM?",
+          "options": ["Chỉ màu sắc logo", "Độ phức tạp tác vụ, độ nhạy cảm dữ liệu và chi phí", "Số lần nhấp chuột", "Tên người phát triển"],
+          "answer": 1,
+          "explain": "Ba yếu tố này cùng quyết định mô hình phù hợp nhất."
+        }
+      ],
+      "en": [
+        {
+          "q": "What is a small language model (SLM) typically suited for?",
+          "options": ["Compact, focused tasks that need lightweight running and lower cost", "The most complex tasks only", "Processing only 4K video", "It can never be used"],
+          "answer": 0,
+          "explain": "SLMs have fewer parameters and are designed for lightweight, focused solutions."
+        },
+        {
+          "q": "Which factors should influence choosing an LLM or an SLM?",
+          "options": ["Only the logo colour", "Task complexity, data sensitivity and cost", "The number of mouse clicks", "The developer's name"],
+          "answer": 1,
+          "explain": "These factors together determine the most suitable model."
+        }
+      ]
+    }
+  },
+  "5.1.4": {
+    "practice": {
+      "vi": {
+        "task": "Lập lộ trình áp dụng AI tạo sinh trong nhóm kiểm thử theo các giai đoạn: thử nghiệm (pilot), mở rộng, và vận hành chính thức. Mỗi giai đoạn có tiêu chí chuyển sang giai đoạn tiếp theo.",
+        "checklist": [
+          "Có đủ ba giai đoạn với mục tiêu rõ ràng",
+          "Mỗi giai đoạn có tiêu chí chuyển tiếp",
+          "Nêu rủi ro chính của từng giai đoạn"
+        ]
+      },
+      "en": {
+        "task": "Plan a roadmap for adopting generative AI in your test team in phases: pilot, expansion and full operation. Each phase has exit criteria for moving to the next.",
+        "checklist": [
+          "All three phases have clear goals",
+          "Each phase has exit criteria",
+          "The main risk of each phase is named"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Giai đoạn thử nghiệm (pilot) khi áp dụng AI tạo sinh nên làm gì?",
+          "options": ["Triển khai toàn tổ chức ngay", "Thử trên phạm vi nhỏ để học hỏi và đánh giá trước khi mở rộng", "Xóa mọi quy trình cũ", "Bỏ qua đánh giá"],
+          "answer": 1,
+          "explain": "Thử nghiệm nhỏ giúp rút kinh nghiệm và giảm rủi ro trước khi mở rộng."
+        },
+        {
+          "q": "Vì sao cần tiêu chí chuyển giai đoạn?",
+          "options": ["Để trì hoãn mãi", "Để quyết định mở rộng dựa trên bằng chứng thay vì cảm tính", "Để không cần đo lường", "Để mọi thứ diễn ra cùng lúc"],
+          "answer": 1,
+          "explain": "Tiêu chí rõ ràng giúp việc chuyển tiếp có căn cứ và có thể kiểm chứng."
+        }
+      ],
+      "en": [
+        {
+          "q": "What should a pilot phase of generative AI adoption do?",
+          "options": ["Deploy to the whole organization immediately", "Try on a small scope to learn and evaluate before expanding", "Delete all existing processes", "Skip evaluation"],
+          "answer": 1,
+          "explain": "A small trial builds learning and reduces risk before expansion."
+        },
+        {
+          "q": "Why are phase exit criteria important?",
+          "options": ["To delay indefinitely", "So that expansion decisions rest on evidence rather than opinion", "So that no measurement is needed", "So that everything happens at once"],
+          "answer": 1,
+          "explain": "Clear criteria make transitions evidence-based and verifiable."
+        }
+      ]
+    }
+  },
+  "5.2.1": {
+    "practice": {
+      "vi": {
+        "task": "Tự đánh giá kỹ năng của bạn với bốn nhóm: nền tảng kiểm thử, hiểu biết về GenAI/LLM, kỹ thuật prompt, và đạo đức–bảo mật AI. Chọn một nhóm yếu nhất và lập kế hoạch học trong hai tuần.",
+        "checklist": [
+          "Có điểm tự đánh giá cho bốn nhóm",
+          "Chọn một nhóm yếu nhất với lý do",
+          "Có kế hoạch học tập cụ thể trong hai tuần"
+        ]
+      },
+      "en": {
+        "task": "Self-assess your skills in four areas: testing fundamentals, GenAI/LLM understanding, prompt techniques, and AI ethics and security. Pick the weakest area and plan two weeks of learning.",
+        "checklist": [
+          "Self-assessment scores are given for all four areas",
+          "The weakest area is chosen with a reason",
+          "A concrete two-week learning plan exists"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Kỹ năng nào là thiết yếu để kiểm thử với AI tạo sinh?",
+          "options": ["Chỉ biết gõ nhanh", "Nền tảng kiểm thử, hiểu LLM, kỹ thuật prompt và tư duy đánh giá rủi ro", "Chỉ biết thiết kế đồ họa", "Không cần kỹ năng nào"],
+          "answer": 1,
+          "explain": "Người kiểm thử cần cả kiến thức kiểm thử lẫn hiểu biết về cách LLM hoạt động và rủi ro."
+        },
+        {
+          "q": "Vì sao người kiểm thử vẫn cần kiến thức kiểm thử nền tảng khi dùng AI?",
+          "options": ["Vì AI không cần ai đánh giá", "Vì phải đánh giá đầu ra AI dựa trên kiến thức kiểm thử và yêu cầu", "Vì chỉ để có chứng chỉ", "Vì kiến thức đó đã lỗi thời"],
+          "answer": 1,
+          "explain": "Đánh giá kết quả AI cần nền tảng kiểm thử vững chắc."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which skills are essential for testing with generative AI?",
+          "options": ["Only fast typing", "Testing fundamentals, LLM understanding, prompt techniques and risk-based evaluation", "Only graphic design", "No skills are needed"],
+          "answer": 1,
+          "explain": "Testers need both testing knowledge and an understanding of how LLMs work and where they fail."
+        },
+        {
+          "q": "Why does a tester still need testing fundamentals when using AI?",
+          "options": ["Because AI needs no evaluation", "Because AI output must be evaluated using testing knowledge and requirements", "Only to earn a certificate", "Because that knowledge is obsolete"],
+          "answer": 1,
+          "explain": "Evaluating AI output depends on solid testing foundations."
+        }
+      ]
+    }
+  },
+  "5.2.2": {
+    "practice": {
+      "vi": {
+        "task": "Thiết kế một buổi đào tạo 60 phút cho nhóm kiểm thử về kỹ thuật prompt cơ bản, gồm lý thuyết ngắn, một bài thực hành và một phần thảo luận rủi ro.",
+        "checklist": [
+          "Có phân bổ thời gian cho từng phần",
+          "Có một bài thực hành cụ thể",
+          "Có phần thảo luận về rủi ro và dữ liệu"
+        ]
+      },
+      "en": {
+        "task": "Design a 60-minute training session for the test team on basic prompting: a short theory part, one hands-on exercise, and a discussion of risks.",
+        "checklist": [
+          "Time is allocated to each part",
+          "There is one concrete hands-on exercise",
+          "There is a discussion on risks and data"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Cách nào giúp xây dựng năng lực GenAI trong nhóm kiểm thử hiệu quả?",
+          "options": ["Chỉ đọc tài liệu một lần", "Đào tạo có thực hành, chia sẻ kinh nghiệm và thư viện prompt được kiểm chứng", "Không đào tạo", "Chỉ thuê người ngoài"],
+          "answer": 1,
+          "explain": "Học qua thực hành và chia sẻ kinh nghiệm giúp năng lực bền vững trong nhóm."
+        },
+        {
+          "q": "Vì sao nên có thư viện prompt được kiểm chứng trong nhóm?",
+          "options": ["Để mọi người dùng cùng một prompt không kiểm tra", "Để chia sẻ cách làm đã được đánh giá và tránh lặp lại thử nghiệm không hiệu quả", "Để giấu thông tin", "Để tránh tinh chỉnh"],
+          "answer": 1,
+          "explain": "Thư viện prompt đã kiểm chứng tăng tính nhất quán và tiết kiệm công sức."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which approach helps build GenAI capability in a test team effectively?",
+          "options": ["Reading documentation once", "Hands-on training, sharing experience and a library of validated prompts", "No training", "Only hiring external staff"],
+          "answer": 1,
+          "explain": "Learning by doing and sharing experience builds lasting team capability."
+        },
+        {
+          "q": "Why keep a library of validated prompts in a team?",
+          "options": ["So everyone uses the same prompt without checks", "To share evaluated approaches and avoid repeating ineffective experiments", "To hide information", "To avoid refinement"],
+          "answer": 1,
+          "explain": "A validated prompt library improves consistency and saves effort."
+        }
+      ]
+    }
+  },
+  "5.2.3": {
+    "practice": {
+      "vi": {
+        "task": "Mô tả quy trình kiểm thử hiện tại của một nhóm (ví dụ: từ yêu cầu đến báo cáo). Chỉ ra ít nhất ba bước sẽ thay đổi khi có AI hỗ trợ, và điều gì giữ nguyên.",
+        "checklist": [
+          "Quy trình hiện tại được mô tả ngắn gọn",
+          "Có ít nhất ba bước thay đổi với lý do",
+          "Có các bước giữ nguyên, đặc biệt là phê duyệt của con người"
+        ]
+      },
+      "en": {
+        "task": "Describe the current test process of a team (for example, from requirement to report). Identify at least three steps that would change with AI support, and what stays the same.",
+        "checklist": [
+          "The current process is described briefly",
+          "At least three changed steps are given with reasons",
+          "Steps that stay the same, especially human approval, are identified"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Khi tổ chức kiểm thử có AI hỗ trợ, quy trình kiểm thử nên thay đổi theo hướng nào?",
+          "options": ["Bỏ hoàn toàn rà soát của con người", "Tích hợp AI vào các bước phù hợp và giữ kiểm soát, phê duyệt của con người", "Ngừng ghi nhận kết quả", "Không cập nhật tài liệu"],
+          "answer": 1,
+          "explain": "Quy trình cần được điều chỉnh có chủ đích, với AI hỗ trợ và con người quyết định."
+        },
+        {
+          "q": "Điều nào nên giữ nguyên khi thay đổi quy trình có AI?",
+          "options": ["Phê duyệt và trách nhiệm cuối cùng của con người", "Không có gì cần giữ", "Mọi tài liệu cũ", "Không cần kiểm tra"],
+          "answer": 0,
+          "explain": "Trách nhiệm và quyết định quan trọng vẫn thuộc về con người."
+        }
+      ],
+      "en": [
+        {
+          "q": "When a test organization adds AI support, how should its test process change?",
+          "options": ["Remove human review completely", "Integrate AI at suitable steps while keeping human control and approval", "Stop recording results", "Leave documentation unchanged"],
+          "answer": 1,
+          "explain": "Processes should be deliberately adjusted, with AI supporting and humans deciding."
+        },
+        {
+          "q": "What should stay the same when a process changes with AI?",
+          "options": ["Human approval and final accountability", "Nothing needs to stay", "All old documents", "No checks are needed"],
+          "answer": 0,
+          "explain": "Accountability and important decisions remain with people."
+        }
+      ]
+    }
+  }
+}

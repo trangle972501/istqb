@@ -1,0 +1,254 @@
+{
+  "4.1.1": {
+    "practice": {
+      "en": {
+        "task": "Take one sample feature, such as a login form, and sort a list of ten planned tests into black-box, white-box and experience-based techniques. For each test, write one phrase saying what information the tester used to design it.",
+        "checklist": [
+          "All ten tests are labelled with exactly one of the three technique types",
+          "Each black-box test is justified by the specified behaviour rather than the code",
+          "Each white-box test is justified by the code structure or control flow"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Black-box test techniques are based on the specified behaviour. Their test cases are independent of which of the following?", "options": ["The required behaviour of the test object", "The specified requirements", "The expected outputs for given inputs", "How the software is implemented"], "answer": 3, "explain": "Black-box test cases do not depend on the internal structure, so they remain useful when the implementation changes but the required behaviour does not."},
+        {"q": "Which statement about white-box test techniques is correct?", "options": ["They can be created before the design or implementation of the test object", "They are based on the internal structure, so the test cases depend on how the software is designed", "They do not require any knowledge of the code", "They rely mainly on the tester's experience"], "answer": 1, "explain": "White-box techniques analyse the internal structure and processing, so test cases can only be created after design or implementation."}
+      ]
+    }
+  },
+  "4.2.1": {
+    "practice": {
+      "en": {
+        "task": "A sample age field accepts whole numbers from 18 to 65 inclusive. List the equivalence partitions, including invalid ones, choose one test value per partition, and run those values through a sample form or script to record the actual result.",
+        "checklist": [
+          "Three partitions are listed: below 18 (invalid), 18 to 65 (valid) and above 65 (invalid)",
+          "Exactly one test value is chosen from each partition",
+          "Each test has an expected result and the actual result is recorded"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "A loan form accepts an age from 18 to 65 inclusive. Which set of test values gives 100% equivalence partition coverage with one test per partition?", "options": ["Test 30 (valid) and 10 (invalid)", "Test 17 (invalid), 40 (valid) and 70 (invalid)", "Test 18 and 65 only", "Test 17, 18, 65 and 66"], "answer": 1, "explain": "Three partitions (below 18, 18 to 65, above 65) each need one value, and 17, 40 and 70 cover one value from each."},
+        {"q": "A quantity field has three partitions: below 1 (invalid), 1 to 50 (valid) and above 50 (invalid). The tests use the values 0 and 25. What is the partition coverage?", "options": ["100%", "33%", "67%", "50%"], "answer": 2, "explain": "The values 0 and 25 exercise two of the three partitions, which is 2 divided by 3, or about 67%."}
+      ]
+    }
+  },
+  "4.2.2": {
+    "practice": {
+      "en": {
+        "task": "A sample field accepts whole numbers from 1 to 50. Identify the boundary values, derive the 2-value BVA test values and then the 3-value BVA test values, and run them against a sample validation function to see which ones pass or fail.",
+        "checklist": [
+          "The boundary values 1 and 50 and the invalid neighbours 0 and 51 are identified",
+          "The 2-value set and the 3-value set are both written out with a coverage count for each",
+          "The results of running the values are recorded, with any mismatch noted"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "A field accepts whole numbers from 1 to 50. Which test values give 100% coverage with 2-value boundary value analysis?", "options": ["0, 1, 50 and 51", "1 and 50 only", "0, 1, 2, 49, 50 and 51", "0, 25 and 51"], "answer": 0, "explain": "2-value BVA requires each boundary value and its closest neighbour in the adjacent partition, giving 0, 1, 50 and 51."},
+        {"q": "A developer wrote 'if (x <= 10)' but implemented 'if (x == 10)'. Which test value would 3-value BVA detect but 2-value BVA would miss?", "options": ["x = 10", "x = 11", "x = 9", "x = 12"], "answer": 2, "explain": "2-value BVA uses 10 and 11, which both behave the same under the faulty code, while 3-value BVA adds the neighbour 9, which exposes the defect."}
+      ]
+    }
+  },
+  "4.2.3": {
+    "practice": {
+      "en": {
+        "task": "A sample discount rule gives 20% if the customer is a member and the order is over 100, 10% if only one of those is true, and no discount otherwise. Build a full decision table with one column per combination, then write one test case per feasible column and run them in a sample checkout.",
+        "checklist": [
+          "The table has the two conditions as rows and one column for each combination",
+          "Each column has its expected discount written as the action",
+          "The test cases are run, and any column whose result differs from the table is noted"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "A discount depends on two Boolean conditions: Member (true or false) and Order over 100 (true or false). There are no infeasible combinations. How many feasible columns does the full decision table have?", "options": ["2", "3", "4", "8"], "answer": 2, "explain": "Two Boolean conditions give 2 times 2, or 4, feasible combinations, and each one is a column."},
+        {"q": "The same decision table has four feasible columns. A test set exercises three of them. What is the decision table coverage?", "options": ["60%", "75%", "80%", "100%"], "answer": 1, "explain": "Coverage is the exercised columns divided by the feasible columns, so 3 divided by 4 is 75%."}
+      ]
+    }
+  },
+  "4.2.4": {
+    "practice": {
+      "en": {
+        "task": "Model a sample login account with three states: Logged Out, Logged In and Locked. Draw the state table with the five valid transitions, derive one test case that covers all valid transitions, and run it on a sample login page or mock.",
+        "checklist": [
+          "The state table has all three states as rows and the events as columns, with invalid cells left empty",
+          "One test case sequence is written that exercises all five valid transitions",
+          "The sequence is run and each state change is compared with the state table"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "A login model has states Logged Out, Logged In and Locked, with five valid transitions: valid login, logout, failed login below three attempts, third failed login (to Locked) and admin unlock (back to Logged Out). A test runs: valid login, logout, two failed logins, the third failed login, then admin unlock. Does this achieve 100% valid transitions coverage?", "options": ["Yes, all five valid transitions are exercised", "No, it covers only three of the transitions", "No, it reaches the Locked state but never returns from it", "Yes, and it also attempts every invalid transition"], "answer": 0, "explain": "The single sequence exercises all five valid transitions, so valid transitions coverage is 100%, although no invalid transitions were attempted."},
+        {"q": "Which coverage criterion requires the tester to attempt every invalid transition in addition to all valid transitions?", "options": ["All states coverage", "Valid transitions coverage", "All transitions coverage", "Statement coverage"], "answer": 2, "explain": "All transitions coverage requires exercising all valid transitions and attempting each invalid transition, one per test case."}
+      ]
+    }
+  },
+  "4.3.1": {
+    "practice": {
+      "en": {
+        "task": "Take a short sample function with an if statement and a division. Count its executable statements, write the smallest set of tests that reaches 100% statement coverage, and then add a test with a data value that shows a defect that statement coverage alone does not expose.",
+        "checklist": [
+          "The number of executable statements is counted and stated",
+          "The test set that achieves 100% statement coverage is listed with the coverage percentage",
+          "The extra data-dependent test is identified and its result is recorded"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which statement is true when a test set achieves 100% statement coverage?", "options": ["All decision outcomes have been tested", "Every executable statement has been executed at least once", "All branches have been exercised", "All data-dependent defects have been found"], "answer": 1, "explain": "Statement coverage ensures each executable statement runs at least once, but it does not guarantee that every decision outcome is tested."},
+        {"q": "Why can 100% statement coverage still miss a division-by-zero defect?", "options": ["Division statements are not executable", "Coverage tools do not count arithmetic", "Statements are not executed in tests", "The defect only fails for a data value the tests did not use"], "answer": 3, "explain": "A statement can run without the faulty denominator value being used, so the defect remains hidden under statement coverage."}
+      ]
+    }
+  },
+  "4.3.2": {
+    "practice": {
+      "en": {
+        "task": "Draw the control flow graph for a sample function with two if statements, list every branch, derive the test cases needed for 100% branch coverage, and run them to confirm each branch is taken.",
+        "checklist": [
+          "Every branch in the control flow graph is listed, including the unconditional ones",
+          "The test cases are chosen so that each true and false outcome is exercised",
+          "Branch coverage is calculated as exercised branches divided by total branches"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which statement about branch coverage is correct?", "options": ["Branch coverage does not include statement coverage", "Branch coverage counts statements, not transfers of control", "Any test set with 100% branch coverage also achieves 100% statement coverage", "100% branch coverage means all data values have been tested"], "answer": 2, "explain": "Branch coverage subsumes statement coverage, so 100% branch coverage always implies 100% statement coverage, but not the reverse."},
+        {"q": "A test set exercises 6 of the 8 branches in a function. What is the branch coverage?", "options": ["75%", "60%", "80%", "86%"], "answer": 0, "explain": "Branch coverage is 6 divided by 8, which is 75%."}
+      ]
+    }
+  },
+  "4.3.3": {
+    "practice": {
+      "en": {
+        "task": "Given a sample requirement that is missing from the code, compare a black-box test set with a white-box coverage report. Write down which approach can show the code coverage percentage and which defect it may still miss.",
+        "checklist": [
+          "The coverage percentage from the white-box measurement is recorded",
+          "The missing requirement is identified and the reason black-box testing or coverage may not reveal it is noted",
+          "At least one additional test is proposed to raise the coverage"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is a fundamental strength shared by all white-box test techniques?", "options": ["They work well even when the specification is vague, outdated or incomplete", "They detect missing requirements automatically", "They do not need any access to the code", "They always give the same results as black-box techniques"], "answer": 0, "explain": "Because the whole implementation is taken into account, white-box testing can still detect defects when the specification is weak."},
+        {"q": "What is a corresponding weakness of white-box testing?", "options": ["They cannot be used in static testing", "If a requirement is not implemented, they may not detect the resulting omission defect", "They measure only functional coverage", "They cannot provide a measure of code coverage"], "answer": 1, "explain": "White-box testing examines what was implemented, so it may not detect defects of omission where a requirement was never implemented."}
+      ]
+    }
+  },
+  "4.4.1": {
+    "practice": {
+      "en": {
+        "task": "Use a sample system such as a login form or a shopping cart. Write a list of at least six likely errors based on common input, logic and data mistakes, then design one test for each error and run them to see which errors appear.",
+        "checklist": [
+          "At least six likely errors are listed, each tied to an error category such as input, logic or data",
+          "Each error has a test designed to expose it",
+          "The results are recorded, including any error that was confirmed as a defect"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "On what basis does error guessing anticipate errors, defects and failures?", "options": ["Random input generated by a tool", "The tester's knowledge of past failures, typical developer mistakes and similar applications", "Formal coverage criteria from the standard", "Automated model checking of the design"], "answer": 1, "explain": "Error guessing relies on the tester's knowledge of how the application has worked, typical developer errors and failures seen in similar applications."},
+        {"q": "What is a fault attack?", "options": ["A security penetration test run only by an external team", "A test using randomly generated data", "A way to implement error guessing using a list of possible errors", "A review technique led by a moderator"], "answer": 2, "explain": "A fault attack implements error guessing by building a list of possible errors and designing tests to expose the associated defects."}
+      ]
+    }
+  },
+  "4.4.2": {
+    "practice": {
+      "en": {
+        "task": "Run a 30-minute session-based exploratory test on a sample website. Write a short test charter with the objective and time box, record the steps and discoveries in a session sheet, and write a brief debrief with one follow-up test.",
+        "checklist": [
+          "A test charter with an objective and a time box is written before the session starts",
+          "The session sheet records the steps followed and the discoveries made",
+          "A debrief summarises the results and proposes at least one follow-up test"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What characterises exploratory testing?", "options": ["Tests are fully designed before any execution starts", "Tests are designed, executed and evaluated at the same time while the tester learns", "Tests are only run from a fixed written script", "Tests are written by the customer rather than the tester"], "answer": 1, "explain": "In exploratory testing, design, execution and evaluation happen together while the tester learns about the test object."},
+        {"q": "What is a test charter used for in session-based exploratory testing?", "options": ["To guide the testing with test objectives inside a time-boxed session", "To list the automated test scripts", "To record the defect fix status", "To define the release exit criteria"], "answer": 0, "explain": "A test charter contains the test objectives that guide the tester during a defined time box."}
+      ]
+    }
+  },
+  "4.4.3": {
+    "practice": {
+      "en": {
+        "task": "Build a checklist of ten items for a sample registration form, phrasing each as a question that can be checked directly. Remove any item that a tool could check automatically, then use the checklist to test the form and record the results.",
+        "checklist": [
+          "Ten checklist items are written as questions that can each be checked separately",
+          "No item is something a tool could check automatically",
+          "The results of applying the checklist are recorded, with any failing item noted"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which item is NOT suitable for a checklist-based test?", "options": ["Is the error message on a failed login clear to the user?", "Does the page follow the usability heuristics for error handling?", "Does the build pass the automated lint check?", "Are the mandatory fields labelled on the form?"], "answer": 2, "explain": "Checklists should not contain items that can be checked automatically, so a lint check belongs in an automated pipeline instead."},
+        {"q": "Why should checklists be updated regularly?", "options": ["Because the checklist should be as long as possible", "Because developers learn to avoid old errors and new high-severity defects need new entries", "Because checklists expire after one release", "Because a standard requires a change every sprint"], "answer": 1, "explain": "Entries become less effective as developers learn, and new high-severity defects should be added, while the list must not grow too long."}
+      ]
+    }
+  },
+  "4.5.1": {
+    "practice": {
+      "en": {
+        "task": "Write three user stories for a sample online bookstore using the format 'As a [role], I want [goal], so that I can [value]'. Check each one against the INVEST criteria and rewrite any story that fails one of them.",
+        "checklist": [
+          "Three stories are written in the role, goal and value format",
+          "Each story is checked against the six INVEST criteria, with the result noted",
+          "Each rewritten story states what the card, conversation and confirmation would be"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What do the three C's of a user story stand for?", "options": ["Card, Conversation, Confirmation", "Code, Compile, Commit", "Customer, Cost, Customisation", "Criteria, Coverage, Completion"], "answer": 0, "explain": "The 3 C's are Card (the medium describing the story), Conversation (how it will be used) and Confirmation (the acceptance criteria)."},
+        {"q": "Which of these is NOT one of the INVEST qualities of a good user story?", "options": ["Independent", "Negotiable", "Complete", "Testable"], "answer": 2, "explain": "INVEST stands for Independent, Negotiable, Valuable, Estimable, Small and Testable, so Complete is not part of it."}
+      ]
+    }
+  },
+  "4.5.2": {
+    "practice": {
+      "en": {
+        "task": "For a sample user story about applying a discount code, write acceptance criteria twice: once in scenario-oriented Given/When/Then form and once as a rule-oriented bullet list. Then compare which form is easier to turn into test cases.",
+        "checklist": [
+          "The same acceptance criteria are written in both the scenario-oriented and rule-oriented formats",
+          "Both positive and negative scenarios are included",
+          "A short comparison states which format is clearer for testing and why"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which two formats are the most common for writing acceptance criteria?", "options": ["Scenario-oriented (Given/When/Then) and rule-oriented", "UML diagrams and BPMN flows", "Gherkin and XML only", "Test scripts and defect reports"], "answer": 0, "explain": "The lesson names scenario-oriented (Given/When/Then) and rule-oriented (bullet list or tabulated mapping) as the two most common formats."},
+        {"q": "Which is a purpose of acceptance criteria for a user story?", "options": ["Replacing the conversation with stakeholders", "Defining the scope of the story and reaching consensus among stakeholders", "Setting the developer's coding standard", "Recording the severity of defects found"], "answer": 1, "explain": "Acceptance criteria define the scope, reach consensus among stakeholders, describe positive and negative scenarios and allow planning."}
+      ]
+    }
+  },
+  "4.5.3": {
+    "practice": {
+      "en": {
+        "task": "Use the story 'As a shopper, I want to apply one discount code per order, so that I can save money' with three criteria: a valid code gives 10% off, an expired code shows an error, and a second code is rejected. Derive ATDD test cases in the recommended order, then run them against a sample checkout.",
+        "checklist": [
+          "Positive test cases come first, then negative ones, then any non-functional test",
+          "No two test cases describe the same characteristic of the story",
+          "Each test has its preconditions, input and expected result, and the results are recorded"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "The story has three criteria: a valid code gives 10% off, an expired code shows an error, and a second code is rejected. Which order of test cases follows the recommended ATDD sequence?", "options": ["Test the expired code first, then the valid code, then the page load time", "Test two codes at once to see what happens, then the valid code only", "Test the page load time first, then the expired code, then the valid code", "Test the valid code and total first, then the expired code and second code, then page load time"], "answer": 3, "explain": "ATDD starts with positive tests, then negative tests, and only then covers non-functional characteristics."},
+        {"q": "Using the same story, which test case should NOT be added because it duplicates a characteristic already covered?", "options": ["A second test that also checks a valid code gives 10% off in the same way", "A test that an expired code shows an error", "A test that a second code is rejected", "A test that the discount is still applied after the page is refreshed"], "answer": 0, "explain": "No two test cases should describe the same characteristic of the user story, so a second identical valid-code test is redundant."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "2.1.1": {
+    "practice": {
+      "vi": {
+        "task": "Viết một prompt sinh ca kiểm thử cho một chức năng đăng ký tài khoản. Prompt phải có đủ các thành phần: vai trò, bối cảnh, nhiệm vụ, dữ liệu đầu vào, định dạng đầu ra và ràng buộc.",
+        "checklist": [
+          "Prompt có đủ các thành phần đã nêu trong Mục 2.1.1",
+          "Định dạng đầu ra được chỉ rõ (ví dụ: bảng hoặc Gherkin)",
+          "Có ít nhất một ràng buộc (ví dụ: chỉ tạo ca kiểm thử âm tính)"
+        ]
+      },
+      "en": {
+        "task": "Write a prompt that generates test cases for a sign-up feature. The prompt should include the components of the prompt structure: role, context, task, input data, output format and constraints.",
+        "checklist": [
+          "The prompt includes the components described in Section 2.1.1",
+          "The output format is specified (for example, a table or Gherkin)",
+          "It contains at least one constraint (for example, only negative test cases)"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Thành phần nào của prompt giúp LLM hiểu nó nên đóng vai trò gì khi trả lời?",
+          "options": ["Định dạng đầu ra", "Vai trò (role)", "Ràng buộc", "Dữ liệu đầu vào"],
+          "answer": 1,
+          "explain": "Vai trò cho mô hình biết góc nhìn cần dùng, ví dụ 'bạn là người kiểm thử'."
+        },
+        {
+          "q": "Vì sao nên chỉ rõ định dạng đầu ra trong prompt kiểm thử?",
+          "options": ["Để mô hình chạy nhanh hơn một cách tuyệt đối", "Để kết quả nhất quán và dễ dùng tiếp (ví dụ bảng hoặc Gherkin)", "Để tránh phải đọc kết quả", "Để tắt cửa sổ ngữ cảnh"],
+          "answer": 1,
+          "explain": "Định dạng rõ ràng giúp đầu ra nhất quán và dễ tích hợp vào quy trình."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which prompt component tells the LLM which perspective to take when answering?",
+          "options": ["Output format", "Role", "Constraints", "Input data"],
+          "answer": 1,
+          "explain": "The role tells the model the viewpoint to use, for example 'act as a tester'."
+        },
+        {
+          "q": "Why specify the output format in a testing prompt?",
+          "options": ["It makes the model absolutely faster", "It keeps results consistent and easy to use (for example a table or Gherkin)", "It avoids reading the results", "It disables the context window"],
+          "answer": 1,
+          "explain": "A clear format makes outputs consistent and easy to integrate into the process."
+        }
+      ]
+    }
+  },
+  "2.1.2": {
+    "practice": {
+      "vi": {
+        "task": "Chọn một bài toán kiểm thử nhiều bước (ví dụ: phân tích yêu cầu rồi sinh ca kiểm thử). Thiết kế một chuỗi prompt (prompt chaining) gồm ít nhất ba bước, trong đó kết quả mỗi bước được kiểm tra trước khi sang bước tiếp theo.",
+        "checklist": [
+          "Chuỗi có ít nhất ba bước rõ ràng",
+          "Mỗi bước ghi điều kiện kiểm tra đầu ra trước khi đi tiếp",
+          "Nêu lý do chọn prompt chaining thay vì một prompt duy nhất"
+        ]
+      },
+      "en": {
+        "task": "Pick a multi-step testing problem (for example, analyzing a requirement and then generating test cases). Design a prompt chain of at least three steps, where each step's result is checked before moving to the next.",
+        "checklist": [
+          "The chain has at least three clear steps",
+          "Each step states the check to perform on its output before continuing",
+          "Explain why prompt chaining is preferred over a single prompt"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Prompt chaining là kỹ thuật nào?",
+          "options": ["Dùng một prompt dài duy nhất", "Chia nhiệm vụ thành chuỗi bước (nhiều prompt), kiểm tra từng bước trước khi đi tiếp", "Gửi cùng prompt cho nhiều mô hình", "Xóa lịch sử hội thoại"],
+          "answer": 1,
+          "explain": "Mỗi bước được kiểm tra hoặc chỉnh sửa trước khi bước tiếp theo dùng kết quả đó."
+        },
+        {
+          "q": "Khác biệt giữa zero-shot và few-shot là gì?",
+          "options": ["Zero-shot không có ví dụ; few-shot cung cấp nhiều ví dụ trong prompt", "Zero-shot luôn chính xác hơn", "Không có khác biệt", "Few-shot không dùng được cho kiểm thử"],
+          "answer": 0,
+          "explain": "Zero-shot dựa vào kiến thức sẵn có của mô hình; few-shot đưa ví dụ để định hướng hành vi."
+        }
+      ],
+      "en": [
+        {
+          "q": "What is prompt chaining?",
+          "options": ["Using one long prompt only", "Breaking a task into a series of steps (multiple prompts), checking each step before continuing", "Sending the same prompt to several models", "Deleting the conversation history"],
+          "answer": 1,
+          "explain": "Each step is checked or refined before the next step uses its result."
+        },
+        {
+          "q": "What is the difference between zero-shot and few-shot prompting?",
+          "options": ["Zero-shot has no examples; few-shot provides examples in the prompt", "Zero-shot is always more accurate", "There is no difference", "Few-shot cannot be used for testing"],
+          "answer": 0,
+          "explain": "Zero-shot relies on the model's existing knowledge; few-shot provides examples to guide behavior."
+        }
+      ]
+    }
+  },
+  "2.1.3": {
+    "practice": {
+      "vi": {
+        "task": "Viết một system prompt định nghĩa vai trò và quy tắc cho trợ lý kiểm thử (ví dụ: luôn trả lời bằng bảng, không bịa thông tin). Sau đó viết ba user prompt khác nhau dùng cùng system prompt này.",
+        "checklist": [
+          "System prompt chứa vai trò và quy tắc ổn định",
+          "Ba user prompt có nhiệm vụ khác nhau nhưng cùng ràng buộc",
+          "Nêu điểm khác biệt về vai trò của system prompt và user prompt"
+        ]
+      },
+      "en": {
+        "task": "Write a system prompt defining the role and rules of a testing assistant (for example, always answer in a table, never invent information). Then write three different user prompts that reuse this system prompt.",
+        "checklist": [
+          "The system prompt holds a stable role and rules",
+          "The three user prompts have different tasks under the same rules",
+          "State how the system prompt and user prompt differ in role"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "System prompt khác user prompt ở điểm nào?",
+          "options": ["System prompt là câu hỏi của người dùng cuối", "System prompt thiết lập vai trò và quy tắc chung; user prompt là yêu cầu cụ thể trong hội thoại", "Không có khác biệt", "User prompt chỉ dùng để cấu hình phần cứng"],
+          "answer": 1,
+          "explain": "System prompt định hướng hành vi chung; user prompt đưa ra nhiệm vụ cụ thể."
+        },
+        {
+          "q": "Ví dụ nào phù hợp để đặt trong system prompt?",
+          "options": ["Danh sách 500 ca kiểm thử cụ thể", "Quy tắc luôn nêu rõ giả định và không bịa dữ liệu", "Mật khẩu của hệ thống", "Ảnh chụp màn hình lỗi"],
+          "answer": 1,
+          "explain": "Quy tắc ổn định nên nằm trong system prompt; nội dung nhiệm vụ cụ thể nằm trong user prompt."
+        }
+      ],
+      "en": [
+        {
+          "q": "How does a system prompt differ from a user prompt?",
+          "options": ["The system prompt is the end user's question", "The system prompt sets the general role and rules; the user prompt is a specific request in the conversation", "There is no difference", "The user prompt configures hardware"],
+          "answer": 1,
+          "explain": "The system prompt guides overall behavior; the user prompt states the specific task."
+        },
+        {
+          "q": "Which item suits a system prompt?",
+          "options": ["A list of 500 specific test cases", "A rule to state assumptions clearly and not invent data", "The system password", "A screenshot of a bug"],
+          "answer": 1,
+          "explain": "Stable rules belong in the system prompt; the specific task content belongs in the user prompt."
+        }
+      ]
+    }
+  },
+  "2.2.1": {
+    "practice": {
+      "vi": {
+        "task": "Dùng một LLM để phân tích một tiêu chí chấp nhận: tìm điểm mơ hồ, thiếu sót và mâu thuẫn. Yêu cầu LLM trả về danh sách vấn đề kèm câu hỏi làm rõ cho nhóm sản phẩm.",
+        "checklist": [
+          "Có danh sách điểm mơ hồ, thiếu sót và mâu thuẫn",
+          "Mỗi vấn đề có một câu hỏi làm rõ",
+          "Người kiểm thử đã đối chiếu kết quả với yêu cầu gốc"
+        ]
+      },
+      "en": {
+        "task": "Use an LLM to analyze an acceptance criterion: find ambiguities, gaps and contradictions. Ask it to return a list of issues, each with a clarifying question for the product team.",
+        "checklist": [
+          "A list of ambiguities, gaps and contradictions is produced",
+          "Each issue has one clarifying question",
+          "The tester has checked the results against the original requirement"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Trong phân tích kiểm thử, AI tạo sinh có thể hỗ trợ điều gì?",
+          "options": ["Thay thế hoàn toàn phân tích rủi ro", "Rà soát yêu cầu để tìm điểm mơ hồ hoặc thiếu sót", "Ký duyệt báo cáo kiểm thử", "Xóa tiêu chí chấp nhận"],
+          "answer": 1,
+          "explain": "LLM có thể giúp rà soát và làm rõ tiêu chí chấp nhận, nhưng người kiểm thử vẫn phải xác nhận."
+        },
+        {
+          "q": "Vì sao cần đối chiếu kết quả phân tích của LLM với yêu cầu gốc?",
+          "options": ["Vì LLM luôn đúng", "Vì LLM có thể bỏ sót hoặc diễn giải sai yêu cầu", "Vì yêu cầu gốc không cần thiết", "Vì đó là quy định bắt buộc của ISO"],
+          "answer": 1,
+          "explain": "Kết quả của LLM có thể sai hoặc thiếu, nên cần đối chiếu với nguồn gốc."
+        }
+      ],
+      "en": [
+        {
+          "q": "How can generative AI support test analysis?",
+          "options": ["It fully replaces risk analysis", "It reviews requirements to find ambiguities or gaps", "It signs off the test report", "It deletes acceptance criteria"],
+          "answer": 1,
+          "explain": "An LLM can help review and clarify acceptance criteria, but a tester must still confirm the results."
+        },
+        {
+          "q": "Why should LLM analysis results be checked against the original requirement?",
+          "options": ["Because the LLM is always correct", "Because the LLM may miss or misinterpret requirements", "Because the original requirement is not needed", "Because it is a mandatory ISO rule"],
+          "answer": 1,
+          "explain": "LLM output can be wrong or incomplete, so it must be compared with the source."
+        }
+      ]
+    }
+  },
+  "2.2.2": {
+    "practice": {
+      "vi": {
+        "task": "Từ một tiêu chí chấp nhận đã rà soát, dùng AI tạo sinh để tạo ca kiểm thử theo kỹ thuật phân vùng tương đương và giá trị biên. Sau đó viết một đoạn mã kiểm thử tự động mẫu cho một ca.",
+        "checklist": [
+          "Có ca kiểm thử cho cả phân vùng tương đương và giá trị biên",
+          "Mỗi ca có dữ liệu đầu vào và kết quả mong đợi rõ ràng",
+          "Đoạn mã mẫu đã được chạy hoặc kiểm tra cú pháp"
+        ]
+      },
+      "en": {
+        "task": "From a reviewed acceptance criterion, use generative AI to create test cases using equivalence partitioning and boundary value analysis. Then write a sample automated test for one of the cases.",
+        "checklist": [
+          "Test cases cover both equivalence partitions and boundary values",
+          "Each case has clear input data and expected results",
+          "The sample code has been run or at least syntax-checked"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Khi dùng AI tạo sinh để thiết kế kiểm thử, đầu ra nên được kiểm tra bằng gì?",
+          "options": ["Không cần kiểm tra", "Đối chiếu với tiêu chí chấp nhận và chạy thử trên môi trường kiểm thử", "Chỉ đếm số dòng", "Gửi trực tiếp cho khách hàng"],
+          "answer": 1,
+          "explain": "Ca kiểm thử và mã tự động cần được đối chiếu với nguồn và thực thi để xác nhận."
+        },
+        {
+          "q": "Phương pháp nào thường được dùng để tạo ca kiểm thử từ tiêu chí chấp nhận?",
+          "options": ["Phân vùng tương đương và giá trị biên", "Tối ưu hóa đĩa cứng", "Mã hóa đối xứng", "Nén ảnh"],
+          "answer": 0,
+          "explain": "Đây là các kỹ thuật thiết kế kiểm thử hộp đen phổ biến."
+        }
+      ],
+      "en": [
+        {
+          "q": "When generative AI helps design tests, how should its output be checked?",
+          "options": ["No checking is needed", "Compare it with the acceptance criteria and run it in a test environment", "Count the lines only", "Send it directly to the customer"],
+          "answer": 1,
+          "explain": "Test cases and automated code should be compared with the source and executed to confirm them."
+        },
+        {
+          "q": "Which techniques are commonly used to derive test cases from acceptance criteria?",
+          "options": ["Equivalence partitioning and boundary value analysis", "Hard-disk optimization", "Symmetric encryption", "Image compression"],
+          "answer": 0,
+          "explain": "These are common black-box test design techniques."
+        }
+      ]
+    }
+  },
+  "2.2.3": {
+    "practice": {
+      "vi": {
+        "task": "Chọn một bộ kiểm thử hồi quy tự động đã có. Dùng AI tạo sinh để đề xuất các ca hồi quy mới cho một thay đổi giả định (ví dụ: thêm bước xác thực hai lớp). Đánh giá xem đề xuất nào nên đưa vào bộ kiểm thử.",
+        "checklist": [
+          "Mô tả thay đổi giả định và phạm vi ảnh hưởng",
+          "Có ít nhất ba ca hồi quy đề xuất, kèm lý do",
+          "Có quyết định đưa vào hoặc loại bỏ từng ca"
+        ]
+      },
+      "en": {
+        "task": "Take an existing automated regression suite. Use generative AI to suggest new regression cases for a hypothetical change (for example, adding two-factor login). Decide which suggestions should join the suite.",
+        "checklist": [
+          "Describe the hypothetical change and the impacted scope",
+          "At least three proposed regression cases, each with a reason",
+          "Each case is accepted or rejected with a justification"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Trong kiểm thử hồi quy tự động, AI tạo sinh thường hỗ trợ điều gì?",
+          "options": ["Tự động phê duyệt thay đổi mã", "Đề xuất ca hồi quy mới hoặc cập nhật kịch bản khi chức năng thay đổi", "Tắt bộ kiểm thử", "Xóa lịch sử lỗi"],
+          "answer": 1,
+          "explain": "AI có thể gợi ý ca và kịch bản hồi quy, nhưng mọi đề xuất vẫn cần người xem xét."
+        },
+        {
+          "q": "Tiêu chí quan trọng khi chọn ca hồi quy do AI đề xuất là gì?",
+          "options": ["Dài nhất có thể", "Liên quan đến thay đổi và có giá trị phát hiện lỗi", "Chạy được ở mọi môi trường mà không cần kiểm tra", "Không cần ghi lý do"],
+          "answer": 1,
+          "explain": "Ca được chọn nên bám sát phạm vi thay đổi và có khả năng phát hiện lỗi thật."
+        }
+      ],
+      "en": [
+        {
+          "q": "In automated regression testing, what does generative AI often support?",
+          "options": ["Automatically approving code changes", "Proposing new regression cases or updating scripts when functionality changes", "Turning off the test suite", "Deleting the defect history"],
+          "answer": 1,
+          "explain": "AI can suggest regression cases and scripts, but every suggestion still needs human review."
+        },
+        {
+          "q": "What matters when choosing AI-suggested regression cases?",
+          "options": ["That they are as long as possible", "That they relate to the change and can detect real defects", "That they run anywhere without checks", "That no reason is recorded"],
+          "answer": 1,
+          "explain": "Selected cases should follow the scope of the change and be able to catch real defects."
+        }
+      ]
+    }
+  },
+  "2.2.4": {
+    "practice": {
+      "vi": {
+        "task": "Dùng dữ liệu tiến độ giả lập (số ca đã chạy, số lỗi, số ca thất bại theo ngày). Yêu cầu AI tạo sinh tóm tắt tiến độ và đề xuất một hành động kiểm soát kiểm thử.",
+        "checklist": [
+          "Tóm tắt có các chỉ số chính và xu hướng",
+          "Đề xuất có căn cứ từ dữ liệu, không suy diễn",
+          "Người quản lý kiểm thử xác nhận hành động đề xuất"
+        ]
+      },
+      "en": {
+        "task": "Use simulated progress data (tests executed, defects found, failed tests per day). Ask generative AI to summarize progress and propose one test control action.",
+        "checklist": [
+          "The summary covers key metrics and trends",
+          "The proposal is based on the data, not on assumptions",
+          "The test manager confirms the proposed action"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "AI tạo sinh có thể hỗ trợ giám sát kiểm thử bằng cách nào?",
+          "options": ["Tóm tắt tiến độ và xu hướng từ dữ liệu kiểm thử", "Thay đổi kế hoạch dự án mà không ai duyệt", "Xóa báo cáo", "Giảm số ca kiểm thử"],
+          "answer": 0,
+          "explain": "Tóm tắt và phân tích xu hướng giúp kiểm soát kiểm thử; quyết định vẫn thuộc về người quản lý."
+        },
+        {
+          "q": "Vì sao đề xuất kiểm soát kiểm thử của AI cần được con người xác nhận?",
+          "options": ["Vì AI không biết đọc số", "Vì quyết định kiểm soát ảnh hưởng đến kế hoạch và rủi ro", "Vì quy định cấm AI nói chuyện", "Vì AI chỉ làm việc vào cuối tuần"],
+          "answer": 1,
+          "explain": "Hành động kiểm soát ảnh hưởng trực tiếp đến dự án, nên cần người có thẩm quyền phê duyệt."
+        }
+      ],
+      "en": [
+        {
+          "q": "How can generative AI support test monitoring?",
+          "options": ["Summarizing progress and trends from test data", "Changing the project plan without approval", "Deleting reports", "Reducing the number of test cases"],
+          "answer": 0,
+          "explain": "Summaries and trend analysis support test control; decisions stay with the manager."
+        },
+        {
+          "q": "Why must AI-proposed test control actions be confirmed by a person?",
+          "options": ["Because AI cannot read numbers", "Because control decisions affect the plan and risks", "Because a rule forbids AI from speaking", "Because AI only works at weekends"],
+          "answer": 1,
+          "explain": "Control actions directly affect the project, so an accountable person must approve them."
+        }
+      ]
+    }
+  },
+  "2.2.5": {
+    "practice": {
+      "vi": {
+        "task": "Với bốn tác vụ kiểm thử (phân tích, sinh ca Gherkin, báo cáo kiểm thử, phát hiện bất thường), chọn kỹ thuật prompt phù hợp (prompt chaining, few-shot hoặc meta prompting). Giải thích lựa chọn của bạn.",
+        "checklist": [
+          "Mỗi tác vụ có một kỹ thuật được chọn",
+          "Lý do khớp với đặc điểm của tác vụ (phức tạp, lặp lại hay linh hoạt)",
+          "Nêu khi nào có thể kết hợp nhiều kỹ thuật"
+        ]
+      },
+      "en": {
+        "task": "For four test tasks (analysis, Gherkin test case generation, test reporting, anomaly detection), choose a suitable prompting technique (prompt chaining, few-shot or meta prompting). Explain each choice.",
+        "checklist": [
+          "Each task has one chosen technique",
+          "The reason matches the task characteristics (complex, repetitive or flexible)",
+          "State when several techniques can be combined"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Kỹ thuật nào phù hợp nhất với tác vụ lặp lại, cần đúng định dạng (ví dụ Gherkin)?",
+          "options": ["Few-shot prompting", "Prompt chaining", "Meta prompting", "Không kỹ thuật nào"],
+          "answer": 0,
+          "explain": "Ví dụ mẫu giúp mô hình bám theo cùng một khuôn mẫu đầu ra."
+        },
+        {
+          "q": "Meta prompting phù hợp nhất khi nào?",
+          "options": ["Khi cần tạo prompt cho một tác vụ mới, linh hoạt", "Khi cần bảng đúng từng ký tự", "Khi không có mô hình nào", "Khi tránh mọi kiểm tra"],
+          "answer": 0,
+          "explain": "Meta prompting dùng mô tả mục tiêu để LLM tự soạn prompt phù hợp với tác vụ mới."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which technique best suits a repetitive task that needs a specific format, such as Gherkin?",
+          "options": ["Few-shot prompting", "Prompt chaining", "Meta prompting", "No technique"],
+          "answer": 0,
+          "explain": "Examples help the model follow the same output pattern."
+        },
+        {
+          "q": "When is meta prompting most suitable?",
+          "options": ["When a flexible new task needs a prompt created", "When an exact character-by-character table is needed", "When no model is available", "When avoiding all checks"],
+          "answer": 0,
+          "explain": "Meta prompting uses a description of the goal so the LLM drafts a prompt suited to a new task."
+        }
+      ]
+    }
+  },
+  "2.3.1": {
+    "practice": {
+      "vi": {
+        "task": "Chọn một tập ca kiểm thử do AI sinh ra. Đánh giá tập đó theo ít nhất bốn chỉ số: độ chính xác (accuracy), độ bao phủ (recall), mức phù hợp với ngữ cảnh (relevance), và tỷ lệ thực thi thành công (execution success rate). Ghi điểm và nhận xét.",
+        "checklist": [
+          "Mỗi chỉ số có cách đo và kết quả rõ ràng",
+          "Có nêu tiêu chuẩn so sánh (ví dụ: yêu cầu, ca do chuyên gia viết)",
+          "Kết luận ca nào cần sửa trước khi dùng"
+        ]
+      },
+      "en": {
+        "task": "Choose a set of AI-generated test cases. Evaluate it on at least four metrics: accuracy, recall, relevance and contextual fit, and execution success rate. Score each and comment.",
+        "checklist": [
+          "Each metric has a clear measurement and result",
+          "A reference standard is stated (for example, requirements or expert-written cases)",
+          "Conclude which cases must be fixed before use"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Chỉ số 'tỷ lệ thực thi thành công' (execution success rate) đo điều gì?",
+          "options": ["Tốc độ gõ phím", "Tỷ lệ ca kiểm thử do AI tạo ra có thể chạy được trong môi trường kiểm thử", "Số lượng người dùng", "Dung lượng ổ cứng"],
+          "answer": 1,
+          "explain": "Chỉ số này cho biết bao nhiêu artefact có thể chạy đúng mà không lỗi cú pháp hay định dạng."
+        },
+        {
+          "q": "Chỉ số nào đo mức độ đúng của đầu ra so với tiêu chuẩn chuyên gia viết?",
+          "options": ["Accuracy (độ chính xác)", "Diversity (đa dạng)", "Time efficiency (hiệu quả thời gian)", "Execution success rate"],
+          "answer": 0,
+          "explain": "Accuracy đo mức đúng tổng thể so với ca do chuyên gia viết, yêu cầu hoặc tiêu chuẩn khác."
+        }
+      ],
+      "en": [
+        {
+          "q": "What does the execution success rate metric measure?",
+          "options": ["Typing speed", "The share of AI-generated test artefacts that can run in the test environment", "The number of users", "Disk capacity"],
+          "answer": 1,
+          "explain": "It shows how many artefacts run without syntax or format errors."
+        },
+        {
+          "q": "Which metric measures overall correctness against expert-written test cases or requirements?",
+          "options": ["Accuracy", "Diversity", "Time efficiency", "Execution success rate"],
+          "answer": 0,
+          "explain": "Accuracy measures overall correctness against expert-written cases, requirements or other standards."
+        }
+      ]
+    }
+  },
+  "2.3.2": {
+    "practice": {
+      "vi": {
+        "task": "Thực hiện ít nhất ba vòng tinh chỉnh một prompt sinh ca kiểm thử. Sau mỗi vòng, ghi lại lỗi còn lại trong đầu ra và sửa prompt (ví dụ: thêm ví dụ, thêm ràng buộc).",
+        "checklist": [
+          "Có nhật ký ba vòng: prompt, đầu ra, lỗi, thay đổi",
+          "Chất lượng đầu ra cải thiện qua các vòng",
+          "Nêu một thay đổi prompt đã thử nhưng không hiệu quả"
+        ]
+      },
+      "en": {
+        "task": "Run at least three refinement rounds on a prompt that generates test cases. After each round, record the remaining errors in the output and adjust the prompt (for example, add an example or a constraint).",
+        "checklist": [
+          "A log of three rounds: prompt, output, errors, change",
+          "Output quality improves across the rounds",
+          "Name one prompt change that was tried but did not help"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Kỹ thuật đánh giá và tinh chỉnh prompt lặp đi lặp lại nghĩa là gì?",
+          "options": ["Dùng prompt một lần rồi bỏ", "Đánh giá đầu ra, sửa prompt, rồi thử lại cho đến khi đạt chất lượng mong muốn", "Chỉ đổi font chữ", "Xóa toàn bộ lịch sử"],
+          "answer": 1,
+          "explain": "Đây là vòng lặp đánh giá và cải tiến prompt dựa trên kết quả thực tế."
+        },
+        {
+          "q": "Một thay đổi prompt nào thường giúp đầu ra nhất quán hơn?",
+          "options": ["Bỏ hết ràng buộc", "Thêm ví dụ mẫu và định dạng đầu ra rõ ràng", "Viết prompt mơ hồ hơn", "Không ghi vai trò"],
+          "answer": 1,
+          "explain": "Ví dụ và định dạng rõ giúp định hướng và ổn định kết quả."
+        }
+      ],
+      "en": [
+        {
+          "q": "What does iterative evaluation and refinement of prompts mean?",
+          "options": ["Using a prompt once and discarding it", "Evaluating the output, adjusting the prompt, and retrying until quality is acceptable", "Changing only the font", "Deleting the full history"],
+          "answer": 1,
+          "explain": "This is a loop of evaluating outputs and improving the prompt based on evidence."
+        },
+        {
+          "q": "Which prompt change usually makes outputs more consistent?",
+          "options": ["Removing all constraints", "Adding a sample and a clear output format", "Making the prompt more vague", "Not stating a role"],
+          "answer": 1,
+          "explain": "Examples and clear formats guide the model and stabilize results."
+        }
+      ]
+    }
+  }
+}

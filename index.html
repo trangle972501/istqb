@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ISTQB Interactive Learning Lab</title>
+  <meta name="description" content="Học ISTQB theo cấu trúc đề cương: khóa học, chương, mục, mục tiêu học tập, bài học, thực hành và quiz.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f5fbf'/%3E%3Ctext x='16' y='21' font-size='13' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EIQ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/">ISTQB Interactive Learning Lab</a>
+      <nav class="nav">
+        <a href="#/" data-nav="courses">Khóa học</a>
+        <a href="#/labs" data-nav="labs">Labs</a>
+        <a href="#/progress" data-nav="progress">Tiến độ</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="vi" class="active">VI</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container" aria-live="polite"></main>
+
+  <footer class="footer">
+    <div class="container footer-text"></div>
+  </footer>
+
+  <script src="data/courses.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

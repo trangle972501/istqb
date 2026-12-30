@@ -1,0 +1,38 @@
+{
+  "6.1.1": {
+    "practice": {
+      "en": {
+        "task": "Map the testing activities of a sample project (requirements review, test design, test execution, defect tracking, and CI builds) to the tool types in the lesson. Name one concrete tool or spreadsheet for each activity, and note any activity that needs no tool.",
+        "checklist": [
+          "Each activity is matched to one tool type from the lesson",
+          "Each matched activity names a concrete tool or a spreadsheet as an example",
+          "At least one activity is noted as needing no tool, with the reason"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which type of test tool supports reviews and static analysis?", "options": ["Test management tool", "Static testing tool", "Test execution and coverage tool", "DevOps tool"], "answer": 1, "explain": "Static testing tools support the tester in performing reviews and static analysis."},
+        {"q": "Which type of tool facilitates automated test execution and measures coverage?", "options": ["Collaboration tool", "Containerisation tool", "Test execution and coverage tool", "Non-functional testing tool"], "answer": 2, "explain": "Test execution and coverage tools facilitate automated test execution and coverage measurement."}
+      ]
+    }
+  },
+  "6.2.1": {
+    "practice": {
+      "en": {
+        "task": "For a sample regression suite of ten manual tests, estimate the time saved by automating them over ten runs, and list at least two risks such as tool dependency, maintenance cost or unsuitable tooling. Write a recommendation on whether to automate each test.",
+        "checklist": [
+          "A time estimate for manual versus automated runs is written with its assumptions",
+          "At least two risks from the lesson are listed with a mitigation for each",
+          "Each of the ten tests has a keep-manual or automate recommendation with a reason"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which is a potential benefit of test automation?", "options": ["Guaranteed defect-free software", "Time saved by reducing repetitive manual work such as regression tests", "No further need for test maintenance", "Automatic replacement of human critical thinking"], "answer": 1, "explain": "Automation saves time on repetitive work such as regression testing, though it does not guarantee defect-free software or remove maintenance."},
+        {"q": "Which is a potential risk of test automation?", "options": ["Dependency on a tool vendor who may go out of business or stop support", "Greater consistency in how tests are repeated", "Faster feedback on defects", "More objective measurement of coverage"], "answer": 0, "explain": "The lesson lists vendor dependency, where the vendor may retire the tool or give poor support, as a risk."}
+      ]
+    }
+  }
+}

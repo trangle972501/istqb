@@ -1,0 +1,30 @@
+{
+  "7.1.1": {
+    "practice": {
+      "en": {
+        "task": "For a sample ML development project, such as a sentiment model built with a framework, write a risk-mitigation table with at least four development risks. Give each risk a test approach from the lesson, such as back-to-back, A/B or smoke testing.",
+        "checklist": ["At least four development risks are listed", "Each risk is marked as a development project risk", "Each risk has a test approach from the lesson"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which test approach mitigates a defective implementation of an algorithm?", "options": ["Back-to-back testing", "Usability testing", "Framework documentation review", "Data allocation review"], "answer": 0, "explain": "The lesson's table maps defective algorithm implementation to back-to-back testing."},
+        {"q": "Which test approach helps detect a deployed model that is no improvement over the current model?", "options": ["Smoke testing", "Performance testing", "Shadow testing", "Usability testing"], "answer": 2, "explain": "Shadow testing compares the new model with the current production model on live data before full deployment."}
+      ]
+    }
+  },
+  "7.1.2": {
+    "practice": {
+      "en": {
+        "task": "Using a sample model served through a simple API, plan a canary rollout check: send about 5% of test traffic to the new model, monitor latency and error rate, and write down the rollback steps before deployment.",
+        "checklist": ["The canary split and the metrics to monitor, such as latency, accuracy and error rate, are defined", "Rollback steps are written and checked before deployment", "Results are compared with the current model before a full rollout"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which deployment test runs a new model in parallel with production without affecting live responses?", "options": ["Canary testing", "Shadow testing", "Installability testing", "Cross-device testing"], "answer": 1, "explain": "Shadow testing routes the same requests to both models, so live responses are unaffected while the new model is compared."},
+        {"q": "Why must rollback testing be performed before deployment?", "options": ["To check the model's accuracy on the training set", "To measure latency across devices", "To confirm the model converts to a deployment format", "To confirm rollback readiness if the deployment fails"], "answer": 3, "explain": "Rollback testing must be done before deployment to confirm the system can revert to a stable state if needed."}
+      ]
+    }
+  }
+}

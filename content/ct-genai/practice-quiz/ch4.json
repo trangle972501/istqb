@@ -1,0 +1,252 @@
+{
+  "4.1.1": {
+    "practice": {
+      "vi": {
+        "task": "Vẽ sơ đồ kiến trúc của một hạ tầng kiểm thử dựa trên LLM (ví dụ: kho ca kiểm thử, LLM, công cụ CI/CD, cơ sở dữ liệu vector). Ghi chú vai trò của từng thành phần.",
+        "checklist": [
+          "Sơ đồ có ít nhất bốn thành phần",
+          "Mỗi thành phần có ghi chú vai trò",
+          "Nêu luồng dữ liệu giữa các thành phần"
+        ]
+      },
+      "en": {
+        "task": "Draw an architecture diagram of an LLM-powered test infrastructure (for example, test asset repository, LLM, CI/CD tool, vector database). Annotate the role of each component.",
+        "checklist": [
+          "The diagram includes at least four components",
+          "Each component has a role note",
+          "The data flow between components is described"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Thành phần nào thường là nơi lưu trữ biểu diễn vector để tìm kiếm ngữ nghĩa trong hạ tầng dựa trên LLM?",
+          "options": ["Cơ sở dữ liệu vector (vector database)", "Trình duyệt web", "Bộ đếm phím", "Máy in"],
+          "answer": 0,
+          "explain": "Cơ sở dữ liệu vector lưu embedding và cho phép tìm kiếm theo độ tương đồng ngữ nghĩa."
+        },
+        {
+          "q": "Vì sao cần thiết kế kiến trúc rõ ràng cho hạ tầng kiểm thử dựa trên LLM?",
+          "options": ["Để không cần kiểm thử nữa", "Để các thành phần phối hợp đúng, dễ bảo trì và kiểm soát rủi ro", "Để tăng dung lượng màn hình", "Để bỏ qua bảo mật"],
+          "answer": 1,
+          "explain": "Kiến trúc rõ ràng giúp quản lý tích hợp, bảo mật và vận hành."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which component commonly stores vector representations for semantic search in LLM-based infrastructure?",
+          "options": ["Vector database", "Web browser", "Keystroke counter", "Printer"],
+          "answer": 0,
+          "explain": "A vector database stores embeddings and supports similarity search."
+        },
+        {
+          "q": "Why design a clear architecture for LLM-powered test infrastructure?",
+          "options": ["So that testing is no longer needed", "So components work together correctly and risks and operations are manageable", "To increase screen size", "To skip security"],
+          "answer": 1,
+          "explain": "A clear architecture helps manage integration, security and operations."
+        }
+      ]
+    }
+  },
+  "4.1.2": {
+    "practice": {
+      "vi": {
+        "task": "Xây dựng một kho tài liệu nhỏ (ví dụ: năm mục yêu cầu). Dùng cách sinh tăng cường truy xuất (RAG): truy xuất đoạn liên quan nhất rồi đưa vào prompt để LLM trả lời câu hỏi kiểm thử. So sánh với cách không dùng RAG.",
+        "checklist": [
+          "Kho tài liệu và câu hỏi được ghi rõ",
+          "Có so sánh câu trả lời có RAG và không có RAG",
+          "Nêu vai trò của ngữ cảnh truy xuất trong việc giảm ảo giác"
+        ]
+      },
+      "en": {
+        "task": "Build a small document store (for example, five requirement items). Use retrieval-augmented generation (RAG): retrieve the most relevant passage and place it in the prompt so the LLM answers a test question. Compare with an answer without RAG.",
+        "checklist": [
+          "The document store and question are clearly stated",
+          "The RAG answer is compared with the non-RAG answer",
+          "Explain how retrieved context helps reduce hallucinations"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Sinh tăng cường truy xuất (RAG) hoạt động như thế nào?",
+          "options": ["Chỉ dùng kiến thức huấn luyện sẵn của mô hình", "Truy xuất thông tin liên quan từ nguồn bên ngoài rồi đưa vào prompt cho LLM", "Xóa lịch sử truy vấn", "Chỉ tạo ảnh"],
+          "answer": 1,
+          "explain": "RAG bổ sung ngữ cảnh truy xuất được vào prompt để câu trả lời bám sát nguồn."
+        },
+        {
+          "q": "Lợi ích chính của RAG trong kiểm thử là gì?",
+          "options": ["Câu trả lời dựa trên tài liệu thực của dự án và có căn cứ hơn", "Không cần tài liệu", "Tăng chi phí tối đa", "Tắt kiểm tra"],
+          "answer": 0,
+          "explain": "Ngữ cảnh từ tài liệu dự án giúp giảm ảo giác và tăng tính liên quan."
+        }
+      ],
+      "en": [
+        {
+          "q": "How does retrieval-augmented generation (RAG) work?",
+          "options": ["It uses only the model's pre-trained knowledge", "It retrieves relevant information from an external source and places it in the prompt", "It deletes the query history", "It only generates images"],
+          "answer": 1,
+          "explain": "RAG adds retrieved context to the prompt so answers stay anchored to the source."
+        },
+        {
+          "q": "What is a key benefit of RAG for testing?",
+          "options": ["Answers are grounded in the project's real documents and are better supported", "No documents are needed", "Costs are maximized", "Checks are turned off"],
+          "answer": 0,
+          "explain": "Project context reduces hallucinations and improves relevance."
+        }
+      ]
+    }
+  },
+  "4.1.3": {
+    "practice": {
+      "vi": {
+        "task": "Mô tả một tác tử (agent) dựa trên LLM để tự động hóa một bước kiểm thử (ví dụ: chạy bộ hồi quy khi có thay đổi mã). Liệt kê các công cụ tác tử được phép dùng và điểm cần con người phê duyệt.",
+        "checklist": [
+          "Mô tả mục tiêu và phạm vi của tác tử",
+          "Liệt kê công cụ mà tác tử có thể gọi",
+          "Xác định các bước cần con người phê duyệt"
+        ]
+      },
+      "en": {
+        "task": "Describe an LLM-based agent that automates one test step (for example, running a regression suite when code changes). List the tools the agent may call and the points requiring human approval.",
+        "checklist": [
+          "The agent's goal and scope are described",
+          "The tools the agent may call are listed",
+          "Steps requiring human approval are identified"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Tác tử (agent) dựa trên LLM khác công cụ tự động thông thường ở điểm nào?",
+          "options": ["Không làm gì cả", "Có thể lập kế hoạch nhiều bước và chọn công cụ để thực hiện", "Chỉ chạy một lệnh cố định", "Không cần đầu vào"],
+          "answer": 1,
+          "explain": "Tác tử có khả năng suy luận về bước tiếp theo và sử dụng công cụ để đạt mục tiêu."
+        },
+        {
+          "q": "Vì sao cần giới hạn quyền và có điểm phê duyệt của con người đối với tác tử?",
+          "options": ["Để tác tử chậm hơn một cách vô ích", "Để giảm rủi ro hành động sai hoặc ngoài phạm vi", "Vì tác tử không thể làm gì", "Để xóa nhật ký"],
+          "answer": 1,
+          "explain": "Tác tử có thể thực hiện hành động thật, nên cần kiểm soát quyền và phê duyệt."
+        }
+      ],
+      "en": [
+        {
+          "q": "How does an LLM-based agent differ from a conventional automation tool?",
+          "options": ["It does nothing", "It can plan multiple steps and choose tools to achieve a goal", "It runs one fixed command only", "It needs no input"],
+          "answer": 1,
+          "explain": "Agents reason about the next step and use tools to reach a goal."
+        },
+        {
+          "q": "Why limit an agent's permissions and add human approval points?",
+          "options": ["To make the agent deliberately slower", "To reduce the risk of wrong or out-of-scope actions", "Because agents cannot do anything", "To delete logs"],
+          "answer": 1,
+          "explain": "Agents can take real actions, so permissions and approvals must be controlled."
+        }
+      ]
+    }
+  },
+  "4.2.1": {
+    "practice": {
+      "vi": {
+        "task": "Chuẩn bị một bộ dữ liệu huấn luyện nhỏ (ví dụ: 20 cặp yêu cầu–ca kiểm thử) để tinh chỉnh một LLM. Đánh giá xem tinh chỉnh có cần thiết so với prompt engineering và RAG hay không.",
+        "checklist": [
+          "Bộ dữ liệu có cấu trúc rõ ràng và đã làm sạch",
+          "Có so sánh ưu nhược điểm của tinh chỉnh, prompt và RAG",
+          "Kết luận có nên tinh chỉnh cho bài toán này không"
+        ]
+      },
+      "en": {
+        "task": "Prepare a small training dataset (for example, 20 requirement–test case pairs) for fine-tuning an LLM. Assess whether fine-tuning is needed compared with prompt engineering and RAG.",
+        "checklist": [
+          "The dataset is clearly structured and cleaned",
+          "Trade-offs of fine-tuning, prompting and RAG are compared",
+          "A conclusion is given on whether to fine-tune for this problem"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Tinh chỉnh (fine-tuning) LLM thường phù hợp khi nào trong kiểm thử?",
+          "options": ["Khi cần mô hình học một định dạng hoặc phong cách đặc thù mà prompt không đạt ổn định", "Khi chỉ cần một câu hỏi duy nhất", "Khi không có dữ liệu nào", "Khi muốn tắt mô hình"],
+          "answer": 0,
+          "explain": "Tinh chỉnh tốn chi phí, nên chỉ dùng khi prompt và RAG chưa đủ."
+        },
+        {
+          "q": "Yêu cầu quan trọng nhất đối với dữ liệu tinh chỉnh là gì?",
+          "options": ["Càng nhiều dữ liệu lỗi càng tốt", "Dữ liệu chất lượng cao, đúng và được làm sạch", "Dữ liệu không cần nhãn", "Dữ liệu chứa mật khẩu"],
+          "answer": 1,
+          "explain": "Chất lượng dữ liệu quyết định chất lượng mô hình sau tinh chỉnh."
+        }
+      ],
+      "en": [
+        {
+          "q": "When is fine-tuning an LLM typically appropriate in testing?",
+          "options": ["When a specific format or style that prompts cannot reliably achieve is needed", "When only one question is asked", "When no data exists", "When the model should be switched off"],
+          "answer": 0,
+          "explain": "Fine-tuning is costly, so it is used when prompting and RAG are not enough."
+        },
+        {
+          "q": "What is the most important requirement for fine-tuning data?",
+          "options": ["More erroneous data is better", "High-quality, correct and cleaned data", "Data does not need labels", "Data that contains passwords"],
+          "answer": 1,
+          "explain": "Data quality determines the quality of the fine-tuned model."
+        }
+      ]
+    }
+  },
+  "4.2.2": {
+    "practice": {
+      "vi": {
+        "task": "Lập kế hoạch vận hành (LLMOps) cho một LLM dùng để sinh ca kiểm thử: theo dõi chất lượng đầu ra, phiên bản mô hình, chi phí token và quy trình cập nhật khi có mô hình mới.",
+        "checklist": [
+          "Có chỉ số theo dõi chất lượng đầu ra",
+          "Có quy trình quản lý phiên bản mô hình và prompt",
+          "Có kế hoạch kiểm soát chi phí và rollback"
+        ]
+      },
+      "en": {
+        "task": "Plan the LLMOps for an LLM used to generate test cases: track output quality, model versions, token cost, and an update process when a new model is released.",
+        "checklist": [
+          "Output quality metrics are defined",
+          "A process for managing model and prompt versions exists",
+          "Cost control and rollback are planned"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "LLMOps bao gồm những việc nào khi vận hành LLM?",
+          "options": ["Chỉ mua phần cứng", "Giám sát chất lượng, quản lý phiên bản, chi phí và cập nhật mô hình", "Chỉ viết báo cáo cuối năm", "Không cần giám sát"],
+          "answer": 1,
+          "explain": "LLMOps là tập hợp thực hành để triển khai và vận hành LLM ổn định, an toàn."
+        },
+        {
+          "q": "Vì sao cần quản lý phiên bản mô hình và prompt trong LLMOps?",
+          "options": ["Để không bao giờ cập nhật", "Để biết thay đổi nào ảnh hưởng chất lượng và có thể khôi phục khi cần", "Để xóa lịch sử", "Vì phiên bản không liên quan đến kết quả"],
+          "answer": 1,
+          "explain": "Phiên bản rõ ràng giúp truy vết nguyên nhân thay đổi chất lượng và quay lại phiên bản trước khi cần."
+        }
+      ],
+      "en": [
+        {
+          "q": "What does LLMOps cover when operating an LLM?",
+          "options": ["Only buying hardware", "Quality monitoring, version management, cost and model updates", "Only writing an annual report", "No monitoring is needed"],
+          "answer": 1,
+          "explain": "LLMOps is the set of practices for deploying and running LLMs reliably and safely."
+        },
+        {
+          "q": "Why manage model and prompt versions in LLMOps?",
+          "options": ["So that they are never updated", "So that changes affecting quality can be traced and rolled back if needed", "So that history is deleted", "Because versions do not affect results"],
+          "answer": 1,
+          "explain": "Clear versions let you trace what changed quality and revert if necessary."
+        }
+      ]
+    }
+  }
+}

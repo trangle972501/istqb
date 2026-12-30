@@ -1,0 +1,114 @@
+{
+  "4.1.1": {
+    "practice": {
+      "en": {
+        "task": "Pick one locked AI system (for example a deployed image classifier) and one adaptive system (for example a recommender). For each, describe how its behaviour can change after deployment and write one test approach that fits it.",
+        "checklist": ["Each system is labelled locked, adaptive or somewhere between, with a reason", "The locked system's test approach includes retesting after an update", "The adaptive system's test approach includes a check that performance has not degraded"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which system is easiest to test with stable expected results?", "options": ["A locked AI-based system whose weights stay fixed after deployment", "An adaptive reinforcement learning system that changes its behaviour in production", "A recommender that learns from every user session", "A chatbot that learns new facts from each conversation at runtime"], "answer": 0, "explain": "Locked systems keep the same behaviour after deployment, so expected results remain valid and are easier to test."},
+        {"q": "After a locked AI-based system is updated and retrained, how should it be treated?", "options": ["As a minor patch, so earlier test results still apply", "Only the changed model file needs a quick smoke check", "As typically a new system that needs a fresh round of testing", "Retesting is unnecessary if its accuracy score went up"], "answer": 2, "explain": "An updated locked system is typically considered a new system, so a fresh round of testing is required."}
+      ]
+    }
+  },
+  "4.1.2": {
+    "practice": {
+      "en": {
+        "task": "Run the same sample classifier on a set of 200 labelled inputs and on a set of 5 inputs, then compare how much the results tell you about overall correctness. Write a short note on why the larger set is needed.",
+        "checklist": ["Accuracy or another metric is reported for both set sizes", "The note explains non-determinism or distribution coverage as the reason for a larger set", "The note states what confidence the larger test gives that the small one does not"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Why is a single test result not enough to judge an AI-based system?", "options": ["AI systems never give the same output for different inputs", "AI systems are non-deterministic, so one result does not show overall correctness", "A single test cannot be executed on a GPU", "Single tests always fail for probabilistic models"], "answer": 1, "explain": "Because AI behaviour is probabilistic, a statistically significant number of tests is needed to show reliable overall correctness."},
+        {"q": "Why must test data be sampled from operational data distributions?", "options": ["Training data always matches the live environment exactly", "Testing should use only the training data to avoid bias", "Statistical testing removes the need for performance metrics", "Models are trained on distributions that may differ from live use, so live-like samples are needed"], "answer": 3, "explain": "Training distributions often differ from operational ones, so a statistically significant operational sample is needed to assess real-world performance."}
+      ]
+    }
+  },
+  "4.1.3": {
+    "practice": {
+      "en": {
+        "task": "Take a sample AI feature with no detailed specification (for example a chatbot answer on a vague question). Write down the expected results you would accept, the tolerance you would allow, and one proxy oracle you could use to check them.",
+        "checklist": ["Acceptable output boundaries or tolerances are written down", "Test environment conditions that affect the output are named", "At least one non-exact oracle such as a proxy model, back-to-back check or metamorphic relation is proposed"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which factor makes the test oracle problem worse for self-learning systems?", "options": ["Expected results can become invalid as the system's definition of correct keeps changing", "The system has too few outputs to compare", "Environmental conditions cannot be specified at all", "Their outputs are always exact copies of the inputs"], "answer": 0, "explain": "Self-learning systems update their internal models after deployment, so an initial set of expected results can quickly become invalid."},
+        {"q": "Which approach helps when no explicit expected output is available for each test?", "options": ["Writing more exact expected values for every case", "Removing all tolerance ranges from the test", "Back-to-back testing against a pseudo-oracle", "Ignoring outputs that vary between runs"], "answer": 2, "explain": "Back-to-back testing compares outputs with a pseudo-oracle, so it needs only test inputs rather than explicit expected results."}
+      ]
+    }
+  },
+  "4.2.1": {
+    "practice": {
+      "en": {
+        "task": "Send a set of varied prompts (short, long, ambiguous, and one with a constraint) to a chat-based GenAI tool, then judge each answer for clarity, correctness and fit with a stated domain rule. Record the results in a table.",
+        "checklist": ["At least eight prompts of different types are tested", "Each answer is rated against clarity, correctness and a domain rule", "The effect of one setting change, such as a shorter answer request, is recorded"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is the common black-box approach to testing a GenAI system?", "options": ["Reading the model weights to check each neuron individually", "Counting only the number of tokens returned by the model", "Retraining the model on the test set before testing it", "Feeding varied prompts and assessing outputs for clarity, originality and domain rules"], "answer": 3, "explain": "GenAI is commonly tested as a black box by feeding varied inputs and assessing the quality of the outputs."},
+        {"q": "What makes the input explosion problem difficult in GenAI testing?", "options": ["Models accept only one short prompt at a time", "Inputs are diverse, and settings such as temperature and the context window also change outputs", "Output is always too short to evaluate", "Testers are forbidden from using benchmark suites"], "answer": 1, "explain": "Diverse prompts plus parameters such as temperature, maximum tokens and the context window make the input space very large to control."}
+      ]
+    }
+  },
+  "4.2.2": {
+    "practice": {
+      "en": {
+        "task": "Plan a short red teaming session on a sample chatbot in a safe test environment: write 15 to 20 adversarial prompts across privacy, safety and bias, run them in a multi-turn conversation, and log every harmful or undesirable output.",
+        "checklist": ["Prompts cover at least three risk areas such as privacy, safety and bias", "Each harmful or undesirable output is logged with the prompt that caused it", "The findings are turned into a dataset of threats for future mitigation"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which description best fits red teaming for GenAI systems?", "options": ["A systematic attack that probes the system to find harmful or undesirable outputs", "A static benchmark run on a fixed dataset", "Real-time filtering of inputs after deployment", "A code review of the training pipeline"], "answer": 0, "explain": "Red teaming deliberately attacks the system to surface harmful capabilities so they can be fixed."},
+        {"q": "How does red teaming relate to blue teaming?", "options": ["Blue teaming replaces red teaming once a system is deployed", "They are the same activity under two different names", "Red teaming is used only for fairness, never security", "Red teaming is proactive and pre-deployment, while blue teaming is ongoing defensive monitoring"], "answer": 3, "explain": "Red teaming is proactive and pre-deployment, and blue teaming is the ongoing real-time defence of an operational system."}
+      ]
+    }
+  },
+  "4.2.3": {
+    "practice": {
+      "en": {
+        "task": "Use the exploratory testing session sheet to prompt an LLM to generate test cases for a field that accepts ages 18 to 65 inclusive, using 2-value and 3-value boundary value analysis. In the debrief, check the generated cases for correctness and completeness.",
+        "checklist": ["The LLM output is saved with the exact prompt and settings used", "Each generated case is checked against the 18 to 65 range and marked correct or incorrect", "Missing boundary cases are listed and a follow-up prompt is written to fill them"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "A field accepts ages 18 to 65 inclusive. Which values does 2-value boundary value analysis test?", "options": ["18 and 65 only", "17, 18, 65 and 66", "19, 40 and 64", "Any random values between 18 and 65"], "answer": 1, "explain": "2-value boundary value analysis tests each boundary and the value just outside it, here 17, 18, 65 and 66."},
+        {"q": "What should the debrief check for the LLM's generated test cases?", "options": ["Only that the response is long and well formatted", "Whether the output matches the previous run word for word", "Whether the boundary cases are correct and complete for the stated range", "Whether the model used the default temperature setting"], "answer": 2, "explain": "The session debrief verifies both the correctness and the completeness of the generated boundary test cases."}
+      ]
+    }
+  },
+  "4.3.1": {
+    "practice": {
+      "en": {
+        "task": "Draw a test-level map for a sample ML feature, such as a spam filter, showing which tests cover the non-AI components, the input data, the ML model, and the integrated system. Mark each test with its level and its purpose.",
+        "checklist": ["Non-AI components are mapped to conventional levels such as component and integration testing", "Input data testing and ML model testing each have a clear scope", "System or acceptance testing includes a check that model performance is preserved in the full system"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which two test levels are specialised for ML-specific risks?", "options": ["Component testing and acceptance testing", "System testing and system integration testing", "Input data testing and ML model testing", "API testing and smoke testing"], "answer": 2, "explain": "Input data testing and ML model testing are the two specialised ML test levels, covering chapters 5 and 6."},
+        {"q": "Why is system testing important for an ML system?", "options": ["It replaces the need for model testing", "It confirms that model performance is not adversely affected when the model is embedded in the full system", "It checks only the user interface layout", "It is only relevant when the model has never been changed"], "answer": 1, "explain": "System testing confirms that functional performance from model testing is preserved once the model is part of the complete system."}
+      ]
+    }
+  },
+  "4.3.2": {
+    "practice": {
+      "en": {
+        "task": "Build a risk register for a sample ML feature, such as a loan approval model, with at least six risks. Tag each risk as development, input data or model, and link it to a test activity.",
+        "checklist": ["Each risk is tagged as development, input data or model", "Each risk has at least one matching test activity", "Project risks and product risks are labelled separately"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which ML workflow area covers risks such as biased training data and data-pipeline defects?", "options": ["Development", "Model", "Deployment", "Input data"], "answer": 3, "explain": "The input data area covers training data and production data risks, such as bias, pipeline defects and unrepresentative data."},
+        {"q": "Which risk is an example of a development project risk?", "options": ["Framework security vulnerabilities", "Biased training data", "An overfitted model", "Susceptibility to adversarial examples"], "answer": 0, "explain": "Framework security vulnerabilities belong to the development area, which covers the algorithm, model development and ML framework."}
+      ]
+    }
+  }
+}

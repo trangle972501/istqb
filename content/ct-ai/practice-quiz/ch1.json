@@ -1,0 +1,114 @@
+{
+  "1.1.1": {
+    "practice": {
+      "en": {
+        "task": "Pick one rule-based feature (for example, locking an account after three failed logins) and one AI-based feature (for example, a spam filter). Write how each decides its output and how a tester would check each one.",
+        "checklist": ["Describes how the rule-based feature produces its output from explicit rules", "Describes how the AI-based feature produces its output from patterns learned from data", "States one testing difference caused by the AI feature's less predictable behaviour"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which statement best describes a key difference between conventional and AI-based systems?", "options": ["Conventional systems learn new rules from data, while AI-based systems are fully hand-coded", "AI-based systems usually follow explicit if-then-else rules written by developers", "Conventional systems follow explicit developer-written rules, while AI-based systems infer patterns from data", "AI-based systems always produce exactly the same output for the same input"], "answer": 2, "explain": "Conventional systems follow explicit instructions, while most AI-based systems analyse data patterns to decide how to respond."},
+        {"q": "Why is explainability a particular challenge for many AI-based systems?", "options": ["They use only a few parameters that are easy to read", "Deep learning models can contain billions of parameters that are hard for humans to interpret", "They never store any data about their decisions", "They are always written in a low-level language"], "answer": 1, "explain": "The black-box nature of models with billions of parameters makes their decisions hard to interpret."}
+      ]
+    }
+  },
+  "1.1.2": {
+    "practice": {
+      "en": {
+        "task": "Use a public AI service such as a translation tool or an image recognizer. List five tasks it handles well, then try one task outside its domain and record what happens.",
+        "checklist": ["Lists at least five tasks the service handles well", "Records at least one out-of-domain task and the outcome", "Classifies the service as narrow AI with a short justification"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which type of AI is used in all AI-based systems deployed today?", "options": ["General AI", "Super AI", "Narrow AI", "Artificial singularity"], "answer": 2, "explain": "Narrow AI, also called weak AI, represents all deployed AI systems in use today."},
+        {"q": "What distinguishes general AI from narrow AI?", "options": ["General AI can perform most intellectual tasks a human can, without retraining for each new task", "General AI is a subset of narrow AI with more training data", "General AI is always connected to the internet and improves itself", "General AI has already been achieved by frontier GenAI models"], "answer": 0, "explain": "General AI would apply knowledge across a broad range of tasks without retraining, which no current system does."}
+      ]
+    }
+  },
+  "1.1.3": {
+    "practice": {
+      "en": {
+        "task": "Choose three AI technologies, such as a decision tree classifier, a CNN image classifier and an LLM chatbot. For each one, name its category and write one realistic example application.",
+        "checklist": ["Assigns each of the three technologies to the correct category", "Gives one realistic example application for each technology", "Notes where one category is a subset of another, such as deep learning within ML"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which technology is most suited to processing sequential data such as text or time series?", "options": ["Convolutional neural network", "Recurrent neural network", "Support vector machine", "Fuzzy logic"], "answer": 1, "explain": "Recurrent neural networks specialise in processing sequential data."},
+        {"q": "How is deep learning related to machine learning?", "options": ["Deep learning is a separate field that does not use data", "Deep learning replaces ML and uses only rules", "Machine learning is a subset of deep learning", "Deep learning is a subset of ML that uses deep neural networks"], "answer": 3, "explain": "The lesson describes deep learning as a subset of ML methods that use deep neural networks."}
+      ]
+    }
+  },
+  "1.1.4": {
+    "practice": {
+      "en": {
+        "task": "Use a GenAI text tool to generate a short text on a topic. Then ask it for a fact you know is false and note whether it corrects itself or repeats the error.",
+        "checklist": ["Records the prompt and output for both requests", "Identifies at least one risk such as misinformation, deepfakes or fraud", "States one likely benefit of the tool for testing work"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which technology uses two neural networks in competition to create realistic synthetic data?", "options": ["Transformers", "Diffusion models", "Generative adversarial networks", "Recurrent neural networks"], "answer": 2, "explain": "Generative adversarial networks pit two neural networks against each other to produce realistic synthetic data."},
+        {"q": "How do diffusion models generate content?", "options": ["By predicting the next word using self-attention only", "By gradually adding noise to data and then removing it", "By dividing each neuron's output into fixed sections", "By having a generator compete against a discriminator"], "answer": 1, "explain": "Diffusion models add noise gradually and then learn to remove it to produce high-quality outputs."}
+      ]
+    }
+  },
+  "1.1.5": {
+    "practice": {
+      "en": {
+        "task": "Compare running a small ML model on a CPU only with running it on a GPU, if one is available, or a cloud GPU otherwise. Time a training run on each if possible, or list the differences if not.",
+        "checklist": ["Lists at least two differences between CPUs and GPUs for ML work", "Records training or inference time on both options, or explains why this was not possible", "States which kind of hardware suits training and which suits edge inference"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Why are GPUs generally preferred over CPUs for ML workloads?", "options": ["GPUs have fewer cores running at higher clock speeds", "GPUs have thousands of cores designed for massively parallel processing", "GPUs only support high-precision arithmetic", "GPUs are used only for storing large datasets"], "answer": 1, "explain": "GPUs have thousands of cores suited to massively parallel work such as matrix multiplication."},
+        {"q": "What does quantization achieve in ML hardware?", "options": ["It uses fewer bits for computation, giving faster processing and lower power use", "It increases the number of bits to improve precision", "It converts neural networks into rule-based systems", "It stores training data in the cloud only"], "answer": 0, "explain": "Low-precision arithmetic reduces bits per calculation, which speeds processing and lowers power and cost."}
+      ]
+    }
+  },
+  "1.1.6": {
+    "practice": {
+      "en": {
+        "task": "A start-up wants a triage chatbot that uses sensitive patient data. Write a short comparison of local hosting, public cloud and private cloud for this case, and recommend one option or a hybrid approach.",
+        "checklist": ["Compares local, public cloud and private cloud on cost, control or privacy", "Considers data privacy and regulatory requirements in the recommendation", "Recommends one option or a hybrid approach with a clear justification"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which hosting option is usually best for fluctuating workloads because it scales easily?", "options": ["Local hosting on a personal computer", "Public cloud services", "A dedicated on-premises server", "A private cloud with fixed hardware"], "answer": 1, "explain": "Public cloud services provide scalable, pay-as-you-go infrastructure that suits fluctuating workloads."},
+        {"q": "What is a typical reason an organization would choose a hybrid approach?", "options": ["To avoid all cloud costs completely", "To keep sensitive data on-premises while using cloud resources for compute-intensive tasks", "To remove the need for any specialized skills", "To guarantee the same hardware for training and inference"], "answer": 2, "explain": "Hybrid approaches keep sensitive components local and use cloud elasticity for heavy compute."}
+      ]
+    }
+  },
+  "1.1.7": {
+    "practice": {
+      "en": {
+        "task": "Pick one ML development framework, such as TensorFlow, PyTorch or scikit-learn. Write which functions it provides (data handling, model building, training, evaluation, deployment) with one concrete example for each.",
+        "checklist": ["Names the framework and the application domain it targets", "Maps at least four framework functions to concrete features", "States one selection factor, such as ecosystem maturity or user expertise"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which framework function measures accuracy, precision and recall on unseen data?", "options": ["Data handling", "Model building", "Evaluation", "Deployment"], "answer": 2, "explain": "Evaluation tools measure how well a trained model performs on unseen data."},
+        {"q": "What is a trade-off of a higher-level framework API?", "options": ["It gives full control over model layers", "It simplifies model creation but offers fewer customization options", "It requires more coding expertise", "It cannot be used for deployment"], "answer": 1, "explain": "Higher-level APIs make model creation simpler at the cost of customization."}
+      ]
+    }
+  },
+  "1.1.8": {
+    "practice": {
+      "en": {
+        "task": "Choose a sample AI system, such as a CV screening tool. Using the risk-based approach of the EU AI Act, decide its likely risk category and list the testing and governance evidence a regulator might expect.",
+        "checklist": ["States a risk category from minimal to unacceptable, with a reason", "Lists at least two evidence items such as data governance, testing or human oversight", "Names one relevant standard or guidance document"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is the core approach of the EU AI Act?", "options": ["A single rule that bans all AI systems", "A risk-based approach that tailors requirements to each system's risk level", "Voluntary guidance with no enforcement", "Financial penalties only, with no technical requirements"], "answer": 1, "explain": "The EU AI Act categorises systems by risk, from minimal to unacceptable, and tailors the rules accordingly."},
+        {"q": "Which standard provides detailed guidance on testing AI-based systems?", "options": ["ISO 26262-6", "OECD AI Principles", "ISO/IEC 25010", "ISO/IEC TR 29119-11"], "answer": 3, "explain": "ISO/IEC TR 29119-11 gives detailed guidance on testing AI-based systems."}
+      ]
+    }
+  }
+}

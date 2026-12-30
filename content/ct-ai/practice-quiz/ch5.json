@@ -1,0 +1,100 @@
+{
+  "5.1.1": {
+    "practice": {
+      "en": {
+        "task": "Take a sample tabular training dataset, such as a customer churn file, and choose three input data risks from the lesson's risk table. For each risk, name one test approach and describe how you would run it.",
+        "checklist": ["Three different risks are named, each taken from the input data risk table", "Each risk has a concrete test approach named", "Each test approach states what it checks and the finding you would expect"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which test approach mitigates the risk of training data acquired from untrustworthy sources?", "options": ["Data provenance testing", "Metamorphic testing", "Back-to-back testing of the model", "Smoke testing of the deployment"], "answer": 0, "explain": "Data provenance testing checks where training data came from and how it was managed."},
+        {"q": "Which test approach mitigates the risk of missing data in a dataset?", "options": ["Adversarial testing", "Reward hacking testing", "Data representativeness testing", "Side-effects testing"], "answer": 2, "explain": "The lesson's risk table links missing data to data representativeness testing."}
+      ]
+    }
+  },
+  "5.1.2": {
+    "practice": {
+      "en": {
+        "task": "Using a sample loan or hiring dataset with a sensitive attribute such as gender, flip that attribute in 20 applications to create counterfactuals. Record whether the model's decision changes for each one.",
+        "checklist": ["The sensitive attribute is identified before the check starts", "Counterfactual versions are realistic and documented", "Decision changes are counted and checked for statistical significance"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is algorithmic bias according to the lesson?", "options": ["Random noise in a model's output on each run", "Defects in the algorithm, model or framework that introduce systemic unfairness", "Bias from a customer's personal opinion about the system", "Bias caused only by missing values in the data"], "answer": 1, "explain": "Algorithmic bias comes from defects within the algorithm, model or development framework that cause systemic unfairness."},
+        {"q": "What does disparate impact analysis test?", "options": ["Whether the model runs fast enough on mobile devices", "Whether training data was collected in a legal country", "Whether the model overfits the training set", "Whether changing a sensitive attribute in counterfactual inputs changes the model's result"], "answer": 3, "explain": "Disparate impact analysis checks whether changing a sensitive attribute in counterfactual examples changes the output, which signals bias."}
+      ]
+    }
+  },
+  "5.1.3": {
+    "practice": {
+      "en": {
+        "task": "Design a layered test plan for a sample data pipeline that ingests sensor CSV files, cleans them and feeds a model. List at least one test for each of component, component integration, system and system integration levels.",
+        "checklist": ["Each of the four levels has at least one named test", "Fault injection is included, with an example of a defective input", "A configuration management check covers code, configuration and dataset versions"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which test checks a pipeline by simulating defective or corrupted data inputs?", "options": ["Smoke testing", "Configuration management review", "Fault injection testing", "Regression testing"], "answer": 2, "explain": "Fault injection testing simulates defective inputs to measure whether the pipeline keeps data integrity."},
+        {"q": "Which test compares the operational pipeline against the training pipeline?", "options": ["Back-to-back testing", "Canary testing", "Installability testing", "Rollback testing"], "answer": 0, "explain": "Back-to-back testing compares the operational pipeline with the training pipeline to verify consistent functionality."}
+      ]
+    }
+  },
+  "5.1.4": {
+    "practice": {
+      "en": {
+        "task": "For a sample set of product photos used to train a classifier, compare its class counts and lighting conditions against a reference set of real operational photos. List the gaps you find.",
+        "checklist": ["The target population is described in terms of use cases and users", "Class and feature distributions are compared using a statistical test", "Gaps such as missing subgroups or edge cases are listed"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which statistical tests does the lesson name for comparing distributions in representativeness testing?", "options": ["Mann-Whitney U and t-test only", "Z-test and chi-squared test only", "Cohen's Kappa and F1 score", "Chi-squared and Kolmogorov-Smirnov"], "answer": 3, "explain": "The lesson names Chi-squared and Kolmogorov-Smirnov tests for comparing distributions."},
+        {"q": "When should data representativeness testing be performed?", "options": ["Only after the model is deployed", "Before model training, with operational data monitored after deployment", "Only when the model has failed in production", "Never, if the dataset is large"], "answer": 1, "explain": "Testing before training prevents building models on unrepresentative data, and monitoring after deployment detects drift."}
+      ]
+    }
+  },
+  "5.1.5": {
+    "practice": {
+      "en": {
+        "task": "Write a set of constraints for a sample student-grades CSV file, including a range check, a duplicate check and a comparison check. Run them against the dataset and list every violation.",
+        "checklist": ["Constraints include at least one single-value, one multi-value and one comparison type", "Each constraint is run against the dataset and its results are recorded", "Each violation is listed with the row or attribute affected"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which constraint checks that a value lies within a given range?", "options": ["Range constraint", "Duplicate constraint", "Correlate constraint", "Useful constraint"], "answer": 0, "explain": "A range constraint is a single-value constraint that tests a value is within a given range."},
+        {"q": "Which multi-value constraint enforces a limit on identical or near-identical instances?", "options": ["Sum constraint", "Count constraint", "Duplicate constraint", "Outlier constraint"], "answer": 2, "explain": "The duplicate constraint tests for identical or near-identical values and enforces a limit, often zero."}
+      ]
+    }
+  },
+  "5.1.6": {
+    "practice": {
+      "en": {
+        "task": "Take 50 labelled text or image records and have two people label them independently using a short guideline. Calculate the percentage agreement and review each disagreement.",
+        "checklist": ["Two independent labelling passes are recorded", "Percentage agreement or Cohen's Kappa is calculated", "Each disagreement is reviewed for a guideline or data defect"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What does a low inter-annotator agreement score most likely indicate?", "options": ["The model has overfitted the training data", "Possible defects in labelling guidelines, ambiguous data or poor annotation", "The dataset is too large to label", "The model has high confidence in its predictions"], "answer": 1, "explain": "Low inter-annotator agreement can point to weak labelling guidelines, ambiguous data or poor annotation."},
+        {"q": "Which label correctness approach uses high training loss to find suspect labels?", "options": ["Expert review", "Data distribution analysis", "Automated rule-based tests", "Model loss analysis"], "answer": 3, "explain": "Model loss analysis flags data points with high loss during training, which can indicate mislabelling."}
+      ]
+    }
+  },
+  "5.1.7": {
+    "practice": {
+      "en": {
+        "task": "Using a sample tabular dataset, check for missing values, duplicate rows and outliers. Record each finding with the column or row affected and how many items are involved.",
+        "checklist": ["Missing values are counted per attribute", "Duplicate rows are identified and counted", "Outliers are flagged and the rule used to flag them is written down"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which of these is a standard input data check for a tabular ML dataset?", "options": ["Measuring inference latency", "Checking model explainability", "Looking for missing values", "Checking API error messages"], "answer": 2, "explain": "Checking for missing data, duplicate data and outliers is a basic input data test for tabular ML datasets."},
+        {"q": "Which dataset constraint type tests for identical or near-identical instances?", "options": ["Duplicate", "Range", "Missing", "Type"], "answer": 0, "explain": "The duplicate constraint is the multi-value constraint that tests for identical or near-identical instances."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "6.1.1": {
+    "practice": {
+      "en": {
+        "task": "For a sample image classifier, create a risk table with five model risks from the lesson, such as overfitting, adversarial examples or data drift. Match each risk to one test approach and the lesson section that describes it.",
+        "checklist": ["At least five model risks are listed", "Each risk has one matching test approach from the lesson", "Each test approach is linked to its section reference"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which test approach mitigates the risk of an overfitted model?", "options": ["Drift testing", "Model documentation review", "Adversarial testing", "Testing for overfitting and underfitting"], "answer": 3, "explain": "The risk table links overfitted and underfitted models to testing for overfitting and underfitting."},
+        {"q": "Which test approach mitigates the risk of adversarial examples?", "options": ["Smoke testing", "Adversarial testing", "API testing", "Shadow testing"], "answer": 1, "explain": "Adversarial testing is the mitigation listed for adversarial examples in the risk table."}
+      ]
+    }
+  },
+  "6.1.2": {
+    "practice": {
+      "en": {
+        "task": "Review a sample model documentation pack, or a template you write for a sample model, against the lesson's checklist covering general, design, usage, datasets, testing, functional, non-functional and operational items. Note what is missing or unclear.",
+        "checklist": ["Each documentation category is marked present, missing or unclear", "Missing or inconsistent items are listed with a suggested fix", "Testability items such as thresholds and test dataset details are checked"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is the main focus of reviewing ML model documentation?", "options": ["Checking that documentation is complete, clear, consistent and sufficient for testing and deployment", "Proving that the model code is free of defects", "Measuring the model's inference speed", "Replacing the need for any model testing"], "answer": 0, "explain": "Documentation review checks completeness, clarity and consistency, and that there is enough information for test and deployment activities."},
+        {"q": "Which framework gives a concise overview of a model's intended uses, evaluation results and ethical considerations?", "options": ["Datasheets for Datasets", "Benchmark suite", "Model Cards", "Shadow test plan"], "answer": 2, "explain": "Model Cards provide a concise overview of intended uses, evaluation results and ethical considerations."}
+      ]
+    }
+  },
+  "6.1.3": {
+    "practice": {
+      "en": {
+        "task": "For a sample binary classifier, use an independent labelled test set of about 600 cases, or a sample output file, to calculate accuracy. Report the result as a range with a margin of error and confidence level, not as a simple pass or fail.",
+        "checklist": ["Acceptance criteria are written with a metric, a margin of error and a confidence level", "The test set is independent of the training and validation data", "The result is reported as a range with confidence"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Why is a statistical approach used for functional performance testing of probabilistic ML systems?", "options": ["Because statistics removes the need for any test data", "Because a single pass or fail cannot capture non-determinism", "Because all ML outputs are random", "Because models can only be tested on training data"], "answer": 1, "explain": "A single pass or fail cannot capture non-determinism, so performance is measured statistically across a large representative dataset."},
+        {"q": "Which set of elements makes up a statistical acceptance criterion for an ML model?", "options": ["A training time, a batch size and a learning rate", "A single accuracy target with no tolerance", "A label count and a list of features", "A performance metric, a margin of error and a confidence level"], "answer": 3, "explain": "The lesson describes a statistical requirement as a performance metric, a margin of error and a confidence level."}
+      ]
+    }
+  },
+  "6.1.4": {
+    "practice": {
+      "en": {
+        "task": "Take a sample image or text classifier and create 10 slightly perturbed versions of inputs it classifies correctly, such as small pixel changes or typos. Record which predictions change.",
+        "checklist": ["Perturbations are small enough that a human would still judge the input the same", "Each original and perturbed input is paired and recorded", "Changed predictions are listed as potential adversarial examples"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is an adversarial example?", "options": ["A test input with an intentionally wrong expected result", "A training record with a missing label", "An input deliberately perturbed so the model misclassifies it", "A model that has been retrained to be faster"], "answer": 2, "explain": "An adversarial example is an input with small, often imperceptible perturbations designed to cause incorrect predictions."},
+        {"q": "Which black-box approach relies on transferability from an equivalent model?", "options": ["Creating adversarial inputs on a known equivalent model and applying them to the original", "Reading the model's weights to craft inputs", "Running random tests with no model knowledge", "Measuring the model's training loss only"], "answer": 0, "explain": "Adversarial tests created on an equivalent model are applied to the original, assuming the two share classification boundaries."}
+      ]
+    }
+  },
+  "6.1.5": {
+    "practice": {
+      "en": {
+        "task": "For a sample house-price or ride-fare predictor, derive three metamorphic relations from domain knowledge, for example a longer trip should not cost less. Create one source and one follow-up test case for each relation.",
+        "checklist": ["At least three metamorphic relations are stated, each with a domain reason", "Each relation has a source and a follow-up test case with the expected relationship", "At least one relation expects the outputs to stay the same"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which metamorphic property means outputs change in a set direction when an input changes?", "options": ["Consistency", "Invariance", "Reproducibility", "Monotonicity"], "answer": 3, "explain": "Monotonicity means outputs change directionally with the input, such as a predicted value moving consistently as one factor increases."},
+        {"q": "When is metamorphic testing preferred over oracle-based testing?", "options": ["When exact expected outputs are available for every input", "When no reliable expected outputs exist because of model opacity or data scale", "When the system is a white box with fully known logic", "When only non-functional testing is required"], "answer": 1, "explain": "Metamorphic testing is used when no affordable test oracle exists, for example with opaque models or big data."}
+      ]
+    }
+  },
+  "6.1.6": {
+    "practice": {
+      "en": {
+        "task": "For a sample spam-or-not classifier, derive at least three metamorphic relations, some where source and follow-up results should match and some where they should differ. Generate source test cases, derive follow-up cases, run them and record the outcomes.",
+        "checklist": ["At least three relations are derived, with some expecting equal results and some expecting different results", "Source test cases are generated and their limits, since they are not guaranteed to pass, are noted", "Each follow-up test case is run and its outcome is recorded"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "In metamorphic testing, what is a follow-up test case?", "options": ["A test derived from a source test case by changing its inputs with a metamorphic relation", "A repeat of the source test with no changes", "A test run after the system is deployed", "A test that compares the model with human labels"], "answer": 0, "explain": "A follow-up test case is generated by changing a source test case's inputs according to a metamorphic relation."},
+        {"q": "What is the main limitation of metamorphic testing?", "options": ["It cannot be applied to image or search systems", "It always needs the training data to run", "It detects relational flaws but not every absolute error, so combine it with other techniques", "It requires an exact expected output for every test"], "answer": 2, "explain": "Metamorphic testing detects relational flaws but not all absolute errors, so it should be used with other test techniques."}
+      ]
+    }
+  },
+  "6.1.7": {
+    "practice": {
+      "en": {
+        "task": "Using a sample sales or sensor dataset split into two time windows, such as before and after a known change, run a Kolmogorov-Smirnov comparison on one input feature. Record whether a drift signal is indicated.",
+        "checklist": ["Two time windows of operational input data are defined", "A distribution test such as Kolmogorov-Smirnov is run on at least one feature", "The result is compared with a chosen significance threshold and reported"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is concept drift?", "options": ["The input data's statistical properties change over time", "The relationship between inputs and correct outputs changes over time", "The model's code is changed without version control", "The training data grows faster than storage can hold it"], "answer": 1, "explain": "Concept drift means the relationship between inputs and correct outputs changes, so learned patterns no longer reflect reality."},
+        {"q": "Which drift testing type does not need current ground truth?", "options": ["Dynamic drift testing using user feedback", "Concept drift testing using labelled outcomes", "Direct feedback testing", "Static drift testing"], "answer": 3, "explain": "Static drift testing compares the statistical properties of input and predicted output distributions without relying on current ground truth."}
+      ]
+    }
+  },
+  "6.1.8": {
+    "practice": {
+      "en": {
+        "task": "Train two simple models on a sample dataset, one very shallow and one very deep. Compare their training and validation scores in a table or learning curve, and state which model is overfitting, underfitting or right-fitting.",
+        "checklist": ["Training and validation scores are recorded for both models", "Learning curves or a metric table are shown", "Each model is labelled overfitting, underfitting or right-fitting, with the evidence"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "A model performs much worse on a separate test set than on the validation set. What does this suggest?", "options": ["Underfitting in all cases", "Correct fitting with no action needed", "Possible overfitting", "A defect in the labelling only"], "answer": 2, "explain": "Performing significantly worse on unseen test data than on validation data may indicate overfitting."},
+        {"q": "Which sign suggests that a model is underfitting?", "options": ["Consistently low metrics on both training and validation sets", "A large gap between training and test accuracy", "Excellent performance on the training set only", "Very high accuracy on a rare-case test set"], "answer": 0, "explain": "Consistently low metrics on both training and validation sets point to underfitting, where the model is too simple."}
+      ]
+    }
+  },
+  "6.1.9": {
+    "practice": {
+      "en": {
+        "task": "Set up a simple A/B comparison: split a sample log of 200 cases into two equal groups, run each group through a different model variant, and record the success metric for each. Decide the acceptance criteria before you compare the results.",
+        "checklist": ["Two variants are defined and the groups are comparable", "Acceptance criteria are stated before the results are compared", "A statistical test such as a t-test or chi-squared test is chosen and the result is reported"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What is A/B testing used for in ML systems?", "options": ["Generating new test cases automatically", "Replacing acceptance criteria with expert opinion", "Checking an input dataset for missing values", "Comparing two variants of a system to see which performs better on the same kinds of inputs"], "answer": 3, "explain": "A/B testing compares two variants with statistical techniques on ML performance metrics to decide which is better."},
+        {"q": "Which statistical technique is listed as popular for A/B testing?", "options": ["Cohen's Kappa", "Mann-Whitney U test", "Confusion matrix analysis", "Shapley value analysis"], "answer": 1, "explain": "The t-test, z-test, chi-squared test and Mann-Whitney U test are the most popular techniques for A/B testing."}
+      ]
+    }
+  }
+}

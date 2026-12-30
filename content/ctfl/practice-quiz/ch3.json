@@ -1,0 +1,146 @@
+{
+  "3.1.1": {
+    "practice": {
+      "en": {
+        "task": "Pick three work products from a sample project (for example a user story, a test plan and a block of code). For each one, write down whether static testing can be applied and what structure or syntax it has that makes checking possible.",
+        "checklist": [
+          "Each of the three work products is labelled as suitable or not suitable for static testing",
+          "Each suitable item names the structure, model or formal syntax it can be checked against",
+          "At least one item that is not suitable is identified with a reason"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which work product is NOT appropriate for static testing, according to the lesson?", "options": ["A requirement specification document", "The source code of the product being built", "Third-party executable code that legal terms forbid analysing", "A test plan written in structured text"], "answer": 2, "explain": "The lesson says third-party executable code that should not be analysed for legal reasons is not appropriate for static testing."},
+        {"q": "What must a work product have before it can be checked by static analysis (as opposed to a review)?", "options": ["A signed approval from the project manager", "A structure against which it can be checked, such as a model or formal syntax", "A compiled binary that can be executed", "A version number that matches the release plan"], "answer": 1, "explain": "Static analysis needs a structure, such as models, code or text with a formal syntax, against which the work product can be checked."}
+      ]
+    }
+  },
+  "3.1.2": {
+    "practice": {
+      "en": {
+        "task": "Take a short requirement list for a sample login feature. Walk through it by hand (no execution) and record every defect you can find, such as an ambiguity, a contradiction or a missing item, then note which phase of the SDLC each defect would have cost least to fix in.",
+        "checklist": [
+          "At least three defects are listed, each with a type such as ambiguity, contradiction or omission",
+          "Each defect is described with the requirement line it refers to",
+          "A short note explains why finding these defects early is cheaper than finding them after release"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which statement best explains the value of static testing?", "options": ["It runs the software under load to reveal failures", "It finds defects early and can reveal defects that dynamic testing may not easily find, such as unreachable code", "It replaces the need for dynamic testing in all projects", "It checks only that the user manual matches the screens"], "answer": 1, "explain": "Static testing works early in the SDLC and can find defects such as unreachable code that dynamic testing may not reveal."},
+        {"q": "Why do reviews usually lower the overall project cost?", "options": ["Reviews remove the need for a separate test team", "Reviews are cheaper than every other activity in every case", "Reviews eliminate all defects before the release", "Defects are fixed earlier, so less effort is spent fixing them later"], "answer": 3, "explain": "Fixing defects early in the project is usually much cheaper than fixing them later, so total effort falls even though reviews have a cost."}
+      ]
+    }
+  },
+  "3.1.3": {
+    "practice": {
+      "en": {
+        "task": "Take a small function with an if statement, a loop and an unused branch. Review it statically by listing defects you can see without running it, then write one dynamic test that exercises the code and compare which defects each approach found.",
+        "checklist": [
+          "At least two defects are listed that were found by reading the code, not by running it",
+          "The dynamic test is written with its expected result and actual result stated",
+          "A short comparison states one defect type that only one method could find"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which defect type is typically easier or cheaper to find through static testing than dynamic testing?", "options": ["A performance bottleneck that appears only with 10,000 users", "A slow response time on the live production server", "A defect that appears only on one specific hardware setup", "An ambiguous or contradictory requirement"], "answer": 3, "explain": "Requirement defects such as ambiguities and contradictions are found directly by static testing, while the other options need execution to show up."},
+        {"q": "Which statement about static and dynamic testing is correct?", "options": ["Dynamic testing finds defects directly, while static testing only causes failures", "Static testing can be applied to non-executable work products, while dynamic testing needs executable ones", "Static testing is the only way to measure performance efficiency", "Dynamic testing can find every defect that static testing can find"], "answer": 1, "explain": "Static testing applies to non-executable work products such as requirements, while dynamic testing needs something that runs."}
+      ]
+    }
+  },
+  "3.2.1": {
+    "practice": {
+      "en": {
+        "task": "Imagine a sample feature has been built with little stakeholder contact. Write a short feedback plan that lists three points in the SDLC where you would show the stakeholder work in progress, and state the risk each point helps to reduce.",
+        "checklist": [
+          "Three feedback points are given, each tied to a stage of the SDLC",
+          "Each point names a specific risk, such as a misunderstood requirement or a feature that misses the stakeholder's vision",
+          "The plan states how the feedback would be recorded and acted on"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which is a benefit of early and frequent stakeholder feedback?", "options": ["It removes the need to write requirements at all", "It prevents misunderstandings and lets requirement changes be understood earlier", "It guarantees that the first release contains no defects", "It means developers never have to revisit a feature"], "answer": 1, "explain": "Frequent feedback prevents misunderstandings about requirements and makes changes visible earlier, which the lesson names as a key benefit."},
+        {"q": "What is a likely consequence when there is little stakeholder involvement during the SDLC?", "options": ["The product might not meet the stakeholder's original or current vision", "The project always finishes ahead of schedule", "Testers need fewer test cases to cover the product", "Requirements are fixed and cannot change later"], "answer": 0, "explain": "With little stakeholder involvement the product may drift from what the stakeholder wants, which can lead to costly rework."}
+      ]
+    }
+  },
+  "3.2.2": {
+    "practice": {
+      "en": {
+        "task": "Choose a sample work product, such as a short user story with acceptance criteria. Write a one-page plan for a review that covers the activities in order: planning, review initiation, individual review, communication and analysis, and fixing and reporting, with one sentence on what happens in each.",
+        "checklist": [
+          "All five activities are listed in the correct order",
+          "Each activity has a concrete output for the sample work product, such as a list of anomalies or a defect report",
+          "The plan states what the exit criteria for the review are"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "In which review activity are the logged anomalies analysed, and their status, ownership and required actions decided?", "options": ["Planning", "Individual review", "Communication and analysis", "Fixing and reporting"], "answer": 2, "explain": "Communication and analysis is where every anomaly is discussed and given a status, owner and required action, often in a review meeting."},
+        {"q": "Why might the review process be invoked more than once for the same product?", "options": ["The ISO standard forbids completing a review in a single session", "Many work products are too large to be covered by one review", "Reviewers must repeat the review to confirm their own results", "The author must fix every defect before the first review starts"], "answer": 1, "explain": "The lesson notes that large work products may need the review process to be invoked several times to cover the whole product."}
+      ]
+    }
+  },
+  "3.2.3": {
+    "practice": {
+      "en": {
+        "task": "For a sample review of a requirement document, assign the six principal roles (manager, author, moderator, scribe, reviewer, review leader) to named people in a small team, and write one sentence for each role describing what that person must do during the review.",
+        "checklist": [
+          "All six roles are assigned to a person or a team member in the sample",
+          "Each role has one responsibility sentence that matches the lesson",
+          "The author is not assigned as the scribe or review leader in the inspection variant"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Who decides what is to be reviewed and provides the staff and time for the review?", "options": ["The author", "The moderator", "The manager", "The scribe"], "answer": 2, "explain": "The manager decides what is reviewed and provides resources such as staff and time."},
+        {"q": "What is the main responsibility of the moderator?", "options": ["Fixing the anomalies found in the work product", "Ensuring the review meeting runs effectively, with time management and a safe environment", "Deciding who will be involved in the review and when it happens", "Recording the decisions and the new anomalies found in the meeting"], "answer": 1, "explain": "The moderator (facilitator) ensures the review meeting runs effectively, including mediation, time management and a safe environment for everyone to speak."}
+      ]
+    }
+  },
+  "3.2.4": {
+    "practice": {
+      "en": {
+        "task": "Take three sample work products of different risk levels, such as a team wiki page, a payment rule document and an interface specification. For each, choose one review type from informal, walkthrough, technical review or inspection and justify the choice using the factors in the lesson.",
+        "checklist": [
+          "Each work product has one chosen review type with a justification",
+          "Each justification mentions at least one factor such as risk, criticality, regulatory need or audit trail",
+          "At least one choice explains why an inspection would be too formal for a low-risk item"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which review type is led by the author and can be used to educate reviewers and gain consensus?", "options": ["Walkthrough", "Technical review", "Inspection", "Informal review"], "answer": 0, "explain": "A walkthrough is led by the author and can serve objectives such as educating reviewers and gaining consensus."},
+        {"q": "In an inspection, which role must the author NOT take?", "options": ["Reviewer", "Moderator", "Review leader or scribe", "Manager"], "answer": 2, "explain": "The lesson states that in inspections the author cannot act as the review leader or the scribe."}
+      ]
+    }
+  },
+  "3.2.5": {
+    "practice": {
+      "en": {
+        "task": "Write a review plan for a sample 40-page design document. Split it into small chunks, set one measurable exit criterion, and list the feedback you will give the author after the review.",
+        "checklist": [
+          "The document is split into review chunks of a size that can be reviewed in one sitting",
+          "At least one measurable exit criterion is stated",
+          "The plan states that evaluation of individual participants is not an objective"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which factor contributes to a successful review?", "options": ["Using the evaluation of participants as the main objective", "Defining clear objectives and measurable exit criteria", "Reviewing a large document in one long session", "Keeping reviews out of the organisation's culture"], "answer": 1, "explain": "Clear objectives and measurable exit criteria are a key factor for success; evaluating participants should never be an objective."},
+        {"q": "Why should reviews be performed on small chunks of a work product?", "options": ["To reduce the number of reviewers needed", "Because smaller chunks contain no defects", "So the review can skip the planning phase", "So reviewers do not lose concentration during the review"], "answer": 3, "explain": "Small chunks keep reviewers concentrated during the individual review and the review meeting."}
+      ]
+    }
+  }
+}

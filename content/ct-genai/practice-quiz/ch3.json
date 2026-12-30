@@ -1,0 +1,452 @@
+{
+  "3.1.1": {
+    "practice": {
+      "vi": {
+        "task": "Lập bảng ba cột: ảo giác (hallucination), lỗi suy luận (reasoning error), thiên lệch (bias). Với mỗi loại, ghi một ví dụ cụ thể có thể xảy ra khi LLM sinh ca kiểm thử.",
+        "checklist": [
+          "Định nghĩa đúng cho cả ba loại",
+          "Mỗi loại có một ví dụ thuộc bối cảnh kiểm thử",
+          "Nêu cách phát hiện từng loại"
+        ]
+      },
+      "en": {
+        "task": "Build a three-column table for hallucination, reasoning error and bias. For each, write a concrete example that could occur when an LLM generates test cases.",
+        "checklist": [
+          "Correct definitions for all three",
+          "Each has an example from a testing context",
+          "Describe how each could be detected"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Ảo giác (hallucination) trong LLM là gì?",
+          "options": ["Mô hình chạy quá chậm", "Mô hình tạo ra nội dung nghe hợp lý nhưng sai hoặc không có căn cứ", "Mô hình từ chối trả lời", "Mô hình chỉ dùng tiếng Anh"],
+          "answer": 1,
+          "explain": "Ảo giác là đầu ra sai sự thật hoặc không dựa trên dữ liệu thật, nhưng trình bày rất thuyết phục."
+        },
+        {
+          "q": "Ví dụ nào thể hiện thiên lệch (bias) trong ca kiểm thử do LLM sinh ra?",
+          "options": ["Ca kiểm thử chỉ bao phủ một nhóm người dùng và bỏ sót các nhóm khác", "Ca kiểm thử dùng đúng định dạng", "Ca kiểm thử chạy thành công", "Ca kiểm thử có mã lỗi 404"],
+          "answer": 0,
+          "explain": "Thiên lệch làm đầu ra nghiêng về một hướng và bỏ sót các trường hợp quan trọng."
+        }
+      ],
+      "en": [
+        {
+          "q": "What is a hallucination in an LLM?",
+          "options": ["The model runs too slowly", "The model produces plausible-sounding content that is wrong or unsupported", "The model refuses to answer", "The model only uses English"],
+          "answer": 1,
+          "explain": "A hallucination is output that is factually wrong or unsupported, yet presented convincingly."
+        },
+        {
+          "q": "Which example shows bias in LLM-generated test cases?",
+          "options": ["The cases cover only one user group and miss others", "The cases use the correct format", "The cases pass", "The cases contain a 404 code"],
+          "answer": 0,
+          "explain": "Bias skews output in one direction and misses important scenarios."
+        }
+      ]
+    }
+  },
+  "3.1.2": {
+    "practice": {
+      "vi": {
+        "task": "Cho một đầu ra LLM về ca kiểm thử (do giảng viên cung cấp hoặc tự sinh). Rà soát và đánh dấu các chỗ có khả năng là ảo giác, lỗi suy luận hoặc thiên lệch, kèm căn cứ.",
+        "checklist": [
+          "Đánh dấu ít nhất hai chỗ nghi ngờ",
+          "Mỗi chỗ có căn cứ đối chiếu (yêu cầu, tài liệu)",
+          "Đề xuất cách sửa hoặc kiểm tra thêm"
+        ]
+      },
+      "en": {
+        "task": "Given an LLM output with test cases (supplied or self-generated), review it and mark places that may be hallucinations, reasoning errors or biases, with the evidence for each.",
+        "checklist": [
+          "At least two suspicious points are marked",
+          "Each point is checked against a source (requirement, document)",
+          "A fix or additional check is proposed"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Cách nào hiệu quả nhất để nhận diện ảo giác trong đầu ra của LLM?",
+          "options": ["Tin vào giọng văn tự tin của mô hình", "Đối chiếu nội dung với nguồn đáng tin cậy như yêu cầu và tài liệu", "Đếm số từ", "Chỉ xem màu chữ"],
+          "answer": 1,
+          "explain": "Căn cứ vào nguồn gốc là cách kiểm chứng đáng tin cậy nhất."
+        },
+        {
+          "q": "Lỗi suy luận (reasoning error) có thể thể hiện như thế nào?",
+          "options": ["Kết luận không được suy ra đúng từ các dữ kiện đã nêu", "Đầu ra quá ngắn", "Đầu ra dùng nhiều màu", "Đầu ra có tiêu đề"],
+          "answer": 0,
+          "explain": "Lỗi suy luận là bước lập luận sai, khiến kết luận không đúng dù dữ kiện có vẻ hợp lý."
+        }
+      ],
+      "en": [
+        {
+          "q": "What is the most effective way to identify hallucinations in LLM output?",
+          "options": ["Trust the model's confident tone", "Check the content against reliable sources such as requirements and documents", "Count the words", "Look at the text colour"],
+          "answer": 1,
+          "explain": "Checking against the source is the most reliable verification."
+        },
+        {
+          "q": "How can a reasoning error appear?",
+          "options": ["A conclusion that does not follow correctly from the stated facts", "A very short output", "An output with many colours", "An output with a title"],
+          "answer": 0,
+          "explain": "A reasoning error is a faulty step, so the conclusion does not follow even when the facts look plausible."
+        }
+      ]
+    }
+  },
+  "3.1.3": {
+    "practice": {
+      "vi": {
+        "task": "Chọn một tác vụ kiểm thử có nguy cơ cao về ảo giác (ví dụ: sinh kết quả mong đợi cho nghiệp vụ tài chính). Thiết kế ba biện pháp giảm thiểu (ví dụ: cung cấp ngữ cảnh, yêu cầu trích dẫn nguồn, rà soát có người tham gia).",
+        "checklist": [
+          "Có ba biện pháp cụ thể",
+          "Mỗi biện pháp nhắm vào một loại rủi ro",
+          "Nêu cách đo hiệu quả của biện pháp"
+        ]
+      },
+      "en": {
+        "task": "Pick a high-risk test task for hallucinations (for example, generating expected results for a financial process). Design three mitigations (for example, providing context, requiring source citations, human review).",
+        "checklist": [
+          "Three concrete mitigations are listed",
+          "Each targets a type of risk",
+          "State how the effectiveness of each mitigation would be measured"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Biện pháp nào giúp giảm ảo giác khi dùng LLM cho kiểm thử?",
+          "options": ["Không đưa ngữ cảnh nào", "Cung cấp ngữ cảnh rõ ràng và yêu cầu nguồn căn cứ", "Dùng prompt mơ hồ", "Tắt rà soát"],
+          "answer": 1,
+          "explain": "Ngữ cảnh rõ và yêu cầu căn cứ giúp mô hình bám sát dữ liệu thật."
+        },
+        {
+          "q": "Vai trò của rà soát có người tham gia (human-in-the-loop) là gì?",
+          "options": ["Thay thế hoàn toàn mô hình", "Kiểm chứng đầu ra trước khi dùng cho quyết định kiểm thử", "Xóa đầu ra sai", "Tăng tốc độ mạng"],
+          "answer": 1,
+          "explain": "Người tham gia là lớp kiểm chứng cuối cùng cho các quyết định quan trọng."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which mitigation helps reduce hallucinations when using an LLM for testing?",
+          "options": ["Providing no context", "Providing clear context and requiring supporting sources", "Using vague prompts", "Turning off review"],
+          "answer": 1,
+          "explain": "Clear context and a requirement for sources keep the model anchored to real data."
+        },
+        {
+          "q": "What is the role of human review in the loop?",
+          "options": ["Fully replacing the model", "Verifying outputs before they are used for test decisions", "Deleting wrong outputs", "Speeding up the network"],
+          "answer": 1,
+          "explain": "A human is the final check for important decisions."
+        }
+      ]
+    }
+  },
+  "3.1.4": {
+    "practice": {
+      "vi": {
+        "task": "Gửi cùng một prompt tới một LLM năm lần, rồi so sánh các kết quả. Ghi lại những khác biệt và đề xuất cách làm đầu ra ổn định hơn (ví dụ: giảm temperature, cố định định dạng).",
+        "checklist": [
+          "Có năm kết quả được ghi lại để so sánh",
+          "Nêu rõ điểm khác biệt không mong muốn",
+          "Đề xuất ít nhất một cách giảm tính không xác định"
+        ]
+      },
+      "en": {
+        "task": "Send the same prompt to an LLM five times and compare the results. Record the differences and propose ways to make the output more stable (for example, lower temperature, fixed output format).",
+        "checklist": [
+          "Five results are recorded for comparison",
+          "Unwanted differences are clearly identified",
+          "At least one way to reduce non-determinism is proposed"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Vì sao cùng một prompt có thể cho kết quả khác nhau giữa các lần chạy?",
+          "options": ["Vì LLM là hệ thống xác định tuyệt đối", "Vì đầu ra của LLM có tính không xác định (non-deterministic)", "Vì prompt bị hỏng", "Vì máy in lỗi"],
+          "answer": 1,
+          "explain": "LLM có thể cho đầu ra khác nhau; các thiết lập như temperature ảnh hưởng đến mức độ này."
+        },
+        {
+          "q": "Cách nào giúp giảm tính không xác định của LLM?",
+          "options": ["Tăng temperature tối đa", "Cố định định dạng đầu ra và giảm temperature", "Không dùng prompt", "Chạy mỗi prompt một lần duy nhất"],
+          "answer": 1,
+          "explain": "Temperature thấp và định dạng cố định làm kết quả ổn định hơn."
+        }
+      ],
+      "en": [
+        {
+          "q": "Why can the same prompt produce different results across runs?",
+          "options": ["LLMs are fully deterministic", "LLM output is non-deterministic", "The prompt is corrupted", "The printer is faulty"],
+          "answer": 1,
+          "explain": "LLM output can vary; settings such as temperature affect how much."
+        },
+        {
+          "q": "Which approach helps reduce LLM non-determinism?",
+          "options": ["Setting temperature to the maximum", "Fixing the output format and lowering temperature", "Not using prompts", "Running each prompt only once"],
+          "answer": 1,
+          "explain": "Lower temperature and a fixed format make results more stable."
+        }
+      ]
+    }
+  },
+  "3.2.1": {
+    "practice": {
+      "vi": {
+        "task": "Liệt kê loại dữ liệu nhạy cảm có thể xuất hiện trong yêu cầu nghiệp vụ của bạn (ví dụ: thông tin khách hàng). Với mỗi loại, quyết định có được gửi tới dịch vụ AI bên ngoài hay không và vì sao.",
+        "checklist": [
+          "Có danh sách dữ liệu nhạy cảm",
+          "Mỗi loại có quyết định gửi hay không kèm lý do",
+          "Nêu một biện pháp bảo vệ trước khi gửi"
+        ]
+      },
+      "en": {
+        "task": "List sensitive data types that could appear in your business requirements (for example, customer information). For each, decide whether it may be sent to an external AI service, and why.",
+        "checklist": [
+          "A list of sensitive data types is provided",
+          "Each type has a send or do-not-send decision with a reason",
+          "One protective measure before sending is named"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Rủi ro quyền riêng tư dữ liệu khi dùng GenAI trong kiểm thử chủ yếu liên quan đến gì?",
+          "options": ["Màu giao diện", "Dữ liệu nhạy cảm có thể bị gửi tới hệ thống bên ngoài hoặc bị lộ", "Tốc độ máy tính", "Số phiên bản phần mềm"],
+          "answer": 1,
+          "explain": "Dữ liệu nhạy cảm đưa vào prompt có thể rời khỏi tổ chức nếu không được kiểm soát."
+        },
+        {
+          "q": "Nguyên tắc nào nên áp dụng trước khi đưa dữ liệu thật vào công cụ GenAI?",
+          "options": ["Đưa hết dữ liệu để mô hình học nhanh hơn", "Ẩn danh hoặc dùng dữ liệu giả, và kiểm tra chính sách của công cụ", "Chia sẻ mật khẩu cho công cụ", "Không cần kiểm tra"],
+          "answer": 1,
+          "explain": "Giảm thiểu dữ liệu nhạy cảm và kiểm tra chính sách là biện pháp cơ bản."
+        }
+      ],
+      "en": [
+        {
+          "q": "What do privacy risks of GenAI in testing mainly concern?",
+          "options": ["The interface colour", "Sensitive data being sent to external systems or exposed", "Computer speed", "The software version number"],
+          "answer": 1,
+          "explain": "Sensitive data placed in prompts can leave the organization if it is not controlled."
+        },
+        {
+          "q": "What principle should apply before real data is entered into a GenAI tool?",
+          "options": ["Send all data so the model learns faster", "Anonymize or use synthetic data, and check the tool's policy", "Share passwords with the tool", "No checks are needed"],
+          "answer": 1,
+          "explain": "Minimizing sensitive data and checking the policy are basic safeguards."
+        }
+      ]
+    }
+  },
+  "3.2.2": {
+    "practice": {
+      "vi": {
+        "task": "Vẽ sơ đồ luồng dữ liệu của một quy trình kiểm thử dùng AI (từ yêu cầu đến báo cáo). Đánh dấu các điểm có thể rò rỉ dữ liệu hoặc có lỗ hổng bảo mật.",
+        "checklist": [
+          "Sơ đồ có đủ các bước chính",
+          "Có ít nhất ba điểm rủi ro được đánh dấu",
+          "Mỗi điểm có một biện pháp đề xuất"
+        ]
+      },
+      "en": {
+        "task": "Draw a data flow for an AI-supported test process (from requirement to report). Mark points where data could leak or where vulnerabilities could exist.",
+        "checklist": [
+          "The diagram includes the main steps",
+          "At least three risk points are marked",
+          "Each risk point has a proposed measure"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Lỗ hổng trong quy trình kiểm thử dùng AI có thể nằm ở đâu?",
+          "options": ["Chỉ ở phần cứng màn hình", "Trong quy trình, công cụ và tích hợp (ví dụ: API, plugin, lưu trữ log)", "Chỉ ở tên người kiểm thử", "Không tồn tại"],
+          "answer": 1,
+          "explain": "Lỗ hổng có thể nằm ở bất kỳ điểm nào mà dữ liệu đi qua hoặc được lưu trữ."
+        },
+        {
+          "q": "Vì sao cần xem xét công cụ bên thứ ba khi dùng GenAI trong kiểm thử?",
+          "options": ["Vì công cụ đó luôn miễn phí", "Vì dữ liệu và prompt có thể được xử lý hoặc lưu trữ bên ngoài tổ chức", "Vì nó không bao giờ cập nhật", "Vì không cần hợp đồng"],
+          "answer": 1,
+          "explain": "Cần biết dữ liệu đi đâu, được lưu bao lâu và ai có quyền truy cập."
+        }
+      ],
+      "en": [
+        {
+          "q": "Where can vulnerabilities in an AI-supported test process exist?",
+          "options": ["Only in the monitor hardware", "In the process, tools and integrations (for example APIs, plugins, log storage)", "Only in the tester's name", "Nowhere"],
+          "answer": 1,
+          "explain": "Vulnerabilities can exist wherever data flows or is stored."
+        },
+        {
+          "q": "Why review third-party tools when using GenAI in testing?",
+          "options": ["Because they are always free", "Because data and prompts may be processed or stored outside the organization", "Because they never update", "Because no contract is needed"],
+          "answer": 1,
+          "explain": "You need to know where data goes, how long it is kept, and who can access it."
+        }
+      ]
+    }
+  },
+  "3.2.3": {
+    "practice": {
+      "vi": {
+        "task": "Viết một chính sách ngắn (năm dòng) về cách nhân viên được dùng GenAI trong kiểm thử: loại dữ liệu được phép, công cụ được duyệt, và quy trình rà soát đầu ra.",
+        "checklist": [
+          "Có quy định về loại dữ liệu được phép và cấm",
+          "Có danh sách công cụ được duyệt",
+          "Có bước rà soát đầu ra trước khi dùng"
+        ]
+      },
+      "en": {
+        "task": "Write a short policy (five lines) on how staff may use GenAI in testing: permitted data types, approved tools, and the review step for outputs.",
+        "checklist": [
+          "Permitted and prohibited data types are stated",
+          "A list of approved tools is included",
+          "A review step before outputs are used is included"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Biện pháp nào giúp bảo vệ quyền riêng tư và tăng cường bảo mật khi kiểm thử với GenAI?",
+          "options": ["Dùng chung một tài khoản cho cả nhóm", "Chính sách rõ ràng, công cụ được duyệt, và hạn chế dữ liệu nhạy cảm trong prompt", "Tắt xác thực", "Lưu mật khẩu trong prompt"],
+          "answer": 1,
+          "explain": "Kết hợp quản trị, công cụ được duyệt và kiểm soát dữ liệu là hướng giảm thiểu chính."
+        },
+        {
+          "q": "Một chiến lược giảm thiểu nên có thêm yếu tố nào để hiệu quả?",
+          "options": ["Không cần kiểm tra lại", "Đào tạo người dùng và giám sát việc tuân thủ", "Tăng số lượng dữ liệu nhạy cảm", "Bỏ qua quy định"],
+          "answer": 1,
+          "explain": "Con người và quy trình cũng cần được quản lý để chính sách có hiệu lực."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which measure helps protect privacy and strengthen security when testing with GenAI?",
+          "options": ["Sharing one account across the team", "A clear policy, approved tools, and limits on sensitive data in prompts", "Turning off authentication", "Storing passwords in prompts"],
+          "answer": 1,
+          "explain": "Governance, approved tools and data control together form the main mitigation."
+        },
+        {
+          "q": "What should a mitigation strategy add to be effective?",
+          "options": ["No further checks", "User training and monitoring of compliance", "More sensitive data", "Ignoring regulations"],
+          "answer": 1,
+          "explain": "People and processes must also be managed for a policy to work."
+        }
+      ]
+    }
+  },
+  "3.3.1": {
+    "practice": {
+      "vi": {
+        "task": "Ước lượng mức tiêu thụ năng lượng tương đối của hai cách làm: (a) một LLM lớn xử lý toàn bộ tệp yêu cầu, (b) một mô hình nhỏ hơn cho cùng tác vụ. Nêu các yếu tố ảnh hưởng và cách giảm tác động.",
+        "checklist": [
+          "So sánh được hai cách làm về mặt tương đối",
+          "Nêu ít nhất hai yếu tố ảnh hưởng (kích thước mô hình, lượng token)",
+          "Đề xuất một cách giảm tác động môi trường"
+        ]
+      },
+      "en": {
+        "task": "Estimate the relative energy use of two approaches: (a) a large LLM processing a whole requirements file, (b) a smaller model for the same task. Name the influencing factors and a way to reduce the impact.",
+        "checklist": [
+          "Compare the two approaches in relative terms",
+          "Name at least two factors (model size, token volume)",
+          "Propose one way to reduce environmental impact"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Yếu tố nào làm tăng mức tiêu thụ năng lượng khi dùng GenAI?",
+          "options": ["Dùng mô hình nhỏ và prompt ngắn", "Mô hình lớn và khối lượng token xử lý lớn", "Không dùng GPU", "Tắt mọi phản hồi"],
+          "answer": 1,
+          "explain": "Mô hình lớn và nhiều token đòi hỏi nhiều tính toán hơn, do đó tốn năng lượng hơn."
+        },
+        {
+          "q": "Cách nào giúp giảm tác động môi trường của việc dùng GenAI trong kiểm thử?",
+          "options": ["Chạy lặp lại mọi prompt nhiều lần không cần thiết", "Chọn mô hình phù hợp kích thước với tác vụ và tránh gọi thừa", "Tăng kích thước prompt", "Bỏ đánh giá kết quả"],
+          "answer": 1,
+          "explain": "Chọn đúng mô hình và tránh gọi không cần thiết giúp tiết kiệm tài nguyên."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which factor increases the energy use of GenAI?",
+          "options": ["Using a small model with short prompts", "A large model and a large volume of tokens processed", "Not using a GPU", "Turning off all responses"],
+          "answer": 1,
+          "explain": "Large models and many tokens need more computation, and therefore more energy."
+        },
+        {
+          "q": "Which approach helps reduce the environmental impact of GenAI in testing?",
+          "options": ["Running every prompt many times without need", "Choosing a model sized to the task and avoiding unnecessary calls", "Increasing prompt size", "Dropping result evaluation"],
+          "answer": 1,
+          "explain": "Right-sizing the model and avoiding needless calls save resources."
+        }
+      ]
+    }
+  },
+  "3.4.1": {
+    "practice": {
+      "vi": {
+        "task": "Chọn một quy định hoặc khung làm việc liên quan đến AI (ví dụ: EU AI Act, ISO/IEC 42001 hoặc khung quản trị AI nội bộ). Tóm tắt ba yêu cầu có thể ảnh hưởng đến hoạt động kiểm thử của bạn.",
+        "checklist": [
+          "Nêu đúng tên quy định hoặc khung đã chọn",
+          "Tóm tắt ba yêu cầu bằng lời của bạn",
+          "Nêu một thay đổi quy trình kiểm thử cần thiết để tuân thủ"
+        ]
+      },
+      "en": {
+        "task": "Choose one AI-related regulation or framework (for example, the EU AI Act, ISO/IEC 42001 or an internal AI governance framework). Summarize three requirements that could affect your testing activities.",
+        "checklist": [
+          "The chosen regulation or framework is named correctly",
+          "Three requirements are summarized in your own words",
+          "One change to the test process needed for compliance is stated"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Vì sao cần biết các quy định và khung thực hành tốt nhất về AI khi kiểm thử?",
+          "options": ["Để trang trí báo cáo", "Để quy trình kiểm thử tuân thủ yêu cầu pháp lý và đạo đức đang áp dụng", "Để tăng tốc GPU", "Không cần thiết"],
+          "answer": 1,
+          "explain": "Quy định và khung thực hành định hình cách triển khai AI một cách có trách nhiệm."
+        },
+        {
+          "q": "Khung thực hành tốt nhất (best practice framework) về AI thường giúp gì?",
+          "options": ["Đưa ra hướng dẫn quản trị, rủi ro và kiểm soát cho việc dùng AI", "Thay thế mọi kiểm thử", "Chặn mọi truy cập internet", "Xóa dữ liệu huấn luyện"],
+          "answer": 0,
+          "explain": "Khung thực hành cung cấp cách tiếp cận có hệ thống để quản trị và kiểm soát rủi ro AI."
+        }
+      ],
+      "en": [
+        {
+          "q": "Why should testers know AI regulations and best practice frameworks?",
+          "options": ["To decorate reports", "So that test processes comply with the applicable legal and ethical requirements", "To speed up the GPU", "It is not necessary"],
+          "answer": 1,
+          "explain": "Regulations and frameworks shape how AI is deployed responsibly."
+        },
+        {
+          "q": "What do AI best practice frameworks usually provide?",
+          "options": ["Guidance on governance, risk and controls for using AI", "A replacement for all testing", "A block on all internet access", "Deletion of training data"],
+          "answer": 0,
+          "explain": "They provide a systematic approach to governing and controlling AI risk."
+        }
+      ]
+    }
+  }
+}

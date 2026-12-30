@@ -1,0 +1,290 @@
+{
+  "5.1.1": {
+    "practice": {
+      "en": {
+        "task": "Draft a one-page test plan for the login feature of a sample web app. Cover the scope, objectives, test basis, risks, test approach, environment, and schedule.",
+        "checklist": [
+          "Includes the context of testing, scope and test objectives",
+          "Lists at least three product or project risks, each with a mitigation approach",
+          "Includes a test approach with test levels, test types and entry and exit criteria"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which item is a typical content of a test plan?", "options": ["Expected results for each individual defect", "Risk register and test approach", "Source code of the automated regression scripts", "Status history of one defect"], "answer": 1, "explain": "A test plan typically contains a risk register and a test approach, along with scope, schedule and budget."},
+        {"q": "What is the main purpose of a test plan?", "options": ["Developer coding standards only", "Final release sign-off decision", "Customer invoices for testing hours", "Describing test objectives, resources and processes"], "answer": 3, "explain": "A test plan describes the test objectives, resources and processes and serves as a means of communication with stakeholders."}
+      ]
+    }
+  },
+  "5.1.2": {
+    "practice": {
+      "en": {
+        "task": "Take a backlog of eight sample user stories for a shopping cart in a demo app and split them into a release plan and a first iteration plan. For each plan, note the testing activities.",
+        "checklist": [
+          "Each story has an acceptance criterion that testers can verify",
+          "Release-level and iteration-level testing activities are listed separately",
+          "At least one testing task is estimated for the first iteration"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which activity is typical for a tester in iteration planning?", "options": ["Breaking user stories into testing tasks and estimating test effort", "Setting the long-term product vision", "Approving the budget for the whole release", "Writing the company test policy"], "answer": 0, "explain": "In iteration planning testers break user stories into tasks, especially testing tasks, and estimate the test effort for them."},
+        {"q": "Which activity belongs to release planning rather than iteration planning?", "options": ["Estimating test effort for all testing tasks in one iteration", "Determining whether a user story is testable for the current sprint", "Defining the product backlog and the test approach across iterations", "Breaking a user story into tasks for the iteration backlog"], "answer": 2, "explain": "Release planning defines and re-defines the product backlog and provides the basis for the test approach and test plan across all iterations."}
+      ]
+    }
+  },
+  "5.1.3": {
+    "practice": {
+      "en": {
+        "task": "For a sample e-commerce checkout feature, write entry criteria and exit criteria for system testing. Then check them against the current state of a sample sprint and record which are met.",
+        "checklist": [
+          "Entry criteria cover resources, testware and the initial quality of the test object",
+          "Exit criteria include at least one measurable criterion and one yes or no criterion",
+          "Each criterion is marked as met or not met with a short reason"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which of the following is a typical entry criterion?", "options": ["All planned tests have been executed", "All defects found are reported", "Availability of the test environment and test data", "Test coverage has reached 80 percent"], "answer": 2, "explain": "Availability of resources such as the test environment and test data is a typical entry criterion, while the other options describe exit criteria."},
+        {"q": "Which statement about exit criteria is correct?", "options": ["Running out of time or budget can be a valid exit criterion if stakeholders accept the risk", "Exit criteria are checked before the test activity starts", "Exit criteria are the same for all test levels", "Exit criteria are called Definition of Ready in Agile"], "answer": 0, "explain": "Exit criteria define what must be achieved to complete an activity, and running out of time or budget can be accepted when stakeholders accept the residual risk."}
+      ]
+    }
+  },
+  "5.1.4": {
+    "practice": {
+      "en": {
+        "task": "A sample project has 450 person-days of development effort and a historical development-to-test ratio of 3:2. Calculate the test effort. Then estimate one test task with three-point estimation (optimistic 3, most likely 5, pessimistic 13) and report E and SD.",
+        "checklist": [
+          "Test effort from the ratio is calculated as 300 person-days (450 x 2/3)",
+          "Three-point result is E = 6 with SD of about 1.7 in the same unit as the inputs",
+          "The report states the assumptions behind the estimate and that it is subject to error"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "The historical development-to-test effort ratio is 3:2. The current project expects 600 person-days of development. What is the estimated test effort?", "options": ["300 person-days", "400 person-days", "900 person-days", "1000 person-days"], "answer": 1, "explain": "Test effort is 600 x 2/3 = 400 person-days, using the ratio of test to development from the 3:2 standard."},
+        {"q": "Three experts estimate a task at 4 (optimistic), 7 (most likely) and 16 (pessimistic) person-days. Using three-point estimation, what is the final estimate E?", "options": ["6 person-days", "7 person-days", "8 person-days", "10 person-days"], "answer": 2, "explain": "E = (4 + 4 x 7 + 16) / 6 = 48 / 6 = 8 person-days."}
+      ]
+    }
+  },
+  "5.1.5": {
+    "practice": {
+      "en": {
+        "task": "Given six sample test cases for a demo app, each with a risk level and a requirement priority, and two dependencies (one test needs another to run first), produce an execution schedule and explain the order of each test.",
+        "checklist": [
+          "Highest-risk or highest-priority tests appear early unless a dependency forces a different order",
+          "Every dependency is respected, so prerequisite tests run before the tests that depend on them",
+          "Availability of resources such as tools, environments or people is noted for at least one test"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Test T5 (login, high priority) depends on test T2 (account creation, low priority). In what order should they run?", "options": ["T5 first, then T2", "Run in random order", "Run T2 and T5 in parallel regardless of dependency", "T2 first, then T5"], "answer": 3, "explain": "A higher-priority test that depends on a lower-priority test must wait, so the prerequisite T2 runs first and T5 follows."},
+        {"q": "Test A covers 60 percent of the code, test B covers 45 percent and test C covers 20 percent. Using coverage-based prioritization, which test runs first?", "options": ["Test C, because it is the smallest", "Test A, because it achieves the highest coverage", "Test B, because it is in the middle", "Any order, since coverage is not used for ordering"], "answer": 1, "explain": "Coverage-based prioritization runs the test with the highest coverage first, so test A runs first."}
+      ]
+    }
+  },
+  "5.1.6": {
+    "practice": {
+      "en": {
+        "task": "Count the automated tests in a sample project that has unit, integration and UI tests. Draw a pyramid with the number of tests in each layer and compare its shape with the ideal test pyramid.",
+        "checklist": [
+          "Tests are grouped into at least three layers with a count for each layer",
+          "Each layer's granularity and execution time is noted",
+          "The shape is compared with the pyramid, and any inverted or unbalanced shape is identified"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which tests belong to the bottom layer of the test pyramid?", "options": ["Small, isolated, fast tests that check a small piece of functionality", "Complex end-to-end tests of whole business flows", "Manual exploratory testing sessions", "Browser-driven UI tests of full screens"], "answer": 0, "explain": "Bottom-layer tests are small, isolated and fast, and a large number of them is usually needed for reasonable coverage."},
+        {"q": "Why are there usually only a few tests in the top layer of the test pyramid?", "options": ["They are always cheaper to write than unit tests", "They are isolated from other system elements", "They replace the need for lower-layer tests", "They check large pieces of functionality and run slowly, so few are needed"], "answer": 3, "explain": "Top-layer tests are high-level, slower and check large pieces of functionality, so a few of them give reasonable coverage."}
+      ]
+    }
+  },
+  "5.1.7": {
+    "practice": {
+      "en": {
+        "task": "Map eight test activities from a sample project (for example unit tests, API tests, an exploratory session, user acceptance testing, a smoke test, a performance test, story acceptance tests and a UX prototype review) into the four testing quadrants.",
+        "checklist": [
+          "Every activity is placed in exactly one quadrant",
+          "Each placement states whether the activity is business facing or technology facing",
+          "Each placement states whether the activity supports the team or critiques the product"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which test types are in quadrant Q4 (technology facing, critique the product)?", "options": ["Exploratory testing and usability testing", "Functional tests and user story tests", "Smoke tests and non-functional tests", "Component tests and component integration tests"], "answer": 2, "explain": "Q4 contains smoke tests and non-functional tests, except usability tests, and these are often automated."},
+        {"q": "Which quadrant contains usability testing and user acceptance testing?", "options": ["Q2: business facing, support the team", "Q3: business facing, critique the product", "Q1: technology facing, support the team", "Q4: technology facing, critique the product"], "answer": 1, "explain": "Q3 is business facing and critiques the product, and it contains exploratory, usability and user acceptance testing."}
+      ]
+    }
+  },
+  "5.2.1": {
+    "practice": {
+      "en": {
+        "task": "For five sample product risks of a demo banking app, assign a likelihood between 0 and 1 and an impact on a scale of 1 to 5. Then calculate the risk level for each risk, combining likelihood and impact by multiplication, and order the risks from highest to lowest.",
+        "checklist": [
+          "Each likelihood is greater than 0 and less than 1",
+          "Each risk level is calculated from both its likelihood and its impact",
+          "Risks are ordered from the highest risk level to the lowest"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "How is the risk level determined?", "options": ["By risk likelihood only", "By risk likelihood and risk impact", "By the number of test cases planned", "By the project budget only"], "answer": 1, "explain": "The risk level is a measure that results from both the risk likelihood and the risk impact."},
+        {"q": "Which statement about risk likelihood is correct?", "options": ["It is a probability greater than zero and less than one", "It is always exactly 100 percent", "It is the consequence of the risk occurring", "It is equal to the number of defects found"], "answer": 0, "explain": "Risk likelihood is the probability of the risk occurring, and it is greater than zero and less than one."}
+      ]
+    }
+  },
+  "5.2.2": {
+    "practice": {
+      "en": {
+        "task": "Review a list of ten risk statements from a demo team's project and sort each one into a project risk or a product risk, with a one-line reason for each decision.",
+        "checklist": [
+          "Every risk is classified as either a project risk or a product risk",
+          "Each project risk is linked to a possible impact on schedule, budget or scope",
+          "Each product risk is linked to a quality characteristic such as performance or security"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which of these is a project risk rather than a product risk?", "options": ["Missing or wrong functionality", "Security vulnerabilities", "Poor user experience", "Delays in work product deliveries"], "answer": 3, "explain": "Delays in deliveries relate to the management and control of the project, while the other options are product risks."},
+        {"q": "Which of these is a product risk?", "options": ["Shortage of skilled staff", "Conflicts within the team", "Inadequate response time", "Bankruptcy of a third-party supplier"], "answer": 2, "explain": "Inadequate response time is a product quality problem, while the other options are people or supplier issues in the project."}
+      ]
+    }
+  },
+  "5.2.3": {
+    "practice": {
+      "en": {
+        "task": "For a sample login feature with a password reset, run a quick product risk analysis. List five risks, assign each a likelihood and an impact, compute the risk level, and decide the test priority and depth for each risk.",
+        "checklist": [
+          "Each risk has a likelihood, an impact and a computed risk level",
+          "Test priority or test depth is linked to the risk level",
+          "At least one risk drives the choice of a test technique or a coverage level"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "In the quantitative approach, how is the risk level calculated?", "options": ["Multiplication of risk likelihood and risk impact", "Addition of risk likelihood and risk impact", "Risk impact divided by risk likelihood", "Number of defects divided by number of test cases"], "answer": 0, "explain": "The quantitative approach calculates the risk level as the multiplication of risk likelihood and risk impact."},
+        {"q": "What is the purpose of product risk analysis for testing?", "options": ["To replace the need for test planning", "To remove all product risks before release", "To record deviations of the project budget", "To focus the test effort so that residual product risk is minimized"], "answer": 3, "explain": "Product risk analysis gives awareness of product risk so that the test effort can be focused to minimize the residual risk."}
+      ]
+    }
+  },
+  "5.2.4": {
+    "practice": {
+      "en": {
+        "task": "For three risks in a sample project, choose one response option for each (mitigation by testing, risk acceptance, risk transfer or a contingency plan). Then define one monitoring check for each risk.",
+        "checklist": [
+          "Each risk has one named response option with a justification",
+          "At least one mitigation by testing names a concrete test type or technique",
+          "Each risk has a monitoring check that shows whether the response is working"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which option is risk mitigation by testing?", "options": ["Accepting the risk and taking no action", "Transferring the risk to an insurance provider", "Performing reviews and static analysis", "Writing a contingency plan only"], "answer": 2, "explain": "Reviews and static analysis are listed among the actions that mitigate product risks by testing."},
+        {"q": "What is the aim of risk monitoring?", "options": ["To remove all risks before testing starts", "To check that mitigation actions are effective and find emerging risks", "To calculate test effort in person-days", "To write the defect report"], "answer": 1, "explain": "Risk monitoring checks that mitigation actions are effective, improves risk assessment and identifies emerging risks."}
+      ]
+    }
+  },
+  "5.3.1": {
+    "practice": {
+      "en": {
+        "task": "Use a sample test run of 50 test cases (40 passed, 6 failed, 4 not run) and a sample module with 12 defects in 4 KLOC. Calculate the pass rate, the percentage of test cases run and the defect density.",
+        "checklist": [
+          "Pass rate is 80 percent (40 of 50) and the run percentage is 92 percent (46 of 50)",
+          "Defect density is calculated as defects per KLOC, giving 3 defects per KLOC",
+          "Each metric is labelled as a project, test progress, defect, risk, coverage or cost metric"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which of these is a defect metric?", "options": ["Test execution time", "Defect density", "Mean time to failure", "Requirements coverage"], "answer": 1, "explain": "Defect density is a defect metric, while the other options are test progress, product quality or coverage metrics."},
+        {"q": "Which of these is a test progress metric?", "options": ["Code coverage percentage", "Residual risk level", "Number of test cases run and not run", "Cost of testing"], "answer": 2, "explain": "The number of test cases run and not run shows test progress against the planned schedule."}
+      ]
+    }
+  },
+  "5.3.2": {
+    "practice": {
+      "en": {
+        "task": "Using a mock test log for one week of a sample project, write a test progress report for that week. Then write a short test completion report for the same test level, using the same data.",
+        "checklist": [
+          "The progress report covers the period, progress against schedule, impediments and the plan for the next period",
+          "The completion report covers the test summary, evaluation against exit criteria, deviations and unmitigated risks",
+          "Each report has a level of detail suited to its audience"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which content is typical for a test completion report but not usually for a daily test progress report?", "options": ["Testing period covered", "Impediments and their workarounds", "Testing planned for the next period", "Evaluation of testing against the original test plan and exit criteria"], "answer": 3, "explain": "The evaluation against the original test plan and exit criteria is a typical part of a test completion report."},
+        {"q": "Who is the main audience for frequent, informal test progress reports?", "options": ["Team members and stakeholders who need ongoing status", "Only regulators after the project closes", "Only the customer's finance team", "Only the archive of test completion reports"], "answer": 0, "explain": "Test progress reports are frequent and informal and keep team members and stakeholders informed during the project."}
+      ]
+    }
+  },
+  "5.3.3": {
+    "practice": {
+      "en": {
+        "task": "For a sample distributed team, choose two communication channels (for example a dashboard and a weekly written summary). Then draft two messages about the same test status: one for developers and one for a product owner.",
+        "checklist": [
+          "The channels are chosen with a stated reason based on the team context",
+          "The developer message gives details such as failed tests and defects, while the product owner message focuses on risk and schedule",
+          "Both messages report the same facts"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which statement about communicating test status is correct?", "options": ["The best option depends on stakeholders, test strategy, regulations and the team", "One fixed format must always be used for every team", "Formal reports are always better than verbal updates", "Dashboards are used only by testers, not by stakeholders"], "answer": 0, "explain": "The best means of communicating test status depends on the management concerns, strategies, standards and the team itself."},
+        {"q": "For a distributed team working across time zones, which option is most suitable?", "options": ["Only verbal face-to-face updates", "More formal written communication such as online documentation or formal reports", "No status communication until testing ends", "Informal updates in one meeting per year"], "answer": 1, "explain": "Formal communication is more appropriate for distributed teams where face-to-face communication is not always possible."}
+      ]
+    }
+  },
+  "5.4.1": {
+    "practice": {
+      "en": {
+        "task": "For a sample test environment (for example an app version, a database version, a browser and a test data set), list each configuration item with its version and its relationships. Then mark one item set as a baseline.",
+        "checklist": [
+          "Every item in the environment has a unique identifier and a version",
+          "Relationships between items are recorded, for example the app depends on a database version",
+          "The baseline is named, and later changes are described as going through change control"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "What does a baseline mean in configuration management?", "options": ["Any draft test case", "A list of defects that are not yet logged", "An approved configuration item that can only change through formal change control", "A test environment without version control"], "answer": 2, "explain": "Once a configuration item is approved for testing it becomes a baseline and can only be changed through formal change control."},
+        {"q": "Why does configuration management support reproducing past test results?", "options": ["It deletes outdated test results automatically", "It replaces test execution with static review", "It removes the need for test logs", "It allows reverting to a previous baseline"], "answer": 3, "explain": "Because CM keeps records of baselines, it is possible to revert to a previous baseline and reproduce earlier test results."}
+      ]
+    }
+  },
+  "5.5.1": {
+    "practice": {
+      "en": {
+        "task": "Find a defect in a sample app (for example, a discount code that is applied twice at checkout) and write a complete defect report. Include the environment, the numbered steps, the expected and actual results, the severity, the priority and the status.",
+        "checklist": [
+          "The report includes a unique identifier, title, date, author with role, test object and test environment",
+          "Steps to reproduce are numbered, and expected and actual results are stated separately",
+          "Severity and priority are given separately, each with a short reason"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "A draft defect report has a title, the test environment, the steps to reproduce, the expected result and the actual result. Which essential elements are still missing?", "options": ["Only the screenshot", "Unique identifier, date and author, and severity and priority", "Only the status field", "Only the references to the test case"], "answer": 1, "explain": "A defect report should also include a unique identifier, the date and author with role, and the severity and priority of the defect."},
+        {"q": "Which statement correctly distinguishes severity from priority in a defect report?", "options": ["Severity is the impact on stakeholders; priority is the order in which to fix the defect", "Severity is the order of fixing; priority is the impact on users", "Severity and priority always have the same value", "Severity is set by the developer after the fix; priority by the tester"], "answer": 0, "explain": "Severity describes the degree of impact on stakeholders or requirements, while priority describes how soon the defect should be fixed."}
+      ]
+    }
+  }
+}

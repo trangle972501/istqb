@@ -1,0 +1,44 @@
+{
+  "2.1.1": {
+    "practice": {
+      "en": {
+        "task": "Pick an AI feature, such as a loan approval model or a customer chatbot. Write one measurable acceptance criterion for each of four ISO/IEC 25059 characteristics: functional correctness, transparency, user controllability and AI robustness.",
+        "checklist": ["Each criterion is measurable, with a number or an observable condition", "The criteria cover four distinct ISO/IEC 25059 characteristics", "Each criterion is labelled with its characteristic name"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which ISO/IEC 25059 characteristic describes the ability of an AI system to keep its correctness despite biased, adversarial or invalid inputs?", "options": ["Transparency", "AI robustness", "User controllability", "Intervenability"], "answer": 1, "explain": "AI robustness is the ability to maintain functional correctness under biased, adversarial or invalid data."},
+        {"q": "How does ISO/IEC 25059 evaluate AI functional correctness?", "options": ["By requiring 100% accuracy in all cases", "By ignoring incorrect outputs entirely", "By measuring only response time", "By considering correct and incorrect outputs and defining acceptable thresholds for incorrect results"], "answer": 3, "explain": "The standard accepts that AI outputs have an error rate and sets acceptable thresholds for incorrect results."}
+      ]
+    }
+  },
+  "2.1.2": {
+    "practice": {
+      "en": {
+        "task": "Take a safety-related AI example, such as an AI-based braking assistant. Write a short note on each special consideration (specifications, non-determinism, self-learning, explainability) and how it changes testing.",
+        "checklist": ["Covers all four special considerations listed in the lesson", "Gives a concrete testing impact for each consideration", "Mentions a safety guard or mitigation for at least one consideration"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Why is non-determinism a challenge for safety-related AI systems?", "options": ["It makes the system always produce identical outputs", "It makes precise behaviour hard to guarantee, even after rigorous testing", "It removes the need for any testing", "It only affects systems that are not safety-related"], "answer": 1, "explain": "Non-determinism means even well-tested models can behave unexpectedly, so exact behaviour is hard to guarantee."},
+        {"q": "How does the EU AI Act classify AI systems used as safety components, such as in medical devices?", "options": ["Minimal risk", "Limited risk", "High-risk", "Unacceptable risk"], "answer": 2, "explain": "The lesson states that such safety components are classified as high-risk, with strict requirements."}
+      ]
+    }
+  },
+  "2.2.1": {
+    "practice": {
+      "en": {
+        "task": "Using the example acceptance criteria in the lesson as a model, write three measurable acceptance criteria for a sample image classifier, covering functional correctness, AI robustness and transparency.",
+        "checklist": ["Each criterion includes a numeric threshold or a measurable condition", "The criteria cover at least three different ISO/IEC 25059 characteristics", "Each criterion states the input or operating condition it applies to"]
+      }
+    },
+    "quiz": {
+      "en": [
+        {"q": "Which is an example acceptance criterion for AI functional correctness?", "options": ["The model must be trained on GPUs", "Documentation must be printed and filed", "Accuracy of 95% for an image recognition system", "The system must be easy to use for new staff"], "answer": 2, "explain": "A measurable accuracy threshold is the functional correctness example given in the lesson."},
+        {"q": "Which example best illustrates the intervenability characteristic?", "options": ["A chatbot passes a red teaming assessment with a 95% refusal score", "A production line can be shut down within 0.5 seconds after a shutdown is initiated", "A model reports its version identifier through an API", "An engine management system adapts within 20 seconds of an altitude change"], "answer": 1, "explain": "Intervenability means an operator can intervene in time to prevent harm, shown here by a fast shutdown."}
+      ]
+    }
+  }
+}

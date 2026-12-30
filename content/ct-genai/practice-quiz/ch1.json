@@ -1,0 +1,302 @@
+{
+  "1.1.1": {
+    "practice": {
+      "vi": {
+        "task": "Lập bảng bốn loại AI trong đề cương (AI biểu tượng, học máy cổ điển, học sâu, AI tạo sinh). Với mỗi loại, ghi một cách cách loại đó có thể hỗ trợ một tác vụ kiểm thử phần mềm cụ thể.",
+        "checklist": [
+          "Mô tả đúng cách mỗi loại AI giải quyết vấn đề",
+          "Mỗi loại có ít nhất một ví dụ tác vụ kiểm thử",
+          "Nêu một khác biệt giữa học máy cổ điển và học sâu"
+        ]
+      },
+      "en": {
+        "task": "Build a table of the four AI types in the syllabus (symbolic AI, classical machine learning, deep learning, generative AI). For each type, write one software testing task it could support.",
+        "checklist": [
+          "Describe correctly how each AI type solves problems",
+          "Each type has at least one testing task example",
+          "State one difference between classical machine learning and deep learning"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Loại AI nào dùng hệ thống dựa trên luật (rule-based) để mô phỏng cách con người ra quyết định?",
+          "options": ["Học sâu (deep learning)", "AI biểu tượng (symbolic AI)", "AI tạo sinh (generative AI)", "Học máy cổ điển"],
+          "answer": 1,
+          "explain": "AI biểu tượng biểu diễn tri thức bằng ký hiệu và luật logic."
+        },
+        {
+          "q": "Lợi thế chính của việc dùng GenAI trong kiểm thử phần mềm là gì?",
+          "options": ["Luôn cho kết quả đúng", "Dùng mô hình đã huấn luyện sẵn, áp dụng trực tiếp cho tác vụ kiểm thử", "Không cần dữ liệu đầu vào", "Chỉ chạy được ngoại tuyến"],
+          "answer": 1,
+          "explain": "Mô hình đã huấn luyện sẵn có thể dùng ngay, nhưng đi kèm rủi ro (xem Mục 3.1)."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which type of AI uses a rule-based system to mimic human decision-making?",
+          "options": ["Deep learning", "Symbolic AI", "Generative AI", "Classical machine learning"],
+          "answer": 1,
+          "explain": "Symbolic AI represents knowledge using symbols and logical rules."
+        },
+        {
+          "q": "What is the key advantage of using GenAI for software testing?",
+          "options": ["It is always correct", "It uses pre-trained models that can be applied directly to test tasks", "It needs no input data", "It only works offline"],
+          "answer": 1,
+          "explain": "Pre-trained models can be used directly, although this comes with risks (see Section 3.1)."
+        }
+      ]
+    }
+  },
+  "1.1.2": {
+    "practice": {
+      "vi": {
+        "task": "Dùng một LLM bất kỳ để nhập một đoạn yêu cầu kiểm thử ngắn (ví dụ: một tiêu chí chấp nhận). Ước lượng số token của đoạn văn bản, sau đó so sánh với số token thực tế mà công cụ báo cáo (nếu có).",
+        "checklist": [
+          "Ghi lại đoạn văn bản đầu vào và số token ước lượng",
+          "So sánh với số token thực tế hoặc giải thích vì sao không có",
+          "Nêu cách số token ảnh hưởng đến chi phí và cửa sổ ngữ cảnh"
+        ]
+      },
+      "en": {
+        "task": "Use any LLM to process a short test requirement (for example, one acceptance criterion). Estimate its token count, then compare with the actual count reported by the tool, if available.",
+        "checklist": [
+          "Record the input text and the estimated token count",
+          "Compare with the actual count, or explain why none is shown",
+          "Explain how token count affects cost and the context window"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Tách token (tokenization) là gì?",
+          "options": ["Nén văn bản để tiết kiệm bộ nhớ", "Chia văn bản thành các đơn vị nhỏ (token) để mô hình xử lý", "Mã hóa dữ liệu để bảo mật", "Dịch văn bản sang ngôn ngữ khác"],
+          "answer": 1,
+          "explain": "Token có thể nhỏ như một ký tự hoặc lớn như một từ con hay một từ."
+        },
+        {
+          "q": "Cửa sổ ngữ cảnh (context window) dùng để làm gì?",
+          "options": ["Giới hạn lượng thông tin mô hình xét đến cùng lúc", "Lưu lịch sử người dùng vĩnh viễn", "Đo tốc độ mạng", "Chọn mô hình tốt nhất cho tác vụ"],
+          "answer": 0,
+          "explain": "Cửa sổ ngữ cảnh giới hạn phạm vi thông tin được xem xét để giữ phản hồi liên quan."
+        }
+      ],
+      "en": [
+        {
+          "q": "What is tokenization?",
+          "options": ["Compressing text to save memory", "Breaking text into smaller units (tokens) for processing", "Encrypting data for security", "Translating text into another language"],
+          "answer": 1,
+          "explain": "A token can be as small as a character or as large as a sub-word or word."
+        },
+        {
+          "q": "What is the purpose of the context window?",
+          "options": ["It limits the amount of information the model considers at once", "It stores user history permanently", "It measures network speed", "It selects the best model for a task"],
+          "answer": 0,
+          "explain": "The context window limits what is considered at once, to keep responses relevant."
+        }
+      ]
+    }
+  },
+  "1.1.3": {
+    "practice": {
+      "vi": {
+        "task": "Chọn một tác vụ kiểm thử (ví dụ: sinh ca kiểm thử từ yêu cầu). Thử cùng một prompt trên hai loại mô hình khác nhau (ví dụ: một LLM thông thường và một LLM suy luận). So sánh kết quả.",
+        "checklist": [
+          "Ghi rõ prompt dùng cho cả hai mô hình",
+          "Nhận xét về độ chi tiết và cấu trúc của kết quả",
+          "Nêu loại LLM nào phù hợp hơn với tác vụ đã chọn và vì sao"
+        ]
+      },
+      "en": {
+        "task": "Choose a test task (for example, generating test cases from a requirement). Run the same prompt on two different model types (for example, a general LLM and a reasoning LLM). Compare the results.",
+        "checklist": [
+          "Record the exact prompt used for both models",
+          "Comment on the detail and structure of each result",
+          "State which model type suits the task better and why"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "LLM được tinh chỉnh theo chỉ dẫn (instruction-tuned) khác LLM nền tảng (foundation) ở điểm nào?",
+          "options": ["Nhỏ hơn về kích thước", "Được tinh chỉnh thêm để làm theo chỉ dẫn (prompt) của người dùng", "Không cần huấn luyện trước", "Chỉ xử lý hình ảnh"],
+          "answer": 1,
+          "explain": "LLM nền tảng được huấn luyện trước trên dữ liệu lớn; bản tinh chỉnh theo chỉ dẫn được điều chỉnh thêm để đáp ứng chỉ dẫn."
+        },
+        {
+          "q": "LLM suy luận (reasoning LLM) phù hợp nhất với loại tác vụ nào?",
+          "options": ["Lưu trữ tệp", "Bài toán nhiều bước đòi hỏi suy luận có cấu trúc", "Gửi email tự động", "Hiển thị giao diện"],
+          "answer": 1,
+          "explain": "Mô hình suy luận được thiết kế để xử lý các vấn đề cần chuỗi bước suy luận."
+        }
+      ],
+      "en": [
+        {
+          "q": "How does an instruction-tuned LLM differ from a foundation LLM?",
+          "options": ["It is smaller in size", "It is further tuned to follow user instructions (prompts)", "It needs no pre-training", "It only processes images"],
+          "answer": 1,
+          "explain": "A foundation LLM is pre-trained on large data; an instruction-tuned LLM is adapted further to follow instructions."
+        },
+        {
+          "q": "Which kind of task best suits a reasoning LLM?",
+          "options": ["Storing files", "Multi-step problems that need structured reasoning", "Sending automatic emails", "Rendering a user interface"],
+          "answer": 1,
+          "explain": "Reasoning models are designed for problems that require a chain of reasoning steps."
+        }
+      ]
+    }
+  },
+  "1.1.4": {
+    "practice": {
+      "vi": {
+        "task": "Gửi một ảnh chụp màn hình giao diện (ví dụ: form đăng nhập) cùng với một câu lệnh yêu cầu LLM đa phương thức liệt kê các ca kiểm thử giao diện.",
+        "checklist": [
+          "Ghi lại prompt kèm ảnh đầu vào",
+          "Kiểm tra xem LLM có bỏ sót thành phần nào trên ảnh không",
+          "Nêu một giới hạn của cách tiếp cận dựa trên ảnh"
+        ]
+      },
+      "en": {
+        "task": "Send a screenshot of a user interface (for example, a login form) together with a prompt asking a multimodal LLM to list UI test cases.",
+        "checklist": [
+          "Record the prompt and the image input",
+          "Check whether the LLM missed any element visible in the image",
+          "State one limitation of an image-based approach"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "LLM đa phương thức (multimodal) khác LLM chỉ có văn bản ở điểm nào?",
+          "options": ["Chỉ xử lý số", "Xử lý nhiều loại dữ liệu như văn bản và hình ảnh", "Không có cửa sổ ngữ cảnh", "Chỉ chạy trên máy chủ cũ"],
+          "answer": 1,
+          "explain": "Mô hình đa phương thức có thể nhận cả văn bản lẫn hình ảnh (và âm thanh) làm đầu vào."
+        },
+        {
+          "q": "Mô hình thị giác–ngôn ngữ (vision-language model) thường được dùng để làm gì trong kiểm thử?",
+          "options": ["Nén mã nguồn", "Phân tích ảnh chụp giao diện cùng với mô tả văn bản", "Thay thế hoàn toàn người kiểm thử", "Tắt tính năng ghi log"],
+          "answer": 1,
+          "explain": "Ví dụ: đối chiếu ảnh màn hình với yêu cầu bằng văn bản để phát hiện sai lệch giao diện."
+        }
+      ],
+      "en": [
+        {
+          "q": "How is a multimodal LLM different from a text-only LLM?",
+          "options": ["It only processes numbers", "It processes several data types such as text and images", "It has no context window", "It runs only on older servers"],
+          "answer": 1,
+          "explain": "Multimodal models can take text, images and audio as input."
+        },
+        {
+          "q": "How can a vision-language model support testing?",
+          "options": ["Compressing source code", "Analyzing a UI screenshot together with a text description", "Fully replacing the human tester", "Turning off logging"],
+          "answer": 1,
+          "explain": "For example, comparing a screenshot with a written requirement to spot a UI mismatch."
+        }
+      ]
+    }
+  },
+  "1.2.1": {
+    "practice": {
+      "vi": {
+        "task": "Chọn một tính năng phần mềm bạn quen. Liệt kê ba khả năng của LLM mà bạn có thể dùng cho tính năng đó (ví dụ: sinh ca kiểm thử, phân tích tiêu chí chấp nhận, tìm khuyết tật tiềm ẩn).",
+        "checklist": [
+          "Nêu tính năng và ba khả năng của LLM đã chọn",
+          "Với mỗi khả năng, ghi một đầu ra mong đợi",
+          "Nêu một rủi ro cần kiểm tra lại đầu ra"
+        ]
+      },
+      "en": {
+        "task": "Pick a software feature you know well. List three LLM capabilities you could use on it (for example, generating test cases, reviewing acceptance criteria, identifying potential defects).",
+        "checklist": [
+          "Name the feature and the three LLM capabilities chosen",
+          "For each capability, write one expected output",
+          "State one risk that requires checking the output"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Ví dụ nào là khả năng của LLM đối với tác vụ kiểm thử?",
+          "options": ["Tự động triển khai lên máy chủ sản xuất", "Rà soát và cải thiện tiêu chí chấp nhận", "Khóa tài khoản người dùng", "Thay đổi cấu hình mạng"],
+          "answer": 1,
+          "explain": "Các khả năng gồm rà soát tiêu chí chấp nhận, sinh ca/kịch bản kiểm thử, xác định khuyết tật tiềm ẩn, sinh dữ liệu kiểm thử tổng hợp..."
+        },
+        {
+          "q": "Khi LLM sinh ca kiểm thử, việc quan trọng nhất là gì?",
+          "options": ["Chấp nhận ngay mọi kết quả", "Kiểm tra lại kết quả vì mô hình có thể sai", "Không cần đọc lại", "Xóa yêu cầu gốc"],
+          "answer": 1,
+          "explain": "Đầu ra của LLM cần được người kiểm thử xem xét, vì có thể chứa lỗi hoặc ảo giác."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which is an example of an LLM capability for test tasks?",
+          "options": ["Deploying automatically to production", "Reviewing and improving acceptance criteria", "Locking user accounts", "Changing network configuration"],
+          "answer": 1,
+          "explain": "Capabilities include reviewing acceptance criteria, generating test cases or scripts, identifying potential defects, and generating synthetic test data."
+        },
+        {
+          "q": "When an LLM generates test cases, what matters most?",
+          "options": ["Accepting every output immediately", "Reviewing the output, because the model can be wrong", "Skipping any review", "Deleting the original requirement"],
+          "answer": 1,
+          "explain": "LLM output must be reviewed by a tester, since it may contain errors or hallucinations."
+        }
+      ]
+    }
+  },
+  "1.2.2": {
+    "practice": {
+      "vi": {
+        "task": "So sánh hai mô hình tương tác khi dùng GenAI trong kiểm thử: (a) chat một lượt (single-turn) và (b) hội thoại nhiều lượt có ngữ cảnh. Thực hiện cùng một mục tiêu kiểm thử theo cả hai cách.",
+        "checklist": [
+          "Ghi lại các câu hỏi/lệnh dùng trong mỗi cách",
+          "So sánh chất lượng và độ đầy đủ của kết quả",
+          "Nêu khi nào nên dùng từng mô hình tương tác"
+        ]
+      },
+      "en": {
+        "task": "Compare two interaction models for GenAI in testing: (a) a single-turn request and (b) a multi-turn conversation that keeps context. Pursue the same testing goal both ways.",
+        "checklist": [
+          "Record the questions or instructions used in each approach",
+          "Compare quality and completeness of the results",
+          "State when to use each interaction model"
+        ]
+      }
+    },
+    "quiz": {
+      "vi": [
+        {
+          "q": "Ứng dụng kiểm thử dựa trên LLM thường được xây dựng quanh điều gì?",
+          "options": ["Chỉ một câu lệnh cố định", "Chatbot AI hoặc giao diện tương tác với mô hình", "Phần cứng máy in", "Cơ sở dữ liệu quan hệ không có API"],
+          "answer": 1,
+          "explain": "Chatbot AI và các ứng dụng dựa trên LLM là cách tương tác phổ biến trong kiểm thử."
+        },
+        {
+          "q": "Vì sao hội thoại nhiều lượt có ích trong kiểm thử?",
+          "options": ["Mô hình không cần ngữ cảnh", "Các lượt sau có thể tinh chỉnh kết quả dựa trên phản hồi trước đó", "Giảm nhu cầu rà soát", "Bắt buộc dùng ảnh"],
+          "answer": 1,
+          "explain": "Người dùng có thể bổ sung ngữ cảnh và yêu cầu chỉnh sửa qua từng lượt."
+        }
+      ],
+      "en": [
+        {
+          "q": "Which application style is common for LLM-based testing?",
+          "options": ["A single fixed command only", "AI chatbots or interfaces that interact with the model", "Printer hardware", "A relational database without an API"],
+          "answer": 1,
+          "explain": "AI chatbots and LLM-powered applications are common ways to interact in testing."
+        },
+        {
+          "q": "Why is a multi-turn conversation useful in testing?",
+          "options": ["The model needs no context", "Later turns can refine results based on earlier feedback", "It removes the need for review", "It requires images"],
+          "answer": 1,
+          "explain": "The tester can add context and ask for revisions turn by turn."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "courses": [
+    {
+      "id": "ctfl",
+      "code": "CTFL",
+      "version": "v4.0",
+      "name": {
+        "vi": "ISTQB CTFL",
+        "en": "ISTQB CTFL"
+      },
+      "description": {
+        "vi": "Nền tảng kiểm thử phần mềm: khái niệm, quy trình, kỹ thuật và quản lý kiểm thử.",
+        "en": "Foundation Level: core testing concepts, processes, techniques and test management."
+      },
+      "status": "available"
+    },
+    {
+      "id": "ct-ai",
+      "code": "CT-AI",
+      "version": "v2.0",
+      "name": {
+        "vi": "ISTQB CT-AI",
+        "en": "ISTQB CT-AI"
+      },
+      "description": {
+        "vi": "Kiểm thử ứng dụng AI (Testing AI-based systems).",
+        "en": "Testing AI-based systems."
+      },
+      "status": "available"
+    },
+    {
+      "id": "ct-genai",
+      "code": "CT-GenAI",
+      "version": "v1.1",
+      "name": {
+        "vi": "ISTQB CT-GenAI",
+        "en": "ISTQB CT-GenAI"
+      },
+      "description": {
+        "vi": "Kiểm thử với AI tạo sinh (Generative AI): prompt, rủi ro, hạ tầng và triển khai.",
+        "en": "Testing with Generative AI: prompting, risks, LLM-powered infrastructure and deployment."
+      },
+      "status": "available"
+    }
+  ]
+}

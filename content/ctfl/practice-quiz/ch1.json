@@ -1,0 +1,534 @@
+{
+  "1.1.1": {
+    "practice": {
+      "en": {
+        "task": "Pick a small sample system, such as a login page or a calculator app. Write five test objectives for it, covering a review of a work product, a coverage goal, a compliance goal, a stakeholder information goal and a confidence goal.",
+        "checklist": [
+          "Five distinct test objectives are written",
+          "At least one objective targets a work product such as requirements or user stories",
+          "Each objective is stated as a goal, not as a single test case"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "Which of the following is a typical objective of testing?",
+          "options": [
+            "Causing failures and finding defects",
+            "Proving that the test object has no defects",
+            "Fixing all defects found during testing",
+            "Replacing the need for requirements reviews"
+          ],
+          "answer": 0,
+          "explain": "Causing failures and finding defects is a typical test objective; testing cannot prove the absence of defects and fixing defects is a debugging activity."
+        },
+        {
+          "q": "Which activity is a typical test objective rather than a debugging activity?",
+          "options": [
+            "Diagnosing the cause of a failure",
+            "Eliminating the defect in the code",
+            "Reproducing a failure on a developer machine",
+            "Verifying that specified requirements have been fulfilled"
+          ],
+          "answer": 2,
+          "explain": "Verifying that specified requirements have been fulfilled is a test objective, while diagnosing, fixing and reproducing failures belong to debugging."
+        }
+      ]
+    }
+  },
+  "1.1.2": {
+    "practice": {
+      "en": {
+        "task": "Take a sample function or web form with a known bug. Write the steps to reproduce the failure, the suspected defect, the fix you would make, and the tests you would run to confirm the fix and check for side effects.",
+        "checklist": [
+          "Reproduction steps are written and repeatable",
+          "The defect cause is recorded separately from the failure",
+          "A confirmation test and a regression check are both listed"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "What is the main purpose of debugging, as distinct from testing?",
+          "options": [
+            "To find defects directly through static review",
+            "To measure the coverage achieved by test cases",
+            "To confirm that a fix was delivered to the customer",
+            "To find the causes of a failure, analyze them and remove them"
+          ],
+          "answer": 3,
+          "explain": "Debugging finds the cause of a failure, analyzes it and eliminates the defect, while testing triggers failures and detects defects."
+        },
+        {
+          "q": "After a defect is fixed, which activity checks whether the fix resolved the reported problem?",
+          "options": [
+            "Debugging",
+            "Regression testing",
+            "Static analysis",
+            "Confirmation testing"
+          ],
+          "answer": 3,
+          "explain": "Confirmation testing checks that the fix resolved the problem, while regression testing checks that the fix did not cause failures elsewhere."
+        }
+      ]
+    }
+  },
+  "1.2.1": {
+    "practice": {
+      "en": {
+        "task": "Choose one feature of a sample app. Write a short justification for testing it, naming what the team gains: defect detection, a quality measure for the release decision, representation of user needs, and any legal or contractual reason.",
+        "checklist": [
+          "At least two benefits of testing are named",
+          "Each benefit is linked to the chosen feature",
+          "The release decision is mentioned as a use of test results"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "Which statement best explains why testing is necessary?",
+          "options": [
+            "Testing guarantees that the software has no defects before release",
+            "Testing replaces the need for user involvement in the project",
+            "Testing removes defects directly without any debugging",
+            "Testing is a cost-effective way to detect defects and measure quality"
+          ],
+          "answer": 3,
+          "explain": "Testing is a cost-effective way to detect defects and to evaluate quality, but it cannot guarantee zero defects and does not remove defects by itself."
+        },
+        {
+          "q": "Which of the following is a reason for testing given in the syllabus, beyond finding defects?",
+          "options": [
+            "Testing lowers the cost of hiring developers",
+            "Testing helps meet contractual, legal or regulatory requirements",
+            "Testing eliminates the need for release decisions",
+            "Testing removes the need for debugging"
+          ],
+          "answer": 2,
+          "explain": "Testing may be required to meet contractual, legal or regulatory requirements, while the other options are incorrect claims."
+        }
+      ]
+    }
+  },
+  "1.2.2": {
+    "practice": {
+      "en": {
+        "task": "Review a sample team workflow, such as user story, build, test and release. Note one QA activity that prevents defects and one testing activity that detects defects in that workflow.",
+        "checklist": [
+          "The QA activity is process-focused and preventive",
+          "The testing activity is product-focused and detects defects",
+          "Both examples come from the workflow you reviewed"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "Which statement correctly distinguishes testing from quality assurance?",
+          "options": [
+            "Testing is process-oriented and preventive, while QA is product-oriented and corrective",
+            "Testing is product-oriented and corrective, while QA is process-oriented and preventive",
+            "Testing and QA are the same activity under different names",
+            "QA is only the responsibility of the test team"
+          ],
+          "answer": 1,
+          "explain": "Testing is a product-oriented, corrective approach, while QA is a process-oriented, preventive approach."
+        },
+        {
+          "q": "Which statement about quality assurance is true according to the syllabus?",
+          "options": [
+            "It is a product-focused activity performed after release",
+            "It replaces test results with formal proofs",
+            "It focuses only on finding defects in code",
+            "It is the responsibility of everyone on a project"
+          ],
+          "answer": 3,
+          "explain": "QA applies to both development and testing processes and is the responsibility of everyone on a project."
+        }
+      ]
+    }
+  },
+  "1.2.3": {
+    "practice": {
+      "en": {
+        "task": "Use a sample bug report or a deliberately seeded bug. Trace the chain from the human mistake to the defect in the work product to the observed failure, and name one possible root cause.",
+        "checklist": [
+          "The error, defect and failure are each identified and labelled",
+          "The chain is written in the correct order",
+          "One root cause is stated, such as time pressure or a missing review"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "In the chain from human action to observed problem, which item comes first?",
+          "options": [
+            "Error (a human mistake)",
+            "Failure",
+            "Defect",
+            "Root cause analysis"
+          ],
+          "answer": 0,
+          "explain": "Human beings make errors, which produce defects, which may in turn result in failures."
+        },
+        {
+          "q": "A defect exists in code but the faulty path is never executed. What is the correct description?",
+          "options": [
+            "It is a failure that has not yet been observed",
+            "It is a defect that may never result in a failure",
+            "It is an error made by the tester",
+            "It is a root cause that must be fixed immediately"
+          ],
+          "answer": 1,
+          "explain": "Some defects may never result in a failure, because the defect is only exposed when the faulty code is executed under the right conditions."
+        }
+      ]
+    }
+  },
+  "1.3.1": {
+    "practice": {
+      "en": {
+        "task": "Run a small set of tests against a sample module with known defects. Record which of the seven testing principles each observation illustrates, such as defect clustering or tests that stop finding new defects when repeated.",
+        "checklist": [
+          "At least three principles are linked to specific observations",
+          "Each observation is tied to recorded test results",
+          "No claim that the module is defect-free is made from passing tests alone"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "Which principle states that testing can show the presence of defects but not their absence?",
+          "options": [
+            "Exhaustive testing is impossible",
+            "Defects cluster together",
+            "Tests wear out",
+            "Testing shows the presence, not the absence, of defects"
+          ],
+          "answer": 3,
+          "explain": "Testing can show that defects are present but cannot prove that there are no defects."
+        },
+        {
+          "q": "Which principle says that a small number of components usually contain most of the defects?",
+          "options": [
+            "Early testing saves time and money",
+            "Testing is context dependent",
+            "Absence-of-defects fallacy",
+            "Defects cluster together"
+          ],
+          "answer": 3,
+          "explain": "Defects cluster together, which is an illustration of the Pareto principle."
+        }
+      ]
+    }
+  },
+  "1.4.1": {
+    "practice": {
+      "en": {
+        "task": "For a sample login feature, write one example output for each main test activity: a planning objective, analyzed test conditions, designed test cases, implemented test data, an execution log and a completion summary.",
+        "checklist": [
+          "Each of the main activities has one output listed",
+          "The analysis output is linked to measurable coverage criteria",
+          "The completion output mentions unresolved defects or lessons learned"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "Which test activity answers the question what to test, in terms of measurable coverage criteria?",
+          "options": [
+            "Test analysis",
+            "Test planning",
+            "Test design",
+            "Test completion"
+          ],
+          "answer": 0,
+          "explain": "Test analysis answers what to test in terms of measurable coverage criteria, while test design answers how to test."
+        },
+        {
+          "q": "Which activity builds the test environment and verifies that it is set up correctly?",
+          "options": [
+            "Test execution",
+            "Test implementation",
+            "Test monitoring and test control",
+            "Test planning"
+          ],
+          "answer": 1,
+          "explain": "Test implementation includes building and verifying the test environment, together with creating the testware needed for execution."
+        }
+      ]
+    }
+  },
+  "1.4.2": {
+    "practice": {
+      "en": {
+        "task": "Compare two sample projects, such as a banking app and an internal reporting tool. List how stakeholders, the business domain and project constraints change the test approach for each.",
+        "checklist": [
+          "Two projects are compared side by side",
+          "At least three contextual factors are named",
+          "The impact on test strategy or automation is stated for each project"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "Which of the following is a contextual factor that affects the test process?",
+          "options": [
+            "The colour of the test report template",
+            "The number of defects in last year's release only",
+            "The personal preference of a single tester",
+            "Project constraints such as scope, time and budget"
+          ],
+          "answer": 3,
+          "explain": "Project constraints such as scope, time and budget are listed as contextual factors that affect the test process."
+        },
+        {
+          "q": "How does context influence testing?",
+          "options": [
+            "It is the same for every project",
+            "It only affects the timing of test execution",
+            "It affects test strategy, test techniques and degree of automation",
+            "It removes the need for stakeholder input"
+          ],
+          "answer": 2,
+          "explain": "Context affects test strategy, test techniques, degree of automation, required coverage, testware detail and test reporting."
+        }
+      ]
+    }
+  },
+  "1.4.3": {
+    "practice": {
+      "en": {
+        "task": "Build a short testware list for a sample project that includes a plan, a risk register, test cases, test data, a test log and a completion report. Name each item and state which test activity produces it.",
+        "checklist": [
+          "Each item is linked to one test activity",
+          "At least one planning item and one execution item are included",
+          "Names match the terms used in the lesson"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "Which item is a test planning work product?",
+          "options": [
+            "Test logs",
+            "Stubs and drivers",
+            "Risk register",
+            "Test completion report"
+          ],
+          "answer": 2,
+          "explain": "A risk register is a test planning work product, listing risks with likelihood, impact and mitigation information."
+        },
+        {
+          "q": "Which of the following is a test implementation work product?",
+          "options": [
+            "Test procedures and test suites",
+            "Test charter",
+            "Defect report",
+            "Test progress report"
+          ],
+          "answer": 0,
+          "explain": "Test procedures and test suites are produced during test implementation, while test charters belong to test design and defect reports belong to test execution."
+        }
+      ]
+    }
+  },
+  "1.4.4": {
+    "practice": {
+      "en": {
+        "task": "Create a small traceability matrix for three sample requirements. Link each requirement to at least one test case and to a test result or defect, and mark any requirement that has no test coverage.",
+        "checklist": [
+          "Each requirement links to at least one test case",
+          "Test results or defects are linked back to requirements",
+          "Requirements without coverage are flagged"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "What is a main benefit of traceability between requirements and test cases?",
+          "options": [
+            "It removes the need for test execution",
+            "It automatically fixes the defects that are found",
+            "It helps verify that requirements are covered by tests",
+            "It replaces the test completion report"
+          ],
+          "answer": 2,
+          "explain": "Traceability of test cases to requirements can verify that the requirements are covered by test cases."
+        },
+        {
+          "q": "Why is traceability useful when a change is proposed?",
+          "options": [
+            "It shows which test cases and defects relate to the changed item",
+            "It speeds up code compilation",
+            "It eliminates the need for regression testing",
+            "It assigns developers to test automation"
+          ],
+          "answer": 0,
+          "explain": "Good traceability makes it possible to determine the impact of changes."
+        }
+      ]
+    }
+  },
+  "1.4.5": {
+    "practice": {
+      "en": {
+        "task": "Write a short role description for a test manager and for a tester on a sample Scrum team. List three tasks that each role would do.",
+        "checklist": [
+          "Each role has three tasks listed",
+          "The tasks match the focus of the role in the lesson",
+          "The description notes that one person may hold both roles or that an Agile team may share management tasks"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "Which activities are mainly the responsibility of the test management role?",
+          "options": [
+            "Test analysis and test design",
+            "Test implementation and test execution",
+            "Writing automated test scripts",
+            "Test planning, monitoring, control and completion"
+          ],
+          "answer": 3,
+          "explain": "The test management role is mainly focused on planning, monitoring, control and completion."
+        },
+        {
+          "q": "Which statement about the two testing roles is correct?",
+          "options": [
+            "One person can never perform both roles",
+            "The test management role is always performed by a test manager",
+            "Test management tasks are never shared with the Agile team",
+            "The testing role focuses on test analysis, design, implementation and execution"
+          ],
+          "answer": 3,
+          "explain": "The testing role focuses on the engineering aspects of testing, such as analysis, design, implementation and execution, and one person may hold both roles."
+        }
+      ]
+    }
+  },
+  "1.5.1": {
+    "practice": {
+      "en": {
+        "task": "Write a defect report for a sample failure, phrased constructively so that it describes facts and not blame. Name two generic tester skills that the report demonstrates.",
+        "checklist": [
+          "The report describes the failure facts without blaming the author",
+          "The report is clear enough for a developer to reproduce the failure",
+          "Two generic skills are named and justified"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "Which skill is most directly linked to communicating defects constructively?",
+          "options": [
+            "Communication skills and active listening",
+            "Technical knowledge",
+            "Domain knowledge",
+            "Analytical thinking"
+          ],
+          "answer": 0,
+          "explain": "Good communication skills, active listening and being a team player help testers report and discuss defects constructively."
+        },
+        {
+          "q": "Why is domain knowledge important for a tester?",
+          "options": [
+            "To write code for the component under test",
+            "To avoid all confirmation bias",
+            "To understand and communicate with end users and business representatives",
+            "To use test automation tools"
+          ],
+          "answer": 2,
+          "explain": "Domain knowledge lets testers understand and communicate with end users and business representatives."
+        }
+      ]
+    }
+  },
+  "1.5.2": {
+    "practice": {
+      "en": {
+        "task": "Describe how a tester and a developer would make a joint decision about test strategy or test automation for a sample feature, for example in a planning session. Name one expected benefit of that collaboration.",
+        "checklist": [
+          "The description shows a joint decision on test strategy or automation",
+          "The description names collaboration with a developer or business representative",
+          "One benefit, such as better communication, is stated"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "What is the whole team approach?",
+          "options": [
+            "Only testers perform testing tasks",
+            "Testing is handed to a separate team after development",
+            "Developers write all test documentation alone",
+            "Any team member with the right knowledge can perform any task, and everyone is responsible for quality"
+          ],
+          "answer": 3,
+          "explain": "In the whole team approach any team member with the necessary knowledge and skills can perform any task, and everyone is responsible for quality."
+        },
+        {
+          "q": "Which is a benefit of the whole team approach?",
+          "options": [
+            "Testers avoid working with developers",
+            "Test strategy is decided without developers",
+            "Team members share no workspace",
+            "Testers can transfer testing knowledge to others and influence the product"
+          ],
+          "answer": 3,
+          "explain": "Testers can transfer testing knowledge to other team members and influence the development of the product."
+        }
+      ]
+    }
+  },
+  "1.5.3": {
+    "practice": {
+      "en": {
+        "task": "For a sample project, propose a testing plan that uses three levels of independence, such as developers, a test team and business representatives. List one benefit and one drawback of each level.",
+        "checklist": [
+          "Three levels of independence are assigned to specific test levels",
+          "Each level has one benefit and one drawback listed",
+          "The plan notes that multiple levels of independence are usually best"
+        ]
+      }
+    },
+    "quiz": {
+      "en": [
+        {
+          "q": "What is a main benefit of independent testing?",
+          "options": [
+            "Independent testers never need product knowledge",
+            "Developers become free of quality responsibility",
+            "Independent testing removes the need for test documentation",
+            "Independent testers may recognize different kinds of failures because of different backgrounds and biases"
+          ],
+          "answer": 3,
+          "explain": "Independent testers are likely to recognize different kinds of failures than developers, because of their different backgrounds, technical perspectives and biases."
+        },
+        {
+          "q": "Which is a drawback of independent testing?",
+          "options": [
+            "Independent testers may be isolated from the development team",
+            "Independent testers always find more defects than developers",
+            "Independent testing eliminates release delays",
+            "Independent testers improve developer collaboration automatically"
+          ],
+          "answer": 0,
+          "explain": "Independent testers may be isolated from the development team, which can lead to poor collaboration or an adversarial relationship."
+        }
+      ]
+    }
+  }
+}

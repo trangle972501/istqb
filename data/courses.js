@@ -19,7 +19,7 @@ window.ISTQB_DATA = {
     {
      "num": "1",
      "title": {
-      "vi": "",
+      "vi": "Nền tảng kiểm thử",
       "en": "Fundamentals of Testing"
      },
      "minutes": 180,
@@ -27,7 +27,7 @@ window.ISTQB_DATA = {
       {
        "code": "1.1",
        "title": {
-        "vi": "",
+        "vi": "Kiểm thử là gì?",
         "en": "What is Testing?"
        },
        "los": [
@@ -35,17 +35,17 @@ window.ISTQB_DATA = {
          "code": "1.1.1",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Xác định các mục tiêu kiểm thử điển hình",
           "en": "Identify typical test objectives"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Mục tiêu kiểm thử",
            "en": "Test Objectives"
           },
           "md": {
-           "vi": "",
+           "vi": "Các mục tiêu kiểm thử điển hình là:\n\n- Đánh giá các sản phẩm công việc như yêu cầu, câu chuyện người dùng (user story), thiết kế và mã nguồn\n\n- Gây ra sự cố (failure) và tìm ra khuyết tật (defect)\n\n- Đảm bảo độ bao phủ cần thiết của đối tượng kiểm thử (test object)\n\n- Giảm mức rủi ro do chất lượng phần mềm chưa đầy đủ\n\n- Xác minh xem các yêu cầu đã đặc tả có được đáp ứng hay không\n\n- Xác minh đối tượng kiểm thử có tuân thủ các yêu cầu theo hợp đồng, pháp lý và quy định hay không\n\n- Cung cấp thông tin cho các bên liên quan (stakeholder) để họ có thể đưa ra quyết định sáng suốt\n\n- Xây dựng niềm tin vào chất lượng của đối tượng kiểm thử\n\n- Xác nhận xem đối tượng kiểm thử đã đầy đủ và hoạt động đúng như kỳ vọng của các bên liên quan hay chưa\n\nMục tiêu kiểm thử có thể khác nhau tùy theo bối cảnh, bao gồm sản phẩm công việc đang được kiểm thử, mức kiểm thử, rủi ro, vòng đời phát triển phần mềm (SDLC) đang áp dụng, và các yếu tố thuộc bối cảnh kinh doanh, ví dụ cơ cấu tổ chức, yếu tố cạnh tranh hoặc thời gian đưa sản phẩm ra thị trường.",
            "en": "The typical test objectives are:\n\n- Evaluating work products such as requirements, user stories, designs, and code\n\n- Causing failures and finding defects\n\n- Ensuring required coverage of a test object\n\n- Reducing the risk level of inadequate software quality\n\n- Verifying whether specified requirements have been fulfilled\n\n- Verifying that a test object complies with contractual, legal, and regulatory requirements\n\n- Providing information to stakeholders to allow them to make informed decisions\n\n- Building confidence in the quality of the test object\n\n- Validating whether the test object is complete and works as expected by the stakeholders\n\nTest objectives can vary, depending upon the context, which includes the work product being tested, the test level, risks, the software development lifecycle (SDLC) being followed, and factors related to the business context, e.g., corporate structure, competitive considerations, or time to market."
           }
          },
@@ -90,17 +90,17 @@ window.ISTQB_DATA = {
          "code": "1.1.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt kiểm thử với gỡ lỗi",
           "en": "Differentiate testing from debugging"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử và gỡ lỗi",
            "en": "Testing and Debugging"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử (testing) và gỡ lỗi (debugging) là hai hoạt động riêng biệt. Kiểm thử có thể kích hoạt các sự cố do khuyết tật trong phần mềm gây ra (kiểm thử động), hoặc có thể tìm trực tiếp khuyết tật trong đối tượng kiểm thử (kiểm thử tĩnh). Khi kiểm thử động (xem chương 4) kích hoạt một sự cố, gỡ lỗi tập trung vào việc tìm nguyên nhân của sự cố đó (các khuyết tật), phân tích các nguyên nhân này và loại bỏ chúng. Quy trình gỡ lỗi điển hình trong trường hợp này gồm:\n\n- Tái hiện sự cố\n\n- Chẩn đoán (tìm khuyết tật)\n\n- Sửa khuyết tật\n\nSau đó, kiểm thử xác nhận (confirmation testing) kiểm tra xem các bản sửa lỗi đã giải quyết được vấn đề hay chưa. Tốt nhất, kiểm thử xác nhận nên được thực hiện bởi chính người đã thực hiện kiểm thử ban đầu. Sau đó, có thể thực hiện thêm kiểm thử hồi quy (regression testing) để kiểm tra xem các bản sửa lỗi có gây ra sự cố ở những phần khác của đối tượng kiểm thử hay không (xem mục",
            "en": "Testing and debugging are separate activities. Testing can trigger failures that are caused by defects in the software (dynamic testing) or can directly find defects in the test object (static testing). When dynamic testing (see chapter 4) triggers a failure, debugging is concerned with finding causes of this failure (defects), analyzing these causes, and eliminating them. The typical debugging process in this case involves:\n\n- Reproduction of a failure\n\n- Diagnosis (finding the defect)\n\n- Fixing the defect\n\nSubsequent confirmation testing checks whether the fixes resolved the problem. Preferably, confirmation testing is done by the same person who performed the initial test. Subsequent regression testing can also be performed, to check whether the fixes are causing failures in other parts of the test object (see section"
           }
          },
@@ -146,7 +146,7 @@ window.ISTQB_DATA = {
       {
        "code": "1.2",
        "title": {
-        "vi": "",
+        "vi": "Vì sao cần kiểm thử?",
         "en": "Why is Testing Necessary?"
        },
        "los": [
@@ -154,17 +154,17 @@ window.ISTQB_DATA = {
          "code": "1.2.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Lấy ví dụ minh họa vì sao kiểm thử là cần thiết",
           "en": "Exemplify why testing is necessary"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Đóng góp của kiểm thử cho thành công",
            "en": "Testing’s Contributions to Success"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử là một cách hiệu quả về chi phí để phát hiện khuyết tật. Các khuyết tật này sau đó có thể được loại bỏ (bằng gỡ lỗi, một hoạt động không phải kiểm thử), nên kiểm thử gián tiếp góp phần nâng cao chất lượng của đối tượng kiểm thử. Kiểm thử cũng cung cấp phương tiện để đánh giá trực tiếp chất lượng của đối tượng kiểm thử ở các giai đoạn khác nhau trong SDLC. Các số liệu này được sử dụng như một phần của hoạt động quản lý dự án rộng hơn, góp phần vào các quyết định chuyển sang giai đoạn tiếp theo của SDLC, chẳng hạn quyết định phát hành.\n\nKiểm thử mang lại cho người dùng một sự đại diện gián tiếp trong dự án phát triển. Người kiểm thử đảm bảo rằng hiểu biết của họ về nhu cầu người dùng được xem xét xuyên suốt vòng đời phát triển. Giải pháp thay thế là mời một nhóm người dùng đại diện tham gia dự án phát triển, nhưng điều này thường không khả thi do chi phí cao và khó có người dùng phù hợp.\n\nKiểm thử cũng có thể được yêu cầu để đáp ứng các yêu cầu theo hợp đồng hoặc pháp lý, hoặc để tuân thủ các tiêu chuẩn quy định.",
            "en": "Testing provides a cost-effective means of detecting defects. These defects can then be removed (by debugging – a non-testing activity), so testing indirectly contributes to higher quality test objects. Testing provides a means of directly evaluating the quality of a test object at various phases in the SDLC. These measures are used as part of a larger project management activity, contributing to decisions to move to the next phase of the SDLC, such as the release decision.\n\nTesting provides users with indirect representation on the development project. Testers ensure that their understanding of users’ needs are considered throughout the development lifecycle. The alternative is to involve a representative set of users as part of the development project, which is not usually possible due to the high costs and lack of availability of suitable users.\n\nTesting may also be required to meet contractual or legal requirements, or to comply with regulatory standards."
           }
          },
@@ -209,17 +209,17 @@ window.ISTQB_DATA = {
          "code": "1.2.2",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhớ lại mối quan hệ giữa kiểm thử và đảm bảo chất lượng",
           "en": "Recall the relation between testing and quality assurance"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử và đảm bảo chất lượng (QA)",
            "en": "Testing and Quality Assurance (QA)"
           },
           "md": {
-           "vi": "",
+           "vi": "Mặc dù nhiều người dùng lẫn lộn hai thuật ngữ “kiểm thử” và “đảm bảo chất lượng” (quality assurance, QA), hai khái niệm này không giống nhau.\n\nKiểm thử là cách tiếp cận hướng sản phẩm, mang tính khắc phục, tập trung vào các hoạt động hỗ trợ đạt được mức chất lượng phù hợp. Kiểm thử là một hình thức chính của kiểm soát chất lượng (quality control); các hình thức khác gồm phương pháp hình thức (kiểm tra mô hình và chứng minh tính đúng đắn), mô phỏng và tạo nguyên mẫu. QA là cách tiếp cận hướng quy trình, mang tính phòng ngừa, tập trung vào việc triển khai và cải tiến quy trình. QA dựa trên nguyên tắc: nếu một quy trình tốt được tuân thủ đúng cách thì sẽ tạo ra sản phẩm tốt. QA áp dụng cho cả quy trình phát triển lẫn quy trình kiểm thử, và là trách nhiệm của mọi người trong dự án.\n\nKết quả kiểm thử được cả QA và kiểm thử sử dụng. Trong kiểm thử, kết quả được dùng để sửa khuyết tật; trong QA, kết quả cung cấp phản hồi về mức độ hoạt động của quy trình phát triển và quy trình kiểm thử.",
            "en": "While people often use the terms “testing” and “quality assurance” (QA) interchangeably, testing and QA are not the same.\n\nTesting is a product-oriented, corrective approach that focuses on those activities supporting the achievement of appropriate levels of quality. Testing is a major form of quality control, while others include formal methods (model checking and proof of correctness), simulation and prototyping. QA is a process-oriented, preventive approach that focuses on the implementation and improvement of processes. It works on the basis that if a good process is followed correctly, then it will generate a good product. QA applies to both the development and testing processes, and is the responsibility of everyone on a project.\n\nTest results are used by QA and testing. In testing they are used to fix defects, while in QA they provide feedback on how well the development and test processes are performing."
           }
          },
@@ -264,17 +264,17 @@ window.ISTQB_DATA = {
          "code": "1.2.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt nguyên nhân gốc, lỗi, khuyết tật và sự cố",
           "en": "Distinguish between root cause, error, defect, and failure"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Lỗi, khuyết tật, sự cố và nguyên nhân gốc",
            "en": "Errors, Defects, Failures, and Root Causes"
           },
           "md": {
-           "vi": "",
+           "vi": "Con người mắc lỗi (error, mistake), lỗi này tạo ra khuyết tật (defect, fault, bug), và khuyết tật có thể dẫn đến sự cố (failure). Con người mắc lỗi vì nhiều lý do, như áp lực thời gian, độ phức tạp của sản phẩm công việc, quy trình, hạ tầng hoặc các tương tác, hoặc đơn giản là vì mệt mỏi hay thiếu đào tạo phù hợp. Khuyết tật có thể nằm trong tài liệu, chẳng hạn đặc tả yêu cầu hoặc kịch bản kiểm thử, trong mã nguồn, hoặc trong một sản phẩm công việc hỗ trợ như tệp build. Khuyết tật trong các sản phẩm công việc được tạo ra sớm hơn trong SDLC, nếu không được phát hiện, thường dẫn đến các sản phẩm công việc lỗi ở các giai đoạn sau. Nếu một khuyết tật trong mã được thực thi, hệ thống có thể không làm điều nó phải làm, hoặc làm điều không nên làm, gây ra sự cố. Một số khuyết tật luôn dẫn đến sự cố khi được thực thi, trong khi những khuyết tật khác chỉ gây ra sự cố trong những hoàn cảnh cụ thể, và có những khuyết tật không bao giờ gây ra sự cố.\n\nLỗi và khuyết tật không phải là nguyên nhân duy nhất gây ra sự cố. Sự cố cũng có thể do các điều kiện môi trường gây ra, chẳng hạn khi bức xạ hoặc trường điện từ gây ra khuyết tật trong firmware. Nguyên nhân gốc (root cause) là lý do cơ bản dẫn đến sự xuất hiện của một vấn đề (ví dụ, một tình huống dẫn đến lỗi). Nguyên nhân gốc được xác định thông qua phân tích nguyên nhân gốc (root cause analysis), thường được thực hiện khi xảy ra sự cố hoặc khi phát hiện khuyết tật. Người ta tin rằng các sự cố hoặc khuyết tật tương tự trong tương lai có thể được ngăn chặn hoặc giảm tần suất bằng cách xử lý nguyên nhân gốc, chẳng hạn loại bỏ nó.",
            "en": "Human beings make errors (mistakes), which produce defects (faults, bugs), which in turn may result in failures. Humans make errors for various reasons, such as time pressure, complexity of work products, processes, infrastructure or interactions, or simply because they are tired or lack adequate training. Defects can be found in documentation, such as a requirements specification or a test script, in source code, or in a supporting work product such as a build file. Defects in work products produced earlier in the SDLC, if undetected, often lead to defective work products later in the lifecycle. If a defect in code is executed, the system may fail to do what it should do, or do something it shouldn’t, causing a failure. Some defects will always result in a failure if executed, while others will only result in a failure in specific circumstances, and some may never result in a failure.\n\nErrors and defects are not the only cause of failures. Failures can also be caused by environmental conditions, such as when radiation or electromagnetic fields cause defects in firmware. A root cause is a fundamental reason for the occurrence of a problem (e.g., a situation that leads to an error). Root causes are identified through root cause analysis, which is typically performed when a failure occurs or a defect is identified. It is believed that further similar failures or defects can be prevented or their frequency reduced by addressing the root cause, such as by removing it."
           }
          },
@@ -320,7 +320,7 @@ window.ISTQB_DATA = {
       {
        "code": "1.3",
        "title": {
-        "vi": "",
+        "vi": "Các nguyên tắc kiểm thử",
         "en": "Testing Principles"
        },
        "los": [
@@ -328,17 +328,17 @@ window.ISTQB_DATA = {
          "code": "1.3.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích bảy nguyên tắc kiểm thử",
           "en": "Explain the seven testing principles"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các nguyên tắc kiểm thử",
            "en": "Testing Principles"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong nhiều năm qua, đã có một số nguyên tắc kiểm thử đưa ra các hướng dẫn chung áp dụng cho mọi hoạt động kiểm thử. Chương trình này mô tả bảy nguyên tắc như vậy.\n\n1. Kiểm thử chỉ ra sự hiện diện của khuyết tật, chứ không chứng minh được sự vắng mặt của khuyết tật. Kiểm thử có thể chỉ ra rằng khuyết tật có mặt trong đối tượng kiểm thử, nhưng không thể chứng minh rằng không có khuyết tật nào. Kiểm thử làm giảm xác suất khuyết tật còn ẩn trong đối tượng kiểm thử, nhưng ngay cả khi không tìm thấy khuyết tật nào, kiểm thử cũng không thể chứng minh tính đúng đắn của đối tượng kiểm thử (Buxton 1970).\n\n2. Kiểm thử vét cạn là không thể. Kiểm thử mọi thứ là không khả thi, ngoại trừ các trường hợp tầm thường. Thay vì cố gắng kiểm thử vét cạn, nên sử dụng các kỹ thuật kiểm thử (xem chương 4), sắp xếp thứ tự ưu tiên các ca kiểm thử (xem mục 5.1.5) và kiểm thử dựa trên rủi ro (xem mục 5.2) để tập trung nỗ lực kiểm thử (Manna 1978). 3. Kiểm thử sớm tiết kiệm thời gian và chi phí. Các khuyết tật được loại bỏ sớm trong quy trình sẽ không gây ra khuyết tật tiếp theo trong các sản phẩm công việc phát sinh từ nó. Chi phí chất lượng sẽ giảm vì ít sự cố xảy ra hơn ở các giai đoạn sau của SDLC (Boehm 1981). Để tìm khuyết tật sớm, cả kiểm thử tĩnh (xem chương 3) lẫn kiểm thử động (xem chương 4) nên được bắt đầu càng sớm càng tốt.\n\n4. Khuyết tật có xu hướng tập trung. Một số ít thành phần của hệ thống thường chứa phần lớn khuyết tật được phát hiện hoặc chịu trách nhiệm cho phần lớn sự cố khi vận hành (Enders 1975). Hiện tượng này là một minh họa của nguyên lý Pareto. Các cụm khuyết tật được dự đoán, cũng như các cụm khuyết tật thực tế được quan sát trong quá trình kiểm thử hoặc khi vận hành, là đầu vào quan trọng cho kiểm thử dựa trên rủi ro (xem mục 5.2). 5. Ca kiểm thử bị “mòn”. Nếu cùng một ca kiểm thử được lặp lại nhiều lần, chúng ngày càng kém hiệu quả trong việc phát hiện khuyết tật mới (Beizer 1990). Để khắc phục điều này, các ca kiểm thử và dữ liệu kiểm thử hiện có có thể cần được sửa đổi, và có thể cần viết thêm ca kiểm thử mới. Tuy nhiên, trong một số trường hợp, việc lặp lại cùng ca kiểm thử có thể mang lại kết quả có lợi, ví dụ trong kiểm thử hồi quy tự động (xem mục 2.2.3). 6. Kiểm thử phụ thuộc vào bối cảnh. Không có một cách tiếp cận kiểm thử duy nhất nào áp dụng được cho mọi trường hợp. Kiểm thử được thực hiện khác nhau trong các bối cảnh khác nhau (Kaner 2011).\n\n7. Ngụy biện không có khuyết tật. Kỳ vọng rằng việc xác minh phần mềm sẽ đảm bảo thành công của hệ thống là một ngụy biện (tức là một quan niệm sai lầm). Việc kiểm thử kỹ lưỡng tất cả các yêu cầu đã đặc tả và sửa mọi khuyết tật được tìm thấy vẫn có thể tạo ra một hệ thống không đáp ứng nhu cầu và kỳ vọng của người dùng, không giúp đạt được mục tiêu kinh doanh của khách hàng, và kém hơn so với các hệ thống cạnh tranh khác. Ngoài xác minh (verification), cũng cần thực hiện xác nhận (validation) (Boehm 1981).",
            "en": "A number of testing principles offering general guidelines applicable to all testing have been suggested over the years. This syllabus describes seven such principles.\n\n1. Testing shows the presence, not the absence of defects. Testing can show that defects are present in the test object, but cannot prove that there are no defects (Buxton 1970). Testing reduces the probability of defects remaining undiscovered in the test object, but even if no defects are found, testing cannot prove test object correctness.\n\n2. Exhaustive testing is impossible. Testing everything is not feasible except in trivial cases (Manna 1978). Rather than attempting to test exhaustively, test techniques (see chapter 4), test case prioritization (see section 5.1.5), and risk-based testing (see section 5.2), should be used to focus test efforts. 3. Early testing saves time and money. Defects that are removed early in the process will not cause subsequent defects in derived work products. The cost of quality will be reduced since fewer failures will occur later in the SDLC (Boehm 1981). To find defects early, both static testing (see chapter 3) and dynamic testing (see chapter 4) should be started as early as possible.\n\n4. Defects cluster together. A small number of system components usually contain most of the defects discovered or are responsible for most of the operational failures (Enders 1975). This phenomenon is an illustration of the Pareto principle. Predicted defect clusters, and actual defect clusters observed during testing or in operation, are an important input for risk-based testing (see section 5.2). 5. Tests wear out. If the same tests are repeated many times, they become increasingly ineffective in detecting new defects (Beizer 1990). To overcome this effect, existing tests and test data may need to be modified, and new tests may need to be written. However, in some cases, repeating the same tests can have a beneficial outcome, e.g., in automated regression testing (see section 2.2.3). 6. Testing is context dependent. There is no single universally applicable approach to testing. Testing is done differently in different contexts (Kaner 2011).\n\n7. Absence-of-defects fallacy. It is a fallacy (i.e., a misconception) to expect that software verification will ensure the success of a system. Thoroughly testing all the specified requirements and fixing all the defects found could still produce a system that does not fulfill the users’ needs and expectations, that does not help in achieving the customer’s business goals, and that is inferior compared to other competing systems. In addition to verification, validation should also be carried out (Boehm 1981)."
           }
          },
@@ -384,7 +384,7 @@ window.ISTQB_DATA = {
       {
        "code": "1.4",
        "title": {
-        "vi": "",
+        "vi": "Hoạt động kiểm thử, testware và vai trò kiểm thử",
         "en": "Test Activities, Testware and Test Roles"
        },
        "los": [
@@ -392,17 +392,17 @@ window.ISTQB_DATA = {
          "code": "1.4.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích các hoạt động kiểm thử khác nhau và các nhiệm vụ liên quan",
           "en": "Explain the different test activities and related tasks"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các hoạt động và nhiệm vụ kiểm thử",
            "en": "Test Activities and Tasks"
           },
           "md": {
-           "vi": "",
+           "vi": "Quy trình kiểm thử thường gồm các nhóm hoạt động chính được mô tả dưới đây. Mặc dù nhiều hoạt động có vẻ theo một trình tự logic, chúng thường được thực hiện lặp đi lặp lại hoặc song song. Các hoạt động kiểm thử này thường cần được điều chỉnh cho phù hợp với hệ thống và dự án.\n\nLập kế hoạch kiểm thử (test planning) gồm việc xác định các mục tiêu kiểm thử, sau đó chọn một cách tiếp cận đạt được tốt nhất các mục tiêu đó trong các ràng buộc do bối cảnh tổng thể đặt ra. Lập kế hoạch kiểm thử được giải thích thêm trong mục 5.1.\n\nGiám sát kiểm thử và kiểm soát kiểm thử (test monitoring and test control). Giám sát kiểm thử là việc kiểm tra liên tục tất cả các hoạt động kiểm thử và so sánh tiến độ thực tế với kế hoạch. Kiểm soát kiểm thử là thực hiện các hành động cần thiết để đạt được các mục tiêu kiểm thử. Giám sát và kiểm soát kiểm thử được giải thích thêm trong mục 5.3. Phân tích kiểm thử (test analysis) bao gồm việc phân tích cơ sở kiểm thử (test basis) để xác định các tính năng có thể kiểm thử. Các điều kiện kiểm thử liên quan được định nghĩa và sắp xếp thứ tự ưu tiên, có tính đến các rủi ro liên quan và mức độ rủi ro (xem mục 5.2). Cơ sở kiểm thử và đối tượng kiểm thử cũng được đánh giá để xác định các khuyết tật chúng có thể chứa và đánh giá khả năng kiểm thử của chúng. Phân tích kiểm thử thường được hỗ trợ bởi việc sử dụng các kỹ thuật kiểm thử (xem chương 4). Phân tích kiểm thử trả lời câu hỏi “cần kiểm thử cái gì?” theo các tiêu chí bao phủ có thể đo lường được.\n\nThiết kế kiểm thử (test design) bao gồm việc cụ thể hóa các điều kiện kiểm thử thành ca kiểm thử và các testware khác (ví dụ: test charter). Hoạt động này thường bao gồm việc xác định các mục bao phủ (coverage item), dùng làm hướng dẫn để xác định đầu vào của ca kiểm thử. Các kỹ thuật kiểm thử (xem chương 4) có thể được sử dụng để hỗ trợ hoạt động này. Thiết kế kiểm thử cũng bao gồm việc xác định yêu cầu dữ liệu kiểm thử, thiết kế môi trường kiểm thử và xác định hạ tầng cùng công cụ cần thiết. Thiết kế kiểm thử trả lời câu hỏi “kiểm thử như thế nào?”.\n\nTriển khai kiểm thử (test implementation) bao gồm việc tạo ra hoặc thu thập testware cần thiết cho việc thực thi kiểm thử (ví dụ: dữ liệu kiểm thử). Các ca kiểm thử có thể được tổ chức thành thủ tục kiểm thử (test procedure), và thường được gom lại thành bộ kiểm thử (test suite). Kịch bản kiểm thử thủ công và tự động được tạo ra. Các thủ tục kiểm thử được sắp xếp thứ tự ưu tiên và bố trí trong lịch thực thi kiểm thử để thực thi hiệu quả (xem mục 5.1.5). Môi trường kiểm thử được xây dựng và kiểm tra để đảm bảo đã được thiết lập đúng.\n\nThực thi kiểm thử (test execution) bao gồm việc chạy các kiểm thử theo lịch thực thi kiểm thử (các lần chạy kiểm thử). Việc thực thi kiểm thử có thể thủ công hoặc tự động. Thực thi kiểm thử có thể diễn ra dưới nhiều hình thức, bao gồm kiểm thử liên tục hoặc các phiên kiểm thử theo cặp (pair testing). Kết quả thực tế được so sánh với kết quả mong đợi. Kết quả kiểm thử được ghi nhật ký. Các bất thường được phân tích để xác định nguyên nhân có khả năng. Phân tích này cho phép báo cáo các bất thường dựa trên các sự cố đã quan sát (xem mục 5.5).\n\nHoàn tất kiểm thử (test completion) thường diễn ra tại các cột mốc dự án (ví dụ: phát hành, kết thúc một vòng lặp, hoàn thành một mức kiểm thử). Đối với các khuyết tật chưa được giải quyết, các yêu cầu thay đổi hoặc mục backlog sản phẩm được tạo ra. Mọi testware có thể hữu ích trong tương lai được xác định và lưu trữ hoặc chuyển giao cho các nhóm phù hợp. Môi trường kiểm thử được đưa về trạng thái đã thống nhất. Các hoạt động kiểm thử được phân tích để xác định bài học kinh nghiệm và cải tiến cho các vòng lặp, bản phát hành hoặc dự án sau này (xem mục 2.1.6). Báo cáo hoàn tất kiểm thử được tạo ra và truyền đạt đến các bên liên quan.",
            "en": "A test process usually consists of the main groups of activities described below. Although many of these activities may appear to follow a logical sequence, they are often implemented iteratively or in parallel. These testing activities usually need to be tailored to the system and the project.\n\nTest planning consists of defining the test objectives and then selecting an approach that best achieves the objectives within the constraints imposed by the overall context. Test planning is further explained in section 5.1.\n\nTest monitoring and test control. Test monitoring involves the ongoing checking of all test activities and the comparison of actual progress against the plan. Test control involves taking the actions necessary to meet the test objectives. Test monitoring and test control are further explained in section 5.3. Test analysis includes analyzing the test basis to identify testable features. Associated test conditions are defined and prioritized, taking the related risks and risk levels into account (see section 5.2). The test basis and the test object are also evaluated to identify defects they may contain and to assess their testability. Test analysis is often supported by the use of test techniques (see chapter 4). Test analysis answers the question “what to test?” in terms of measurable coverage criteria.\n\nTest design includes elaborating the test conditions into test cases and other testware (e.g., test charters). This activity often involves the identification of coverage items, which serve as a guide to specify test case inputs. Test techniques (see chapter 4) can be used to support this activity. Test design also includes defining the test data requirements, designing the test environment and identifying the necessary infrastructure and tools. Test design answers the question “how to test?”.\n\nTest implementation includes creating or acquiring the testware necessary for test execution (e.g., test data). Test cases can be organized into test procedures, which are often assembled into test suites. Manual and automated test scripts are created. Test procedures are prioritized and arranged within a test execution schedule for efficient test execution (see section 5.1.5). The test environment is built and verified to be set up correctly.\n\nTest execution includes running the tests in accordance with the test execution schedule (test runs). Test execution may be manual or automated. Test execution can take many forms, including continuous testing or pair testing sessions. Actual test results are compared with the expected results. The test results are logged. Anomalies are analyzed to identify their likely causes. This analysis allows us to report the anomalies based on the failures observed (see section 5.5).\n\nTest completion usually occurs at project milestones (e.g., release, end of iteration, test level completion). For any unresolved defects, change requests or product backlog items are created. Any testware that may be useful in the future is identified and archived or handed over to the appropriate teams. The test environment is shut down to an agreed state. The test activities are analyzed to identify lessons learned and improvements for future iterations, releases, or projects (see section 2.1.6). A test completion report is created and communicated to the stakeholders."
           }
          },
@@ -447,17 +447,17 @@ window.ISTQB_DATA = {
          "code": "1.4.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích tác động của bối cảnh đến quy trình kiểm thử",
           "en": "Explain the impact of context on the test process"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Quy trình kiểm thử trong bối cảnh",
            "en": "Test Process in Context"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử không được thực hiện một cách tách biệt. Các hoạt động kiểm thử là một phần không thể thiếu của các quy trình phát triển được thực hiện trong tổ chức. Kiểm thử cũng được các bên liên quan tài trợ, và mục tiêu cuối cùng của nó là giúp đáp ứng nhu cầu kinh doanh của các bên liên quan. Do đó, cách thức thực hiện kiểm thử sẽ phụ thuộc vào nhiều yếu tố bối cảnh, bao gồm:\n\n- Các bên liên quan (nhu cầu, kỳ vọng, yêu cầu, mức độ sẵn sàng hợp tác, v.v.)\n\n- Thành viên nhóm (kỹ năng, kiến thức, mức kinh nghiệm, tính sẵn sàng, nhu cầu đào tạo, v.v.)\n\n- Lĩnh vực kinh doanh (mức độ quan trọng của đối tượng kiểm thử, rủi ro đã xác định, nhu cầu thị trường, quy định pháp lý cụ thể, v.v.)\n\n- Yếu tố kỹ thuật (loại phần mềm, kiến trúc sản phẩm, công nghệ sử dụng, v.v.)\n\n- Ràng buộc dự án (phạm vi, thời gian, ngân sách, nguồn lực, v.v.)\n\n- Yếu tố tổ chức (cơ cấu tổ chức, chính sách hiện hành, thực hành đang áp dụng, v.v.)\n\n- Vòng đời phát triển phần mềm (thực hành kỹ thuật, phương pháp phát triển, v.v.)\n\n- Công cụ (tính sẵn có, khả năng sử dụng, mức độ tuân thủ, v.v.)\n\nCác yếu tố này sẽ ảnh hưởng đến nhiều vấn đề liên quan đến kiểm thử, bao gồm: chiến lược kiểm thử, các kỹ thuật kiểm thử được sử dụng, mức độ tự động hóa kiểm thử, mức độ bao phủ yêu cầu, mức độ chi tiết của testware, báo cáo kiểm thử, v.v.",
            "en": "Testing is not performed in isolation. Test activities are an integral part of the development processes carried out within an organization. Testing is also funded by stakeholders and its final goal is to help fulfill the stakeholders’ business needs. Therefore, the way the testing is carried out will depend on a number of contextual factors including:\n\n- Stakeholders (needs, expectations, requirements, willingness to cooperate, etc.)\n\n- Team members (skills, knowledge, level of experience, availability, training needs, etc.)\n\n- Business domain (criticality of the test object, identified risks, market needs, specific legal regulations, etc.)\n\n- Technical factors (type of software, product architecture, technology used, etc.)\n\n- Project constraints (scope, time, budget, resources, etc.)\n\n- Organizational factors (organizational structure, existing policies, practices used, etc.)\n\n- Software development lifecycle (engineering practices, development methods, etc.)\n\n- Tools (availability, usability, compliance, etc.)\n\nThese factors will have an impact on many test-related issues, including: test strategy, test techniques used, degree of test automation, required level of coverage, level of detail of testware, test reporting, etc."
           }
          },
@@ -502,17 +502,17 @@ window.ISTQB_DATA = {
          "code": "1.4.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt các testware hỗ trợ các hoạt động kiểm thử",
           "en": "Differentiate the testware that supports the test activities"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Testware",
            "en": "Testware"
           },
           "md": {
-           "vi": "",
+           "vi": "Testware được tạo ra như các sản phẩm công việc đầu ra của các hoạt động kiểm thử được mô tả trong mục 1.4.1. Các tổ chức khác nhau có sự khác biệt đáng kể trong cách tạo ra, định hình, đặt tên, tổ chức và quản lý các sản phẩm công việc của mình. Quản lý cấu hình (xem mục 5.4) đúng cách sẽ đảm bảo tính nhất quán và toàn vẹn của các sản phẩm công việc. Danh sách các sản phẩm công việc dưới đây không đầy đủ:\n\n- Các sản phẩm công việc của lập kế hoạch kiểm thử gồm: kế hoạch kiểm thử, lịch kiểm thử, sổ rủi ro (risk register), tiêu chí vào (entry criteria) và tiêu chí thoát (exit criteria) (xem mục 5.1). Sổ rủi ro là danh sách các rủi ro cùng với khả năng xảy ra, tác động và thông tin về biện pháp giảm thiểu rủi ro (xem mục 5.2). Lịch kiểm thử, sổ rủi ro, tiêu chí vào và tiêu chí thoát thường là một phần của kế hoạch kiểm thử.\n\n- Các sản phẩm công việc của giám sát và kiểm soát kiểm thử gồm: báo cáo tiến độ kiểm thử (xem mục\n\n5.3.2), tài liệu về các chỉ thị kiểm soát (xem mục 5.3) và thông tin về rủi ro (xem mục 5.2).\n\n- Các sản phẩm công việc của phân tích kiểm thử gồm: các điều kiện kiểm thử (đã sắp xếp thứ tự ưu tiên) (ví dụ: tiêu chí chấp nhận, xem mục 4.5.2), và báo cáo khuyết tật về các khuyết tật trong cơ sở kiểm thử (nếu không được sửa trực tiếp).\n\n- Các sản phẩm công việc của thiết kế kiểm thử gồm: các ca kiểm thử (đã sắp xếp thứ tự ưu tiên), test charter, các mục bao phủ, yêu cầu dữ liệu kiểm thử và yêu cầu môi trường kiểm thử.\n\n- Các sản phẩm công việc của triển khai kiểm thử gồm: thủ tục kiểm thử, kịch bản kiểm thử thủ công và tự động, bộ kiểm thử, dữ liệu kiểm thử, lịch thực thi kiểm thử và các thành phần của môi trường kiểm thử. Ví dụ về thành phần môi trường kiểm thử gồm: stub, driver, trình giả lập (simulator) và ảo hóa dịch vụ (service virtualization).\n\n- Các sản phẩm công việc của thực thi kiểm thử gồm: nhật ký kiểm thử và báo cáo khuyết tật (xem mục 5.5).\n\n- Các sản phẩm công việc của hoàn tất kiểm thử gồm: báo cáo hoàn tất kiểm thử (xem mục 5.3.2), các mục hành động để cải tiến cho các dự án hoặc vòng lặp tiếp theo, bài học kinh nghiệm đã được ghi lại và các yêu cầu thay đổi (ví dụ: dưới dạng mục backlog sản phẩm).",
            "en": "Testware is created as output work products from the test activities described in section 1.4.1. There is a significant variation in how different organizations produce, shape, name, organize and manage their work products. Proper configuration management (see section 5.4) ensures consistency and integrity of work products. The following list of work products is not exhaustive:\n\n- Test planning work products include: test plan, test schedule, risk register, entry criteria and exit criteria (see section 5.1). Risk register is a list of risks together with risk likelihood, risk impact and information about risk mitigation (see section 5.2). Test schedule, risk register, entry criteria and exit criteria are often a part of the test plan.\n\n- Test monitoring and test control work products include: test progress reports (see section\n\n5.3.2), documentation of control directives (see section 5.3) and information about risks (see section 5.2).\n\n- Test analysis work products include: (prioritized) test conditions (e.g., acceptance criteria, see section 4.5.2), and defect reports regarding defects in the test basis (if not fixed directly).\n\n- Test design work products include: (prioritized) test cases, test charters, coverage items, test data requirements and test environment requirements.\n\n- Test implementation work products include: test procedures, manual and automated test scripts, test suites, test data, test execution schedule, and test environment items. Examples of test environment items include: stubs, drivers, simulators, and service virtualizations.\n\n- Test execution work products include: test logs, and defect reports (see section 5.5).\n\n- Test completion work products include: test completion report (see section 5.3.2), action items for improvement of subsequent projects or iterations, documented lessons learned, and change requests (e.g., as product backlog items)."
           }
          },
@@ -557,17 +557,17 @@ window.ISTQB_DATA = {
          "code": "1.4.4",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích giá trị của việc duy trì khả năng truy vết",
           "en": "Explain the value of maintaining traceability"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Khả năng truy vết giữa cơ sở kiểm thử và testware",
            "en": "Traceability between the Test Basis and Testware"
           },
           "md": {
-           "vi": "",
+           "vi": "Để thực hiện giám sát và kiểm soát kiểm thử hiệu quả, điều quan trọng là thiết lập và duy trì khả năng truy vết (traceability) xuyên suốt quy trình kiểm thử giữa các phần tử của cơ sở kiểm thử, testware liên quan đến các phần tử này (ví dụ: điều kiện kiểm thử, rủi ro, ca kiểm thử), kết quả kiểm thử và khuyết tật.\n\nKhả năng truy vết chính xác hỗ trợ việc đánh giá độ bao phủ, nên rất hữu ích nếu các tiêu chí bao phủ có thể đo lường được được định nghĩa trong cơ sở kiểm thử. Các tiêu chí bao phủ có thể đóng vai trò như các chỉ số hiệu suất chính (KPI) để thúc đẩy các hoạt động cho thấy mức độ đạt được các mục tiêu kiểm thử (xem mục 1.1.1). Ví dụ:\n\n- Truy vết ca kiểm thử đến yêu cầu có thể xác minh rằng các yêu cầu được ca kiểm thử bao phủ.\n\n- Truy vết kết quả kiểm thử đến rủi ro có thể được dùng để đánh giá mức rủi ro còn lại trong một đối tượng kiểm thử.\n\nNgoài việc đánh giá độ bao phủ, khả năng truy vết tốt còn giúp xác định tác động của các thay đổi, hỗ trợ kiểm toán và đáp ứng các tiêu chí quản trị CNTT. Khả năng truy vết tốt cũng giúp báo cáo tiến độ kiểm thử và báo cáo hoàn tất kiểm thử dễ hiểu hơn nhờ bao gồm trạng thái của các phần tử cơ sở kiểm thử. Điều này cũng có thể hỗ trợ truyền đạt các khía cạnh kỹ thuật của kiểm thử đến các bên liên quan một cách dễ hiểu. Khả năng truy vết cung cấp thông tin để đánh giá chất lượng sản phẩm, năng lực quy trình và tiến độ dự án so với mục tiêu kinh doanh.",
            "en": "To implement effective test monitoring and test control, it is important to establish and maintain traceability throughout the test process between the test basis elements, testware associated with these elements (e.g., test conditions, risks, test cases), test results, and defects.\n\nAccurate traceability supports coverage evaluation, so it is very useful if measurable coverage criteria are defined in the test basis. The coverage criteria can function as key performance indicators to drive the activities that show to what extent the test objectives have been achieved (see section 1.1.1). For example:\n\n- Traceability of test cases to requirements can verify that the requirements are covered by test cases.\n\n- Traceability of test results to risks can be used to evaluate the level of residual risk in a test object.\n\nIn addition to evaluating coverage, good traceability makes it possible to determine the impact of changes, facilitates audits, and helps meet IT governance criteria. Good traceability also makes test progress reports and test completion reports more easily understandable by including the status of test basis elements. This can also assist in communicating the technical aspects of testing to stakeholders in an understandable manner. Traceability provides information to assess product quality, process capability, and project progress against business goals."
           }
          },
@@ -612,17 +612,17 @@ window.ISTQB_DATA = {
          "code": "1.4.5",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "So sánh các vai trò khác nhau trong kiểm thử",
           "en": "Compare the different roles in testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Vai trò trong kiểm thử",
            "en": "Roles in Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Chương trình này đề cập đến hai vai trò chính trong kiểm thử: vai trò quản lý kiểm thử và vai trò kiểm thử. Các hoạt động và nhiệm vụ được giao cho hai vai trò này phụ thuộc vào các yếu tố như bối cảnh dự án và sản phẩm, kỹ năng của những người đảm nhận vai trò, và tổ chức.\n\nVai trò quản lý kiểm thử chịu trách nhiệm tổng thể đối với quy trình kiểm thử, nhóm kiểm thử và lãnh đạo các hoạt động kiểm thử. Vai trò này chủ yếu tập trung vào các hoạt động lập kế hoạch kiểm thử, giám sát kiểm thử, kiểm soát kiểm thử và hoàn tất kiểm thử. Cách vai trò quản lý kiểm thử được thực hiện thay đổi tùy theo bối cảnh. Ví dụ, trong phát triển phần mềm Agile, một số nhiệm vụ quản lý kiểm thử có thể do nhóm Agile đảm nhận. Các nhiệm vụ trải dài nhiều nhóm hoặc toàn tổ chức có thể do các quản lý kiểm thử bên ngoài nhóm phát triển thực hiện.\n\nVai trò kiểm thử chịu trách nhiệm tổng thể đối với khía cạnh kỹ thuật (kỹ thuật) của kiểm thử. Vai trò này chủ yếu tập trung vào các hoạt động phân tích kiểm thử, thiết kế kiểm thử, triển khai kiểm thử và thực thi kiểm thử.\n\nNhững người khác nhau có thể đảm nhận các vai trò này vào những thời điểm khác nhau. Ví dụ, vai trò quản lý kiểm thử có thể do trưởng nhóm, quản lý kiểm thử, quản lý phát triển, v.v. đảm nhận. Cũng có thể một người đảm nhận đồng thời cả vai trò kiểm thử lẫn vai trò quản lý kiểm thử.",
            "en": "In this syllabus, two principal roles in testing are covered: a test management role and a testing role. The activities and tasks assigned to these two roles depend on factors such as the project and product context, the skills of the people in the roles, and the organization.\n\nThe test management role takes overall responsibility for the test process, test team and leadership of the test activities. The test management role is mainly focused on the activities of test planning, test monitoring, test control and test completion. The way in which the test management role is carried out varies depending on the context. For example, in Agile software development, some of the test management tasks may be handled by the Agile team. Tasks that span multiple teams or the entire organization may be performed by test managers outside of the development team.\n\nThe testing role takes overall responsibility for the engineering (technical) aspect of testing. The testing role is mainly focused on the activities of test analysis, test design, test implementation and test execution.\n\nDifferent people may take on these roles at different times. For example, the test management role can be performed by a team leader, by a test manager, by a development manager, etc. It is also possible for one person to take on the roles of testing and test management at the same time."
           }
          },
@@ -668,7 +668,7 @@ window.ISTQB_DATA = {
       {
        "code": "1.5",
        "title": {
-        "vi": "",
+        "vi": "Kỹ năng cần thiết và thực hành tốt trong kiểm thử",
         "en": "Essential Skills and Good Practices in Testing"
        },
        "los": [
@@ -676,17 +676,17 @@ window.ISTQB_DATA = {
          "code": "1.5.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Nêu ví dụ về các kỹ năng chung cần thiết cho kiểm thử",
           "en": "Give examples of the generic skills required for testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các kỹ năng chung cần thiết cho kiểm thử",
            "en": "Generic Skills Required for Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Mặc dù mang tính tổng quát, các kỹ năng sau đây đặc biệt quan trọng đối với người kiểm thử:\n\n- Kiến thức kiểm thử (để nâng cao hiệu quả kiểm thử, ví dụ bằng cách sử dụng các kỹ thuật kiểm thử)\n\n- Tính kỹ lưỡng, cẩn thận, tò mò, chú ý đến chi tiết và có phương pháp (để tìm khuyết tật, đặc biệt là những khuyết tật khó phát hiện)\n\n- Kỹ năng giao tiếp tốt, lắng nghe tích cực và tinh thần làm việc nhóm (để tương tác hiệu quả với mọi bên liên quan, truyền đạt thông tin, được người khác hiểu, và báo cáo cũng như thảo luận về khuyết tật)\n\n- Tư duy phân tích, tư duy phản biện, sáng tạo (để nâng cao hiệu quả kiểm thử)\n\n- Kiến thức kỹ thuật (để nâng cao hiệu quả kiểm thử, ví dụ bằng cách sử dụng các công cụ kiểm thử phù hợp)\n\n- Kiến thức nghiệp vụ (để có thể hiểu và trao đổi với người dùng cuối hoặc đại diện nghiệp vụ)\n\nNgười kiểm thử thường là người mang tin xấu. Con người có xu hướng đổ lỗi cho người mang tin xấu, nên kỹ năng giao tiếp đặc biệt quan trọng đối với người kiểm thử. Việc truyền đạt kết quả kiểm thử có thể bị coi là sự chỉ trích sản phẩm và tác giả của nó. Thiên kiến xác nhận (confirmation bias) có thể khiến người ta khó chấp nhận thông tin trái với những gì họ đang tin. Một số người có thể coi kiểm thử là hoạt động mang tính phá hoại, mặc dù nó đóng góp lớn cho thành công của dự án và chất lượng sản phẩm. Để cải thiện quan điểm này, thông tin về khuyết tật và sự cố nên được truyền đạt một cách mang tính xây dựng.",
            "en": "While being generic, the following skills are particularly relevant for testers:\n\n- Testing knowledge (to increase effectiveness of testing, e.g., by using test techniques)\n\n- Thoroughness, carefulness, curiosity, attention to details, being methodical (to identify defects, especially the ones that are difficult to find)\n\n- Good communication skills, active listening, being a team player (to interact effectively with all stakeholders, to convey information to others, to be understood, and to report and discuss defects)\n\n- Analytical thinking, critical thinking, creativity (to increase effectiveness of testing)\n\n- Technical knowledge (to increase efficiency of testing, e.g., by using appropriate test tools)\n\n- Domain knowledge (to be able to understand and to communicate with end users/business representatives)\n\nTesters are often the bearers of bad news. It is a common human trait to blame the bearer of bad news. This makes communication skills crucial for testers. Communicating test results may be perceived as criticism of the product and of its author. Confirmation bias can make it difficult to accept information that disagrees with currently held beliefs. Some people may perceive testing as a destructive activity, even though it contributes greatly to project success and product quality. To try to improve this view, information about defects and failures should be communicated in a constructive way."
           }
          },
@@ -731,17 +731,17 @@ window.ISTQB_DATA = {
          "code": "1.5.2",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhớ lại các lợi ích của cách tiếp cận toàn bộ nhóm",
           "en": "Recall the advantages of the whole team approach"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Cách tiếp cận toàn bộ nhóm",
            "en": "Whole Team Approach"
           },
           "md": {
-           "vi": "",
+           "vi": "Một trong những kỹ năng quan trọng của người kiểm thử là khả năng làm việc hiệu quả trong bối cảnh nhóm và đóng góp tích cực cho mục tiêu chung của nhóm. Cách tiếp cận toàn bộ nhóm (whole team approach) – một thực hành xuất phát từ Extreme Programming (xem mục 2.1) – được xây dựng dựa trên kỹ năng này.\n\nTrong cách tiếp cận toàn bộ nhóm, bất kỳ thành viên nào có kiến thức và kỹ năng cần thiết đều có thể thực hiện bất kỳ nhiệm vụ nào, và mọi người đều chịu trách nhiệm về chất lượng. Các thành viên trong nhóm dùng chung không gian làm việc (vật lý hoặc ảo), vì việc làm việc cùng vị trí giúp tạo điều kiện giao tiếp và tương tác. Cách tiếp cận này cải thiện động lực nhóm, tăng cường giao tiếp và cộng tác trong nhóm, và tạo ra hiệu quả cộng hưởng bằng cách tận dụng các bộ kỹ năng khác nhau trong nhóm vì lợi ích của dự án. Người kiểm thử làm việc chặt chẽ với các thành viên khác để đảm bảo đạt được mức chất lượng mong muốn. Điều này bao gồm việc cộng tác với đại diện nghiệp vụ để giúp họ tạo ra các kiểm thử chấp nhận phù hợp, và làm việc với lập trình viên để thống nhất chiến lược kiểm thử và quyết định cách tiếp cận tự động hóa kiểm thử. Nhờ vậy, người kiểm thử có thể chuyển giao kiến thức kiểm thử cho các thành viên khác và ảnh hưởng đến quá trình phát triển sản phẩm.\n\nTùy theo bối cảnh, cách tiếp cận toàn bộ nhóm không phải lúc nào cũng phù hợp. Ví dụ, trong một số tình huống như hệ thống quan trọng về an toàn, có thể cần mức độ độc lập kiểm thử cao.",
            "en": "One of the important skills for a tester is the ability to work effectively in a team context and to contribute positively to the team goals. The whole team approach – a practice coming from Extreme Programming (see section 2.1) – builds upon this skill.\n\nIn the whole team approach any team member with the necessary knowledge and skills can perform any task, and everyone is responsible for quality. The team members share the same workspace (physical or virtual), as co-location facilitates communication and interaction. The whole team approach improves team dynamics, enhances communication and collaboration within the team, and creates synergy by allowing the various skill sets within the team to be leveraged for the benefit of the project. Testers work closely with other team members to ensure that the desired quality levels are achieved. This includes collaborating with business representatives to help them create suitable acceptance tests and working with developers to agree on the test strategy and decide on test automation approaches. Testers can thus transfer testing knowledge to other team members and influence the development of the product.\n\nDepending on the context, the whole team approach may not always be appropriate. For instance, in some situations, such as safety-critical, a high level of test independence may be needed."
           }
          },
@@ -786,17 +786,17 @@ window.ISTQB_DATA = {
          "code": "1.5.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt lợi ích và hạn chế của tính độc lập trong kiểm thử",
           "en": "Distinguish the benefits and drawbacks of independence of testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tính độc lập của kiểm thử",
            "en": "Independence of Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Mức độ độc lập nhất định giúp người kiểm thử hiệu quả hơn trong việc tìm khuyết tật, nhờ sự khác biệt về thiên kiến nhận thức giữa tác giả và người kiểm thử (xem Salman 1995). Tuy nhiên, độc lập không thể thay thế sự quen thuộc; ví dụ, lập trình viên có thể tìm được nhiều khuyết tật trong chính mã của mình một cách hiệu quả. Sản phẩm công việc có thể được kiểm thử bởi tác giả của nó (không độc lập), bởi đồng nghiệp của tác giả trong cùng nhóm (độc lập ở mức nào đó), bởi người kiểm thử ở ngoài nhóm của tác giả nhưng trong cùng tổ chức (độc lập cao), hoặc bởi người kiểm thử ở ngoài tổ chức (độc lập rất cao). Với hầu hết các dự án, thường tốt nhất là thực hiện kiểm thử với nhiều mức độ độc lập (ví dụ: lập trình viên thực hiện kiểm thử thành phần và kiểm thử tích hợp thành phần, nhóm kiểm thử thực hiện kiểm thử hệ thống và kiểm thử tích hợp hệ thống, đại diện nghiệp vụ thực hiện kiểm thử chấp nhận).\n\nLợi ích chính của tính độc lập trong kiểm thử là người kiểm thử độc lập có khả năng nhận ra các loại sự cố và khuyết tật khác với lập trình viên, nhờ nền tảng, góc nhìn kỹ thuật và thiên kiến khác nhau. Hơn nữa, người kiểm thử độc lập có thể kiểm chứng, thách thức hoặc bác bỏ các giả định mà các bên liên quan đưa ra trong quá trình đặc tả và triển khai hệ thống. Tuy nhiên, cũng có một số hạn chế. Người kiểm thử độc lập có thể bị tách biệt khỏi nhóm phát triển, dẫn đến thiếu cộng tác, vấn đề giao tiếp, hoặc quan hệ đối đầu với nhóm phát triển. Lập trình viên có thể mất đi cảm giác trách nhiệm đối với chất lượng. Người kiểm thử độc lập cũng có thể bị coi là điểm nghẽn hoặc bị đổ lỗi cho việc chậm trễ phát hành.\n\n2. Kiểm thử xuyên suốt vòng đời phát triển phần mềm – 130 phút. Từ khóa: kiểm thử chấp nhận (acceptance testing), kiểm thử hộp đen (black-box testing), kiểm thử tích hợp thành phần (component integration testing), kiểm thử thành phần (component testing), kiểm thử xác nhận (confirmation testing), kiểm thử chức năng (functional testing), kiểm thử tích hợp (integration testing), kiểm thử bảo trì (maintenance testing), kiểm thử phi chức năng (non-functional testing), kiểm thử hồi quy (regression testing), shift left, kiểm thử tích hợp hệ thống (system integration testing), kiểm thử hệ thống (system testing), mức kiểm thử (test level), đối tượng kiểm thử (test object), loại kiểm thử (test type), kiểm thử hộp trắng (white-box testing). Mục tiêu học tập của chương 2:",
            "en": "A certain degree of independence makes the tester more effective at finding defects due to differences between the author’s and the tester’s cognitive biases (cf. Salman 1995). Independence is not, however, a replacement for familiarity, e.g., developers can efficiently find many defects in their own code. Work products can be tested by their author (no independence), by the author's peers from the same team (some independence), by testers from outside the author's team but within the organization (high independence), or by testers from outside the organization (very high independence). For most projects, it is usually best to carry out testing with multiple levels of independence (e.g., developers performing component testing and component integration testing, test team performing system and system integration testing, and business representatives performing acceptance testing).\n\nThe main benefit of independence of testing is that independent testers are likely to recognize different kinds of failures and defects compared to developers because of their different backgrounds, technical perspectives, and biases. Moreover, an independent tester can verify, challenge, or disprove assumptions made by stakeholders during specification and implementation of the system. However, there are also some drawbacks. Independent testers may be isolated from the development team, which may lead to a lack of collaboration, communication problems, or an adversarial relationship with the development team. Developers may lose a sense of responsibility for quality. Independent testers may be seen as a bottleneck or be blamed for delays in release.\n\n2. Testing Throughout the Software Development Lifecycle – 130 minutes Keywords acceptance testing, black-box testing, component integration testing, component testing, confirmation testing, functional testing, integration testing, maintenance testing, non-functional testing, regression testing, shift left, system integration testing, system testing, test level, test object, test type, white-box testing Learning Objectives for Chapter 2:"
           }
          },
@@ -844,7 +844,7 @@ window.ISTQB_DATA = {
     {
      "num": "2",
      "title": {
-      "vi": "",
+      "vi": "Kiểm thử trong suốt vòng đời phát triển phần mềm",
       "en": "Testing Throughout the Software Development Lifecycle"
      },
      "minutes": 130,
@@ -852,7 +852,7 @@ window.ISTQB_DATA = {
       {
        "code": "2.1",
        "title": {
-        "vi": "",
+        "vi": "Kiểm thử trong bối cảnh vòng đời phát triển phần mềm",
         "en": "Testing in the Context of a Software Development Lifecycle"
        },
        "los": [
@@ -860,17 +860,17 @@ window.ISTQB_DATA = {
          "code": "2.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích tác động của vòng đời phát triển phần mềm được chọn đối với kiểm thử",
           "en": "Explain the impact of the chosen software development lifecycle on testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tác động của vòng đời phát triển phần mềm đến kiểm thử",
            "en": "Impact of the Software Development Lifecycle on Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử phải được điều chỉnh theo SDLC để thành công. Việc lựa chọn SDLC ảnh hưởng đến:\n\n- Phạm vi và thời điểm của các hoạt động kiểm thử (ví dụ: mức kiểm thử và loại kiểm thử)\n\n- Mức độ chi tiết của tài liệu kiểm thử\n\n- Lựa chọn kỹ thuật kiểm thử và cách tiếp cận kiểm thử\n\n- Mức độ tự động hóa kiểm thử\n\n- Vai trò và trách nhiệm của người kiểm thử\n\nTrong các mô hình phát triển tuần tự, ở các giai đoạn đầu, người kiểm thử thường tham gia rà soát yêu cầu, phân tích kiểm thử và thiết kế kiểm thử. Mã thực thi thường được tạo ra ở các giai đoạn sau, nên thông thường không thể thực hiện kiểm thử động sớm trong SDLC.\n\nTrong một số mô hình phát triển lặp và mô hình phát triển gia tăng, người ta giả định rằng mỗi vòng lặp cung cấp một nguyên mẫu hoạt động hoặc một gia tăng sản phẩm. Điều này ngụ ý rằng trong mỗi vòng lặp, cả kiểm thử tĩnh lẫn kiểm thử động đều có thể được thực hiện ở tất cả các mức kiểm thử. Việc bàn giao gia tăng thường xuyên đòi hỏi phản hồi nhanh và kiểm thử hồi quy rộng.\n\nPhát triển phần mềm Agile giả định rằng thay đổi có thể xảy ra trong suốt dự án. Do đó, các dự án Agile ưu tiên tài liệu sản phẩm công việc gọn nhẹ và tự động hóa kiểm thử mở rộng để việc kiểm thử hồi quy dễ dàng hơn. Ngoài ra, phần lớn kiểm thử thủ công thường được thực hiện bằng các kỹ thuật kiểm thử dựa trên kinh nghiệm (xem mục 4.4), không đòi hỏi phân tích và thiết kế kiểm thử kỹ lưỡng trước đó.",
            "en": "Testing must be adapted to the SDLC to succeed. The choice of the SDLC impacts on the:\n\n- Scope and timing of test activities (e.g., test levels and test types)\n\n- Level of detail of test documentation\n\n- Choice of test techniques and test approach\n\n- Extent of test automation\n\n- Role and responsibilities of a tester\n\nIn sequential development models, in the initial phases testers typically participate in requirement reviews, test analysis, and test design. The executable code is usually created in the later phases, so typically dynamic testing cannot be performed early in the SDLC.\n\nIn some iterative development models and incremental development models, it is assumed that each iteration delivers a working prototype or product increment. This implies that in each iteration both static testing and dynamic testing may be performed at all test levels. Frequent delivery of increments requires fast feedback and extensive regression testing.\n\nAgile software development assumes that change may occur throughout the project. Therefore, lightweight work product documentation and extensive test automation to make regression testing easier are favored in agile projects. Also, most of the manual testing tends to be done using experience-based test techniques (see Section 4.4) that do not require extensive prior test analysis and design."
           }
          },
@@ -915,17 +915,17 @@ window.ISTQB_DATA = {
          "code": "2.1.2",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhớ lại các thực hành kiểm thử tốt áp dụng cho mọi vòng đời phát triển phần mềm",
           "en": "Recall good testing practices that apply to all software development lifecycles"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Vòng đời phát triển phần mềm và các thực hành kiểm thử tốt",
            "en": "Software Development Lifecycle and Good Testing Practices"
           },
           "md": {
-           "vi": "",
+           "vi": "Các thực hành kiểm thử tốt, độc lập với mô hình SDLC được chọn, bao gồm:\n\n- Với mỗi hoạt động phát triển, có một hoạt động kiểm thử tương ứng, để mọi hoạt động phát triển đều được kiểm soát chất lượng\n\n- Các mức kiểm thử khác nhau (xem chương 2.2.1) có mục tiêu kiểm thử cụ thể và khác nhau, cho phép kiểm thử đủ toàn diện đồng thời tránh trùng lặp\n\n- Phân tích và thiết kế kiểm thử cho một mức kiểm thử nhất định bắt đầu trong giai đoạn phát triển tương ứng của SDLC, để kiểm thử có thể tuân theo nguyên tắc kiểm thử sớm (xem mục 1.3)\n\n- Người kiểm thử tham gia rà soát các sản phẩm công việc ngay khi có bản nháp, để việc kiểm thử và phát hiện khuyết tật sớm này hỗ trợ shift left (xem mục 2.1.5)",
            "en": "Good testing practices, independent of the chosen SDLC model, include the following:\n\n- For every software development activity, there is a corresponding test activity, so that all development activities are subject to quality control\n\n- Different test levels (see chapter 2.2.1) have specific and different test objectives, which allows for testing to be appropriately comprehensive while avoiding redundancy\n\n- Test analysis and design for a given test level begins during the corresponding development phase of the SDLC, so that testing can adhere to the principle of early testing (see section 1.3)\n\n- Testers are involved in reviewing work products as soon as drafts of these work products are available, so that this earlier testing and defect detection can support shift left (see section 2.1.5)."
           }
          },
@@ -970,17 +970,17 @@ window.ISTQB_DATA = {
          "code": "2.1.3",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhớ lại các ví dụ về cách tiếp cận phát triển hướng kiểm thử trước",
           "en": "Recall the examples of test-first approaches to development"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử như động lực phát triển phần mềm",
            "en": "Testing as a Driver for Software Development"
           },
           "md": {
-           "vi": "",
+           "vi": "TDD, ATDD và BDD là các cách tiếp cận phát triển tương tự nhau, trong đó kiểm thử được định nghĩa như một phương tiện để định hướng phát triển. Mỗi cách tiếp cận đều thực hiện nguyên tắc kiểm thử sớm (xem mục 1.3) và tuân theo shift left (xem mục 2.1.5), vì các kiểm thử được định nghĩa trước khi mã được viết. Chúng hỗ trợ mô hình phát triển lặp. Các cách tiếp cận này có đặc điểm như sau: Phát triển hướng kiểm thử (TDD):\n\n- Điều khiển việc viết mã thông qua các ca kiểm thử (thay vì thiết kế phần mềm chi tiết) (Beck 2003)\n\n- Kiểm thử được viết trước, sau đó mã được viết để thỏa mãn các kiểm thử, rồi cả kiểm thử và mã được tái cấu trúc (refactor)\n\nPhát triển kiểm thử chấp nhận (ATDD) (xem mục 4.5.3):\n\n- Suy ra kiểm thử từ các tiêu chí chấp nhận như một phần của quá trình thiết kế hệ thống (Gärtner 2011)\n\n- Kiểm thử được viết trước khi phần ứng dụng tương ứng được phát triển để thỏa mãn các kiểm thử\n\nPhát triển hướng hành vi (BDD):\n\n- Diễn đạt hành vi mong muốn của ứng dụng bằng các ca kiểm thử được viết dưới dạng ngôn ngữ tự nhiên đơn giản, dễ hiểu đối với các bên liên quan – thường sử dụng định dạng\n\nGiven/When/Then (Chelimsky 2010)\n\n- Các ca kiểm thử sau đó nên được tự động chuyển thành các kiểm thử có thể thực thi\n\nVới tất cả các cách tiếp cận trên, các kiểm thử có thể được giữ lại dưới dạng kiểm thử tự động để đảm bảo chất lượng mã trong các lần thích ứng hoặc tái cấu trúc sau này.",
            "en": "TDD, ATDD and BDD are similar development approaches, where tests are defined as a means of directing development. Each of these approaches implements the principle of early testing (see section 1.3) and follows shift left (see section 2.1.5), since the tests are defined before the code is written. They support an iterative development model. These approaches are characterized as follows: Test-Driven Development (TDD):\n\n- Directs the coding through test cases (instead of extensive software design) (Beck 2003)\n\n- Tests are written first, then the code is written to satisfy the tests, and then the tests and code are refactored\n\nAcceptance Test-Driven Development (ATDD) (see section 4.5.3):\n\n- Derives tests from acceptance criteria as part of the system design process (Gärtner 2011)\n\n- Tests are written before the part of the application is developed to satisfy the tests\n\nBehavior-Driven Development (BDD):\n\n- Expresses the desired behavior of an application with test cases written in a simple form of natural language, which is easy to understand by stakeholders – usually using the\n\nGiven/When/Then format (Chelimsky 2010)\n\n- Test cases should then automatically be translated into executable tests\n\nFor all the above approaches, tests may persist as automated tests to ensure the code quality in future adaptions / refactoring."
           }
          },
@@ -1025,17 +1025,17 @@ window.ISTQB_DATA = {
          "code": "2.1.4",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt cách DevOps có thể tác động đến kiểm thử",
           "en": "Summarize how DevOps might have an impact on testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "DevOps và kiểm thử",
            "en": "DevOps and Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "DevOps là một cách tiếp cận tổ chức nhằm tạo ra hiệu quả cộng hưởng bằng cách đưa phát triển (bao gồm kiểm thử) và vận hành cùng làm việc để đạt được một tập mục tiêu chung. DevOps đòi hỏi sự thay đổi văn hóa trong tổ chức để thu hẹp khoảng cách giữa phát triển (bao gồm kiểm thử) và vận hành, đồng thời coi trọng ngang nhau các chức năng này. DevOps thúc đẩy tính tự chủ của nhóm, phản hồi nhanh, chuỗi công cụ tích hợp và các thực hành kỹ thuật như tích hợp liên tục (CI) và phân phối liên tục (CD). Điều này giúp các nhóm xây dựng, kiểm thử và phát hành mã chất lượng cao nhanh hơn thông qua một đường ống phân phối DevOps (Kim 2016).\n\nTừ góc độ kiểm thử, một số lợi ích của DevOps như sau:\n\n- Phản hồi nhanh về chất lượng mã, và cho biết các thay đổi có ảnh hưởng bất lợi đến mã hiện có hay không\n\n- CI thúc đẩy shift left trong kiểm thử (xem mục 2.1.5) bằng cách khuyến khích lập trình viên gửi mã chất lượng cao kèm theo kiểm thử thành phần và phân tích tĩnh\n\n- Các quy trình tự động như CI/CD được khuyến khích, giúp thiết lập môi trường kiểm thử ổn định\n\n- Khả năng nhìn thấy các đặc tính chất lượng phi chức năng tăng lên (ví dụ: hiệu quả hiệu năng, độ tin cậy)\n\n- Tự động hóa thông qua đường ống phân phối giúp giảm nhu cầu kiểm thử thủ công lặp lại\n\n- Rủi ro hồi quy được giảm thiểu nhờ quy mô và phạm vi của các kiểm thử hồi quy tự động\n\nDevOps không phải không có rủi ro và thách thức, bao gồm:\n\n- Đường ống phân phối DevOps phải được định nghĩa và thiết lập\n\n- Các công cụ CI/CD phải được đưa vào và duy trì\n\n- Tự động hóa kiểm thử đòi hỏi thêm nguồn lực và có thể khó thiết lập và duy trì\n\nMặc dù DevOps đi kèm mức độ kiểm thử tự động cao, kiểm thử thủ công – đặc biệt là từ góc nhìn của người dùng – vẫn sẽ cần thiết.",
            "en": "DevOps is an organizational approach aiming to create synergy by getting development (including testing) and operations to work together to achieve a set of common goals. DevOps requires a cultural shift within an organization to bridge the gaps between development (including testing) and operations while treating their functions with equal value. DevOps promotes team autonomy, fast feedback, integrated toolchains, and technical practices like continuous integration (CI) and continuous delivery (CD). This enables the teams to build, test and release high-quality code faster through a DevOps delivery pipeline (Kim 2016).\n\nFrom the testing perspective, some of the benefits of DevOps are as follows:\n\n- Fast feedback on the code quality, and whether changes adversely affect existing code\n\n- CI promotes shift left in testing (see section 2.1.5) by encouraging developers to submit high quality code accompanied by component tests and static analysis\n\n- Automated processes are promoted like CI/CD that facilitates establishing stable test environments\n\n- The visibility on non-functional quality characteristics increases (e.g., performance efficiency, reliability)\n\n- Automation through a delivery pipeline reduces the need for repetitive manual testing\n\n- The risk of regression is minimized due to the scale and range of automated regression tests\n\nDevOps is not without its risks and challenges, which include:\n\n- The DevOps delivery pipeline must be defined and established\n\n- CI / CD tools must be introduced and maintained\n\n- Test automation requires additional resources and may be difficult to establish and maintain\n\nAlthough DevOps comes with a high level of automated testing, manual testing – especially from the user's perspective – will still be needed."
           }
          },
@@ -1080,17 +1080,17 @@ window.ISTQB_DATA = {
          "code": "2.1.5",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích shift left",
           "en": "Explain shift left"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Shift left",
            "en": "Shift Left"
           },
           "md": {
-           "vi": "",
+           "vi": "Nguyên tắc kiểm thử sớm (xem mục 1.3) đôi khi được gọi là shift left, vì đây là cách tiếp cận trong đó kiểm thử được thực hiện sớm hơn trong SDLC. Shift left về cơ bản gợi ý rằng kiểm thử nên được thực hiện sớm hơn (ví dụ: không chờ đến khi mã được triển khai hoặc các thành phần được tích hợp), nhưng không có nghĩa là kiểm thử ở các giai đoạn sau của SDLC bị bỏ qua.\n\nCó một số thực hành tốt minh họa cách đạt được shift left trong kiểm thử, bao gồm:\n\n- Rà soát đặc tả từ góc nhìn của người kiểm thử. Các hoạt động rà soát đặc tả này thường phát hiện các khuyết tật tiềm ẩn, chẳng hạn sự mơ hồ, thiếu sót và không nhất quán\n\n- Viết ca kiểm thử trước khi viết mã, và cho mã chạy trong khung kiểm thử (test harness) trong quá trình triển khai mã\n\n- Sử dụng CI và thậm chí tốt hơn là CD, vì chúng cung cấp phản hồi nhanh và các kiểm thử thành phần tự động đi kèm mã nguồn khi mã được gửi lên kho mã\n\n- Thực hiện phân tích tĩnh mã nguồn trước kiểm thử động, hoặc như một phần của quy trình tự động\n\n- Thực hiện kiểm thử phi chức năng ngay từ mức kiểm thử thành phần, khi có thể. Đây là một dạng shift left vì các loại kiểm thử phi chức năng này thường được thực hiện ở giai đoạn sau của SDLC, khi đã có hệ thống hoàn chỉnh và môi trường kiểm thử đại diện\n\nShift left có thể dẫn đến thêm đào tạo, công sức và/hoặc chi phí ở giai đoạn đầu của quy trình, nhưng được kỳ vọng sẽ tiết kiệm công sức và/hoặc chi phí ở giai đoạn sau.\n\nĐối với shift left, điều quan trọng là các bên liên quan phải được thuyết phục và đồng thuận với khái niệm này.",
            "en": "The principle of early testing (see section 1.3) is sometimes referred to as shift left because it is an approach where testing is performed earlier in the SDLC. Shift left basically suggests that testing should be done earlier (e.g., not waiting for code to be implemented or for components to be integrated), but it does not mean that testing later in the SDLC should be neglected.\n\nThere are some good practices that illustrate how to achieve a “shift left” in testing, which include:\n\n- Reviewing the specification from the perspective of testers. These review activities on specifications often find potential defects, such as ambiguities, incompleteness, and inconsistencies\n\n- Writing test cases before the code is written and have the code run in a test harness during code implementation\n\n- Using CI and even better CD as it comes with fast feedback and automated component tests to accompany source code when it is submitted to the code repository\n\n- Completing static analysis of source code prior to dynamic testing, or as part of an automated process\n\n- Performing non-functional testing starting at the component test level, where possible. This is a form of shift left as these non-functional test types tend to be performed later in the SDLC when a complete system and a representative test environment are available\n\nShift left might result in extra training, effort and/or costs earlier in the process but is expected to save efforts and/or costs later in the process.\n\nFor shift left it is important that stakeholders are convinced and bought into this concept."
           }
          },
@@ -1135,17 +1135,17 @@ window.ISTQB_DATA = {
          "code": "2.1.6",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách hồi cố có thể được dùng như một cơ chế cải tiến quy trình",
           "en": "Explain how retrospectives can be used as a mechanism for process improvement"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Hồi cố (retrospective) và cải tiến quy trình",
            "en": "Retrospectives and Process Improvement"
           },
           "md": {
-           "vi": "",
+           "vi": "Hồi cố (retrospective) thường được tổ chức vào cuối dự án hoặc vòng lặp, tại một cột mốc phát hành, hoặc khi cần thiết. Thời điểm và cách tổ chức các buổi hồi cố phụ thuộc vào mô hình SDLC cụ thể đang được áp dụng. Trong các cuộc họp này, những người tham gia (không chỉ người kiểm thử mà còn ví dụ lập trình viên, kiến trúc sư, product owner, chuyên viên phân tích nghiệp vụ) thảo luận:\n\n- Điều gì đã thành công và nên được giữ lại?\n\n- Điều gì không thành công và có thể được cải thiện?\n\n- Làm thế nào để đưa các cải tiến vào và giữ lại các thành công trong tương lai?\n\nKết quả nên được ghi lại và thường là một phần của báo cáo hoàn tất kiểm thử (xem mục 5.3.2). Hồi cố là yếu tố then chốt để thực hiện cải tiến liên tục, và điều quan trọng là mọi cải tiến được khuyến nghị đều phải được theo dõi.\n\nCác lợi ích điển hình đối với kiểm thử gồm:\n\n- Tăng hiệu quả và hiệu suất kiểm thử (ví dụ: nhờ áp dụng các đề xuất cải tiến quy trình)\n\n- Tăng chất lượng testware (ví dụ: nhờ cùng rà soát các quy trình kiểm thử)\n\n- Gắn kết và học hỏi trong nhóm (ví dụ: nhờ cơ hội nêu vấn đề và đề xuất điểm cải tiến)\n\n- Cải thiện chất lượng cơ sở kiểm thử (ví dụ: các thiếu sót về phạm vi và chất lượng của yêu cầu có thể được nhận diện và giải quyết)\n\n- Hợp tác tốt hơn giữa phát triển và kiểm thử (ví dụ: vì sự cộng tác được rà soát và tối ưu thường xuyên)",
            "en": "Retrospectives are often held at the end of a project or an iteration, at a release milestone, or can be held when needed. The timing and organization of the retrospectives depend on the particular SDLC model being followed. In these meetings the participants (not only testers, but also e.g., developers, architects, product owner, business analysts) discuss:\n\n- What was successful, and should be retained?\n\n- What was not successful and could be improved?\n\n- How to incorporate the improvements and retain the successes in the future?\n\nThe results should be recorded and are normally part of the test completion report (see section 5.3.2). Retrospectives are critical for the successful implementation of continuous improvement, and it is important that any recommended improvements are followed up.\n\nTypical benefits for testing include:\n\n- Increased test effectiveness / efficiency (e.g., by implementing suggestions for process improvement)\n\n- Increased quality of testware (e.g., by jointly reviewing the test processes)\n\n- Team bonding and learning (e.g., as a result of the opportunity to raise issues and propose improvement points)\n\n- Improved quality of the test basis (e.g., as deficiencies in the extent and quality of the requirements could be addressed and solved)\n\n- Better cooperation between development and testing (e.g., as collaboration is reviewed and optimized regularly)"
           }
          },
@@ -1191,7 +1191,7 @@ window.ISTQB_DATA = {
       {
        "code": "2.2",
        "title": {
-        "vi": "",
+        "vi": "Các mức kiểm thử và loại kiểm thử",
         "en": "Test Levels and Test Types"
        },
        "los": [
@@ -1199,17 +1199,17 @@ window.ISTQB_DATA = {
          "code": "2.2.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt các mức kiểm thử khác nhau",
           "en": "Distinguish the different test levels"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các mức kiểm thử",
            "en": "Test Levels"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong chương trình này, năm mức kiểm thử sau được mô tả:\n\n- Kiểm thử thành phần (còn gọi là kiểm thử đơn vị – unit testing) tập trung vào việc kiểm thử các thành phần một cách cô lập. Kiểm thử này thường cần hỗ trợ cụ thể, chẳng hạn khung kiểm thử (test harness) hoặc framework kiểm thử đơn vị. Kiểm thử thành phần thường do lập trình viên thực hiện trong môi trường phát triển của họ.\n\n- Kiểm thử tích hợp thành phần (còn gọi là kiểm thử tích hợp đơn vị – unit integration testing) tập trung vào việc kiểm thử các giao diện và tương tác giữa các thành phần. Kiểm thử tích hợp thành phần phụ thuộc nhiều vào chiến lược tích hợp như từ dưới lên (bottom-up), từ trên xuống (top-down) hoặc tích hợp một lần (big-bang).\n\n- Kiểm thử hệ thống tập trung vào hành vi và năng lực tổng thể của toàn bộ hệ thống hoặc sản phẩm, thường bao gồm kiểm thử chức năng cho các tác vụ đầu cuối và kiểm thử phi chức năng cho các đặc tính chất lượng. Với một số đặc tính chất lượng phi chức năng, nên kiểm thử trên một hệ thống hoàn chỉnh trong môi trường kiểm thử đại diện (ví dụ: khả năng sử dụng). Cũng có thể sử dụng mô phỏng các hệ thống con. Kiểm thử hệ thống có thể do một nhóm kiểm thử độc lập thực hiện, và liên quan đến các đặc tả của hệ thống.\n\n- Kiểm thử tích hợp hệ thống tập trung vào kiểm thử các giao diện của hệ thống đang được kiểm thử với các hệ thống khác và dịch vụ bên ngoài. Kiểm thử tích hợp hệ thống cần môi trường kiểm thử phù hợp, tốt nhất là tương tự môi trường vận hành.\n\n- Kiểm thử chấp nhận tập trung vào việc xác nhận (validation) và chứng minh mức độ sẵn sàng triển khai, nghĩa là hệ thống đáp ứng nhu cầu nghiệp vụ của người dùng. Lý tưởng nhất, kiểm thử chấp nhận nên do những người dùng dự kiến thực hiện. Các hình thức chính của kiểm thử chấp nhận gồm: kiểm thử chấp nhận của người dùng (UAT), kiểm thử chấp nhận vận hành, kiểm thử chấp nhận theo hợp đồng, kiểm thử chấp nhận theo quy định, kiểm thử alpha và kiểm thử beta.\n\nCác mức kiểm thử được phân biệt theo danh sách thuộc tính sau (không đầy đủ), nhằm tránh chồng chéo các hoạt động kiểm thử:\n\n- Đối tượng kiểm thử\n\n- Mục tiêu kiểm thử\n\n- Cơ sở kiểm thử\n\n- Khuyết tật và sự cố\n\n- Cách tiếp cận và trách nhiệm",
            "en": "In this syllabus, the following five test levels are described:\n\n- Component testing (also known as unit testing) focuses on testing components in isolation. It often requires specific support, such as test harnesses or unit test frameworks. Component testing is normally performed by developers in their development environments.\n\n- Component integration testing (also known as unit integration testing) focuses on testing the interfaces and interactions between components. Component integration testing is heavily dependent on the integration strategy like bottom-up, top-down or big-bang.\n\n- System testing focuses on the overall behavior and capabilities of an entire system or product, often including functional testing of end-to-end tasks and the non-functional testing of quality characteristics. For some non-functional quality characteristics, it is preferable to test them on a complete system in a representative test environment (e.g., usability). Using simulations of sub- systems is also possible. System testing may be performed by an independent test team, and is related to specifications for the system.\n\n- System integration testing focuses on testing the interfaces of the system under test and other systems and external services. System integration testing requires suitable test environments preferably similar to the operational environment.\n\n- Acceptance testing focuses on validation and on demonstrating readiness for deployment, which means that the system fulfills the user’s business needs. Ideally, acceptance testing should be performed by the intended users. The main forms of acceptance testing are: user acceptance testing (UAT), operational acceptance testing, contractual acceptance testing and regulatory acceptance testing, alpha testing and beta testing.\n\nTest levels are distinguished by the following non-exhaustive list of attributes, to avoid overlapping of test activities:\n\n- Test object\n\n- Test objectives\n\n- Test basis\n\n- Defects and failures\n\n- Approach and responsibilities"
           }
          },
@@ -1254,17 +1254,17 @@ window.ISTQB_DATA = {
          "code": "2.2.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt các loại kiểm thử khác nhau",
           "en": "Distinguish the different test types"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các loại kiểm thử",
            "en": "Test Types"
           },
           "md": {
-           "vi": "",
+           "vi": "Có rất nhiều loại kiểm thử và chúng có thể được áp dụng trong các dự án. Trong chương trình này, bốn loại kiểm thử sau được đề cập:\n\nKiểm thử chức năng đánh giá các chức năng mà một thành phần hoặc hệ thống cần thực hiện. Các chức năng là “cái gì” đối tượng kiểm thử nên làm. Mục tiêu chính của kiểm thử chức năng là kiểm tra tính đầy đủ chức năng, tính đúng đắn chức năng và tính phù hợp chức năng.\n\nKiểm thử phi chức năng đánh giá các thuộc tính khác ngoài đặc tính chức năng của một thành phần hoặc hệ thống. Kiểm thử phi chức năng là kiểm thử “hệ thống hoạt động tốt đến mức nào”. Mục tiêu chính của kiểm thử phi chức năng là kiểm tra các đặc tính chất lượng phi chức năng. Tiêu chuẩn ISO/IEC 25010 đưa ra phân loại các đặc tính chất lượng phi chức năng sau:\n\n- Hiệu quả thực hiện (performance efficiency)\n\n- Khả năng tương thích (compatibility)\n\n- Khả năng sử dụng (usability, còn gọi là khả năng tương tác)\n\n- Độ tin cậy (reliability)\n\n- Bảo mật (security)\n\n- Khả năng bảo trì (maintainability)\n\n- Tính di động (portability, còn gọi là tính linh hoạt)\n\n- An toàn (safety)\n\nĐôi khi phù hợp để kiểm thử phi chức năng bắt đầu sớm trong SDLC (ví dụ: như một phần của rà soát hoặc kiểm thử thành phần). Nhiều kiểm thử phi chức năng được suy ra từ kiểm thử chức năng vì chúng sử dụng cùng các kiểm thử chức năng, nhưng kiểm tra rằng trong khi thực hiện chức năng, một ràng buộc phi chức năng được thỏa mãn (ví dụ: kiểm tra một chức năng thực hiện trong thời gian quy định, hoặc một chức năng có thể được chuyển sang nền tảng mới). Việc phát hiện muộn các khuyết tật phi chức năng có thể đe dọa nghiêm trọng đến sự thành công của dự án. Kiểm thử phi chức năng đôi khi cần một môi trường kiểm thử rất cụ thể, chẳng hạn phòng lab khả năng sử dụng cho kiểm thử khả năng sử dụng.\n\nKiểm thử hộp đen (xem mục 4.2) dựa trên đặc tả và suy ra các kiểm thử từ tài liệu không liên quan đến cấu trúc bên trong của đối tượng kiểm thử. Mục tiêu chính của kiểm thử hộp đen là kiểm tra hành vi của hệ thống so với đặc tả của nó.\n\nKiểm thử hộp trắng (xem mục 4.3) dựa trên cấu trúc và suy ra các kiểm thử từ việc triển khai hoặc cấu trúc bên trong của hệ thống (ví dụ: mã, kiến trúc, luồng công việc và luồng dữ liệu). Mục tiêu chính của kiểm thử hộp trắng là bao phủ cấu trúc nền tảng bằng các kiểm thử ở mức chấp nhận được. Bốn loại kiểm thử nêu trên đều có thể áp dụng cho tất cả các mức kiểm thử, mặc dù trọng tâm sẽ khác nhau ở mỗi mức. Các kỹ thuật kiểm thử khác nhau có thể được sử dụng để suy ra điều kiện kiểm thử và ca kiểm thử cho tất cả các loại kiểm thử đã nêu.",
            "en": "A lot of test types exist and can be applied in projects. In this syllabus, the following four test types are addressed:\n\nFunctional testing evaluates the functions that a component or system should perform. The functions are “what” the test object should do. The main objective of functional testing is checking the functional completeness, functional correctness and functional appropriateness.\n\nNon-functional testing evaluates attributes other than functional characteristics of a component or system. Non-functional testing is the testing of “how well the system behaves”. The main objective of non- functional testing is checking the non-functional quality characteristics. The ISO/IEC 25010 standard provides the following classification of the non-functional quality characteristics:\n\n- Performance efficiency\n\n- Compatibility\n\n- Usability (also known as interaction capability)\n\n- Reliability\n\n- Security\n\n- Maintainability\n\n- Portability (also known as flexibility)\n\n- Safety\n\nIt is sometimes appropriate for non-functional testing to start early in the SDLC (e.g., as part of reviews or component testing). Many non-functional tests are derived from functional tests as they use the same functional tests, but check that while performing the function, a non-functional constraint is satisfied (e.g., checking that a function performs within a specified time, or a function can be ported to a new platform). The late discovery of non-functional defects can pose a serious threat to the success of a project. Non- functional testing sometimes needs a very specific test environment, such as a usability lab for usability testing.\n\nBlack-box testing (see section 4.2) is specification-based and derives tests from documentation not related to the internal structure of the test object. The main objective of black-box testing is checking the system's behavior against its specifications.\n\nWhite-box testing (see section 4.3) is structure-based and derives tests from the system's implementation or internal structure (e.g., code, architecture, work flows, and data flows). The main objective of white-box testing is to cover the underlying structure by the tests to an acceptable level. All the four above mentioned test types can be applied to all test levels, although the focus will be different at each level. Different test techniques can be used to derive test conditions and test cases for all the mentioned test types."
           }
          },
@@ -1309,17 +1309,17 @@ window.ISTQB_DATA = {
          "code": "2.2.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt kiểm thử xác nhận với kiểm thử hồi quy",
           "en": "Distinguish confirmation testing from regression testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử xác nhận và kiểm thử hồi quy",
            "en": "Confirmation Testing and Regression Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Các thay đổi thường được thực hiện trên một thành phần hoặc hệ thống để nâng cao bằng cách thêm tính năng mới, hoặc để sửa bằng cách loại bỏ khuyết tật. Do đó, kiểm thử cũng nên bao gồm kiểm thử xác nhận và kiểm thử hồi quy. Kiểm thử xác nhận xác nhận rằng khuyết tật ban đầu đã được sửa thành công. Tùy theo rủi ro, có thể kiểm thử phiên bản phần mềm đã sửa theo nhiều cách, bao gồm:\n\n- Thực thi tất cả các kiểm thử từng thất bại do khuyết tật đó, hoặc\n\n- Thêm kiểm thử mới để bao phủ mọi thay đổi cần thiết để sửa khuyết tật\n\nTuy nhiên, khi thời gian hoặc chi phí eo hẹp trong quá trình sửa khuyết tật, kiểm thử xác nhận có thể chỉ giới hạn ở việc thực thi các bước kiểm thử nhằm tái hiện sự cố do khuyết tật gây ra, và kiểm tra xem sự cố có còn xảy ra hay không.\n\nKiểm thử hồi quy xác nhận rằng không có hậu quả bất lợi nào do một thay đổi gây ra, bao gồm cả bản sửa lỗi đã được kiểm thử xác nhận. Các hậu quả bất lợi này có thể ảnh hưởng đến cùng thành phần nơi thay đổi được thực hiện, các thành phần khác trong cùng hệ thống, hoặc thậm chí các hệ thống liên kết khác. Kiểm thử hồi quy không nhất thiết chỉ giới hạn ở chính đối tượng kiểm thử mà cũng có thể liên quan đến môi trường. Nên thực hiện phân tích tác động trước để nhận diện mức độ của kiểm thử hồi quy. Phân tích tác động cho thấy những phần nào của phần mềm có thể bị ảnh hưởng. Các bộ kiểm thử hồi quy được chạy nhiều lần, và nói chung số lượng ca kiểm thử hồi quy sẽ tăng lên sau mỗi vòng lặp hoặc bản phát hành, nên kiểm thử hồi quy là ứng viên sáng giá cho tự động hóa. Tự động hóa kiểm thử nên bắt đầu sớm trong dự án. Khi sử dụng CI, chẳng hạn trong DevOps (xem mục 2.1.4), nên đưa thêm các kiểm thử hồi quy tự động vào. Tùy tình huống, điều này có thể bao gồm kiểm thử hồi quy ở nhiều mức kiểm thử khác nhau.\n\nKiểm thử xác nhận và/hoặc kiểm thử hồi quy cho đối tượng kiểm thử là cần thiết ở tất cả các mức kiểm thử nếu có khuyết tật được sửa và/hoặc có thay đổi được thực hiện ở các mức kiểm thử đó.",
            "en": "Changes are typically made to a component or system to either enhance it by adding a new feature or to fix it by removing a defect. Testing should then also include confirmation testing and regression testing. Confirmation testing confirms that an original defect has been successfully fixed. Depending on the risk, one can test the fixed version of the software in several ways, including:\n\n- executing all tests that previously have failed due to the defect, or, also by\n\n- adding new tests to cover any changes that were needed to fix the defect\n\nHowever, when time or money is short when fixing defects, confirmation testing might be restricted to simply exercising the test steps that should reproduce the failure caused by the defect and checking that the failure does not occur.\n\nRegression testing confirms that no adverse consequences have been caused by a change, including a fix that has already been confirmation tested. These adverse consequences could affect the same component where the change was made, other components in the same system, or even other connected systems. Regression testing may not be restricted to the test object itself but can also be related to the environment. It is advisable first to perform an impact analysis to recognize the extent of the regression testing. Impact analysis shows which parts of the software could be affected. Regression test suites are run many times and generally the number of regression test cases will increase with each iteration or release, so regression testing is a strong candidate for automation. Test automation should start early in the project. Where CI is used, such as in DevOps (see section 2.1.4), it is good practice to also include automated regression tests. Depending on the situation, this may include regression tests on different test levels.\n\nConfirmation testing and/or regression testing for the test object are needed on all test levels if defects are fixed and/or changes are made on these test levels."
           }
          },
@@ -1365,7 +1365,7 @@ window.ISTQB_DATA = {
       {
        "code": "2.3",
        "title": {
-        "vi": "",
+        "vi": "Kiểm thử bảo trì",
         "en": "Maintenance Testing"
        },
        "los": [
@@ -1373,17 +1373,17 @@ window.ISTQB_DATA = {
          "code": "2.3.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt kiểm thử bảo trì và các yếu tố kích hoạt nó",
           "en": "Summarize maintenance testing and its triggers"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử bảo trì",
            "en": "Maintenance Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Có nhiều loại bảo trì: bảo trì có thể mang tính sửa chữa (corrective), thích ứng với các thay đổi của môi trường, hoặc cải thiện hiệu năng hay khả năng bảo trì (xem ISO/IEC 14764 để biết chi tiết). Vì vậy, bảo trì có thể bao gồm các bản phát hành/triển khai có kế hoạch và không có kế hoạch (bản vá khẩn cấp – hot fix). Phân tích tác động có thể được thực hiện trước khi thay đổi, để giúp quyết định có nên thực hiện thay đổi hay không, dựa trên các hậu quả tiềm ẩn ở những phần khác của hệ thống. Kiểm thử các thay đổi trên một hệ thống đang vận hành bao gồm cả việc đánh giá mức độ thành công của việc triển khai thay đổi và việc kiểm tra các hồi quy có thể xảy ra ở những phần của hệ thống không thay đổi (thường là phần lớn hệ thống). Phạm vi kiểm thử bảo trì thường phụ thuộc vào:\n\n- Mức độ rủi ro của thay đổi\n\n- Quy mô của hệ thống hiện có\n\n- Quy mô của thay đổi\n\nCác yếu tố kích hoạt bảo trì và kiểm thử bảo trì có thể được phân loại như sau:\n\n- Sửa đổi, chẳng hạn cải tiến theo kế hoạch (dựa trên bản phát hành), thay đổi sửa chữa hoặc bản vá khẩn cấp.\n\n- Nâng cấp hoặc di chuyển môi trường vận hành, chẳng hạn từ nền tảng này sang nền tảng khác, có thể đòi hỏi các kiểm thử liên quan đến môi trường mới cũng như phần mềm đã thay đổi, hoặc kiểm thử chuyển đổi dữ liệu khi dữ liệu từ ứng dụng khác được di chuyển vào hệ thống đang bảo trì.\n\n- Ngừng sử dụng, chẳng hạn khi một ứng dụng đến cuối vòng đời. Khi một hệ thống được ngừng sử dụng, có thể cần kiểm thử việc lưu trữ dữ liệu nếu yêu cầu thời gian lưu giữ dữ liệu dài. Có thể cũng cần kiểm thử các thủ tục khôi phục và truy xuất sau khi lưu trữ, trong trường hợp một số dữ liệu cần thiết trong thời gian lưu trữ.",
            "en": "There are different categories of maintenance, it can be corrective, adaptive to changes in the environment or improve performance or maintainability (see ISO/IEC 14764 for details), so maintenance can involve planned releases/deployments and unplanned releases/deployments (hot fixes). Impact analysis may be done before a change is made, to help decide if the change should be made, based on the potential consequences in other areas of the system. Testing the changes to an operational system includes both evaluating the success of the implementation of the change and the checking for possible regressions in parts of the system that remain unchanged (which is usually most of the system). The scope of maintenance testing typically depends on:\n\n- The degree of risk of the change\n\n- The size of the existing system\n\n- The size of the change\n\nThe triggers for maintenance and maintenance testing can be classified as follows:\n\n- Modifications, such as planned enhancements (i.e., release-based), corrective changes or hot fixes.\n\n- Upgrades or migrations of the operational environment, such as from one platform to another, which can require tests associated with the new environment as well as of the changed software, or tests of data conversion when data from another application is migrated into the system being maintained.\n\n- Retirement, such as when an application reaches the end of its life. When a system is retired, this can require testing of data archiving if long data retention periods are required. Testing of restore and retrieval procedures after archiving may also be needed in the event that certain data is required during the archiving period."
           }
          },
@@ -1431,7 +1431,7 @@ window.ISTQB_DATA = {
     {
      "num": "3",
      "title": {
-      "vi": "",
+      "vi": "Kiểm thử tĩnh",
       "en": "Static Testing"
      },
      "minutes": 80,
@@ -1439,7 +1439,7 @@ window.ISTQB_DATA = {
       {
        "code": "3.1",
        "title": {
-        "vi": "",
+        "vi": "Cơ sở kiểm thử tĩnh",
         "en": "Static Testing Basics"
        },
        "los": [
@@ -1447,17 +1447,17 @@ window.ISTQB_DATA = {
          "code": "3.1.1",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhận biết các loại sản phẩm công việc (work product) có thể được kiểm tra bằng kiểm thử tĩnh (static testing)",
           "en": "Recognize types of work products that can be examined by static testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Sản phẩm công việc có thể kiểm tra bằng kiểm thử tĩnh",
            "en": "Work Products Examinable by Static Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Hầu như mọi sản phẩm công việc đều có thể được kiểm tra bằng kiểm thử tĩnh. Ví dụ bao gồm tài liệu đặc tả yêu cầu, mã nguồn, kế hoạch kiểm thử, ca kiểm thử, mục product backlog, charter kiểm thử, tài liệu dự án, hợp đồng và các mô hình.\n\nBất kỳ sản phẩm công việc nào có thể đọc và hiểu được đều có thể là đối tượng của một buổi rà soát (review). Tuy nhiên, đối với phân tích tĩnh (static analysis), sản phẩm công việc cần có cấu trúc để đối chiếu (ví dụ: mô hình, mã nguồn hoặc văn bản có cú pháp hình thức).\n\nCác sản phẩm công việc không phù hợp với kiểm thử tĩnh gồm những sản phẩm khó để con người diễn giải và không nên được phân tích bằng công cụ (ví dụ: mã thực thi của bên thứ ba vì lý do pháp lý).",
            "en": "Almost any work product can be examined using static testing. Examples include requirement specification documents, source code, test plans, test cases, product backlog items, test charters, project documentation, contracts and models.\n\nAny work product that can be read and understood can be the subject of a review. However, for static analysis, work products need a structure against which they can be checked (e.g., models, code or text with a formal syntax).\n\nWork products that are not appropriate for static testing include those that are difficult to interpret by human beings and that should not be analyzed by tools (e.g., 3rd party executable code due to legal reasons)."
           }
          },
@@ -1502,17 +1502,17 @@ window.ISTQB_DATA = {
          "code": "3.1.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích giá trị của kiểm thử tĩnh (static testing)",
           "en": "Explain the value of static testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Giá trị của kiểm thử tĩnh",
            "en": "Value of Static Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử tĩnh có thể phát hiện khuyết tật (defect) ở các giai đoạn sớm nhất của SDLC, đáp ứng nguyên tắc kiểm thử sớm (xem mục 1.3). Nó cũng có thể xác định những khuyết tật mà kiểm thử động (dynamic testing) không phát hiện được (ví dụ: mã không thể truy cập, mẫu thiết kế không được triển khai đúng như mong muốn, khuyết tật trong các sản phẩm công việc không thực thi được).\n\nKiểm thử tĩnh giúp đánh giá chất lượng của sản phẩm công việc và xây dựng niềm tin vào chúng. Bằng cách xác minh các yêu cầu đã được tài liệu hóa, các bên liên quan (stakeholder) cũng có thể đảm bảo rằng những yêu cầu này phản ánh đúng nhu cầu thực tế của họ. Vì kiểm thử tĩnh có thể thực hiện sớm trong SDLC, nên có thể hình thành một sự hiểu biết chung giữa các bên liên quan. Việc giao tiếp giữa các bên liên quan cũng được cải thiện. Vì lý do này, nên mời nhiều nhóm bên liên quan khác nhau tham gia vào kiểm thử tĩnh.\n\nMặc dù rà soát có thể tốn kém khi triển khai, nhưng tổng chi phí dự án thường thấp hơn nhiều so với khi không thực hiện rà soát, vì ít thời gian và công sức hơn phải dành cho việc sửa khuyết tật về sau trong dự án.\n\nMột số khuyết tật mã có thể được phát hiện bằng phân tích tĩnh hiệu quả hơn so với kiểm thử động, thường dẫn đến ít khuyết tật mã hơn và tổng công sức phát triển thấp hơn.",
            "en": "Static testing can detect defects in the earliest phases of the SDLC, fulfilling the principle of early testing (see section 1.3). It can also identify defects which cannot be detected by dynamic testing (e.g., unreachable code, design patterns not implemented as desired, defects in non-executable work products).\n\nStatic testing provides the ability to evaluate the quality of, and to build confidence in work products. By verifying the documented requirements, the stakeholders can also make sure that these requirements describe their actual needs. Since static testing can be performed early in the SDLC, a shared understanding can be created among the involved stakeholders. Communication will also be improved between the involved stakeholders. For this reason, it is recommended to involve a wide variety of stakeholders in static testing.\n\nEven though reviews can be costly to implement, the overall project costs are usually much lower than when no reviews are performed because less time and effort needs to be spent on fixing defects later in the project.\n\nCertain code defects can be detected using static analysis more efficiently than in dynamic testing, usually resulting in both fewer code defects and a lower overall development effort."
           }
          },
@@ -1557,17 +1557,17 @@ window.ISTQB_DATA = {
          "code": "3.1.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "So sánh và đối chiếu kiểm thử tĩnh (static testing) và kiểm thử động (dynamic testing)",
           "en": "Compare and contrast static testing and dynamic testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Sự khác biệt giữa kiểm thử tĩnh và kiểm thử động",
            "en": "Differences between Static Testing and Dynamic Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử tĩnh và kiểm thử động bổ sung cho nhau. Chúng có những mục tiêu tương tự, chẳng hạn như hỗ trợ phát hiện khuyết tật trong sản phẩm công việc (xem mục 1.1.1), nhưng cũng có một số khác biệt, chẳng hạn:\n\n- Kiểm thử tĩnh và kiểm thử động (kèm phân tích sự cố) đều có thể dẫn đến việc phát hiện khuyết tật; tuy nhiên, có một số loại khuyết tật chỉ có thể được tìm thấy bằng kiểm thử tĩnh hoặc chỉ bằng kiểm thử động.\n\n- Kiểm thử tĩnh tìm khuyết tật một cách trực tiếp, trong khi kiểm thử động gây ra sự cố, từ đó khuyết tật liên quan được xác định qua phân tích tiếp theo.\n\n- Kiểm thử tĩnh có thể dễ dàng phát hiện hơn các khuyết tật nằm trên những đường đi trong mã ít khi được thực thi hoặc khó tiếp cận bằng kiểm thử động.\n\n- Kiểm thử tĩnh có thể áp dụng cho sản phẩm công việc không thực thi được, trong khi kiểm thử động chỉ có thể áp dụng cho sản phẩm công việc thực thi được.\n\n- Kiểm thử tĩnh có thể dùng để đo các đặc tính chất lượng không phụ thuộc vào việc thực thi mã (ví dụ: khả năng bảo trì), trong khi kiểm thử động có thể dùng để đo các đặc tính chất lượng phụ thuộc vào việc thực thi mã (ví dụ: hiệu suất).\n\nCác khuyết tật điển hình dễ hơn hoặc rẻ hơn để tìm thấy bằng kiểm thử tĩnh bao gồm:\n\n- Khuyết tật trong yêu cầu (ví dụ: không nhất quán, mơ hồ, mâu thuẫn, thiếu sót, không chính xác, trùng lặp).\n\n- Khuyết tật thiết kế (ví dụ: cấu trúc cơ sở dữ liệu kém hiệu quả, phân mô-đun kém).\n\n- Một số loại khuyết tật mã (ví dụ: biến có giá trị không xác định, biến chưa khai báo, mã không thể truy cập hoặc bị trùng lặp, độ phức tạp mã quá mức).\n\n- Sai lệch so với tiêu chuẩn (ví dụ: không tuân thủ quy ước đặt tên trong tiêu chuẩn viết mã).\n\n- Đặc tả giao diện không chính xác (ví dụ: số lượng, kiểu hoặc thứ tự tham số không khớp nhau).\n\n- Một số loại lỗ hổng bảo mật cụ thể (ví dụ: tràn bộ đệm (buffer overflow)).\n\n- Thiếu sót hoặc không chính xác trong độ bao phủ cơ sở kiểm thử (ví dụ: thiếu ca kiểm thử cho một tiêu chí chấp nhận).",
            "en": "Static testing and dynamic testing practices complement each other. They have similar objectives, such as supporting the detection of defects in work products (see section 1.1.1), but there are also some differences, such as:\n\n- Static testing and dynamic testing (with analysis of failures) can both lead to the detection of defects, however there are some defect types that can only be found by either static or dynamic testing.\n\n- Static testing finds defects directly, while dynamic testing causes failures from which the associated defects are determined through subsequent analysis\n\n- Static testing may more easily detect defects that lay on paths through the code that are rarely executed or hard to reach using dynamic testing\n\n- Static testing can be applied to non-executable work products, while dynamic testing can only be applied to executable work products\n\n- Static testing can be used to measure quality characteristics that are not dependent on executing code (e.g., maintainability), while dynamic testing can be used to measure quality characteristics that are dependent on executing code (e.g., performance efficiency)\n\nTypical defects that are easier and/or cheaper to find through static testing include:\n\n- Defects in requirements (e.g., inconsistencies, ambiguities, contradictions, omissions, inaccuracies, duplications)\n\n- Design defects (e.g., inefficient database structures, poor modularization)\n\n- Certain types of coding defects (e.g., variables with undefined values, undeclared variables, unreachable or duplicated code, excessive code complexity)\n\n- Deviations from standards (e.g., lack of adherence to naming conventions in coding standards)\n\n- Incorrect interface specifications (e.g., mismatched number, type or order of parameters)\n\n- Specific types of security vulnerabilities (e.g., buffer overflows)\n\n- Gaps or inaccuracies in test basis coverage (e.g., missing tests for an acceptance criterion)"
           }
          },
@@ -1613,7 +1613,7 @@ window.ISTQB_DATA = {
       {
        "code": "3.2",
        "title": {
-        "vi": "",
+        "vi": "Quy trình phản hồi và rà soát",
         "en": "Feedback and Review Process"
        },
        "los": [
@@ -1621,17 +1621,17 @@ window.ISTQB_DATA = {
          "code": "3.2.1",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nêu lợi ích của việc nhận phản hồi sớm và thường xuyên từ các bên liên quan",
           "en": "Identify the benefits of early and frequent stakeholder feedback"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Lợi ích của phản hồi sớm và thường xuyên từ các bên liên quan",
            "en": "Benefits of Early and Frequent Stakeholder Feedback"
           },
           "md": {
-           "vi": "",
+           "vi": "Phản hồi sớm và thường xuyên cho phép truyền đạt kịp thời các vấn đề tiềm ẩn về chất lượng. Nếu các bên liên quan ít tham gia trong suốt SDLC, sản phẩm đang phát triển có thể không đáp ứng được tầm nhìn ban đầu hoặc hiện tại của họ. Việc không giao được đúng những gì bên liên quan mong muốn có thể dẫn đến làm lại tốn kém, trễ hạn, đổ lỗi cho nhau, và thậm chí khiến dự án thất bại hoàn toàn. Phản hồi thường xuyên từ bên liên quan trong suốt SDLC có thể ngăn ngừa hiểu lầm về yêu cầu và đảm bảo rằng các thay đổi yêu cầu được hiểu và thực hiện sớm hơn. Điều này giúp nhóm phát triển hiểu rõ hơn những gì họ đang xây dựng. Nó cho phép họ tập trung vào các tính năng mang lại giá trị lớn nhất cho bên liên quan và có tác động tích cực nhất đến các rủi ro đã xác định.",
            "en": "Early and frequent feedback allows for the early communication of potential quality problems. If there is little stakeholder involvement during the SDLC, the product being developed might not meet the stakeholder’s original or current vision. A failure to deliver what the stakeholder wants can result in costly rework, missed deadlines, blame games, and might even lead to complete project failure. Frequent stakeholder feedback throughout the SDLC can prevent misunderstandings about requirements and ensure that changes to requirements are understood and implemented earlier. This helps the development team to improve their understanding of what they are building. It allows them to focus on those features that deliver the most value to the stakeholders and that have the most positive impact on identified risks."
           }
          },
@@ -1676,17 +1676,17 @@ window.ISTQB_DATA = {
          "code": "3.2.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt các hoạt động của quy trình rà soát",
           "en": "Summarize the activities of the review process"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các hoạt động của quy trình rà soát",
            "en": "Review Process Activities"
           },
           "md": {
-           "vi": "",
+           "vi": "Tiêu chuẩn ISO/IEC 20246 định nghĩa một quy trình rà soát chung, cung cấp một khung có cấu trúc nhưng linh hoạt, từ đó có thể tùy chỉnh thành quy trình rà soát cụ thể cho từng tình huống. Nếu yêu cầu rà soát mang tính chính thức hơn, thì cần thêm nhiều công việc được mô tả cho các hoạt động khác nhau. Kích thước của nhiều sản phẩm công việc quá lớn để có thể được bao phủ bởi một lần rà soát duy nhất. Quy trình rà soát có thể được gọi nhiều lần để hoàn thành việc rà soát toàn bộ sản phẩm công việc. Các hoạt động trong quy trình rà soát gồm:\n\n- Lập kế hoạch (Planning). Trong giai đoạn lập kế hoạch, phạm vi rà soát phải được xác định, bao gồm mục đích, sản phẩm công việc cần rà soát, các đặc tính chất lượng cần đánh giá, các lĩnh vực cần tập trung, tiêu chí thoát, thông tin hỗ trợ như tiêu chuẩn, công sức và khung thời gian cho buổi rà soát.\n\n- Khởi động rà soát (Review initiation). Trong giai đoạn khởi động, mục tiêu là đảm bảo mọi người và mọi thứ liên quan đã sẵn sàng để bắt đầu rà soát. Điều này bao gồm việc đảm bảo mọi người tham gia đều có quyền truy cập vào sản phẩm công việc đang được rà soát, hiểu vai trò và trách nhiệm của mình, và nhận được mọi thứ cần thiết để thực hiện rà soát.\n\n- Rà soát cá nhân (Individual review). Mỗi người rà soát thực hiện đánh giá cá nhân để đánh giá chất lượng của sản phẩm công việc đang được rà soát, và để xác định các điểm bất thường (anomaly), khuyến nghị và câu hỏi bằng cách áp dụng một hoặc nhiều kỹ thuật rà soát (ví dụ: rà soát dựa trên checklist, rà soát dựa trên kịch bản). Các\n\nTiêu chuẩn ISO/IEC 20246 cung cấp thêm chi tiết về các kỹ thuật rà soát khác nhau. Người rà soát ghi lại tất cả các điểm bất thường, khuyến nghị và câu hỏi đã xác định.\n\n- Giao tiếp và phân tích (Communication and analysis). Vì các điểm bất thường được xác định trong quá trình rà soát không nhất thiết là khuyết tật, nên tất cả các điểm bất thường này cần được phân tích và thảo luận. Với mỗi điểm bất thường, cần quyết định trạng thái, quyền sở hữu và các hành động cần thực hiện. Việc này thường được thực hiện trong một cuộc họp rà soát, trong đó người tham gia cũng quyết định mức chất lượng của sản phẩm công việc được rà soát và các hành động tiếp theo cần thực hiện. Có thể cần một buổi rà soát tiếp theo để hoàn thành các hành động.\n\n- Sửa chữa và báo cáo (Fixing and reporting). Với mỗi khuyết tật, cần tạo một báo cáo khuyết tật để các hành động khắc phục có thể được theo dõi. Khi đạt đến tiêu chí thoát, sản phẩm công việc có thể được chấp nhận.\n\nKết quả rà soát được báo cáo.",
            "en": "The ISO/IEC 20246 standard defines a generic review process that provides a structured but flexible framework from which a specific review process may be tailored to a particular situation. If the required review is more formal, then more of the tasks described for the different activities will be needed. The size of many work products makes them too large to be covered by a single review. The review process may be invoked multiple times to complete the review for the entire work product. The activities in the review process are:\n\n- Planning. During the planning phase, the scope of the review, which comprises the purpose, the work product to be reviewed, quality characteristics to be evaluated, areas to focus on, exit criteria, supporting information such as standards, effort and the timeframes for the review, shall be defined.\n\n- Review initiation. During review initiation, the goal is to make sure that everyone and everything involved is prepared to start the review. This includes making sure that every participant has access to the work product under review, understands their role and responsibilities and receives everything needed to perform the review.\n\n- Individual review. Every reviewer performs an individual review to assess the quality of the work product under review, and to identify anomalies, recommendations, and questions by applying one or more review techniques (e.g., checklist-based reviewing, scenario-based reviewing). The\n\nISO/IEC 20246 standard provides more depth on different review techniques. The reviewers log all their identified anomalies, recommendations, and questions.\n\n- Communication and analysis. Since the anomalies identified during a review are not necessarily defects, all these anomalies need to be analyzed and discussed. For every anomaly, the decision should be made on its status, ownership and required actions. This is typically done in a review meeting, during which the participants also decide what the quality level of reviewed work product is and what follow-up actions are required. A follow-up review may be required to complete actions.\n\n- Fixing and reporting. For every defect, a defect report should be created so that corrective actions can be followed up. Once the exit criteria are reached, the work product can be accepted.\n\nThe review results are reported."
           }
          },
@@ -1731,17 +1731,17 @@ window.ISTQB_DATA = {
          "code": "3.2.3",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhớ lại các trách nhiệm được giao cho các vai trò chính khi thực hiện rà soát",
           "en": "Recall which responsibilities are assigned to the principal roles when performing reviews"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Trách nhiệm của các vai trò chính khi thực hiện rà soát",
            "en": "Roles and Responsibilities in Reviews"
           },
           "md": {
-           "vi": "",
+           "vi": "Rà soát có sự tham gia của nhiều bên liên quan, và những người này có thể đảm nhận nhiều vai trò. Các vai trò chính và trách nhiệm của họ là:\n\n- Quản lý (Manager) – quyết định những gì cần rà soát và cung cấp nguồn lực, như nhân sự và thời gian cho buổi rà soát.\n\n- Tác giả (Author) – tạo ra và sửa sản phẩm công việc được rà soát.\n\n- Người điều phối (Moderator, còn gọi là facilitator) – đảm bảo các buổi họp rà soát được điều hành hiệu quả, bao gồm hòa giải, quản lý thời gian và tạo ra một môi trường rà soát an toàn, nơi mọi người có thể phát biểu tự do.\n\n- Thư ký ghi chép (Scribe, còn gọi là recorder) – tổng hợp các điểm bất thường từ người rà soát và ghi lại thông tin rà soát, chẳng hạn như các quyết định và các điểm bất thường mới được phát hiện trong buổi họp rà soát.\n\n- Người rà soát (Reviewer) – thực hiện rà soát. Người rà soát có thể là người đang làm việc trong dự án, một chuyên gia trong lĩnh vực, hoặc bất kỳ bên liên quan nào khác.\n\n- Trưởng nhóm rà soát (Review leader) – chịu trách nhiệm tổng thể về buổi rà soát, chẳng hạn như quyết định ai sẽ tham gia, và tổ chức thời điểm và địa điểm rà soát.\n\nCác vai trò chi tiết hơn khác cũng có thể tồn tại, như được mô tả trong tiêu chuẩn ISO/IEC 20246.",
            "en": "Reviews involve various stakeholders, who may take on several roles. The principal roles and their responsibilities are:\n\n- Manager – decides what is to be reviewed and provides resources, such as staff and time for the review\n\n- Author – creates and fixes the work product under review\n\n- Moderator (also known as the facilitator) – ensures the effective running of review meetings, including mediation, time management, and a safe review environment in which everyone can speak freely\n\n- Scribe (also known as recorder) – collates anomalies from reviewers and records review information, such as decisions and new anomalies found during the review meeting\n\n- Reviewer – performs reviews. A reviewer may be someone working on the project, a subject matter expert, or any other stakeholder\n\n- Review leader – takes overall responsibility for the review such as deciding who will be involved, and organizing when and where the review will take place\n\nOther, more detailed roles are possible, as described in the ISO/IEC 20246 standard."
           }
          },
@@ -1786,17 +1786,17 @@ window.ISTQB_DATA = {
          "code": "3.2.4",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "So sánh và đối chiếu các loại rà soát khác nhau",
           "en": "Compare and contrast the different review types"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các loại rà soát",
            "en": "Review Types"
           },
           "md": {
-           "vi": "",
+           "vi": "Có nhiều loại rà soát, từ rà soát không chính thức đến rà soát chính thức. Mức độ chính thức cần thiết phụ thuộc vào các yếu tố như SDLC đang được tuân theo, mức độ trưởng thành của quy trình phát triển, mức độ quan trọng và độ phức tạp của sản phẩm công việc được rà soát, các yêu cầu pháp lý hoặc quy định, và nhu cầu về dấu vết kiểm toán (audit trail). Cùng một sản phẩm công việc có thể được rà soát bằng các loại rà soát khác nhau, ví dụ: trước tiên là rà soát không chính thức, sau đó là rà soát chính thức hơn.\n\nViệc chọn đúng loại rà soát là chìa khóa để đạt được các mục tiêu rà soát cần thiết (xem mục 3.2.5). Việc lựa chọn không chỉ dựa trên mục tiêu, mà còn dựa trên các yếu tố như nhu cầu dự án, nguồn lực sẵn có, loại sản phẩm công việc và rủi ro, lĩnh vực nghiệp vụ, và văn hóa công ty.\n\nMột số loại rà soát thường được sử dụng là:\n\n- Rà soát không chính thức (Informal review). Rà soát không chính thức không tuân theo quy trình xác định và không yêu cầu đầu ra được tài liệu hóa chính thức. Mục tiêu chính là phát hiện các điểm bất thường.\n\n- Đi qua (walkthrough). Walkthrough do tác giả dẫn dắt, có thể phục vụ nhiều mục tiêu, như đánh giá chất lượng và xây dựng niềm tin vào sản phẩm công việc, đào tạo người rà soát, đạt được sự đồng thuận, tạo ra ý tưởng mới, thúc đẩy và giúp tác giả cải thiện, và phát hiện các điểm bất thường. Người rà soát có thể thực hiện đánh giá cá nhân trước walkthrough, nhưng điều này không bắt buộc.\n\n- Rà soát kỹ thuật (Technical Review). Rà soát kỹ thuật được thực hiện bởi những người rà soát có chuyên môn kỹ thuật và được dẫn dắt bởi người điều phối. Mục tiêu của rà soát kỹ thuật là đạt được sự đồng thuận và đưa ra quyết định về một vấn đề kỹ thuật, nhưng cũng để phát hiện các điểm bất thường, đánh giá chất lượng và xây dựng niềm tin vào sản phẩm công việc, tạo ra ý tưởng mới, và thúc đẩy cũng như giúp tác giả cải thiện.\n\n- Thanh tra (Inspection). Vì thanh tra là loại rà soát chính thức nhất, nó tuân theo toàn bộ quy trình chung (xem mục 3.2.2). Mục tiêu chính là tìm ra số lượng điểm bất thường tối đa.\n\nCác mục tiêu khác là đánh giá chất lượng, xây dựng niềm tin vào sản phẩm công việc, và thúc đẩy cũng như giúp tác giả cải thiện. Các chỉ số (metric) được thu thập và sử dụng để cải thiện SDLC, bao gồm cả quy trình thanh tra. Trong thanh tra, tác giả không thể đảm nhiệm vai trò trưởng nhóm rà soát hoặc thư ký ghi chép.",
            "en": "There exist many review types ranging from informal reviews to formal reviews. The required level of formality depends on factors such as the SDLC being followed, the maturity of the development process, the criticality and complexity of the work product being reviewed, legal or regulatory requirements, and the need for an audit trail. The same work product can be reviewed with different review types, e.g., first an informal one and later a more formal one.\n\nSelecting the right review type is key to achieving the required review objectives (see section 3.2.5). The selection is not only based on the objectives, but also on factors such as the project needs, available resources, work product type and risks, business domain, and company culture.\n\nSome commonly used review types are:\n\n- Informal review. Informal reviews do not follow a defined process and do not require a formal documented output. The main objective is detecting anomalies.\n\n- Walkthrough. A walkthrough, which is led by the author, can serve many objectives, such as evaluating quality and building confidence in the work product, educating reviewers, gaining consensus, generating new ideas, motivating and enabling authors to improve and detecting anomalies. Reviewers might perform an individual review before the walkthrough, but this is not required.\n\n- Technical Review. A technical review is performed by technically qualified reviewers and led by a moderator. The objectives of a technical review are to gain consensus and make decisions regarding a technical problem, but also to detect anomalies, evaluate quality and build confidence in the work product, generate new ideas, and to motivate and enable authors to improve.\n\n- Inspection. As inspections are the most formal type of review, they follow the complete generic process (see section 3.2.2). The main objective is to find the maximum number of anomalies.\n\nOther objectives are to evaluate quality, build confidence in the work product, and to motivate and enable authors to improve. Metrics are collected and used to improve the SDLC, including the inspection process. In inspections, the author cannot act as the review leader or scribe."
           }
          },
@@ -1841,17 +1841,17 @@ window.ISTQB_DATA = {
          "code": "3.2.5",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhớ lại các yếu tố góp phần vào thành công của rà soát",
           "en": "Recall the factors that contribute to a successful review"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các yếu tố thành công của rà soát",
            "en": "Success Factors for Reviews"
           },
           "md": {
-           "vi": "",
+           "vi": "Có một số yếu tố quyết định sự thành công của rà soát, bao gồm:\n\n- Xác định mục tiêu rõ ràng và tiêu chí thoát có thể đo lường được. Việc đánh giá người tham gia không bao giờ được là một mục tiêu.\n\n- Chọn loại rà soát phù hợp để đạt được các mục tiêu đã đề ra, và phù hợp với loại sản phẩm công việc, người tham gia rà soát, nhu cầu và bối cảnh của dự án.\n\n- Thực hiện rà soát trên các phần nhỏ, để người rà soát không bị mất tập trung trong quá trình đánh giá cá nhân và/hoặc trong buổi họp rà soát (nếu có).\n\n- Cung cấp phản hồi từ rà soát cho các bên liên quan và tác giả để họ có thể cải thiện sản phẩm và hoạt động của mình (xem mục 3.2.1).\n\n- Dành đủ thời gian để người tham gia chuẩn bị cho buổi rà soát.\n\n- Có sự hỗ trợ từ ban quản lý đối với quy trình rà soát.\n\n- Biến rà soát thành một phần văn hóa của tổ chức, để thúc đẩy học hỏi và cải tiến quy trình.\n\n- Đào tạo đầy đủ cho tất cả người tham gia để họ biết cách thực hiện vai trò của mình.\n\n- Điều phối (facilitating) các buổi họp.",
            "en": "There are several factors that determine the success of reviews, which include:\n\n- Defining clear objectives and measurable exit criteria. Evaluation of participants should never be an objective\n\n- Choosing the appropriate review type to achieve the given objectives, and to suit the type of work product, the review participants, the project needs and context\n\n- Performing reviews on small chunks, so that reviewers do not lose concentration during an individual review and/or the review meeting (when held)\n\n- Providing feedback from reviews to stakeholders and authors so they can improve the product and their activities (see section 3.2.1)\n\n- Providing adequate time to participants to prepare for the review\n\n- Support from management for the review process\n\n- Making reviews part of the organization’s culture, to promote learning and process improvement\n\n- Providing adequate training for all participants so they know how to fulfil their role\n\n- Facilitating meetings"
           }
          },
@@ -1899,7 +1899,7 @@ window.ISTQB_DATA = {
     {
      "num": "4",
      "title": {
-      "vi": "",
+      "vi": "Phân tích và thiết kế kiểm thử",
       "en": "Test Analysis and Design"
      },
      "minutes": 390,
@@ -1907,7 +1907,7 @@ window.ISTQB_DATA = {
       {
        "code": "4.1",
        "title": {
-        "vi": "",
+        "vi": "Tổng quan kỹ thuật kiểm thử",
         "en": "Test Techniques Overview"
        },
        "los": [
@@ -1915,17 +1915,17 @@ window.ISTQB_DATA = {
          "code": "4.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt kỹ thuật kiểm thử hộp đen (black-box), kỹ thuật kiểm thử hộp trắng (white-box) và kỹ thuật kiểm thử dựa trên kinh nghiệm (experience-based)",
           "en": "Distinguish black-box test techniques, white-box test techniques and experience-based test techniques"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tổng quan về kỹ thuật kiểm thử",
            "en": "Test Techniques Overview"
           },
           "md": {
-           "vi": "",
+           "vi": "Kỹ thuật kiểm thử hỗ trợ người kiểm thử trong phân tích kiểm thử (kiểm thử cái gì) và thiết kế kiểm thử (kiểm thử như thế nào). Kỹ thuật kiểm thử giúp xây dựng một tập ca kiểm thử tương đối nhỏ nhưng đủ, theo cách có hệ thống. Chúng cũng giúp người kiểm thử xác định điều kiện kiểm thử, nhận diện các mục bao phủ (coverage item) và nhận diện dữ liệu kiểm thử trong quá trình phân tích và thiết kế kiểm thử. Thông tin thêm về kỹ thuật kiểm thử có thể tìm thấy trong tiêu chuẩn ISO/IEC/IEEE 29119-4 và trong (Beizer 1990, Craig 2002, Copeland 2004, Koomen 2006, Jorgensen 2014, Ammann 2016, Forgács 2019).\n\nTrong syllabus này, kỹ thuật kiểm thử được phân loại thành hộp đen, hộp trắng và dựa trên kinh nghiệm. Kỹ thuật kiểm thử hộp đen (còn gọi là kỹ thuật dựa trên đặc tả) dựa trên việc phân tích hành vi được đặc tả của đối tượng kiểm thử mà không tham chiếu đến cấu trúc bên trong của nó. Do đó, các ca kiểm thử không phụ thuộc vào cách phần mềm được cài đặt. Vì vậy, nếu việc cài đặt thay đổi nhưng hành vi yêu cầu vẫn giữ nguyên, thì các ca kiểm thử vẫn hữu ích. Kỹ thuật kiểm thử hộp trắng (còn gọi là kỹ thuật dựa trên cấu trúc) dựa trên việc phân tích cấu trúc bên trong và cách xử lý của đối tượng kiểm thử. Vì các ca kiểm thử phụ thuộc vào cách phần mềm được thiết kế, chúng chỉ có thể được tạo ra sau khi thiết kế hoặc cài đặt đối tượng kiểm thử. Kỹ thuật kiểm thử dựa trên kinh nghiệm sử dụng hiệu quả kiến thức và kinh nghiệm của người kiểm thử để thiết kế và triển khai ca kiểm thử. Hiệu quả của các kỹ thuật này phụ thuộc nhiều vào kỹ năng của người kiểm thử. Kỹ thuật kiểm thử dựa trên kinh nghiệm có thể phát hiện những khuyết tật mà kỹ thuật hộp đen và hộp trắng có thể bỏ sót. Do đó, kỹ thuật dựa trên kinh nghiệm bổ sung cho kỹ thuật hộp đen và hộp trắng.",
            "en": "Test techniques support the tester in test analysis (what to test) and in test design (how to test). Test techniques help to develop a relatively small, but sufficient, set of test cases in a systematic way. Test techniques also help the tester to define test conditions, identify coverage items, and identify test data during the test analysis and design. Further information on test techniques can be found in the ISO/IEC/IEEE 29119-4 standard, and in (Beizer 1990, Craig 2002, Copeland 2004, Koomen 2006, Jorgensen 2014, Ammann 2016, Forgács 2019).\n\nIn this syllabus, test techniques are classified as black-box, white-box, and experience-based. Black-box test techniques (also known as specification-based techniques) are based on an analysis of the specified behavior of the test object without reference to its internal structure. Therefore, the test cases are independent of how the software is implemented. Consequently, if the implementation changes, but the required behavior stays the same, then the test cases are still useful. White-box test techniques (also known as structure-based techniques) are based on an analysis of the test object’s internal structure and processing. As the test cases are dependent on how the software is designed, they can only be created after the design or implementation of the test object. Experience-based test techniques effectively use the knowledge and experience of testers for the design and implementation of test cases. The effectiveness of these test techniques depends heavily on the tester’s skills. Experience-based test techniques can detect defects that may be missed using the black-box test techniques and white-box test techniques. Hence, experience-based test techniques are complementary to the black-box test techniques and white-box test techniques."
           }
          },
@@ -1971,7 +1971,7 @@ window.ISTQB_DATA = {
       {
        "code": "4.2",
        "title": {
-        "vi": "",
+        "vi": "Kỹ thuật kiểm thử hộp đen",
         "en": "Black-box Test Techniques"
        },
        "los": [
@@ -1979,17 +1979,17 @@ window.ISTQB_DATA = {
          "code": "4.2.1",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Sử dụng phân vùng tương đương (equivalence partitioning) để suy ra ca kiểm thử",
           "en": "Use equivalence partitioning to derive test cases"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Phân vùng tương đương",
            "en": "Equivalence Partitioning"
           },
           "md": {
-           "vi": "",
+           "vi": "Phân vùng tương đương (equivalence partitioning, EP) chia dữ liệu thành các phân vùng (gọi là phân vùng tương đương) dựa trên kỳ vọng rằng tất cả các phần tử trong một phân vùng sẽ được đối tượng kiểm thử xử lý giống nhau. Lý thuyết đằng sau kỹ thuật này là: nếu một ca kiểm thử kiểm tra một giá trị trong một phân vùng tương đương và phát hiện được khuyết tật, thì khuyết tật này cũng sẽ được phát hiện bởi các ca kiểm thử kiểm tra bất kỳ giá trị nào khác trong cùng phân vùng. Do đó, chỉ cần một ca kiểm thử cho mỗi phân vùng là đủ.\n\nCó thể xác định phân vùng tương đương cho bất kỳ phần tử dữ liệu nào liên quan đến đối tượng kiểm thử, bao gồm đầu vào, đầu ra, mục cấu hình, giá trị nội bộ, giá trị liên quan đến thời gian và tham số giao diện. Các phân vùng có thể liên tục hoặc rời rạc, có thứ tự hoặc không có thứ tự, hữu hạn hoặc vô hạn. Các phân vùng không được chồng lấn lên nhau và phải là tập không rỗng.\n\nĐối với các mục kiểm thử đơn giản, EP có thể dễ dàng, nhưng trong thực tế, việc hiểu cách đối tượng kiểm thử xử lý các giá trị khác nhau thường phức tạp. Vì vậy, việc phân vùng cần được thực hiện cẩn thận. Phân vùng chứa các giá trị hợp lệ được gọi là phân vùng hợp lệ. Phân vùng chứa các giá trị không hợp lệ được gọi là phân vùng không hợp lệ. Định nghĩa về giá trị hợp lệ và không hợp lệ có thể khác nhau giữa các nhóm và tổ chức. Ví dụ, giá trị hợp lệ có thể được hiểu là những giá trị cần được đối tượng kiểm thử xử lý, hoặc là những giá trị mà đặc tả đối tượng kiểm thử quy định cách xử lý. Giá trị không hợp lệ có thể được hiểu là những giá trị cần bị đối tượng kiểm thử bỏ qua hoặc từ chối, hoặc là những giá trị mà đặc tả đối tượng kiểm thử không quy định cách xử lý.\n\nTrong EP, các mục bao phủ là các phân vùng tương đương. Để đạt độ bao phủ 100% với kỹ thuật này, các ca kiểm thử phải thực hiện tất cả các phân vùng đã xác định (bao gồm cả phân vùng không hợp lệ) bằng cách bao phủ mỗi phân vùng ít nhất một lần. Độ bao phủ được đo bằng số phân vùng được thực hiện bởi ít nhất một ca kiểm thử, chia cho tổng số phân vùng đã xác định, và được biểu diễn dưới dạng phần trăm. Nhiều mục kiểm thử bao gồm nhiều tập phân vùng (ví dụ: mục kiểm thử có nhiều hơn một tham số đầu vào), nghĩa là một ca kiểm thử sẽ bao phủ các phân vùng từ các tập phân vùng khác nhau. Tiêu chí bao phủ đơn giản nhất trong trường hợp có nhiều tập phân vùng được gọi là độ bao phủ Each Choice (Ammann 2016). Độ bao phủ Each Choice yêu cầu các ca kiểm thử thực hiện mỗi phân vùng từ mỗi tập phân vùng ít nhất một lần. Độ bao phủ Each Choice không xét đến các tổ hợp của các phân vùng.",
            "en": "Equivalence Partitioning (EP) divides data into partitions (known as equivalence partitions) based on the expectation that all the elements of a given partition are to be processed in the same way by the test object. The theory behind this technique is that if a test case, that tests one value from an equivalence partition, detects a defect, this defect should also be detected by test cases that test any other value from the same partition. Therefore, one test for each partition is sufficient.\n\nEquivalence partitions can be identified for any data element related to the test object, including inputs, outputs, configuration items, internal values, time-related values, and interface parameters. The partitions may be continuous or discrete, ordered or unordered, finite or infinite. The partitions must not overlap and must be non-empty sets.\n\nFor simple test items, EP can be easy, but in practice, understanding how the test object will treat different values is often complicated. Therefore, partitioning should be done with care. A partition containing valid values is called a valid partition. A partition containing invalid values is called an invalid partition. The definitions of valid and invalid values may vary among teams and organizations. For example, valid values may be interpreted as those that should be processed by the test object or as those for which the specification defines their processing. Invalid values may be interpreted as those that should be ignored or rejected by the test object or as those for which no processing is defined in the test object specification.\n\nIn EP, the coverage items are the equivalence partitions. To achieve 100% coverage with this test technique, test cases must exercise all identified partitions (including invalid partitions) by covering each partition at least once. Coverage is measured as the number of partitions exercised by at least one test case, divided by the total number of identified partitions, and is expressed as a percentage. Many test items include multiple sets of partitions (e.g., test items with more than one input parameter), which means that a test case will cover partitions from different sets of partitions. The simplest coverage criterion in the case of multiple sets of partitions is called Each Choice coverage (Ammann 2016). Each Choice coverage requires test cases to exercise each partition from each set of partitions at least once. Each Choice coverage does not take into account combinations of partitions."
           }
          },
@@ -2034,17 +2034,17 @@ window.ISTQB_DATA = {
          "code": "4.2.2",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Sử dụng phân tích giá trị biên (boundary value analysis) để suy ra ca kiểm thử",
           "en": "Use boundary value analysis to derive test cases"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Phân tích giá trị biên",
            "en": "Boundary Value Analysis"
           },
           "md": {
-           "vi": "",
+           "vi": "Phân tích giá trị biên (boundary value analysis, BVA) là kỹ thuật kiểm thử dựa trên việc kiểm tra các biên của phân vùng tương đương. Do đó, BVA chỉ có thể được sử dụng cho các phân vùng có thứ tự. Giá trị nhỏ nhất và lớn nhất của một phân vùng là các giá trị biên của nó. Trong trường hợp BVA, nếu hai phần tử thuộc cùng một phân vùng, thì tất cả các phần tử nằm giữa chúng cũng phải thuộc phân vùng đó.\n\nBVA tập trung vào các giá trị biên của phân vùng vì lập trình viên dễ mắc lỗi với các giá trị biên này hơn. Các khuyết tật điển hình mà BVA phát hiện nằm ở vị trí mà biên được cài đặt bị đặt lệch lên trên hoặc xuống dưới vị trí dự kiến, hoặc bị bỏ sót hoàn toàn. Syllabus này bao gồm hai phiên bản BVA: BVA 2 giá trị và BVA 3 giá trị. Chúng khác nhau về số mục bao phủ cần thực hiện tại mỗi biên để đạt độ bao phủ 100%.\n\nTrong BVA 2 giá trị (Craig 2002, Myers 2011), với mỗi giá trị biên có hai mục bao phủ: chính giá trị biên đó và láng giềng gần nhất của nó thuộc phân vùng liền kề. Để đạt độ bao phủ 100% với BVA 2 giá trị, các ca kiểm thử phải thực hiện tất cả các mục bao phủ, tức là tất cả các giá trị biên đã xác định. Độ bao phủ được đo bằng số giá trị biên đã được thực hiện, chia cho tổng số giá trị biên đã xác định, và được biểu diễn dưới dạng phần trăm.\n\nTrong BVA 3 giá trị (Koomen 2006, O’Regan 2019), với mỗi giá trị biên có ba mục bao phủ: chính giá trị biên đó và cả hai láng giềng của nó. Do đó, trong BVA 3 giá trị, một số mục bao phủ có thể không phải là giá trị biên. Để đạt độ bao phủ 100% với BVA 3 giá trị, các ca kiểm thử phải thực hiện tất cả các mục bao phủ, tức là các giá trị biên đã xác định và các láng giềng của chúng. Độ bao phủ được đo bằng số giá trị biên và láng giềng đã được thực hiện, chia cho tổng số giá trị biên và láng giềng đã xác định, và được biểu diễn dưới dạng phần trăm.\n\nBVA 3 giá trị chặt chẽ hơn BVA 2 giá trị vì nó có thể phát hiện những khuyết tật mà BVA 2 giá trị bỏ sót. Ví dụ, nếu điều kiện “if (x ≤ 10) …” bị cài đặt sai thành “if (x = 10) …”, thì không có dữ liệu kiểm thử nào suy ra từ BVA 2 giá trị (x = 10, x = 11) có thể phát hiện khuyết tật này. Tuy nhiên, x = 9, suy ra từ BVA 3 giá trị, có khả năng phát hiện được khuyết tật đó.",
            "en": "Boundary Value Analysis (BVA) is a test technique based on exercising the boundaries of equivalence partitions. Therefore, BVA can only be used for ordered partitions. The minimum and maximum values of a partition are its boundary values. In the case of BVA, if two elements belong to the same partition, all elements between them must also belong to that partition.\n\nBVA focuses on the boundary values of the partitions because developers are more likely to make errors with these boundary values. Typical defects found by BVA are located where implemented boundaries are misplaced to positions above or below their intended positions or are omitted altogether. This syllabus covers two versions of the BVA: 2-value and 3-value BVA. They differ in terms of coverage items per boundary that need to be exercised to achieve 100% coverage.\n\nIn 2-value BVA (Craig 2002, Myers 2011), for each boundary value there are two coverage items: this boundary value and its closest neighbor belonging to the adjacent partition. To achieve 100% coverage with 2-value BVA, test cases must exercise all coverage items, i.e., all identified boundary values. Coverage is measured as the number of boundary values that were exercised, divided by the total number of identified boundary values, and is expressed as a percentage.\n\nIn 3-value BVA (Koomen 2006, O’Regan 2019), for each boundary value there are three coverage items: this boundary value and both its neighbors. Therefore, in 3-value BVA some of the coverage items may not be boundary values. To achieve 100% coverage with 3-value BVA, test cases must exercise all coverage items, i.e., identified boundary values and their neighbors. Coverage is measured as the number of boundary values and their neighbors exercised, divided by the total number of identified boundary values and their neighbors, and is expressed as a percentage.\n\n3-value BVA is more rigorous than 2-value BVA as it may detect defects overlooked by 2-value BVA. For example, if the decision “if (x ≤ 10) …” is incorrectly implemented as “if (x = 10) …”, no test data derived from the 2-value BVA (x = 10, x = 11) can detect the defect. However, x = 9, derived from the 3-value BVA, is likely to detect it."
           }
          },
@@ -2089,17 +2089,17 @@ window.ISTQB_DATA = {
          "code": "4.2.3",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Sử dụng kiểm thử bảng quyết định (decision table testing) để suy ra ca kiểm thử",
           "en": "Use decision table testing to derive test cases"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử bảng quyết định",
            "en": "Decision Table Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Bảng quyết định được dùng để kiểm thử việc cài đặt các yêu cầu quy định cách các tổ hợp điều kiện khác nhau dẫn đến các kết quả khác nhau. Bảng quyết định là cách hiệu quả để ghi lại logic phức tạp, chẳng hạn như các quy tắc nghiệp vụ.\n\nKhi tạo bảng quyết định, các điều kiện và hành động kết quả của hệ thống được xác định. Chúng tạo thành các hàng của bảng. Mỗi cột tương ứng với một quy tắc quyết định, xác định một tổ hợp điều kiện duy nhất cùng với các hành động liên quan. Trong bảng quyết định dạng giới hạn (limited-entry), tất cả các giá trị của điều kiện và hành động (ngoại trừ các giá trị không liên quan hoặc không khả thi; xem bên dưới) đều được thể hiện dưới dạng giá trị Boolean (đúng hoặc sai). Ngược lại, trong bảng quyết định dạng mở rộng (extended-entry), một số hoặc tất cả các điều kiện và hành động cũng có thể nhận nhiều giá trị (ví dụ: khoảng số, phân vùng tương đương, giá trị rời rạc). Ký hiệu cho điều kiện như sau: “T” (true) nghĩa là điều kiện được thỏa mãn. “F” (false) nghĩa là điều kiện không được thỏa mãn. “–” nghĩa là giá trị của điều kiện không ảnh hưởng đến kết quả của hành động. “N/A” nghĩa là điều kiện không khả thi đối với một quy tắc nhất định. Đối với hành động: “X” nghĩa là hành động phải xảy ra. Để trống nghĩa là hành động không được xảy ra. Các ký hiệu khác cũng có thể được sử dụng. Một bảng quyết định đầy đủ có đủ số cột để bao phủ mọi tổ hợp điều kiện. Bảng có thể được đơn giản hóa bằng cách xóa các cột chứa tổ hợp điều kiện không khả thi. Bảng cũng có thể được tối giản bằng cách gộp các cột, trong đó một số điều kiện không ảnh hưởng đến kết quả, thành một cột duy nhất. Các thuật toán tối giản bảng quyết định nằm ngoài phạm vi của syllabus này.\n\nTrong kiểm thử bảng quyết định, các mục bao phủ là các cột chứa tổ hợp điều kiện khả thi. Để đạt độ bao phủ 100% với kỹ thuật này, các ca kiểm thử phải thực hiện tất cả các cột này. Độ bao phủ được đo bằng số cột đã được thực hiện, chia cho tổng số cột khả thi, và được biểu diễn dưới dạng phần trăm.\n\nĐiểm mạnh của kiểm thử bảng quyết định là cung cấp một cách tiếp cận có hệ thống để xác định tất cả các tổ hợp điều kiện, một số trong đó có thể bị bỏ sót nếu không làm như vậy. Nó cũng giúp tìm ra các khoảng trống hoặc mâu thuẫn trong yêu cầu. Nếu có nhiều điều kiện, việc thực hiện tất cả các quy tắc quyết định có thể tốn thời gian, vì số lượng quy tắc tăng theo cấp số nhân với số lượng điều kiện. Trong trường hợp này, để giảm số quy tắc cần thực hiện, có thể sử dụng bảng quyết định đã tối giản hoặc phương pháp dựa trên rủi ro.",
            "en": "Decision tables are used for testing the implementation of requirements that specify how different combinations of conditions result in different outcomes. Decision tables are an effective way of recording complex logic, such as business rules.\n\nWhen creating decision tables, the conditions and the resulting actions of the system are defined. These form the rows of the table. Each column corresponds to a decision rule that defines a unique combination of conditions, along with the associated actions. In limited-entry decision tables all the values of the conditions and actions (except for irrelevant or infeasible ones; see below) are shown as Boolean values (true or false). Alternatively, in extended-entry decision tables some or all the conditions and actions may also take on multiple values (e.g., ranges of numbers, equivalence partitions, discrete values). The notation for conditions is as follows: “T” (true) means that the condition is satisfied. “F” (false) means that the condition is not satisfied. “–” means that the value of the condition is irrelevant for the action outcome. “N/A” means that the condition is infeasible for a given rule. For actions: “X” means that the action should occur. Blank means that the action should not occur. Other notations may also be used. A full decision table has enough columns to cover every combination of conditions. The table can be simplified by deleting columns containing infeasible combinations of conditions. The table can also be minimized by merging columns, in which some conditions do not affect the outcome, into a single column. Decision table minimization algorithms are out of scope of this syllabus.\n\nIn decision table testing, the coverage items are the columns containing feasible combinations of conditions. To achieve 100% coverage with this technique, test cases must exercise all these columns. Coverage is measured as the number of exercised columns, divided by the total number of feasible columns, and is expressed as a percentage.\n\nThe strength of decision table testing is that it provides a systematic approach to identify all the combinations of conditions, some of which might otherwise be overlooked. It also helps to find any gaps or contradictions in the requirements. If there are many conditions, exercising all the decision rules may be time consuming, since the number of rules grows exponentially with the number of conditions. In such a case, to reduce the number of rules that need to be exercised, a minimized decision table or a risk- based approach may be used."
           }
          },
@@ -2144,17 +2144,17 @@ window.ISTQB_DATA = {
          "code": "4.2.4",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Sử dụng kiểm thử chuyển trạng thái (state transition testing) để suy ra ca kiểm thử",
           "en": "Use state transition testing to derive test cases"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử chuyển trạng thái",
            "en": "State Transition Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Sơ đồ trạng thái (state diagram) mô hình hóa hành vi của hệ thống bằng cách thể hiện các trạng thái khả dĩ và các chuyển trạng thái hợp lệ. Một chuyển trạng thái được kích hoạt bởi một sự kiện, và sự kiện này có thể được bổ sung thêm bởi một điều kiện bảo vệ (guard condition). Các chuyển trạng thái được giả định là tức thời và đôi khi có thể khiến phần mềm thực hiện một hành động. Cú pháp ghi nhãn chuyển trạng thái phổ biến như sau: “sự kiện [điều kiện bảo vệ] / hành động”. Điều kiện bảo vệ và hành động có thể bỏ qua nếu chúng không tồn tại hoặc không liên quan đến người kiểm thử.\n\nBảng trạng thái (state table) là một mô hình tương đương với sơ đồ trạng thái. Các hàng của nó biểu diễn trạng thái, còn các cột biểu diễn sự kiện (cùng với điều kiện bảo vệ nếu có). Các ô trong bảng biểu diễn chuyển trạng thái, và chứa trạng thái đích cũng như các hành động kết quả, nếu có định nghĩa. Khác với sơ đồ trạng thái, bảng trạng thái thể hiện rõ ràng các chuyển trạng thái không hợp lệ, được biểu diễn bằng các ô trống. Ca kiểm thử dựa trên sơ đồ trạng thái hoặc bảng trạng thái thường được biểu diễn như một chuỗi sự kiện, dẫn đến một chuỗi các thay đổi trạng thái (và hành động, nếu cần). Một ca kiểm thử có thể, và thường sẽ, bao phủ nhiều chuyển trạng thái.\n\nCó nhiều tiêu chí bao phủ cho kiểm thử chuyển trạng thái. Syllabus này thảo luận ba trong số đó. Trong độ bao phủ tất cả trạng thái (all states coverage), các mục bao phủ là các trạng thái. Để đạt độ bao phủ 100% tất cả trạng thái, các ca kiểm thử phải đảm bảo mọi trạng thái đều được thực hiện. Độ bao phủ được đo bằng số trạng thái đã được thực hiện chia cho tổng số trạng thái, và được biểu diễn dưới dạng phần trăm.\n\nTrong độ bao phủ chuyển trạng thái hợp lệ (valid transitions coverage, còn gọi là 0-switch coverage), các mục bao phủ là từng chuyển trạng thái hợp lệ riêng lẻ. Để đạt độ bao phủ 100% chuyển trạng thái hợp lệ, các ca kiểm thử phải thực hiện tất cả các chuyển trạng thái hợp lệ. Độ bao phủ được đo bằng số chuyển trạng thái hợp lệ đã được thực hiện chia cho tổng số chuyển trạng thái hợp lệ, và được biểu diễn dưới dạng phần trăm.\n\nTrong độ bao phủ tất cả chuyển trạng thái (all transitions coverage), các mục bao phủ là tất cả các chuyển trạng thái được thể hiện trong bảng trạng thái. Để đạt độ bao phủ 100% tất cả chuyển trạng thái, các ca kiểm thử phải thực hiện tất cả các chuyển trạng thái hợp lệ và cố gắng thực hiện các chuyển trạng thái không hợp lệ. Chỉ kiểm thử một chuyển trạng thái không hợp lệ trong mỗi ca kiểm thử giúp tránh hiện tượng che khuất khuyết tật (defect masking), tức là tình huống một khuyết tật ngăn cản việc phát hiện một khuyết tật khác. Độ bao phủ được đo bằng số chuyển trạng thái hợp lệ và không hợp lệ đã được thực hiện hoặc đã được cố gắng thực hiện bởi các ca kiểm thử đã chạy, chia cho tổng số chuyển trạng thái hợp lệ và không hợp lệ, và được biểu diễn dưới dạng phần trăm. Độ bao phủ tất cả trạng thái yếu hơn độ bao phủ chuyển trạng thái hợp lệ, vì thông thường có thể đạt được mà không cần thực hiện tất cả các chuyển trạng thái. Độ bao phủ chuyển trạng thái hợp lệ là tiêu chí bao phủ được sử dụng rộng rãi nhất. Đạt được độ bao phủ chuyển trạng thái hợp lệ đầy đủ đảm bảo đạt độ bao phủ tất cả trạng thái đầy đủ. Đạt được độ bao phủ tất cả chuyển trạng thái đầy đủ đảm bảo cả độ bao phủ tất cả trạng thái và độ bao phủ chuyển trạng thái hợp lệ đầy đủ, và nên là yêu cầu tối thiểu đối với phần mềm quan trọng về sứ mệnh và an toàn.",
            "en": "A state diagram models the behavior of a system by showing its possible states and valid state transitions. A transition is initiated by an event, which may be additionally qualified by a guard condition. The transitions are assumed to be instantaneous and may sometimes result in the software taking action. The common transition labeling syntax is as follows: “event [guard condition] / action”. Guard conditions and actions can be omitted if they do not exist or are irrelevant for the tester.\n\nA state table is a model equivalent to a state diagram. Its rows represent states, and its columns represent events (together with guard conditions if they exist). Table entries (cells) represent transitions, and contain the target state, as well as the resulting actions, if defined. In contrast to the state diagram, the state table explicitly shows invalid transitions, which are represented by empty cells. A test case based on a state diagram or state table is usually represented as a sequence of events, which results in a sequence of state changes (and actions, if needed). One test case may, and usually will, cover several transitions between states.\n\nThere exist many coverage criteria for state transition testing. This syllabus discusses three of them. In all states coverage, the coverage items are the states. To achieve 100% all states coverage, test cases must ensure that all the states are exercised. Coverage is measured as the number of exercised states divided by the total number of states and is expressed as a percentage.\n\nIn valid transitions coverage (also called 0-switch coverage), the coverage items are single valid transitions. To achieve 100% valid transitions coverage, test cases must exercise all the valid transitions. Coverage is measured as the number of exercised valid transitions divided by the total number of valid transitions and is expressed as a percentage.\n\nIn all transitions coverage, the coverage items are all the transitions shown in a state table. To achieve 100% all transitions coverage, test cases must exercise all the valid transitions and attempt to execute invalid transitions. Testing only one invalid transition in a single test case helps to avoid defect masking, i.e., a situation in which one defect prevents the detection of another. Coverage is measured as the number of valid and invalid transitions exercised or attempted to be covered by executed test cases, divided by the total number of valid and invalid transitions, and is expressed as a percentage. All states coverage is weaker than valid transitions coverage, because it can typically be achieved without exercising all the transitions. Valid transitions coverage is the most widely used coverage criterion. Achieving full valid transitions coverage guarantees full all states coverage. Achieving full all transitions coverage guarantees both full all states coverage and full valid transitions coverage and should be a minimum requirement for mission and safety-critical software."
           }
          },
@@ -2200,7 +2200,7 @@ window.ISTQB_DATA = {
       {
        "code": "4.3",
        "title": {
-        "vi": "",
+        "vi": "Kỹ thuật kiểm thử hộp trắng",
         "en": "White-box Test Techniques"
        },
        "los": [
@@ -2208,17 +2208,17 @@ window.ISTQB_DATA = {
          "code": "4.3.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích kiểm thử câu lệnh (statement testing)",
           "en": "Explain statement testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử câu lệnh và độ bao phủ câu lệnh",
            "en": "Statement Testing and Statement Coverage"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong kiểm thử câu lệnh (statement testing), các mục bao phủ là các câu lệnh có thể thực thi. Mục tiêu là thiết kế các ca kiểm thử để thực thi các câu lệnh trong mã cho đến khi đạt được mức bao phủ chấp nhận được. Độ bao phủ được đo bằng số câu lệnh được thực thi bởi các ca kiểm thử, chia cho tổng số câu lệnh có thể thực thi trong mã, và được biểu diễn dưới dạng phần trăm.\n\nKhi đạt độ bao phủ câu lệnh 100%, điều đó đảm bảo rằng mọi câu lệnh có thể thực thi trong mã đã được thực thi ít nhất một lần. Cụ thể, điều này có nghĩa là mọi câu lệnh chứa khuyết tật sẽ được thực thi, và việc này có thể gây ra sự cố cho thấy sự hiện diện của khuyết tật. Tuy nhiên, việc thực thi một câu lệnh bằng một ca kiểm thử không phải lúc nào cũng phát hiện được khuyết tật. Ví dụ, nó có thể không phát hiện các khuyết tật phụ thuộc vào dữ liệu (ví dụ: phép chia cho 0 chỉ gây lỗi khi mẫu số được đặt bằng 0). Ngoài ra, độ bao phủ câu lệnh 100% không đảm bảo rằng toàn bộ logic quyết định đã được kiểm thử, vì chẳng hạn nó có thể không thực thi tất cả các nhánh (xem mục 4.3.2) trong mã.",
            "en": "In statement testing, the coverage items are executable statements. The aim is to design test cases that exercise statements in the code until an acceptable level of coverage is achieved. Coverage is measured as the number of statements exercised by the test cases divided by the total number of executable statements in the code, and is expressed as a percentage.\n\nWhen 100% statement coverage is achieved, it ensures that all executable statements in the code have been exercised at least once. In particular, this means that each statement with a defect will be executed, which may cause a failure demonstrating the presence of the defect. However, exercising a statement with a test case will not detect defects in all cases. For example, it may not detect defects that are data dependent (e.g., a division by zero that only fails when a denominator is set to zero). Also, 100% statement coverage does not ensure that all the decision logic has been tested as, for instance, it may not exercise all the branches (see chapter 4.3.2) in the code."
           }
          },
@@ -2263,17 +2263,17 @@ window.ISTQB_DATA = {
          "code": "4.3.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích kiểm thử nhánh (branch testing)",
           "en": "Explain branch testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử nhánh và độ bao phủ nhánh",
            "en": "Branch Testing and Branch Coverage"
           },
           "md": {
-           "vi": "",
+           "vi": "Nhánh là sự chuyển giao quyền điều khiển giữa hai nút trong đồ thị luồng điều khiển (control flow graph), đồ thị này thể hiện các chuỗi khả dĩ mà các câu lệnh mã nguồn được thực thi trong đối tượng kiểm thử. Mỗi lần chuyển giao quyền điều khiển có thể là không điều kiện (tức là mã tuyến tính) hoặc có điều kiện (tức là kết quả của một quyết định). Trong kiểm thử nhánh, các mục bao phủ là các nhánh và mục tiêu là thiết kế các ca kiểm thử để thực thi các nhánh trong mã cho đến khi đạt được mức bao phủ chấp nhận được. Độ bao phủ được đo bằng số nhánh được thực thi bởi các ca kiểm thử, chia cho tổng số nhánh, và được biểu diễn dưới dạng phần trăm.\n\nKhi đạt độ bao phủ nhánh 100%, tất cả các nhánh trong mã, cả không điều kiện lẫn có điều kiện, đều đã được thực thi bởi các ca kiểm thử. Các nhánh có điều kiện thường tương ứng với kết quả đúng hoặc sai của một quyết định “if...then”, một kết quả từ câu lệnh switch/case, hoặc một quyết định thoát hoặc tiếp tục trong vòng lặp. Tuy nhiên, việc thực thi một nhánh bằng một ca kiểm thử không phải lúc nào cũng phát hiện được khuyết tật. Ví dụ, nó có thể không phát hiện các khuyết tật đòi hỏi phải thực thi một đường đi cụ thể trong mã.\n\nĐộ bao phủ nhánh bao hàm độ bao phủ câu lệnh. Điều này có nghĩa là bất kỳ tập ca kiểm thử nào đạt độ bao phủ nhánh 100% cũng đạt độ bao phủ câu lệnh 100% (nhưng ngược lại thì không đúng).",
            "en": "A branch is a transfer of control between two nodes in the control flow graph, which shows the possible sequences in which source code statements are executed in the test object. Each transfer of control can be either unconditional (i.e., straight-line code) or conditional (i.e., a decision outcome). In branch testing the coverage items are branches and the aim is to design test cases to exercise branches in the code until an acceptable level of coverage is achieved. Coverage is measured as the number of branches exercised by the test cases divided by the total number of branches and is expressed as a percentage.\n\nWhen 100% branch coverage is achieved, all branches in the code, unconditional and conditional, are exercised by test cases. Conditional branches typically correspond to a true or false outcome from an “if...then” decision, an outcome from a switch/case statement, or a decision to exit or continue in a loop. However, exercising a branch with a test case will not detect defects in all cases. For example, it may not detect defects requiring the execution of a specific path in a code.\n\nBranch coverage subsumes statement coverage. This means that any set of test cases achieving 100% branch coverage also achieves 100% statement coverage (but not vice versa)."
           }
          },
@@ -2318,17 +2318,17 @@ window.ISTQB_DATA = {
          "code": "4.3.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích giá trị của kiểm thử hộp trắng (white-box testing)",
           "en": "Explain the value of white-box testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Giá trị của kiểm thử hộp trắng",
            "en": "The Value of White-box Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Một điểm mạnh cơ bản mà tất cả các kỹ thuật kiểm thử hộp trắng đều có là toàn bộ phần cài đặt phần mềm được xét đến trong quá trình kiểm thử, điều này giúp phát hiện khuyết tật ngay cả khi đặc tả phần mềm mơ hồ, lỗi thời hoặc chưa đầy đủ. Một điểm yếu tương ứng là nếu phần mềm không cài đặt một hoặc nhiều yêu cầu, kiểm thử hộp trắng có thể không phát hiện được các khuyết tật thiếu sót (defect of omission) do đó gây ra (Watson 1996).\n\nCác kỹ thuật kiểm thử hộp trắng có thể được sử dụng trong kiểm thử tĩnh (ví dụ: trong quá trình chạy khô (dry run) mã). Chúng rất phù hợp để rà soát mã chưa sẵn sàng thực thi (Hetzel 1988), mã giả (pseudocode) và các logic bậc cao hoặc từ trên xuống khác có thể được mô hình hóa bằng đồ thị luồng điều khiển.\n\nChỉ thực hiện kiểm thử hộp đen không cung cấp phép đo độ bao phủ mã thực tế. Các phép đo độ bao phủ hộp trắng cung cấp một phép đo khách quan về độ bao phủ và thông tin cần thiết để tạo thêm ca kiểm thử nhằm tăng độ bao phủ này, từ đó nâng cao độ tin cậy vào mã.",
            "en": "A fundamental strength that all white-box test techniques share is that the entire software implementation is taken into account during testing, which facilitates defect detection even when the software specification is vague, outdated or incomplete. A corresponding weakness is that if the software does not implement one or more requirements, white-box testing may not detect the resulting defects of omission (Watson 1996).\n\nWhite-box test techniques can be used in static testing (e.g., during dry runs of code). They are well suited to reviewing code not yet ready for execution (Hetzel 1988), pseudocode and other high-level or top-down logic which can be modeled with a control flow graph.\n\nPerforming only black-box testing does not provide a measure of actual code coverage. White-box coverage measures provide an objective measurement of coverage and the necessary information to allow additional tests to be generated to increase this coverage, and subsequently increase confidence in the code."
           }
          },
@@ -2374,7 +2374,7 @@ window.ISTQB_DATA = {
       {
        "code": "4.4",
        "title": {
-        "vi": "",
+        "vi": "Kỹ thuật kiểm thử dựa trên kinh nghiệm",
         "en": "Experience-based Test Techniques"
        },
        "los": [
@@ -2382,17 +2382,17 @@ window.ISTQB_DATA = {
          "code": "4.4.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích đoán lỗi (error guessing)",
           "en": "Explain error guessing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Đoán lỗi",
            "en": "Error Guessing"
           },
           "md": {
-           "vi": "",
+           "vi": "Đoán lỗi (error guessing) là kỹ thuật kiểm thử được dùng để dự đoán sự xuất hiện của lỗi (error), khuyết tật và sự cố, dựa trên kiến thức của người kiểm thử, bao gồm:\n\n- Ứng dụng đã hoạt động như thế nào trong quá khứ.\n\n- Các loại lỗi mà lập trình viên có xu hướng mắc phải và các loại khuyết tật phát sinh từ những lỗi này.\n\n- Các loại sự cố đã xảy ra ở những ứng dụng tương tự khác.\n\nNói chung, lỗi, khuyết tật và sự cố có thể liên quan đến: đầu vào (ví dụ: đầu vào đúng không được chấp nhận, tham số sai hoặc bị thiếu), đầu ra (ví dụ: sai định dạng, kết quả sai), logic (ví dụ: thiếu trường hợp, toán tử sai), tính toán (ví dụ: toán hạng sai, phép tính sai), giao diện (ví dụ: không khớp tham số, kiểu không tương thích), hoặc dữ liệu (ví dụ: khởi tạo sai, kiểu sai).\n\nTấn công lỗi (fault attack) là một cách triển khai đoán lỗi. Kỹ thuật kiểm thử này yêu cầu người kiểm thử tạo ra hoặc thu thập một danh sách các lỗi, khuyết tật và sự cố có thể xảy ra, và thiết kế các kiểm thử để xác định các khuyết tật liên quan đến những lỗi đó, làm lộ khuyết tật, hoặc gây ra sự cố. Các danh sách này có thể được xây dựng dựa trên kinh nghiệm, dữ liệu khuyết tật và sự cố, hoặc kiến thức phổ thông về lý do phần mềm bị lỗi. Xem (Whittaker 2002, Whittaker 2003, Andrews 2006) để biết thêm thông tin về đoán lỗi và tấn công lỗi.",
            "en": "Error guessing is a test technique used to anticipate the occurrence of errors, defects, and failures, based on the tester’s knowledge, including:\n\n- How the application has worked in the past\n\n- The types of errors the developers tend to make and the types of defects that result from these errors\n\n- The types of failures that have occurred in other, similar applications\n\nIn general, errors, defects and failures may be related to: input (e.g., correct input not accepted, parameters wrong or missing), output (e.g., wrong format, wrong result), logic (e.g., missing cases, wrong operator), computation (e.g., incorrect operand, wrong computation), interfaces (e.g., parameter mismatch, incompatible types), or data (e.g., incorrect initialization, wrong type).\n\nFault attacks are a way to implement error guessing. This test technique requires the tester to create or acquire a list of possible errors, defects and failures, and to design tests that will identify defects associated with the errors, expose the defects, or cause the failures. These lists can be built based on experience, defect and failure data, or from common knowledge about why software fails. See (Whittaker 2002, Whittaker 2003, Andrews 2006) for more information on error guessing and fault attacks."
           }
          },
@@ -2437,17 +2437,17 @@ window.ISTQB_DATA = {
          "code": "4.4.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích kiểm thử khám phá (exploratory testing)",
           "en": "Explain exploratory testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử khám phá",
            "en": "Exploratory Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong kiểm thử khám phá (exploratory testing), các ca kiểm thử được thiết kế, thực thi và đánh giá đồng thời trong khi người kiểm thử tìm hiểu về đối tượng kiểm thử. Kiểm thử được dùng để tìm hiểu thêm về đối tượng kiểm thử, khám phá sâu hơn bằng các kiểm thử có trọng tâm, và tạo ca kiểm thử cho các khu vực chưa được kiểm thử.\n\nKiểm thử khám phá đôi khi được thực hiện theo kiểm thử dựa trên phiên (session-based testing) để cấu trúc việc kiểm thử. Trong cách tiếp cận dựa trên phiên, kiểm thử khám phá được thực hiện trong một khoảng thời gian xác định trước. Người kiểm thử sử dụng một charter kiểm thử chứa các mục tiêu kiểm thử để định hướng việc kiểm thử. Phiên kiểm thử thường được theo sau bởi một buổi tổng kết (debriefing), gồm cuộc thảo luận giữa người kiểm thử và các bên liên quan quan tâm đến kết quả kiểm thử của phiên đó. Trong cách tiếp cận này, các mục tiêu kiểm thử có thể được coi là điều kiện kiểm thử ở mức cao. Các mục bao phủ được xác định và thực hiện trong suốt phiên kiểm thử. Người kiểm thử có thể sử dụng biên bản phiên kiểm thử (test session sheet) để ghi lại các bước đã thực hiện và những phát hiện được.\n\nKiểm thử khám phá hữu ích khi có ít đặc tả hoặc đặc tả không đầy đủ, hoặc khi có áp lực thời gian lớn đối với việc kiểm thử. Kiểm thử khám phá cũng hữu ích để bổ sung cho các kỹ thuật kiểm thử chính thức khác. Kiểm thử khám phá sẽ hiệu quả hơn nếu người kiểm thử có kinh nghiệm, có kiến thức về lĩnh vực nghiệp vụ và có mức độ cao các kỹ năng thiết yếu, như kỹ năng phân tích, sự tò mò và tính sáng tạo (xem mục 1.5.1).\n\nKiểm thử khám phá có thể kết hợp việc sử dụng các kỹ thuật kiểm thử khác (ví dụ: phân vùng tương đương). Thông tin thêm về kiểm thử khám phá có thể tìm thấy trong (Kaner 1999, Whittaker 2009, Hendrickson 2013).",
            "en": "In exploratory testing, tests are simultaneously designed, executed, and evaluated while the tester learns about the test object. The testing is used to learn more about the test object, to explore it more deeply with focused tests, and to create tests for untested areas.\n\nExploratory testing is sometimes performed using session-based testing to structure the testing. In a session-based approach, exploratory testing is performed within a defined time box. The tester uses a test charter containing test objectives to guide the testing. The test session is usually followed by a debriefing that involves a discussion between the tester and stakeholders interested in the test results of the test session. In this approach test objectives may be treated as high-level test conditions. Coverage items are identified and exercised during the test session. The tester may use test session sheets to document the steps followed and the discoveries made.\n\nExploratory testing is useful when there are few or inadequate specifications or there is significant time pressure on the testing. Exploratory testing is also useful to complement other more formal test techniques. Exploratory testing will be more effective if the tester is experienced, has domain knowledge and has a high degree of essential skills, like analytical skills, curiosity and creativeness (see section 1.5.1).\n\nExploratory testing can incorporate the use of other test techniques (e.g., equivalence partitioning). More information about exploratory testing can be found in (Kaner 1999, Whittaker 2009, Hendrickson 2013)."
           }
          },
@@ -2492,17 +2492,17 @@ window.ISTQB_DATA = {
          "code": "4.4.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích kiểm thử dựa trên checklist (checklist-based testing)",
           "en": "Explain checklist-based testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử dựa trên checklist",
            "en": "Checklist-Based Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong kiểm thử dựa trên checklist, người kiểm thử thiết kế, triển khai và thực thi các kiểm thử để bao phủ các điều kiện kiểm thử từ một checklist. Checklist có thể được xây dựng dựa trên kinh nghiệm, kiến thức về những gì quan trọng đối với người dùng, hoặc sự hiểu biết về lý do và cách phần mềm bị lỗi. Checklist không nên chứa các mục có thể được kiểm tra tự động, các mục phù hợp hơn làm tiêu chí vào hoặc tiêu chí thoát, hoặc các mục quá chung chung (Brykczynski 1999).\n\nCác mục trong checklist thường được diễn đạt dưới dạng câu hỏi. Cần có thể kiểm tra từng mục riêng lẻ và trực tiếp. Các mục này có thể tham chiếu đến yêu cầu, thuộc tính giao diện đồ họa, đặc tính chất lượng hoặc các dạng điều kiện kiểm thử khác. Checklist có thể được tạo để hỗ trợ nhiều loại kiểm thử, bao gồm kiểm thử chức năng và phi chức năng (ví dụ: 10 nguyên tắc heuristic cho kiểm thử khả dụng (Nielsen 1994)). Một số mục trong checklist có thể dần trở nên kém hiệu quả theo thời gian vì lập trình viên sẽ học cách tránh mắc cùng một lỗi. Các mục mới cũng có thể cần được thêm vào để phản ánh các khuyết tật mức độ nghiêm trọng cao mới được phát hiện. Vì vậy, checklist nên được cập nhật thường xuyên dựa trên phân tích khuyết tật. Tuy nhiên, cần lưu ý tránh để checklist trở nên quá dài (Gawande 2009).\n\nKhi không có ca kiểm thử chi tiết, kiểm thử dựa trên checklist có thể cung cấp hướng dẫn và mức độ nhất quán nhất định cho việc kiểm thử. Nếu checklist ở mức cao, thì rất có thể sẽ có một số biến đổi trong việc kiểm thử thực tế, dẫn đến độ bao phủ tiềm năng cao hơn nhưng khả năng lặp lại thấp hơn.",
            "en": "In checklist-based testing, a tester designs, implements, and executes tests to cover test conditions from a checklist. Checklists can be built based on experience, knowledge about what is important for the user, or an understanding of why and how software fails. Checklists should not contain items that can be checked automatically, items better suited as entry criteria, exit criteria, or items that are too general (Brykczynski 1999).\n\nChecklist items are often phrased in the form of a question. It should be possible to check each item separately and directly. These items may refer to requirements, graphical interface properties, quality characteristics or other forms of test conditions. Checklists can be created to support various test types, including functional and non-functional testing (e.g., 10 heuristics for usability testing (Nielsen 1994)). Some checklist entries may gradually become less effective over time because the developers will learn to avoid making the same errors. New entries may also need to be added to reflect newly found high severity defects. Therefore, checklists should be regularly updated based on defect analysis. However, care should be taken to avoid letting the checklist become too long (Gawande 2009).\n\nIn the absence of detailed test cases, checklist-based testing can provide guidelines and some degree of consistency for the testing. If the checklists are high-level, some variability in the actual testing is likely to occur, resulting in potentially greater coverage but less repeatability."
           }
          },
@@ -2548,7 +2548,7 @@ window.ISTQB_DATA = {
       {
        "code": "4.5",
        "title": {
-        "vi": "",
+        "vi": "Các cách tiếp cận kiểm thử dựa trên cộng tác",
         "en": "Collaboration-based Test Approaches"
        },
        "los": [
@@ -2556,17 +2556,17 @@ window.ISTQB_DATA = {
          "code": "4.5.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách viết user story cùng với lập trình viên và đại diện nghiệp vụ",
           "en": "Explain how to write user stories in collaboration with developers and business representatives"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Viết user story cùng với lập trình viên và đại diện nghiệp vụ",
            "en": "Collaborative User Story Writing"
           },
           "md": {
-           "vi": "",
+           "vi": "User story thể hiện một tính năng có giá trị đối với người dùng hoặc người mua hệ thống hay phần mềm. User story có ba khía cạnh quan trọng (Jeffries 2000), gọi chung là “3 C”:\n\n- Card – phương tiện mô tả user story (ví dụ: thẻ chỉ mục, một mục trên bảng điện tử).\n\n- Conversation – giải thích cách phần mềm sẽ được sử dụng (có thể được ghi lại hoặc truyền miệng).\n\n- Confirmation – các tiêu chí chấp nhận (xem mục 4.5.2).\n\nĐịnh dạng phổ biến nhất của user story là “Là một [vai trò], tôi muốn [mục tiêu cần đạt được], để tôi có thể [giá trị kinh doanh mang lại cho vai trò đó]”, theo sau là các tiêu chí chấp nhận.\n\nViệc viết user story cộng tác có thể sử dụng các kỹ thuật như brainstorming và mind mapping. Sự cộng tác này cho phép nhóm có được tầm nhìn chung về những gì cần bàn giao, bằng cách xem xét ba góc nhìn: nghiệp vụ, phát triển và kiểm thử.\n\nMột user story tốt cần có các đặc điểm: Độc lập (Independent), Có thể thương lượng (Negotiable), Có giá trị (Valuable), Có thể ước lượng (Estimable), Nhỏ (Small) và Có thể kiểm thử (Testable) (INVEST). Nếu một bên liên quan không biết cách kiểm thử một user story, điều này có thể cho thấy user story chưa đủ rõ ràng, hoặc nó không phản ánh điều gì có giá trị đối với họ, hoặc bên liên quan đó chỉ cần được hỗ trợ trong việc kiểm thử (Wake 2003).",
            "en": "A user story represents a feature that will be valuable to either a user or purchaser of a system or software. User stories have three critical aspects (Jeffries 2000), called together the “3 C’s”:\n\n- Card – the medium describing a user story (e.g., an index card, an entry in an electronic board)\n\n- Conversation – explains how the software will be used (can be documented or verbal)\n\n- Confirmation – the acceptance criteria (see section 4.5.2)\n\nThe most common format for a user story is “As a [role], I want [goal to be accomplished], so that I can [resulting business value for the role]”, followed by the acceptance criteria.\n\nCollaborative authorship of the user story can use techniques such as brainstorming and mind mapping. The collaboration allows the team to obtain a shared vision of what should be delivered, by taking into account three perspectives: business, development and testing.\n\nGood user stories should be: Independent, Negotiable, Valuable, Estimable, Small and Testable (INVEST). If a stakeholder does not know how to test a user story, this may indicate that the user story is not clear enough, or that it does not reflect something valuable to them, or that the stakeholder just needs help in testing (Wake 2003)."
           }
          },
@@ -2611,17 +2611,17 @@ window.ISTQB_DATA = {
          "code": "4.5.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân loại các lựa chọn khác nhau để viết tiêu chí chấp nhận",
           "en": "Classify the different options for writing acceptance criteria"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tiêu chí chấp nhận",
            "en": "Acceptance Criteria"
           },
           "md": {
-           "vi": "",
+           "vi": "Tiêu chí chấp nhận của một user story là các điều kiện mà việc cài đặt user story phải đáp ứng để được các bên liên quan chấp nhận. Từ góc nhìn này, tiêu chí chấp nhận có thể được xem như các điều kiện kiểm thử cần được thực hiện bởi các kiểm thử. Tiêu chí chấp nhận thường là kết quả của cuộc Conversation (xem mục 4.5.1).\n\nTiêu chí chấp nhận được dùng để:\n\n- Xác định phạm vi của user story.\n\n- Đạt được sự đồng thuận giữa các bên liên quan.\n\n- Mô tả cả kịch bản tích cực và tiêu cực.\n\n- Làm cơ sở cho kiểm thử chấp nhận user story (xem mục 4.5.3).\n\n- Cho phép lập kế hoạch và ước lượng chính xác.\n\nCó một số cách để viết tiêu chí chấp nhận cho một user story. Hai định dạng phổ biến nhất là:\n\n- Hướng kịch bản (ví dụ: định dạng Given/When/Then được dùng trong BDD, xem mục 2.1.3).\n\n- Hướng quy tắc (ví dụ: danh sách kiểm tra dạng gạch đầu dòng, hoặc dạng bảng ánh xạ đầu vào-đầu ra).\n\nHầu hết các tiêu chí chấp nhận có thể được ghi lại theo một trong hai định dạng này. Tuy nhiên, nhóm có thể sử dụng một định dạng tùy chỉnh khác, miễn là các tiêu chí chấp nhận được định nghĩa rõ ràng và không mơ hồ.",
            "en": "Acceptance criteria for a user story are the conditions that an implementation of the user story must meet to be accepted by stakeholders. From this perspective, acceptance criteria may be viewed as the test conditions that should be exercised by the tests. Acceptance criteria are usually a result of the Conversation (see section 4.5.1).\n\nAcceptance criteria are used to:\n\n- Define the scope of the user story\n\n- Reach consensus among the stakeholders\n\n- Describe both positive and negative scenarios\n\n- Serve as a basis for the user story acceptance testing (see section 4.5.3)\n\n- Allow accurate planning and estimation\n\nThere are several ways to write acceptance criteria for a user story. The two most common formats are:\n\n- Scenario-oriented (e.g., Given/When/Then format used in BDD, see section 2.1.3)\n\n- Rule-oriented (e.g., bullet point verification list, or tabulated form of input-output mapping)\n\nMost acceptance criteria can be documented in one of these two formats. However, the team may use another, custom format, as long as the acceptance criteria are well-defined and unambiguous."
           }
          },
@@ -2666,17 +2666,17 @@ window.ISTQB_DATA = {
          "code": "4.5.3",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Sử dụng phát triển hướng kiểm thử chấp nhận (acceptance test-driven development, ATDD) để suy ra ca kiểm thử",
           "en": "Use acceptance test-driven development (ATDD) to derive test cases"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Phát triển hướng kiểm thử chấp nhận (ATDD)",
            "en": "Acceptance Test-driven Development (ATDD)"
           },
           "md": {
-           "vi": "",
+           "vi": "ATDD là cách tiếp cận kiểm thử trước (test-first) (xem mục 2.1.3). Các ca kiểm thử được tạo ra trước khi cài đặt user story. Các ca kiểm thử được tạo bởi các thành viên trong nhóm với những góc nhìn khác nhau, ví dụ: khách hàng, lập trình viên và người kiểm thử (Adzic 2009). Các ca kiểm thử có thể được thực thi thủ công hoặc tự động. Bước đầu tiên là một buổi workshop đặc tả, trong đó user story và (nếu chưa được xác định) các tiêu chí chấp nhận của nó được phân tích, thảo luận và viết ra bởi các thành viên trong nhóm. Sự thiếu sót, mơ hồ hoặc khuyết tật trong user story được giải quyết trong quá trình này. Bước tiếp theo là tạo các ca kiểm thử. Việc này có thể được thực hiện bởi cả nhóm hoặc bởi người kiểm thử một mình. Các ca kiểm thử dựa trên tiêu chí chấp nhận và có thể được xem như các ví dụ minh họa cách phần mềm hoạt động. Điều này sẽ giúp nhóm cài đặt user story một cách chính xác.\n\nVì ví dụ và kiểm thử là một, nên hai thuật ngữ này thường được dùng thay thế cho nhau. Trong quá trình thiết kế kiểm thử, các kỹ thuật kiểm thử được mô tả trong mục 4.2, 4.3 và 4.4 có thể được áp dụng.\n\nThông thường, các ca kiểm thử đầu tiên là ca tích cực, xác nhận hành vi đúng mà không có ngoại lệ hoặc điều kiện lỗi, bao gồm chuỗi hoạt động được thực hiện nếu mọi thứ diễn ra như mong đợi. Sau khi hoàn thành các ca tích cực, nhóm nên thực hiện kiểm thử tiêu cực. Cuối cùng, nhóm nên bao phủ các đặc tính chất lượng phi chức năng (ví dụ: hiệu suất, khả dụng). Các ca kiểm thử nên được diễn đạt theo cách mà các bên liên quan có thể hiểu được. Thông thường, ca kiểm thử chứa các câu bằng ngôn ngữ tự nhiên, bao gồm các tiền điều kiện cần thiết (nếu có), đầu vào và hậu điều kiện. Các ca kiểm thử phải bao phủ tất cả các đặc điểm của user story và không nên vượt quá phạm vi của story. Tuy nhiên, tiêu chí chấp nhận có thể chi tiết hóa một số vấn đề được mô tả trong user story. Ngoài ra, không có hai ca kiểm thử nào nên mô tả cùng một đặc điểm của user story.\n\nKhi được ghi lại theo định dạng được hỗ trợ bởi một framework tự động hóa kiểm thử, lập trình viên có thể tự động hóa các ca kiểm thử bằng cách viết mã hỗ trợ khi họ cài đặt tính năng được mô tả bởi user story. Khi đó, các kiểm thử chấp nhận trở thành các yêu cầu có thể thực thi.",
            "en": "ATDD is a test-first approach (see section 2.1.3). Test cases are created prior to implementing the user story. The test cases are created by team members with different perspectives, e.g., customers, developers, and testers (Adzic 2009). Test cases may be executed manually or automated. The first step is a specification workshop where the user story and (if not yet defined) its acceptance criteria are analyzed, discussed, and written by the team members. Incompleteness, ambiguities, or defects in the user story are resolved during this process. The next step is to create the test cases. This can be done by the team as a whole or by the tester individually. The test cases are based on the acceptance criteria and can be seen as examples of how the software works. This will help the team implement the user story correctly.\n\nSince examples and tests are the same, these terms are often used interchangeably. During the test design the test techniques described in sections 4.2, 4.3 and 4.4 may be applied.\n\nTypically, the first test cases are positive, confirming the correct behavior without exceptions or error conditions, and comprising the sequence of activities executed if everything goes as expected. After the positive test cases are done, the team should perform negative testing. Finally, the team should cover non-functional quality characteristics (e.g., performance efficiency, usability). Test cases should be expressed in a way that is understandable for the stakeholders. Typically, test cases contain sentences in natural language involving the necessary preconditions (if any), the inputs, and the postconditions. The test cases must cover all the characteristics of the user story and should not go beyond the story. However, the acceptance criteria may detail some of the issues described in the user story. In addition, no two test cases should describe the same characteristics of the user story.\n\nWhen captured in a format supported by a test automation framework, the developers can automate the test cases by writing the supporting code as they implement the feature described by a user story. The acceptance tests then become executable requirements."
           }
          },
@@ -2724,7 +2724,7 @@ window.ISTQB_DATA = {
     {
      "num": "5",
      "title": {
-      "vi": "",
+      "vi": "Quản lý các hoạt động kiểm thử",
       "en": "Managing the Test Activities"
      },
      "minutes": 335,
@@ -2732,7 +2732,7 @@ window.ISTQB_DATA = {
       {
        "code": "5.1",
        "title": {
-        "vi": "",
+        "vi": "Lập kế hoạch kiểm thử",
         "en": "Test Planning"
        },
        "los": [
@@ -2740,17 +2740,17 @@ window.ISTQB_DATA = {
          "code": "5.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Minh họa mục đích và nội dung của kế hoạch kiểm thử (test plan)",
           "en": "Exemplify the purpose and content of a test plan"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Mục đích và nội dung của kế hoạch kiểm thử",
            "en": "Purpose and Content of a Test Plan"
           },
           "md": {
-           "vi": "",
+           "vi": "Kế hoạch kiểm thử (test plan) mô tả mục tiêu kiểm thử, nguồn lực và quy trình cho một dự án kiểm thử. Kế hoạch kiểm thử:\n\n- Ghi lại phương tiện và lịch trình để đạt được các mục tiêu kiểm thử\n\n- Giúp đảm bảo rằng các hoạt động kiểm thử được thực hiện sẽ đáp ứng các tiêu chí đã đặt ra\n\n- Đóng vai trò là phương tiện giao tiếp với các thành viên trong nhóm và các bên liên quan khác\n\n- Chứng minh rằng việc kiểm thử sẽ tuân thủ chính sách kiểm thử (test policy) và chiến lược kiểm thử (test strategy) hiện có (hoặc giải thích lý do việc kiểm thử sẽ khác với chúng)\n\nLập kế hoạch kiểm thử giúp định hướng tư duy của người kiểm thử và buộc họ phải đối mặt với các thách thức trong tương lai liên quan đến rủi ro, lịch trình, con người, công cụ, chi phí, nỗ lực, v.v. Quá trình chuẩn bị kế hoạch kiểm thử là một cách hữu ích để suy xét những nỗ lực cần thiết nhằm đạt được các mục tiêu kiểm thử.\n\nNội dung điển hình của kế hoạch kiểm thử bao gồm:\n\n- Bối cảnh kiểm thử (ví dụ: phạm vi kiểm thử, mục tiêu kiểm thử, cơ sở kiểm thử)\n\n- Các giả định và ràng buộc của dự án kiểm thử\n\n- Các bên liên quan (ví dụ: vai trò, trách nhiệm, mức độ liên quan đến kiểm thử, nhu cầu tuyển dụng và đào tạo)\n\n- Giao tiếp (ví dụ: hình thức và tần suất giao tiếp, mẫu tài liệu)\n\n- Sổ đăng ký rủi ro (ví dụ: rủi ro sản phẩm, rủi ro dự án)\n\n- Cách tiếp cận kiểm thử (ví dụ: mức kiểm thử, loại kiểm thử, kỹ thuật kiểm thử, sản phẩm đầu ra của kiểm thử, tiêu chí vào và tiêu chí thoát, tính độc lập của kiểm thử, các chỉ số cần thu thập, yêu cầu về dữ liệu kiểm thử, yêu cầu về môi trường kiểm thử, các điểm khác biệt so với chính sách và chiến lược kiểm thử)\n\n- Ngân sách và lịch trình\n\nĐể biết thêm chi tiết về kế hoạch kiểm thử và nội dung của nó, xem tiêu chuẩn ISO/IEC/IEEE 29119-3.",
            "en": "A test plan describes the test objectives, resources and processes for a test project. A test plan:\n\n- Documents the means and schedule for achieving test objectives\n\n- Helps to ensure that the performed test activities will meet the established criteria\n\n- Serves as a means of communication with team members and other stakeholders\n\n- Demonstrates that testing will adhere to the existing test policy and test strategy (or explains why the testing will deviate from them)\n\nTest planning guides the testers’ thinking and forces the testers to confront the future challenges related to risks, schedules, people, tools, costs, effort, etc. The process of preparing a test plan is a useful way to think through the efforts needed to achieve the test objectives.\n\nThe typical content of a test plan includes:\n\n- Context of testing (e.g., test scope, test objectives, test basis)\n\n- Assumptions and constraints of the test project\n\n- Stakeholders (e.g., roles, responsibilities, relevance to testing, hiring and training needs)\n\n- Communication (e.g., forms and frequency of communication, documentation templates)\n\n- Risk register (e.g., product risks, project risks)\n\n- Test approach (e.g., test levels, test types, test techniques, test deliverables, entry criteria and exit criteria, independence of testing, metrics to be collected, test data requirements, test environment requirements, deviations from the test policy and test strategy)\n\n- Budget and schedule\n\nMore details about the test plan and its content can be found in the ISO/IEC/IEEE 29119-3 standard."
           }
          },
@@ -2795,17 +2795,17 @@ window.ISTQB_DATA = {
          "code": "5.1.2",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhận biết cách người kiểm thử bổ sung giá trị cho việc lập kế hoạch lặp (iteration) và phát hành (release)",
           "en": "Recognize how a tester adds value to iteration and release planning"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Đóng góp của người kiểm thử trong lập kế hoạch lặp và phát hành",
            "en": "Tester's Contribution to Iteration and Release Planning"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong các SDLC lặp (iterative), thường có hai loại lập kế hoạch: lập kế hoạch phát hành (release planning) và lập kế hoạch lặp (iteration planning). Lập kế hoạch phát hành hướng đến việc phát hành sản phẩm trong tương lai, xác định và xác định lại product backlog, và có thể bao gồm việc tinh chỉnh các user story lớn thành một tập các user story nhỏ hơn. Nó cũng là cơ sở cho cách tiếp cận kiểm thử và kế hoạch kiểm thử xuyên suốt tất cả các lần lặp. Người kiểm thử tham gia lập kế hoạch phát hành sẽ tham gia viết các user story và tiêu chí chấp nhận có thể kiểm thử được (xem mục 4.5), tham gia phân tích rủi ro dự án và rủi ro chất lượng (xem mục 5.2), ước lượng nỗ lực kiểm thử liên quan đến các user story (xem mục 5.1.4), xác định cách tiếp cận kiểm thử và lập kế hoạch kiểm thử cho bản phát hành.\n\nLập kế hoạch lặp hướng đến việc kết thúc một lần lặp đơn lẻ và liên quan đến iteration backlog. Người kiểm thử tham gia lập kế hoạch lặp sẽ tham gia phân tích rủi ro chi tiết của các user story, xác định mức độ có thể kiểm thử của các user story, chia nhỏ các user story thành các nhiệm vụ (đặc biệt là các nhiệm vụ kiểm thử), ước lượng nỗ lực kiểm thử cho tất cả các nhiệm vụ kiểm thử, và xác định cũng như tinh chỉnh các khía cạnh chức năng và phi chức năng của đối tượng kiểm thử.",
            "en": "In iterative SDLCs, typically two kinds of planning occur: release planning and iteration planning. Release planning looks ahead to the release of a product, defines and re-defines the product backlog, and may involve refining larger user stories into a set of smaller user stories. It also serves as the basis for the test approach and test plan across all iterations. Testers involved in release planning participate in writing testable user stories and acceptance criteria (see section 4.5), participate in project and quality risk analyses (see section 5.2), estimate test effort associated with user stories (see section 5.1.4), determine the test approach, and plan the testing for the release.\n\nIteration planning looks ahead to the end of a single iteration and is concerned with the iteration backlog. Testers involved in iteration planning participate in the detailed risk analysis of user stories, determine the testability of user stories, break down user stories into tasks (particularly testing tasks), estimate test effort for all testing tasks, and identify and refine functional and non-functional aspects of the test object."
           }
          },
@@ -2850,17 +2850,17 @@ window.ISTQB_DATA = {
          "code": "5.1.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "So sánh và đối chiếu tiêu chí vào (entry criteria) và tiêu chí thoát (exit criteria)",
           "en": "Compare and contrast entry criteria and exit criteria"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tiêu chí vào và tiêu chí thoát",
            "en": "Entry Criteria and Exit Criteria"
           },
           "md": {
-           "vi": "",
+           "vi": "Tiêu chí vào xác định các điều kiện tiên quyết để bắt đầu thực hiện một hoạt động nhất định. Nếu tiêu chí vào không được đáp ứng, hoạt động đó có khả năng sẽ khó khăn hơn, tốn thời gian hơn, tốn kém hơn và rủi ro hơn. Tiêu chí thoát xác định những gì phải đạt được để tuyên bố một hoạt động đã hoàn thành. Tiêu chí vào và tiêu chí thoát nên được định nghĩa cho từng mức kiểm thử, và sẽ khác nhau tùy thuộc vào mục tiêu kiểm thử.\n\nCác tiêu chí vào điển hình bao gồm: sự sẵn sàng của nguồn lực (ví dụ: con người, công cụ, môi trường, dữ liệu kiểm thử, ngân sách, thời gian), sự sẵn sàng của testware (ví dụ: cơ sở kiểm thử, yêu cầu có thể kiểm thử, user story, ca kiểm thử), và mức chất lượng ban đầu của đối tượng kiểm thử (ví dụ: tất cả smoke test đã vượt qua).\n\nCác tiêu chí thoát điển hình bao gồm: các thước đo về mức độ kỹ lưỡng (ví dụ: mức độ bao phủ đạt được, số lượng khuyết tật chưa được giải quyết, mật độ khuyết tật, số lượng ca kiểm thử thất bại), và các tiêu chí nhị phân “có/không” (ví dụ: các kiểm thử đã lên kế hoạch đã được thực hiện, kiểm thử tĩnh đã được thực hiện, tất cả khuyết tật được tìm thấy đã được báo cáo, tất cả kiểm thử hồi quy đã được tự động hóa).\n\nHết thời gian hoặc hết ngân sách cũng có thể được xem là tiêu chí thoát hợp lệ. Ngay cả khi các tiêu chí thoát khác chưa được đáp ứng, việc kết thúc kiểm thử trong những trường hợp như vậy vẫn có thể chấp nhận được, nếu các bên liên quan đã xem xét và chấp nhận rủi ro đưa sản phẩm vào vận hành mà không cần kiểm thử thêm.\n\nTrong phát triển phần mềm Agile, tiêu chí thoát thường được gọi là Definition of Done (định nghĩa hoàn thành), xác định các chỉ số khách quan của nhóm cho một hạng mục có thể phát hành. Tiêu chí vào mà một user story phải đáp ứng để bắt đầu các hoạt động phát triển và/hoặc kiểm thử được gọi là Definition of Ready (định nghĩa sẵn sàng).",
            "en": "Entry criteria define the preconditions for undertaking a given activity. If entry criteria are not met, it is likely that the activity will prove to be more difficult, time-consuming, costly, and riskier. Exit criteria define what must be achieved to declare an activity completed. Entry criteria and exit criteria should be defined for each test level, and will differ based on the test objectives.\n\nTypical entry criteria include: availability of resources (e.g., people, tools, environments, test data, budget, time), availability of testware (e.g., test basis, testable requirements, user stories, test cases), and initial quality level of a test object (e.g., all smoke tests have passed).\n\nTypical exit criteria include: measures of thoroughness (e.g., achieved level of coverage, number of unresolved defects, defect density, number of failed test cases), and binary “yes/no” criteria (e.g., planned tests have been executed, static testing has been performed, all defects found are reported, all regression tests are automated).\n\nRunning out of time or budget can also be viewed as valid exit criteria. Even without other exit criteria being satisfied, it can be acceptable to end testing under such circumstances, if the stakeholders have reviewed and accepted the risk to go live without further testing.\n\nIn Agile software development, exit criteria are often called Definition of Done, defining the team’s objective metrics for a releasable item. Entry criteria that a user story must fulfill to start the development and/or testing activities are called Definition of Ready."
           }
          },
@@ -2905,17 +2905,17 @@ window.ISTQB_DATA = {
          "code": "5.1.4",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Sử dụng các kỹ thuật ước lượng để tính toán nỗ lực kiểm thử cần thiết",
           "en": "Use estimation techniques to calculate the required test effort"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các kỹ thuật ước lượng",
            "en": "Estimation Techniques"
           },
           "md": {
-           "vi": "",
+           "vi": "Ước lượng nỗ lực kiểm thử là dự đoán khối lượng công việc liên quan đến kiểm thử cần thiết để đáp ứng các mục tiêu kiểm thử của một dự án kiểm thử. Cần làm rõ cho các bên liên quan rằng ước lượng dựa trên một số giả định và luôn có thể có sai số. Ước lượng cho các công việc nhỏ thường chính xác hơn so với công việc lớn. Do đó, khi ước lượng một công việc lớn, có thể chia nhỏ nó thành một tập các công việc nhỏ hơn, sau đó ước lượng từng công việc nhỏ.\n\nTrong syllabus này, bốn kỹ thuật ước lượng sau được mô tả.\n\nƯớc lượng dựa trên tỷ lệ (estimation based on ratios). Đây là kỹ thuật dựa trên số liệu, trong đó các con số được thu thập từ các dự án trước đó trong tổ chức, từ đó có thể suy ra các tỷ lệ “tiêu chuẩn” cho các dự án tương tự. Tỷ lệ từ chính các dự án của tổ chức (ví dụ: lấy từ dữ liệu lịch sử) thường là nguồn tốt nhất để sử dụng trong quá trình ước lượng. Các tỷ lệ tiêu chuẩn này sau đó có thể được dùng để ước lượng nỗ lực kiểm thử cho dự án mới. Ví dụ, nếu trong dự án trước, tỷ lệ nỗ lực phát triển so với kiểm thử là 3:2, và trong dự án hiện tại nỗ lực phát triển dự kiến là 600 ngày-người, thì nỗ lực kiểm thử có thể được ước lượng là 400 ngày-người.\n\nNgoại suy (extrapolation). Đây là kỹ thuật dựa trên số liệu, trong đó các phép đo được thực hiện sớm nhất có thể trong dự án hiện tại để thu thập dữ liệu. Khi có đủ quan sát, nỗ lực cho phần công việc còn lại có thể được xấp xỉ bằng cách ngoại suy dữ liệu này (thường bằng cách áp dụng một mô hình toán học). Phương pháp này rất phù hợp với các SDLC lặp. Ví dụ, nhóm có thể ngoại suy nỗ lực kiểm thử cho lần lặp sắp tới bằng nỗ lực trung bình của ba lần lặp gần nhất.\n\nWideband Delphi. Đây là kỹ thuật lặp, dựa trên chuyên gia, trong đó các chuyên gia đưa ra ước lượng dựa trên kinh nghiệm. Mỗi chuyên gia ước lượng nỗ lực một cách độc lập. Kết quả được tập hợp lại và nếu ước lượng của một chuyên gia nằm ngoài giới hạn đã thống nhất, các chuyên gia sẽ thảo luận về các ước lượng hiện tại. Sau đó mỗi chuyên gia được yêu cầu đưa ra ước lượng mới dựa trên phản hồi đó, vẫn độc lập. Quá trình này được lặp lại cho đến khi đạt được sự đồng thuận. Planning Poker là một biến thể của Wideband Delphi, thường được sử dụng trong phát triển phần mềm Agile. Trong Planning Poker, các ước lượng thường được đưa ra bằng các thẻ có số thể hiện kích thước nỗ lực.\n\nƯớc lượng ba điểm (three-point estimation). Đây là kỹ thuật dựa trên chuyên gia, trong đó các chuyên gia đưa ra ba ước lượng: ước lượng lạc quan nhất (a), ước lượng có khả năng nhất (m) và ước lượng bi quan nhất (b). Ước lượng cuối cùng (E) là trung bình cộng có trọng số của chúng. Trong phiên bản phổ biến nhất của kỹ thuật này, ước lượng được tính theo công thức E = (a + 4*m + b) / 6. Ưu điểm của kỹ thuật này là nó cho phép các chuyên gia tính toán sai số đo lường: SD = (b – a) / 6. Ví dụ, nếu các ước lượng (tính bằng person-hours) là a=6, m=9 và b=18, thì ước lượng cuối cùng là 10±2 person-hours (tức là từ 8 đến 12 person-hours), vì E = (6 + 4*9 + 18) / 6 = 10 và SD = (18 – 6) / 6 = 2.\n\nXem (Kan 2003, Koomen 2006, Westfall 2009) để biết các kỹ thuật này và nhiều kỹ thuật ước lượng kiểm thử khác.",
            "en": "Test effort estimation involves predicting the amount of test-related work needed to meet the test objectives of a test project. It is important to make it clear to the stakeholders that the estimate is based on a number of assumptions and is always subject to estimation error. Estimation for small tasks is usually more accurate than for the large ones. Therefore, when estimating a large task, it can be decomposed into a set of smaller tasks which then in turn can be estimated.\n\nIn this syllabus, the following four estimation techniques are described.\n\nEstimation based on ratios. In this metrics-based technique, figures are collected from previous projects within the organization, which makes it possible to derive “standard” ratios for similar projects. The ratios of an organization’s own projects (e.g., taken from historical data) are generally the best source to use in the estimation process. These standard ratios can then be used to estimate the test effort for the new project. For example, if in the previous project the development-to-test effort ratio was 3:2, and in the current project the development effort is expected to be 600 person-days, the test effort can be estimated to be 400 person-days.\n\nExtrapolation. In this metrics-based technique, measurements are made as early as possible in the current project to gather the data. Having enough observations, the effort required for the remaining work can be approximated by extrapolating this data (usually by applying a mathematical model). This method is very suitable in iterative SDLCs. For example, the team may extrapolate the test effort in the forthcoming iteration as the averaged effort from the last three iterations.\n\nWideband Delphi. In this iterative, expert-based technique, experts make experience-based estimations. Each expert, in isolation, estimates the effort. The results are collected and if there are deviations of an expert’s estimate that are out of range of the agreed upon boundaries, the experts discuss their current estimates. Each expert is then asked to make a new estimation based on that feedback, again in isolation. This process is repeated until a consensus is reached. Planning Poker is a variant of Wideband Delphi, commonly used in Agile software development. In Planning Poker, estimates are usually made using cards with numbers that represent the effort size.\n\nThree-point estimation. In this expert-based technique, three estimations are made by the experts: the most optimistic estimation (a), the most likely estimation (m) and the most pessimistic estimation (b). The final estimate (E) is their weighted arithmetic mean. In the most popular version of this technique, the estimate is calculated as E = (a + 4*m + b) / 6. The advantage of this technique is that it allows the experts to calculate the measurement error: SD = (b – a) / 6. For example, if the estimates (in person- hours) are: a=6, m=9 and b=18, then the final estimation is 10±2 person-hours (i.e., between 8 and 12 person-hours), because E = (6 + 4*9 + 18) / 6 = 10 and SD = (18 – 6) / 6 = 2.\n\nSee (Kan 2003, Koomen 2006, Westfall 2009) for these and many other test estimation techniques."
           }
          },
@@ -2960,17 +2960,17 @@ window.ISTQB_DATA = {
          "code": "5.1.5",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Áp dụng việc ưu tiên ca kiểm thử (test case prioritization)",
           "en": "Apply test case prioritization"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Ưu tiên ca kiểm thử",
            "en": "Test Case Prioritization"
           },
           "md": {
-           "vi": "",
+           "vi": "Khi các ca kiểm thử và thủ tục kiểm thử đã được đặc tả và tập hợp thành các bộ kiểm thử (test suite), các bộ kiểm thử này có thể được sắp xếp thành một lịch thực thi kiểm thử xác định thứ tự chạy chúng. Khi ưu tiên các ca kiểm thử, có thể xem xét nhiều yếu tố khác nhau. Các chiến lược ưu tiên ca kiểm thử được sử dụng phổ biến nhất như sau:\n\n- Ưu tiên dựa trên rủi ro (risk-based prioritization), trong đó thứ tự thực thi kiểm thử dựa trên kết quả phân tích rủi ro\n\n(xem mục 5.2.3). Các ca kiểm thử bao phủ những rủi ro quan trọng nhất sẽ được thực thi trước.\n\n- Ưu tiên dựa trên độ bao phủ (coverage-based prioritization), trong đó thứ tự thực thi kiểm thử dựa trên độ bao phủ (ví dụ: statement coverage). Các ca kiểm thử đạt được độ bao phủ cao nhất sẽ được thực thi trước. Trong một biến thể khác, gọi là ưu tiên bao phủ bổ sung (additional coverage prioritization), ca kiểm thử đạt độ bao phủ cao nhất được thực thi trước; mỗi ca kiểm thử tiếp theo là ca đạt được độ bao phủ bổ sung cao nhất.\n\n- Ưu tiên dựa trên yêu cầu (requirements-based prioritization), trong đó thứ tự thực thi kiểm thử dựa trên mức độ ưu tiên của các yêu cầu được truy vết đến các ca kiểm thử tương ứng. Mức độ ưu tiên của yêu cầu do các bên liên quan xác định. Các ca kiểm thử liên quan đến những yêu cầu quan trọng nhất sẽ được thực thi trước.\n\nLý tưởng nhất là các ca kiểm thử nên được sắp xếp để chạy theo mức độ ưu tiên của chúng, ví dụ bằng một trong các chiến lược trên. Tuy nhiên, cách làm này có thể không khả thi nếu các ca kiểm thử hoặc các tính năng được kiểm thử có phụ thuộc lẫn nhau. Nếu một ca kiểm thử có mức ưu tiên cao hơn phụ thuộc vào một ca kiểm thử có mức ưu tiên thấp hơn, thì ca kiểm thử có mức ưu tiên thấp hơn phải được thực thi trước.\n\nThứ tự thực thi kiểm thử cũng phải tính đến tính sẵn sàng của nguồn lực. Ví dụ, các công cụ kiểm thử, môi trường kiểm thử hoặc con người cần thiết có thể chỉ sẵn sàng trong một khoảng thời gian nhất định.",
            "en": "Once the test cases and test procedures are specified and assembled into test suites, these test suites can be arranged in a test execution schedule that defines the order in which they are to be run. When prioritizing test cases, different factors can be taken into account. The most commonly used test case prioritization strategies are as follows:\n\n- Risk-based prioritization, where the order of test execution is based on the results of risk analysis\n\n(see section 5.2.3). Test cases covering the most important risks are executed first.\n\n- Coverage-based prioritization, where the order of test execution is based on coverage (e.g., statement coverage). Test cases achieving the highest coverage are executed first. In another variant, called additional coverage prioritization, the test case achieving the highest coverage is executed first; each subsequent test case is the one that achieves the highest additional coverage.\n\n- Requirements-based prioritization, where the order of test execution is based on the priorities of the requirements traced back to the corresponding test cases. Requirement priorities are defined by stakeholders. Test cases related to the most important requirements are executed first.\n\nIdeally, test cases would be ordered to run based on their priority levels, using, for example, one of the above-mentioned prioritization strategies. However, this practice may not work if the test cases or the features being tested have dependencies. If a test case with a higher priority is dependent on a test case with a lower priority, the lower priority test case must be executed first.\n\nThe order of test execution must also take into account the availability of resources. For example, the required test tools, test environments or people that may only be available for a specific time window."
           }
          },
@@ -3015,17 +3015,17 @@ window.ISTQB_DATA = {
          "code": "5.1.6",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhớ lại các khái niệm của tháp kiểm thử (test pyramid)",
           "en": "Recall the concepts of the test pyramid"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tháp kiểm thử",
            "en": "Test Pyramid"
           },
           "md": {
-           "vi": "",
+           "vi": "Tháp kiểm thử (test pyramid) là một mô hình cho thấy các loại kiểm thử khác nhau có thể có mức độ chi tiết (granularity) khác nhau. Mô hình này hỗ trợ đội ngũ trong việc tự động hóa kiểm thử và phân bổ nỗ lực kiểm thử, bằng cách chỉ ra rằng các mục tiêu kiểm thử khác nhau được hỗ trợ bởi các mức tự động hóa kiểm thử khác nhau. Các tầng của tháp đại diện cho các nhóm kiểm thử. Tầng càng cao thì mức độ chi tiết của kiểm thử càng thấp, mức độ cô lập của kiểm thử (tức là mức độ phụ thuộc vào các thành phần khác của hệ thống) càng thấp và thời gian thực thi càng lâu. Các kiểm thử ở tầng dưới cùng nhỏ, cô lập, nhanh và kiểm tra một phần nhỏ chức năng, vì vậy thường cần rất nhiều kiểm thử như vậy để đạt được độ bao phủ hợp lý. Tầng trên cùng đại diện cho các kiểm thử phức tạp, mức cao và đầu-cuối (end-to-end). Các kiểm thử mức cao này thường chậm hơn các kiểm thử ở tầng thấp hơn, và chúng thường kiểm tra một phần lớn chức năng, vì vậy thường chỉ cần một số ít để đạt được mức độ bao phủ hợp lý. Số lượng và tên gọi của các tầng có thể khác nhau. Ví dụ, mô hình tháp kiểm thử gốc (Cohn 2009) định nghĩa ba tầng: “unit tests” (kiểm thử đơn vị), “service tests” (kiểm thử dịch vụ) và “UI tests” (kiểm thử giao diện người dùng). Một mô hình phổ biến khác định nghĩa kiểm thử đơn vị (thành phần), kiểm thử tích hợp (tích hợp thành phần) và kiểm thử đầu-cuối. Các mức kiểm thử khác (xem mục 2.2.1) cũng có thể được sử dụng.",
            "en": "The test pyramid is a model showing that different tests may have different granularity. The test pyramid model supports the team in test automation and in test effort allocation by showing that different test objectives are supported by different levels of test automation. The pyramid layers represent groups of tests. The higher the layer, the lower the test granularity, the lower the test isolation (i.e., the degree of dependency on other elements of the system) and the higher the test execution time. Tests in the bottom layer are small, isolated, fast, and check a small piece of functionality, so usually a lot of them are needed to achieve a reasonable coverage. The top layer represents complex, high-level, end-to-end tests. These high-level tests are generally slower than the tests from the lower layers, and they typically check a large piece of functionality, so usually just a few of them are needed to achieve a reasonable level of coverage. The number and naming of the layers may differ. For example, the original test pyramid model (Cohn 2009) defines three layers: “unit tests”, “service tests” and “UI tests”. Another popular model defines unit (component) tests, integration (component integration) tests, and end-to-end tests. Other test levels (see section 2.2.1) can also be used."
           }
          },
@@ -3070,17 +3070,17 @@ window.ISTQB_DATA = {
          "code": "5.1.7",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt các góc phần tư kiểm thử (testing quadrants) và mối quan hệ của chúng với các mức kiểm thử và loại kiểm thử",
           "en": "Summarize the testing quadrants and their relationships with test levels and test types"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các góc phần tư kiểm thử",
            "en": "Testing Quadrants"
           },
           "md": {
-           "vi": "",
+           "vi": "Các góc phần tư kiểm thử (testing quadrants), do Brian Marick định nghĩa (Marick 2003, Crispin 2008), nhóm các mức kiểm thử với các loại kiểm thử, hoạt động, kỹ thuật kiểm thử và sản phẩm công việc phù hợp trong phát triển phần mềm Agile. Mô hình này giúp quản lý kiểm thử trực quan hóa các thành phần này để đảm bảo rằng tất cả các loại kiểm thử và mức kiểm thử phù hợp đều được đưa vào SDLC, đồng thời giúp hiểu rằng một số loại kiểm thử liên quan đến các mức kiểm thử nhất định hơn những loại khác. Mô hình này cũng cung cấp cách phân biệt và mô tả các loại kiểm thử cho mọi bên liên quan, bao gồm lập trình viên, người kiểm thử và đại diện nghiệp vụ.\n\nTrong mô hình này, các kiểm thử có thể hướng đến nghiệp vụ (business facing) hoặc hướng đến công nghệ (technology facing). Các kiểm thử cũng có thể hỗ trợ đội ngũ (tức là hướng dẫn quá trình phát triển) hoặc phê bình sản phẩm (tức là đo lường hành vi của sản phẩm so với kỳ vọng). Sự kết hợp của hai góc nhìn này xác định bốn góc phần tư:\n\n- Góc phần tư Q1 (hướng công nghệ, hỗ trợ đội ngũ). Góc phần tư này chứa kiểm thử thành phần (component test) và kiểm thử tích hợp thành phần. Các kiểm thử này nên được tự động hóa và đưa vào quy trình CI.\n\n- Góc phần tư Q2 (hướng nghiệp vụ, hỗ trợ đội ngũ). Góc phần tư này chứa kiểm thử chức năng, các ví dụ (examples), kiểm thử user story, nguyên mẫu trải nghiệm người dùng (user experience prototype), kiểm thử API và mô phỏng (simulation). Các kiểm thử này kiểm tra tiêu chí chấp nhận và có thể thực hiện thủ công hoặc tự động.\n\n- Góc phần tư Q3 (hướng nghiệp vụ, phê bình sản phẩm). Góc phần tư này chứa kiểm thử khám phá (exploratory testing), kiểm thử khả năng sử dụng (usability testing) và kiểm thử chấp nhận của người dùng (user acceptance testing). Các kiểm thử này hướng đến người dùng và thường được thực hiện thủ công.\n\n- Góc phần tư Q4 (hướng công nghệ, phê bình sản phẩm). Góc phần tư này chứa smoke test và kiểm thử phi chức năng (ngoại trừ kiểm thử khả năng sử dụng). Các kiểm thử này thường được tự động hóa.",
            "en": "The testing quadrants, defined by Brian Marick (Marick 2003, Crispin 2008), group the test levels with the appropriate test types, activities, test techniques and work products in the Agile software development. The model supports test management in visualizing these to ensure that all appropriate test types and test levels are included in the SDLC and in understanding that some test types are more relevant to certain test levels than others. This model also provides a way to differentiate and describe the test types to all stakeholders, including developers, testers, and business representatives.\n\nIn this model, tests can be business facing or technology facing. Tests can also support the team (i.e., guide the development) or critique the product (i.e., measure its behavior against the expectations). The combination of these two viewpoints determines the four quadrants:\n\n- Quadrant Q1 (technology facing, support the team). This quadrant contains component tests and component integration tests. These tests should be automated and included in the CI process.\n\n- Quadrant Q2 (business facing, support the team). This quadrant contains functional tests, examples, user story tests, user experience prototypes, API testing, and simulations. These tests check the acceptance criteria and can be manual or automated.\n\n- Quadrant Q3 (business facing, critique the product). This quadrant contains exploratory testing, usability testing, user acceptance testing. These tests are user-oriented and often manual.\n\n- Quadrant Q4 (technology facing, critique the product). This quadrant contains smoke tests and non-functional tests (except usability tests). These tests are often automated."
           }
          },
@@ -3126,7 +3126,7 @@ window.ISTQB_DATA = {
       {
        "code": "5.2",
        "title": {
-        "vi": "",
+        "vi": "Quản lý rủi ro",
         "en": "Risk Management"
        },
        "los": [
@@ -3134,17 +3134,17 @@ window.ISTQB_DATA = {
          "code": "5.2.1",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Xác định mức độ rủi ro bằng khả năng xảy ra rủi ro và tác động của rủi ro",
           "en": "Identify risk level by using risk likelihood and risk impact"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Định nghĩa rủi ro và các thuộc tính của rủi ro",
            "en": "Risk Definition and Risk Attributes"
           },
           "md": {
-           "vi": "",
+           "vi": "Rủi ro (risk) là một sự kiện tiềm ẩn, mối nguy hiểm, mối đe dọa hoặc tình huống mà khi xảy ra sẽ gây ra tác động bất lợi. Rủi ro có thể được mô tả bằng hai yếu tố:\n\n- Khả năng xảy ra rủi ro (risk likelihood) – xác suất xảy ra rủi ro (lớn hơn 0 và nhỏ hơn 1)\n\n- Tác động của rủi ro (risk impact, hay mức độ thiệt hại) – hậu quả của việc rủi ro đó xảy ra\n\nHai yếu tố này thể hiện mức độ rủi ro (risk level), là thước đo cho rủi ro. Mức độ rủi ro càng cao thì càng cần được xử lý cẩn trọng hơn.",
            "en": "Risk is a potential event, hazard, threat, or situation whose occurrence causes an adverse effect. A risk can be characterized by two factors:\n\n- Risk likelihood – the probability of the risk occurrence (greater than zero and less than one)\n\n- Risk impact (harm) – the consequences of this occurrence\n\nThese two factors express the risk level, which is a measure for the risk. The higher the risk level, the more important is its treatment."
           }
          },
@@ -3189,17 +3189,17 @@ window.ISTQB_DATA = {
          "code": "5.2.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt giữa rủi ro dự án và rủi ro sản phẩm",
           "en": "Distinguish between project risks and product risks"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Rủi ro dự án và rủi ro sản phẩm",
            "en": "Project Risks and Product Risks"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong kiểm thử phần mềm, người ta thường quan tâm đến hai loại rủi ro: rủi ro dự án (project risk) và rủi ro sản phẩm (product risk). Rủi ro dự án liên quan đến việc quản lý và kiểm soát dự án. Rủi ro dự án bao gồm:\n\n- Vấn đề về tổ chức (ví dụ: chậm trễ bàn giao sản phẩm công việc, ước lượng không chính xác, cắt giảm chi phí)\n\n- Vấn đề về con người (ví dụ: thiếu kỹ năng, xung đột, vấn đề giao tiếp, thiếu nhân sự)\n\n- Vấn đề kỹ thuật (ví dụ: scope creep (mở rộng phạm vi không kiểm soát), hỗ trợ công cụ kém)\n\n- Vấn đề về nhà cung cấp (ví dụ: nhà cung cấp bên thứ ba không bàn giao được, nhà cung cấp hỗ trợ bị phá sản)\n\nKhi rủi ro dự án xảy ra, chúng có thể ảnh hưởng đến lịch trình, ngân sách hoặc phạm vi dự án, từ đó ảnh hưởng đến khả năng đạt được các mục tiêu của dự án.\n\nRủi ro sản phẩm liên quan đến các đặc tính chất lượng của sản phẩm (ví dụ: được mô tả trong mô hình chất lượng ISO 25010). Ví dụ về rủi ro sản phẩm bao gồm: thiếu hoặc sai chức năng, tính toán sai, lỗi runtime, kiến trúc kém, thuật toán kém hiệu quả, thời gian phản hồi không đáp ứng, trải nghiệm người dùng kém, lỗ hổng bảo mật. Khi rủi ro sản phẩm xảy ra, chúng có thể gây ra nhiều hậu quả tiêu cực, bao gồm:\n\n- Người dùng không hài lòng\n\n- Mất doanh thu, mất niềm tin, mất uy tín\n\n- Gây thiệt hại cho bên thứ ba\n\n- Chi phí bảo trì cao, quá tải bộ phận hỗ trợ (help desk)\n\n- Hình phạt hình sự\n\n- Trong các trường hợp cực đoan, thiệt hại vật chất, thương tích hoặc thậm chí tử vong",
            "en": "In software testing one is generally concerned with two types of risks: project risks and product risks. Project risks are related to the management and control of the project. Project risks include:\n\n- Organizational issues (e.g., delays in work products deliveries, inaccurate estimates, cost cutting)\n\n- People issues (e.g., insufficient skills, conflicts, communication problems, shortage of staff)\n\n- Technical issues (e.g., scope creep, poor tool support)\n\n- Supplier issues (e.g., third-party delivery failure, bankruptcy of the supporting company)\n\nProject risks, when they occur, may have an impact on the project schedule, budget or scope, which affects the project's ability to achieve its objectives.\n\nProduct risks are related to the product quality characteristics (e.g., described in the ISO 25010 quality model). Examples of product risks include: missing or wrong functionality, incorrect calculations, runtime errors, poor architecture, inefficient algorithms, inadequate response time, poor user experience, security vulnerabilities. Product risks, when they occur, may result in various negative consequences, including:\n\n- User dissatisfaction\n\n- Loss of revenue, trust, reputation\n\n- Damage to third parties\n\n- High maintenance costs, overload of the help desk\n\n- Criminal penalties\n\n- In extreme cases, physical damage, injuries or even death"
           }
          },
@@ -3244,17 +3244,17 @@ window.ISTQB_DATA = {
          "code": "5.2.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách phân tích rủi ro sản phẩm có thể ảnh hưởng đến mức độ kỹ lưỡng và phạm vi kiểm thử",
           "en": "Explain how product risk analysis may influence thoroughness and test scope"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Phân tích rủi ro sản phẩm",
            "en": "Product Risk Analysis"
           },
           "md": {
-           "vi": "",
+           "vi": "Từ góc độ kiểm thử, mục tiêu của phân tích rủi ro sản phẩm là nhận thức được rủi ro sản phẩm để tập trung nỗ lực kiểm thử theo cách giảm thiểu mức rủi ro sản phẩm còn lại. Lý tưởng nhất là phân tích rủi ro sản phẩm được bắt đầu sớm trong SDLC.\n\nPhân tích rủi ro sản phẩm bao gồm nhận diện rủi ro (risk identification) và đánh giá rủi ro (risk assessment). Nhận diện rủi ro là việc lập một danh sách toàn diện các rủi ro. Các bên liên quan có thể nhận diện rủi ro bằng nhiều kỹ thuật và công cụ khác nhau, ví dụ: động não (brainstorming), hội thảo, phỏng vấn hoặc biểu đồ nhân quả. Đánh giá rủi ro bao gồm: phân loại các rủi ro đã nhận diện, xác định khả năng xảy ra rủi ro, tác động và mức độ rủi ro, sắp xếp ưu tiên, và đề xuất cách xử lý. Việc phân loại giúp gán các hành động giảm thiểu, vì thường các rủi ro thuộc cùng một loại có thể được giảm thiểu bằng cách tiếp cận tương tự.\n\nĐánh giá rủi ro có thể sử dụng cách tiếp cận định lượng, định tính hoặc kết hợp cả hai. Trong cách tiếp cận định lượng, mức độ rủi ro được tính bằng tích của khả năng xảy ra rủi ro và tác động của rủi ro. Trong cách tiếp cận định tính, mức độ rủi ro có thể được xác định bằng ma trận rủi ro (risk matrix).\n\nPhân tích rủi ro sản phẩm có thể ảnh hưởng đến mức độ kỹ lưỡng và phạm vi kiểm thử. Kết quả của nó được dùng để:\n\n- Xác định phạm vi kiểm thử cần thực hiện\n\n- Xác định các mức kiểm thử cụ thể và đề xuất các loại kiểm thử cần thực hiện\n\n- Xác định các kỹ thuật kiểm thử sẽ sử dụng và độ bao phủ cần đạt được\n\n- Ước lượng nỗ lực kiểm thử cần thiết cho từng công việc\n\n- Ưu tiên kiểm thử để tìm sớm các khuyết tật nghiêm trọng\n\n- Xác định xem có những hoạt động nào khác ngoài kiểm thử có thể được áp dụng để giảm rủi ro hay không",
            "en": "From a testing perspective, the goal of product risk analysis is to provide an awareness of product risk to focus the test effort in a way that minimizes the residual level of product risk. Ideally, product risk analysis begins early in the SDLC.\n\nProduct risk analysis consists of risk identification and risk assessment. Risk identification is about generating a comprehensive list of risks. Stakeholders can identify risks by using various techniques and tools, e.g., brainstorming, workshops, interviews, or cause-effect diagrams. Risk assessment involves: categorization of identified risks, determining their risk likelihood, risk impact and risk level, prioritizing, and proposing ways to handle them. Categorization helps in assigning mitigation actions, because usually risks falling into the same category can be mitigated using a similar approach.\n\nRisk assessment can use a quantitative or qualitative approach, or a mix of them. In the quantitative approach the risk level is calculated as the multiplication of risk likelihood and risk impact. In the qualitative approach the risk level can be determined using a risk matrix.\n\nProduct risk analysis may influence the thoroughness and test scope. Its results are used to:\n\n- Determine the test scope to be carried out\n\n- Determine the particular test levels and propose test types to be performed\n\n- Determine the test techniques to be employed and the coverage to be achieved\n\n- Estimate the test effort required for each task\n\n- Prioritize testing in an attempt to find the critical defects as early as possible\n\n- Determine whether any activities in addition to testing could be employed to reduce risk"
           }
          },
@@ -3299,17 +3299,17 @@ window.ISTQB_DATA = {
          "code": "5.2.4",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích những biện pháp có thể thực hiện để ứng phó với các rủi ro sản phẩm đã phân tích",
           "en": "Explain what measures can be taken in response to analyzed product risks"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm soát rủi ro sản phẩm",
            "en": "Product Risk Control"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm soát rủi ro sản phẩm (product risk control) bao gồm tất cả các biện pháp được thực hiện để ứng phó với rủi ro sản phẩm đã được nhận diện và đánh giá. Kiểm soát rủi ro sản phẩm gồm giảm thiểu rủi ro (risk mitigation) và giám sát rủi ro (risk monitoring). Giảm thiểu rủi ro là thực hiện các hành động đã đề xuất trong đánh giá rủi ro để giảm mức rủi ro. Mục đích của giám sát rủi ro là đảm bảo các hành động giảm thiểu có hiệu quả, thu thập thêm thông tin để cải thiện đánh giá rủi ro, và phát hiện các rủi ro mới nổi.\n\nLiên quan đến kiểm soát rủi ro sản phẩm, sau khi một rủi ro đã được phân tích, có một số phương án ứng phó rủi ro, ví dụ: giảm thiểu rủi ro bằng kiểm thử, chấp nhận rủi ro, chuyển giao rủi ro (risk transfer), hoặc kế hoạch dự phòng (contingency plan) (Veenendaal 2012). Các hành động có thể thực hiện để giảm thiểu rủi ro sản phẩm bằng kiểm thử gồm:\n\n- Lựa chọn người kiểm thử có mức kinh nghiệm và kỹ năng phù hợp với loại rủi ro cụ thể\n\n- Áp dụng mức độ độc lập kiểm thử phù hợp\n\n- Thực hiện rà soát (review) và phân tích tĩnh\n\n- Áp dụng các kỹ thuật kiểm thử và mức độ bao phủ phù hợp\n\n- Áp dụng các loại kiểm thử phù hợp để giải quyết các đặc tính chất lượng bị ảnh hưởng\n\n- Thực hiện kiểm thử động, bao gồm kiểm thử hồi quy",
            "en": "Product risk control comprises all measures that are taken in response to identified and assessed product risks. Product risk control consists of risk mitigation and risk monitoring. Risk mitigation involves implementing the actions proposed in risk assessment to reduce the risk level. The aim of risk monitoring is to ensure that the mitigation actions are effective, to obtain further information to improve risk assessment, and to identify emerging risks.\n\nWith respect to product risk control, once a risk has been analyzed, several response options to risk are possible, e.g., risk mitigation by testing, risk acceptance, risk transfer, or a contingency plan (Veenendaal 2012). Actions that can be taken to mitigate the product risks by testing are as follows:\n\n- Select the testers with the right level of experience and skills, suitable for a given risk type\n\n- Apply an appropriate level of independence of testing\n\n- Perform reviews and static analysis\n\n- Apply the appropriate test techniques and coverage levels\n\n- Apply the appropriate test types addressing the affected quality characteristics\n\n- Perform dynamic testing, including regression testing"
           }
          },
@@ -3355,7 +3355,7 @@ window.ISTQB_DATA = {
       {
        "code": "5.3",
        "title": {
-        "vi": "",
+        "vi": "Giám sát kiểm thử, kiểm soát kiểm thử và hoàn tất kiểm thử",
         "en": "Test Monitoring, Test Control and Test Completion"
        },
        "los": [
@@ -3363,17 +3363,17 @@ window.ISTQB_DATA = {
          "code": "5.3.1",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhớ lại các chỉ số (metric) được sử dụng trong kiểm thử",
           "en": "Recall metrics used for testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các chỉ số được sử dụng trong kiểm thử",
            "en": "Metrics used in Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Các chỉ số kiểm thử được thu thập để thể hiện tiến độ so với lịch trình và ngân sách kiểm thử đã lên kế hoạch, chất lượng hiện tại của đối tượng kiểm thử, và hiệu quả của các hoạt động kiểm thử đối với các mục tiêu kiểm thử hoặc mục tiêu của một lần lặp. Giám sát kiểm thử thu thập nhiều loại chỉ số để hỗ trợ kiểm soát kiểm thử và hoàn tất kiểm thử.\n\nCác chỉ số kiểm thử phổ biến bao gồm:\n\n- Chỉ số tiến độ dự án (ví dụ: hoàn thành công việc, sử dụng nguồn lực, nỗ lực kiểm thử)\n\n- Chỉ số tiến độ kiểm thử (ví dụ: tiến độ triển khai ca kiểm thử, tiến độ chuẩn bị môi trường kiểm thử, số ca kiểm thử đã chạy/chưa chạy, đạt/không đạt, thời gian thực thi kiểm thử)\n\n- Chỉ số chất lượng sản phẩm (ví dụ: tính sẵn sàng, thời gian phản hồi, thời gian trung bình đến khi hỏng – mean time to failure)\n\n- Chỉ số khuyết tật (ví dụ: số lượng và mức độ ưu tiên của khuyết tật được tìm thấy/đã sửa, mật độ khuyết tật, tỷ lệ phát hiện khuyết tật – defect detection percentage)\n\n- Chỉ số rủi ro (ví dụ: mức độ rủi ro còn lại)\n\n- Chỉ số độ bao phủ (ví dụ: độ bao phủ yêu cầu, độ bao phủ mã nguồn)\n\n- Chỉ số chi phí (ví dụ: chi phí kiểm thử, chi phí chất lượng của tổ chức)",
            "en": "Test metrics are gathered to show progress against the planned test schedule and budget, the current quality of the test object, and the effectiveness of the test activities with respect to the test objectives or an iteration goal. Test monitoring gathers a variety of metrics to support the test control and test completion.\n\nCommon test metrics include:\n\n- Project progress metrics (e.g., task completion, resource usage, test effort)\n\n- Test progress metrics (e.g., test case implementation progress, test environment preparation progress, number of test cases run/not run, passed/failed, test execution time)\n\n- Product quality metrics (e.g., availability, response time, mean time to failure)\n\n- Defect metrics (e.g., number and priorities of defects found/fixed, defect density, defect detection percentage)\n\n- Risk metrics (e.g., residual risk level)\n\n- Coverage metrics (e.g., requirements coverage, code coverage)\n\n- Cost metrics (e.g., cost of testing, organizational cost of quality)"
           }
          },
@@ -3418,17 +3418,17 @@ window.ISTQB_DATA = {
          "code": "5.3.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt mục đích, nội dung và đối tượng của các báo cáo kiểm thử",
           "en": "Summarize the purposes, content, and audiences for test reports"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Mục đích, nội dung và đối tượng của báo cáo kiểm thử",
            "en": "Purpose, Content and Audience for Test Reports"
           },
           "md": {
-           "vi": "",
+           "vi": "Báo cáo kiểm thử tóm tắt và truyền đạt thông tin kiểm thử trong và sau khi kiểm thử. Báo cáo tiến độ kiểm thử (test progress report) hỗ trợ việc kiểm soát kiểm thử đang diễn ra và phải cung cấp đủ thông tin để điều chỉnh lịch trình, nguồn lực hoặc kế hoạch kiểm thử khi cần thiết do sai lệch so với kế hoạch hoặc do hoàn cảnh thay đổi. Báo cáo hoàn tất kiểm thử (test completion report) tóm tắt một hoạt động kiểm thử cụ thể (ví dụ: mức kiểm thử, chu kỳ kiểm thử, lần lặp) và có thể cung cấp thông tin cho các giai đoạn kiểm thử tiếp theo.\n\nTrong quá trình giám sát và kiểm soát kiểm thử, nhóm kiểm thử tạo báo cáo tiến độ kiểm thử cho các bên liên quan để giữ họ được thông tin. Báo cáo tiến độ kiểm thử thường được tạo định kỳ (ví dụ: hàng ngày, hàng tuần, v.v.) và bao gồm:\n\n- Khoảng thời gian kiểm thử\n\n- Tiến độ kiểm thử (ví dụ: sớm hơn hoặc chậm hơn lịch trình), bao gồm mọi sai lệch đáng chú ý\n\n- Các trở ngại đối với kiểm thử và giải pháp tạm thời (workaround)\n\n- Các chỉ số kiểm thử (xem mục 5.3.1 để biết ví dụ)\n\n- Các rủi ro mới và thay đổi trong khoảng thời gian kiểm thử\n\n- Kế hoạch kiểm thử cho giai đoạn tiếp theo\n\nBáo cáo hoàn tất kiểm thử được lập khi một dự án, mức kiểm thử hoặc loại kiểm thử đã hoàn thành và lý tưởng nhất là khi các tiêu chí thoát đã được đáp ứng. Báo cáo này sử dụng các báo cáo tiến độ kiểm thử và dữ liệu khác. Báo cáo hoàn tất kiểm thử điển hình bao gồm:\n\n- Tóm tắt kiểm thử\n\n- Đánh giá kiểm thử và chất lượng sản phẩm dựa trên kế hoạch kiểm thử ban đầu (tức là mục tiêu kiểm thử và tiêu chí thoát)\n\n- Các sai lệch so với kế hoạch kiểm thử (ví dụ: khác biệt về lịch trình, thời lượng và nỗ lực kiểm thử đã lên kế hoạch)\n\n- Các trở ngại đối với kiểm thử và giải pháp tạm thời\n\n- Các chỉ số kiểm thử dựa trên báo cáo tiến độ kiểm thử\n\n- Các rủi ro chưa được giảm thiểu, khuyết tật chưa được sửa\n\n- Bài học kinh nghiệm liên quan đến kiểm thử\n\nCác đối tượng khác nhau cần những thông tin khác nhau trong báo cáo, và điều này ảnh hưởng đến mức độ trang trọng và tần suất báo cáo kiểm thử. Báo cáo tiến độ kiểm thử cho các thành viên trong cùng nhóm thường diễn ra thường xuyên và không chính thức, trong khi báo cáo hoàn tất kiểm thử tuân theo một mẫu cố định và chỉ được lập một lần. Tiêu chuẩn ISO/IEC/IEEE 29119-3 có các mẫu và ví dụ cho báo cáo tiến độ kiểm thử (gọi là test status report) và báo cáo hoàn tất kiểm thử.",
            "en": "Test reporting summarizes and communicates test information during and after testing. Test progress reports support the ongoing test control and must provide enough information to make modifications to the test schedule, resources, or test plan, when such changes are needed due to deviation from the plan or changed circumstances. Test completion reports summarize a specific test activity (e.g., test level, test cycle, iteration) and can give information for subsequent testing.\n\nDuring test monitoring and test control, the test team generates test progress reports for stakeholders to keep them informed. Test progress reports are usually generated on a regular basis (e.g., daily, weekly, etc.) and include:\n\n- Testing period\n\n- Test progress (e.g., ahead or behind schedule), including any notable deviations\n\n- Impediments for testing, and their workarounds\n\n- Test metrics (see section 5.3.1 for examples)\n\n- New and changed risks within testing period\n\n- Testing planned for the next period\n\nA test completion report is prepared during test completion, when a project, test level, or test type is complete and when, ideally, its exit criteria have been met. This report uses test progress reports and other data. Typical test completion reports include:\n\n- Test summary\n\n- Testing and product quality evaluation based on the original test plan (i.e., test objectives and exit criteria)\n\n- Deviations from the test plan (e.g., differences from the planned test schedule, duration, and effort).\n\n- Testing impediments and workarounds\n\n- Test metrics based on test progress reports\n\n- Unmitigated risks, defects not fixed\n\n- Lessons learned that are relevant to the testing\n\nDifferent audiences require different information in the reports and influence the degree of formality and the frequency of test reporting. Test progress reporting to others in the same team is often frequent and informal, while test completion reporting follows a set template and occurs only once. The ISO/IEC/IEEE 29119-3 standard includes templates and examples for test progress reports (called test status reports) and test completion reports."
           }
          },
@@ -3473,17 +3473,17 @@ window.ISTQB_DATA = {
          "code": "5.3.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Đưa ra ví dụ về cách truyền đạt trạng thái kiểm thử",
           "en": "Exemplify how to communicate the status of testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Truyền đạt trạng thái kiểm thử",
            "en": "Communicating the Status of Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Cách tốt nhất để truyền đạt trạng thái kiểm thử thay đổi tùy theo các mối quan tâm trong quản lý kiểm thử, chiến lược kiểm thử của tổ chức, các tiêu chuẩn quy định, hoặc trong trường hợp các nhóm tự tổ chức (xem mục 1.5.2), tùy thuộc vào chính nhóm đó. Các lựa chọn bao gồm:\n\n- Giao tiếp bằng lời nói với các thành viên trong nhóm và các bên liên quan khác\n\n- Bảng điều khiển (dashboard) (ví dụ: dashboard CI/CD, bảng công việc (task board), biểu đồ burn-down)\n\n- Kênh giao tiếp điện tử (ví dụ: email, chat)\n\n- Tài liệu trực tuyến\n\n- Báo cáo kiểm thử chính thức (xem mục 5.3.2)\n\nCó thể sử dụng một hoặc nhiều lựa chọn trên. Giao tiếp chính thức hơn có thể phù hợp hơn với các nhóm làm việc từ xa, nơi không phải lúc nào cũng có thể giao tiếp trực tiếp mặt đối mặt do khoảng cách địa lý hoặc chênh lệch múi giờ. Thông thường, các bên liên quan khác nhau quan tâm đến các loại thông tin khác nhau, vì vậy việc giao tiếp nên được điều chỉnh cho phù hợp.",
            "en": "The best means of communicating test status varies, depending on test management concerns, organizational test strategies, regulatory standards, or, in the case of self-organizing teams (see section 1.5.2), on the team itself. The options include:\n\n- Verbal communication with team members and other stakeholders\n\n- Dashboards (e.g., CI/CD dashboards, task boards, and burn-down charts)\n\n- Electronic communication channels (e.g., email, chat)\n\n- Online documentation\n\n- Formal test reports (see section 5.3.2)\n\nOne or more of these options can be used. More formal communication may be more appropriate for distributed teams where direct face-to-face communication is not always possible due to geographical distance or time differences. Typically, different stakeholders are interested in different types of information, so communication should be tailored accordingly."
           }
          },
@@ -3529,7 +3529,7 @@ window.ISTQB_DATA = {
       {
        "code": "5.4",
        "title": {
-        "vi": "",
+        "vi": "Quản lý cấu hình",
         "en": "Configuration Management"
        },
        "los": [
@@ -3537,17 +3537,17 @@ window.ISTQB_DATA = {
          "code": "5.4.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt cách quản lý cấu hình (configuration management) hỗ trợ kiểm thử",
           "en": "Summarize how configuration management supports testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Quản lý cấu hình",
            "en": "Configuration Management"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong kiểm thử, quản lý cấu hình (configuration management – CM) cung cấp một quy trình để nhận diện, kiểm soát và theo dõi các sản phẩm công việc như kế hoạch kiểm thử, chiến lược kiểm thử, điều kiện kiểm thử, ca kiểm thử, kịch bản kiểm thử, kết quả kiểm thử, nhật ký kiểm thử và báo cáo kiểm thử như các mục cấu hình (configuration item).\n\nĐối với một mục cấu hình phức tạp (ví dụ: môi trường kiểm thử), CM ghi lại các thành phần cấu thành nó, mối quan hệ giữa chúng và các phiên bản. Nếu một mục cấu hình được phê duyệt để kiểm thử, nó trở thành một baseline và chỉ có thể thay đổi thông qua một quy trình kiểm soát thay đổi chính thức.\n\nQuản lý cấu hình lưu lại hồ sơ các mục cấu hình đã thay đổi khi một baseline mới được tạo. Có thể quay lại một baseline trước đó để tái tạo kết quả kiểm thử trước đây. Để hỗ trợ kiểm thử một cách đúng đắn, CM đảm bảo những điều sau:\n\n- Tất cả các mục cấu hình, bao gồm các mục kiểm thử (từng phần riêng lẻ của đối tượng kiểm thử), đều được nhận diện duy nhất, kiểm soát phiên bản, theo dõi thay đổi, và được liên kết với các mục cấu hình khác để có thể duy trì khả năng truy vết (traceability) trong suốt quá trình kiểm thử\n\n- Tất cả các tài liệu và mục phần mềm đã nhận diện đều được tham chiếu rõ ràng trong testware\n\nTích hợp liên tục (continuous integration), phân phối liên tục (continuous delivery), triển khai liên tục (continuous deployment) và kiểm thử liên quan thường được triển khai như một phần của pipeline DevOps tự động (xem mục 2.1.4), trong đó quản lý cấu hình tự động thường được bao gồm.",
            "en": "In testing, configuration management (CM) provides a discipline for identifying, controlling, and tracking work products such as test plans, test strategies, test conditions, test cases, test scripts, test results, test logs, and test reports as configuration items.\n\nFor a complex configuration item (e.g., a test environment), CM records the items it consists of, their relationships, and versions. If the configuration item is approved for testing, it becomes a baseline and can only be changed through a formal change control process.\n\nConfiguration management keeps a record of changed configuration items when a new baseline is created. It is possible to revert to a previous baseline to reproduce previous test results. To properly support testing, CM ensures the following:\n\n- All configuration items, including test items (individual parts of the test object), are uniquely identified, version controlled, tracked for changes, and related to other configuration items so that traceability can be maintained throughout the test process\n\n- All identified documentation and software items are referenced unambiguously in testware\n\nContinuous integration, continuous delivery, continuous deployment and the associated testing are typically implemented as part of an automated DevOps pipeline (see section 2.1.4), in which automated CM is normally included."
           }
          },
@@ -3593,7 +3593,7 @@ window.ISTQB_DATA = {
       {
        "code": "5.5",
        "title": {
-        "vi": "",
+        "vi": "Quản lý khuyết tật",
         "en": "Defect Management"
        },
        "los": [
@@ -3601,17 +3601,17 @@ window.ISTQB_DATA = {
          "code": "5.5.1",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Chuẩn bị một báo cáo khuyết tật (defect report)",
           "en": "Prepare a defect report"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Quản lý khuyết tật",
            "en": "Defect Management"
           },
           "md": {
-           "vi": "",
+           "vi": "Vì một trong những mục tiêu kiểm thử chính là tìm ra khuyết tật, nên một quy trình quản lý khuyết tật (defect management) được thiết lập là điều thiết yếu. Mặc dù ở đây chúng ta gọi là “khuyết tật”, các bất thường được báo cáo có thể thực sự là khuyết tật hoặc là điều gì khác (ví dụ: kết quả dương tính giả (false positive), yêu cầu thay đổi) – điều này được xác định trong quá trình xử lý các báo cáo khuyết tật. Các bất thường có thể được báo cáo trong bất kỳ giai đoạn nào của SDLC và hình thức phụ thuộc vào SDLC. Ít nhất, quy trình quản lý khuyết tật bao gồm một luồng công việc để xử lý từng khuyết tật hoặc bất thường riêng lẻ, từ khi phát hiện đến khi đóng, cùng các quy tắc phân loại chúng. Luồng công việc thường bao gồm các hoạt động: ghi nhận các bất thường được báo cáo, phân tích và phân loại chúng, quyết định phương án xử lý phù hợp (ví dụ: sửa hoặc giữ nguyên), và cuối cùng đóng báo cáo khuyết tật. Mọi bên liên quan đều phải tuân thủ quy trình này. Nên xử lý các khuyết tật từ kiểm thử tĩnh (đặc biệt là phân tích tĩnh) theo cách tương tự.\n\nCác báo cáo khuyết tật điển hình có các mục tiêu sau:\n\n- Cung cấp cho những người chịu trách nhiệm xử lý và giải quyết khuyết tật đã báo cáo đủ thông tin để giải quyết vấn đề\n\n- Cung cấp phương tiện để theo dõi chất lượng của sản phẩm công việc\n\n- Cung cấp ý tưởng để cải thiện quy trình phát triển và kiểm thử\n\nMột báo cáo khuyết tật được ghi nhận trong kiểm thử động thường bao gồm:\n\n- Mã định danh duy nhất\n\n- Tiêu đề với tóm tắt ngắn gọn về bất thường được báo cáo\n\n- Ngày bất thường được quan sát, tổ chức phát hành và tác giả, bao gồm vai trò của họ\n\n- Nhận diện đối tượng kiểm thử và môi trường kiểm thử\n\n- Bối cảnh của khuyết tật (ví dụ: ca kiểm thử đang chạy, hoạt động kiểm thử đang thực hiện, giai đoạn SDLC, và các thông tin liên quan khác như kỹ thuật kiểm thử, danh sách kiểm tra (checklist) hoặc dữ liệu kiểm thử đang sử dụng)\n\n- Mô tả sự cố để có thể tái tạo và giải quyết, bao gồm các bước kiểm thử đã phát hiện bất thường, và mọi nhật ký kiểm thử, bản dump cơ sở dữ liệu, ảnh chụp màn hình hoặc bản ghi hình liên quan\n\n- Kết quả mong đợi và kết quả thực tế\n\n- Mức độ nghiêm trọng của khuyết tật (mức độ tác động đến lợi ích của các bên liên quan hoặc các yêu cầu)\n\n- Mức độ ưu tiên sửa\n\n- Trạng thái của khuyết tật (ví dụ: mở, hoãn lại, trùng lặp, chờ sửa, chờ kiểm thử xác nhận, mở lại, đã đóng, bị từ chối)\n\n- Tham chiếu (ví dụ: đến ca kiểm thử)\n\nMột số dữ liệu này có thể được tự động đưa vào khi sử dụng công cụ quản lý khuyết tật (ví dụ: mã định danh, ngày, tác giả và trạng thái ban đầu). Mẫu tài liệu cho báo cáo khuyết tật và các ví dụ về báo cáo khuyết tật có thể được tìm thấy trong tiêu chuẩn ISO/IEC/IEEE 29119-3, tiêu chuẩn này gọi báo cáo khuyết tật là báo cáo sự cố (incident report).",
            "en": "Since one of the major test objectives is to find defects, an established defect management process is essential. Although we refer to \"defects\" here, the reported anomalies may turn out to be real defects or something else (e.g., false–positive result, change request) - this is resolved during the process of dealing with the defect reports. Anomalies may be reported during any phase of the SDLC and the form depends on the SDLC. At a minimum, the defect management process includes a workflow for handling individual defects or anomalies from their discovery to their closure and rules for their classification. The workflow typically comprises activities to log the reported anomalies, analyze and classify them, decide on a suitable response such as to fix or keep it as it is and finally to close the defect report. The process must be followed by all involved stakeholders. It is advisable to handle defects from static testing (especially static analysis) in a similar way.\n\nTypical defect reports have the following objectives:\n\n- Provide those responsible for handling and resolving reported defects with sufficient information to resolve the issue\n\n- Provide a means of tracking the quality of the work product\n\n- Provide ideas for improvement of the development and test process\n\nA defect report logged during dynamic testing typically includes:\n\n- Unique identifier\n\n- Title with a short summary of the anomaly being reported\n\n- Date when the anomaly was observed, issuing organization, and author, including their role\n\n- Identification of the test object and test environment\n\n- Context of the defect (e.g., test case being run, test activity being performed, SDLC phase, and other relevant information such as the test technique, checklist or test data being used)\n\n- Description of the failure to enable reproduction and resolution including the test steps that detected the anomaly, and any relevant test logs, database dumps, screenshots, or recordings\n\n- Expected results and actual results\n\n- Severity of the defect (degree of impact) on the interests of stakeholders or requirements\n\n- Priority to fix\n\n- Status of the defect (e.g., open, deferred, duplicate, waiting to be fixed, awaiting confirmation testing, re-opened, closed, rejected)\n\n- References (e.g., to the test case)\n\nSome of this data may be automatically included when using defect management tools (e.g., identifier, date, author and initial status). Document templates for a defect report and example defect reports can be found in the ISO/IEC/IEEE 29119-3 standard, which refers to defect reports as incident reports."
           }
          },
@@ -3659,7 +3659,7 @@ window.ISTQB_DATA = {
     {
      "num": "6",
      "title": {
-      "vi": "",
+      "vi": "Công cụ kiểm thử",
       "en": "Test Tools"
      },
      "minutes": 20,
@@ -3667,7 +3667,7 @@ window.ISTQB_DATA = {
       {
        "code": "6.1",
        "title": {
-        "vi": "",
+        "vi": "Hỗ trợ công cụ cho kiểm thử",
         "en": "Tool Support for Testing"
        },
        "los": [
@@ -3675,17 +3675,17 @@ window.ISTQB_DATA = {
          "code": "6.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách các loại công cụ kiểm thử (test tool) khác nhau hỗ trợ kiểm thử",
           "en": "Explain how different types of test tools support testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Hỗ trợ công cụ cho kiểm thử",
            "en": "Tool Support for Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Các công cụ kiểm thử hỗ trợ và tạo điều kiện thuận lợi cho nhiều hoạt động kiểm thử. Ví dụ bao gồm, nhưng không giới hạn ở:\n\n- Công cụ quản lý kiểm thử – nâng cao hiệu quả quy trình kiểm thử bằng cách tạo điều kiện thuận lợi cho việc quản lý\n\nSDLC, yêu cầu, kiểm thử, khuyết tật, cấu hình\n\n- Công cụ kiểm thử tĩnh – hỗ trợ người kiểm thử thực hiện rà soát và phân tích tĩnh.\n\n- Công cụ thiết kế và triển khai kiểm thử – tạo điều kiện sinh ca kiểm thử, dữ liệu kiểm thử và quy trình kiểm thử.\n\n- Công cụ thực thi kiểm thử và đo độ bao phủ – tạo điều kiện thực thi kiểm thử tự động và đo lường độ bao phủ.\n\n- Công cụ kiểm thử phi chức năng – cho phép người kiểm thử thực hiện kiểm thử phi chức năng mà khó hoặc không thể thực hiện thủ công.\n\n- Công cụ DevOps – hỗ trợ đường ống phân phối DevOps, theo dõi luồng công việc, quy trình build tự động, CI/CD.\n\n- Công cụ cộng tác – tạo điều kiện giao tiếp.\n\n- Công cụ hỗ trợ khả năng mở rộng và chuẩn hóa triển khai (ví dụ: máy ảo, công cụ container hóa).\n\n- Bất kỳ công cụ nào khác hỗ trợ kiểm thử (ví dụ: bảng tính là một công cụ kiểm thử trong bối cảnh kiểm thử).",
            "en": "Test tools support and facilitate many test activities. Examples include, but are not limited to:\n\n- Test management tools – increase the test process efficiency by facilitating management of the\n\nSDLC, requirements, tests, defects, configuration\n\n- Static testing tools – support the tester in performing reviews and static analysis\n\n- Test design and test implementation tools – facilitate generation of test cases, test data and test procedures\n\n- Test execution and test coverage tools – facilitate automated test execution and coverage measurement\n\n- Non-functional testing tools – allow the tester to perform non-functional testing that is difficult or impossible to perform manually\n\n- DevOps tools – support the DevOps delivery pipeline, workflow tracking, automated build process(es), CI/CD\n\n- Collaboration tools – facilitate communication\n\n- Tools supporting scalability and deployment standardization (e.g., virtual machines, containerization tools)\n\n- Any other tool that assists in testing (e.g., a spreadsheet is a test tool in the context of testing)"
           }
          },
@@ -3731,7 +3731,7 @@ window.ISTQB_DATA = {
       {
        "code": "6.2",
        "title": {
-        "vi": "",
+        "vi": "Lợi ích và rủi ro của tự động hóa kiểm thử",
         "en": "Benefits and Risks of Test Automation"
        },
        "los": [
@@ -3739,17 +3739,17 @@ window.ISTQB_DATA = {
          "code": "6.2.1",
          "k": "K1",
          "objective": {
-          "vi": "",
+          "vi": "Nhớ lại lợi ích và rủi ro của tự động hóa kiểm thử (test automation)",
           "en": "Recall the benefits and risks of test automation"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Lợi ích và rủi ro của tự động hóa kiểm thử",
            "en": "Benefits and Risks of Test Automation"
           },
           "md": {
-           "vi": "",
+           "vi": "Chỉ riêng việc có được một công cụ không đảm bảo thành công. Mỗi công cụ mới sẽ đòi hỏi công sức để đạt được lợi ích thực sự và lâu dài (ví dụ: cho việc đưa công cụ vào sử dụng, bảo trì và đào tạo). Ngoài ra còn có một số rủi ro, cần được phân tích và giảm thiểu.\n\nCác lợi ích tiềm năng của việc sử dụng tự động hóa kiểm thử bao gồm:\n\n- Tiết kiệm thời gian nhờ giảm công việc thủ công lặp lại (ví dụ: thực thi kiểm thử hồi quy, nhập lại cùng một dữ liệu kiểm thử, so sánh kết quả mong đợi với kết quả thực tế, và kiểm tra theo tiêu chuẩn viết mã).\n\n- Phòng tránh các lỗi đơn giản của con người nhờ tính nhất quán và khả năng lặp lại cao hơn (ví dụ: các ca kiểm thử được suy ra nhất quán từ yêu cầu, dữ liệu kiểm thử được tạo một cách có hệ thống, và các kiểm thử được công cụ thực thi theo cùng thứ tự với cùng tần suất).\n\n- Đánh giá khách quan hơn (ví dụ: độ bao phủ) và cung cấp các số đo quá phức tạp để con người có thể xác định.\n\n- Dễ dàng tiếp cận thông tin về kiểm thử để hỗ trợ quản lý kiểm thử và báo cáo kiểm thử (ví dụ: thống kê, biểu đồ và dữ liệu tổng hợp về tiến độ kiểm thử, tỷ lệ thất bại và thời gian thực thi kiểm thử).\n\n- Giảm thời gian thực thi kiểm thử để phát hiện khuyết tật sớm hơn, phản hồi nhanh hơn và đưa sản phẩm ra thị trường sớm hơn.\n\n- Có thêm thời gian để người kiểm thử thiết kế các kiểm thử mới, sâu hơn và hiệu quả hơn.\n\nCác rủi ro tiềm năng khi sử dụng tự động hóa kiểm thử bao gồm:\n\n- Kỳ vọng không thực tế về lợi ích của công cụ (bao gồm chức năng và mức độ dễ sử dụng).\n\n- Ước lượng sai về thời gian, chi phí và công sức cần thiết để đưa công cụ vào sử dụng, bảo trì kịch bản kiểm thử và thay đổi quy trình kiểm thử thủ công hiện có.\n\n- Sử dụng công cụ kiểm thử trong khi kiểm thử thủ công là phù hợp hơn.\n\n- Phụ thuộc quá nhiều vào công cụ, ví dụ: bỏ qua nhu cầu tư duy phản biện của con người.\n\n- Phụ thuộc vào nhà cung cấp công cụ, có thể ngừng kinh doanh, ngừng hỗ trợ công cụ, bán công cụ cho nhà cung cấp khác, hoặc cung cấp hỗ trợ kém (ví dụ: phản hồi các câu hỏi, nâng cấp và sửa lỗi).\n\n- Sử dụng phần mềm mã nguồn mở có thể bị bỏ rơi, nghĩa là không còn bản cập nhật nào, hoặc các thành phần nội bộ của nó có thể cần được cập nhật khá thường xuyên khi tiếp tục phát triển.\n\n- Công cụ tự động hóa không tương thích với nền tảng phát triển.\n\n- Chọn một công cụ không phù hợp, không tuân thủ các yêu cầu pháp lý và/hoặc tiêu chuẩn an toàn.",
            "en": "Simply acquiring a tool does not guarantee success. Each new tool will require effort to achieve real and lasting benefits (e.g., for tool introduction, maintenance and training). There are also some risks, which need analysis and mitigation.\n\nPotential benefits of using test automation include:\n\n- Time saved by reducing repetitive manual work (e.g., execute regression tests, re-enter the same test data, compare expected results vs actual results, and check against coding standards)\n\n- Prevention of simple human errors through greater consistency and repeatability (e.g., tests are consistently derived from requirements, test data is created in a systematic manner, and tests are executed by a tool in the same order with the same frequency)\n\n- More objective assessment (e.g., coverage) and providing measures that are too complicated for humans to determine\n\n- Easier access to information about testing to support test management and test reporting (e.g., statistics, graphs, and aggregated data about test progress, failure rates, and test execution duration)\n\n- Reduced test execution times to provide earlier defect detection, faster feedback and faster time to market\n\n- More time for testers to design new, deeper and more effective tests\n\nPotential risks of using test automation include:\n\n- Unrealistic expectations about the benefits of a tool (including functionality and ease of use).\n\n- Inaccurate estimations of time, costs, effort required to introduce a tool, maintain test scripts and change the existing manual test process.\n\n- Using a test tool when manual testing is more appropriate.\n\n- Relying on a tool too much, e.g., ignoring the need of human critical thinking.\n\n- The dependency on the tool vendor which may go out of business, retire the tool, sell the tool to a different vendor or provide poor support (e.g., responses to queries, upgrades, and defect fixes).\n\n- Using an open-source software which may be abandoned, meaning that no further updates are available, or its internal components may require quite frequent updates as a further development.\n\n- The automation tool is not compatible with the development platform.\n\n- Choosing an unsuitable tool that did not comply with the regulatory requirements and/or safety standards."
           }
          },
@@ -3813,7 +3813,7 @@ window.ISTQB_DATA = {
     {
      "num": "1",
      "title": {
-      "vi": "",
+      "vi": "Giới thiệu về trí tuệ nhân tạo",
       "en": "Introduction to Artificial Intelligence"
      },
      "minutes": 120,
@@ -3821,7 +3821,7 @@ window.ISTQB_DATA = {
       {
        "code": "1.1",
        "title": {
-        "vi": "",
+        "vi": "Giới thiệu về AI",
         "en": "Introduction to AI"
        },
        "los": [
@@ -3829,17 +3829,17 @@ window.ISTQB_DATA = {
          "code": "1.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt hệ thống dựa trên AI với hệ thống thông thường",
           "en": "Differentiate between AI-based systems and conventional systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Hệ thống dựa trên AI và hệ thống thông thường",
            "en": "AI-Based and Conventional Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Các hệ thống máy tính thông thường thường được lập trình bằng ngôn ngữ mệnh lệnh (imperative), trong đó lập trình viên định nghĩa tường minh từng bước chỉ dẫn, bao gồm các cấu trúc như câu lệnh if-then-else và vòng lặp. Cách tiếp cận mang tính xác định này giúp hành vi của hệ thống có thể dự đoán và minh bạch, khiến con người dễ hiểu cách đầu vào tạo ra các đầu ra khác nhau. Ngược lại, phần lớn các hệ thống dựa trên AI, đặc biệt là những hệ thống sử dụng ML, không tuân theo các quy tắc được định sẵn. Thay vào đó, chúng phân tích các mẫu trong dữ liệu để quyết định cách phản hồi với đầu vào mới. Ví dụ, một hệ thống nhận dạng hình ảnh được huấn luyện để nhận diện mèo không dựa vào các quy tắc được mã hóa tường minh. Thay vào đó, nó học từ một tập dữ liệu ảnh mèo, trích xuất các mẫu rồi áp dụng chúng cho những ảnh chưa từng thấy để phân loại chính xác.\n\nMột khác biệt cơ bản giữa hệ thống thông thường và hệ thống dựa trên AI nằm ở cách giải quyết vấn đề. Nhiều hệ thống dựa trên AI dựa vào suy luận xác suất, suy diễn thống kê và nhận dạng mẫu để tạo ra kết quả. Điều này giúp các mô hình AI xử lý hiệu quả hơn những dạng không chắc chắn và mơ hồ phức tạp, dẫn đến các đầu ra không phải lúc nào cũng dự đoán được.\n\nMột thách thức then chốt của hệ thống dựa trên AI là khả năng giải thích (explainability). Nhiều mô hình AI, đặc biệt là kiến trúc học sâu, có thể chứa hàng tỷ tham số, khiến cách chúng hoạt động bên trong khó được con người diễn giải. Bản chất \"hộp đen\" này gây lo ngại trong các lĩnh vực quan trọng như y tế, tài chính, quốc phòng và giao thông vận tải, nơi việc hiểu vì sao mô hình AI đưa ra một quyết định cụ thể là rất quan trọng. Đạt được tính minh bạch (xem 2.1.1) và khả năng giải thích trong việc ra quyết định do AI thực hiện đã trở thành trọng tâm trong quy định về AI.\n\nMột khác biệt đáng kể khác là khả năng thích ứng. Hệ thống thông thường mang tính tĩnh và thường cần cập nhật thủ công để bổ sung tri thức mới hoặc phản ứng với thay đổi của môi trường. Ngược lại, hệ thống dựa trên AI có thể tự học, liên tục cải thiện hiệu năng khi gặp dữ liệu mới. Khả năng thích ứng này khiến AI đặc biệt mạnh trong các môi trường động. Tuy nhiên, khả năng thích ứng cũng đòi hỏi giám sát liên tục để duy trì sự phù hợp với các yêu cầu cốt lõi.",
            "en": "Conventional computer systems are typically programmed using imperative languages, where human developers explicitly define step-by-step instructions, including constructs such as if-then-else statements and loops. This deterministic approach helps make the system's behavior predictable and transparent, making it easier for humans to understand how inputs produce different outputs. In contrast, most AI- based systems, particularly those leveraging ML, do not follow predefined rules. Instead, they analyze patterns in the data to determine how to respond to new inputs. For example, an AI-based image recognition system trained to identify cats does not rely on explicitly coded rules. Instead, it learns from a dataset of cat images, extracting patterns that it later applies to unseen images to classify them accurately.\n\nOne fundamental difference between conventional and AI-based systems is how they approach problem- solving. Many AI-based systems rely on probabilistic reasoning, statistical inference, and pattern recognition to generate results. This allows AI models to handle complex forms of uncertainty and ambiguity more effectively, resulting in outputs that are not always predictable.\n\nA key challenge in AI-based systems is explainability. Many AI models, particularly deep learning architectures, can contain billions of parameters, making their internal workings difficult for humans to interpret. This “black-box” nature raises concerns in critical domains such as healthcare, finance, defence, and transportation, where understanding why an AI model made a particular decision is crucial. Achieving transparency (see 2.1.1) and explainability in AI-driven decision-making has become a critical focus in AI regulation.\n\nAnother significant distinction is adaptability. Conventional systems are static and typically require manual updates to incorporate new knowledge or respond to environmental changes. AI-based systems, in contrast, can be self-learning, continuously improving their performance as they encounter new data. This adaptability makes AI particularly powerful in dynamic environments. Adaptability also requires continuous monitoring to maintain ongoing alignment with core requirements."
           }
          },
@@ -3884,17 +3884,17 @@ window.ISTQB_DATA = {
          "code": "1.1.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt AI hẹp, AI tổng quát và siêu AI",
           "en": "Distinguish between narrow AI, general AI, and super AI"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "AI hẹp, AI tổng quát và siêu AI",
            "en": "Narrow AI, General AI, and Super AI"
           },
           "md": {
-           "vi": "",
+           "vi": "AI hẹp (narrow AI), còn gọi là AI yếu (weak AI), được thiết kế để thực hiện các tác vụ cụ thể và là dạng mà mọi hệ thống AI đã triển khai hiện nay đều thuộc về. Hệ thống AI hẹp hoạt động trong một phạm vi giới hạn và có thể rất hiệu quả khi giải quyết các bài toán chuyên biệt, chẳng hạn nhận dạng hình ảnh, xử lý giọng nói và dịch ngôn ngữ. Tuy nhiên, chúng không có khả năng khái quát hóa vượt ra ngoài các chức năng đã học. Ví dụ, một hệ thống AI giỏi nhận diện khuôn mặt sẽ không thể dịch ngôn ngữ trừ khi được huấn luyện lại một cách tường minh cho việc đó. Frontier AI, một tập con của AI hẹp, là dạng tiên tiến nhất của các hệ thống này, đẩy xa giới hạn năng lực hiện tại với các mô hình GenAI. Frontier AI bao gồm các hệ thống quy mô lớn có khả năng ra quyết định tự chủ cao; tuy nhiên, chúng vẫn mang tính chuyên biệt theo tác vụ và chưa đạt được tính đa năng của AI tổng quát.\n\nAI tổng quát (general AI), còn gọi là AI mạnh (strong AI), là một hệ thống AI có khả năng thực hiện hầu hết các tác vụ trí tuệ mà con người làm được. AI tổng quát sẽ có thể hiểu, học và áp dụng tri thức trên nhiều loại tác vụ khác nhau mà không cần huấn luyện lại cho từng tác vụ mới. Loại AI này sẽ thể hiện khả năng suy luận và thích ứng giống con người, có thể giải quyết các vấn đề chưa quen thuộc trong nhiều lĩnh vực, giống như con người vẫn làm. Mặc dù AI đã có nhiều tiến bộ đáng kể, hiện chưa có hệ thống AI nào sở hữu trí tuệ tổng quát.\n\nSiêu AI (artificial superintelligence) là dạng AI mà trong đó một hệ thống AI tự cải thiện liên tục mà không cần sự can thiệp hay kiểm soát của con người. Để siêu AI có thể tồn tại, không nhất thiết phải truy cập Internet, nhưng việc truy cập như vậy có thể mở rộng đáng kể năng lực và phạm vi ảnh hưởng của nó. Siêu AI sẽ vượt trội hơn trí tuệ con người và AI tổng quát, và nhiều người tin rằng điều này sẽ gây ra rủi ro tồn vong đối với nhân loại. Thời điểm mà các hệ thống AI chuyển từ AI tổng quát sang siêu AI, nếu điều đó xảy ra, thường được gọi là kỳ dị công nghệ (technological singularity).",
            "en": "Narrow AI, also known as weak AI, is designed to perform specific tasks and represents all deployed AI systems in use today. Narrow AI-based systems operate within a limited domain and can be highly efficient at solving specialized problems, such as image recognition, speech processing, and language translation. However, they lack the ability to generalize beyond the functions they have learned. For instance, an AI-based system that excels at recognizing faces cannot perform language translation unless it is explicitly retrained to do so. Frontier AI, a subset of narrow AI, represents the most advanced form of these systems, pushing the boundaries of current capabilities with GenAI models. Frontier AI includes large-scale systems with highly autonomous decision-making capabilities; however, they remain task-specific and have not yet achieved the versatility of general AI.\n\nGeneral AI, also known as strong AI, refers to an AI-based system that possesses the ability to perform most intellectual tasks that a human can. General AI would be able to understand, learn, and apply knowledge across a broad range of tasks without needing to be retrained for each new task. This type of AI would exhibit human-like reasoning and adaptability, capable of solving unfamiliar problems in various domains, much like humans do. Despite significant progress in AI, no AI-based system today possesses general intelligence.\n\nSuper AI (artificial superintelligence) is the form of AI in which an AI-based system continuously improves itself without the need for human intervention or control. For Super AI to be possible, access to the Internet is not strictly required, but such access could significantly expand its capabilities and influence. It would surpass human intelligence and general AI, which many believe would pose an existential risk to humanity. The point at which AI-based systems transition from general AI to super AI, if it were to occur, is commonly known as the technological singularity."
           }
          },
@@ -3939,17 +3939,17 @@ window.ISTQB_DATA = {
          "code": "1.1.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích các loại công nghệ AI khác nhau",
           "en": "Explain the different types of AI technologies"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các loại công nghệ AI khác nhau",
            "en": "Different Types of AI Technologies"
           },
           "md": {
-           "vi": "",
+           "vi": "Trí tuệ nhân tạo bao gồm nhiều công nghệ, mỗi công nghệ phù hợp với những tác vụ và thách thức cụ thể. Một nhánh cốt lõi của AI là ML, cho phép hệ thống học từ dữ liệu và xây dựng mô hình mà không cần lập trình tường minh. Trong khi một số MLS (hệ thống ML) có thể thích ứng và cải thiện liên tục khi có dữ liệu mới trong suốt vòng đời của chúng, số khác chỉ hoạt động dựa trên tri thức ban đầu đã học và cần được huấn luyện lại một cách tường minh để cập nhật năng lực. ML bao gồm một số cách tiếp cận:\n\n- Học có giám sát (supervised learning) sử dụng dữ liệu có nhãn và các thuật toán như hồi quy tuyến tính và cây quyết định, cho các tác vụ như dự đoán và phân loại.\n\n- Học không giám sát (unsupervised learning) phát hiện các mẫu trong dữ liệu không có nhãn thông qua các kỹ thuật như phân cụm\n\n(sử dụng các thuật toán phân cụm).\n\n- Học tăng cường (reinforcement learning) cho phép các tác nhân thông minh học các hành vi tối ưu thông qua tương tác thử và sai với môi trường.\n\nCác công nghệ ML chủ chốt gồm mạng nơ-ron, mô hình Bayes, máy vectơ hỗ trợ (SVM) và rừng ngẫu nhiên (random forest). Xem Chương 3 để biết thêm về ML.\n\nHọc sâu (Deep Learning - DL), một tập con của các phương pháp ML, sử dụng mạng nơ-ron sâu để giải quyết các bài toán phức tạp. Ví dụ:\n\n- Mạng nơ-ron tích chập (CNN) rất hiệu quả trong nhận dạng hình ảnh và phát hiện đối tượng.\n\n- Mạng nơ-ron hồi quy (RNN) chuyên xử lý dữ liệu tuần tự, chẳng hạn văn bản hoặc chuỗi thời gian.\n\n- Transformer xử lý các phụ thuộc xa trong chuỗi, làm nền tảng cho các mô hình xử lý ngôn ngữ tự nhiên và vision transformer cho hình ảnh.\n\nGenAI xây dựng trên các công nghệ này để tạo ra nội dung mới, bao gồm văn bản, hình ảnh và âm thanh (xem 1.1.4). Điều này được thúc đẩy bởi các mô hình như mô hình ngôn ngữ lớn (LLM), kết hợp mạng nơ-ron sâu (DNN) với xử lý ngôn ngữ tự nhiên (NLP) để phân tích và tạo ra ngôn ngữ giống người.\n\nCác công nghệ AI chuyên biệt khác bao gồm:\n\n- NLP để phân tích ngôn ngữ, bao gồm các tác vụ như phân tích cảm xúc và dịch máy.\n\n- Thị giác máy tính (computer vision) để phân tích dữ liệu hình ảnh, hỗ trợ các ứng dụng như nhận diện khuôn mặt và robot.\n\n- Logic mờ (fuzzy logic) để suy luận trong điều kiện không chắc chắn.\n\n- Thuật toán tìm kiếm để giải các bài toán tối ưu hóa, chẳng hạn điều hướng và ra quyết định chiến lược.\n\n- Hệ thống suy luận dựa trên luật (rule-based reasoning), hay hệ chuyên gia (expert systems), để hỗ trợ ra quyết định có cấu trúc.\n\nMặc dù việc tích hợp đầy đủ các công nghệ AI này vẫn còn hạn chế, các phát triển mới như LLM cho thấy tiềm năng kết hợp nhiều công nghệ AI khác nhau thành các hệ thống thông minh thống nhất. Agentic AI mở rộng các công nghệ này thông qua các tác nhân tự động có khả năng lập kế hoạch, suy luận và hành động độc lập để đạt mục tiêu trong môi trường động.",
            "en": "Artificial Intelligence encompasses a range of technologies, each suited to specific tasks and challenges. One of the core branches of AI is ML, which enables systems to learn from data and build models without explicit programming. While some MLS can adapt and improve continuously with new data throughout their lifetimes, others operate on the knowledge they initially learned and require explicit retraining to update their capabilities. ML includes several approaches:\n\n- Supervised learning utilizes labeled data and algorithms, such as linear regression and decision trees, for tasks like prediction and classification.\n\n- Unsupervised learning uncovers patterns in unlabeled data through techniques like clustering\n\n(using clustering algorithms).\n\n- Reinforcement learning enables intelligent agents to learn optimal behaviors through trial-and- error interactions with their environment.\n\nKey ML technologies include neural networks, Bayesian models, support vector machines (SVM) and random forests. See Chapter 3 for more on ML.\n\nDeep Learning (DL), a subset of ML methods, uses deep neural networks to solve complex problems. For example:\n\n- Convolutional neural networks (CNN) are highly effective for image recognition and object detection.\n\n- Recurrent neural networks (RNN) specialize in processing sequential data, such as text or time series.\n\n- Transformers handle long-range dependencies in sequences, powering models for natural language processing and vision transformers for images.\n\nGenAI builds on these technologies to create new content, including text, images, and audio (see 1.1.4). This is driven by models such as LLM, which combine deep neural networks (DNN) with natural language processing (NLP) to analyze and generate human-like language.\n\nOther specialized AI technologies include:\n\n- NLP for language analysis, including tasks like sentiment analysis and machine translation.\n\n- Computer vision for analyzing visual data, supporting applications like facial recognition and robotics.\n\n- Fuzzy logic for reasoning under uncertainty.\n\n- Search algorithms for solving optimization problems, such as navigation, and strategic decision- making.\n\n- Rule-based reasoning systems, or expert systems, for structured decision support.\n\nAlthough the full integration of these AI technologies remains limited, new developments such as LLM demonstrate the potential to combine different AI technologies into unified, intelligent systems. Agentic AI extends these technologies through autonomous agents that plan, reason, and act independently to achieve goals in dynamic environments."
           }
          },
@@ -3994,17 +3994,17 @@ window.ISTQB_DATA = {
          "code": "1.1.4",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích AI tạo sinh",
           "en": "Explain generative AI"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "AI tạo sinh (Generative AI)",
            "en": "Generative AI"
           },
           "md": {
-           "vi": "",
+           "vi": "AI tạo sinh (GenAI) là các hệ thống AI chuyên tạo ra nội dung mới, chẳng hạn văn bản, hình ảnh, video, âm nhạc hoặc dữ liệu phức tạp, trong khi nhiều hệ thống cũng hỗ trợ phân loại và dự đoán. Các hệ thống này học từ lượng dữ liệu lớn để tạo ra đầu ra giống với dữ liệu huấn luyện, cho phép ứng dụng rộng rãi trong sáng tạo và thực tiễn.\n\nCác công nghệ chính đứng sau GenAI gồm mạng đối nghịch tạo sinh (GAN), mô hình khuếch tán (diffusion model) và transformer. GAN sử dụng hai mạng nơ-ron cạnh tranh với nhau để tạo ra dữ liệu tổng hợp có độ chân thực cao. Mô hình khuếch tán tạo nội dung bằng cách dần dần thêm nhiễu vào dữ liệu rồi loại bỏ nhiễu đó, cho ra đầu ra chất lượng cao. Các mô hình transformer, nền tảng của LLM, sử dụng cơ chế tự chú ý (self-attention) để tạo văn bản mạch lạc và phù hợp ngữ cảnh, và đang ngày càng được điều chỉnh cho các tác vụ đa phương thức (multimodal).\n\nNgoài nền tảng kỹ thuật, các hệ thống GenAI đặt ra những lo ngại đáng kể về xã hội và đạo đức. Lạm dụng là mối quan tâm lớn: các mô hình này có thể bị khai thác để tạo deepfake, lan truyền thông tin sai lệch hoặc tạo nội dung lừa đảo thuyết phục, qua đó làm suy giảm niềm tin vào truyền thông số và diễn ngôn công cộng. Việc dễ dàng tạo ra nội dung tổng hợp làm gia tăng rủi ro về quyền riêng tư, an ninh và thao túng, nhưng nó cũng mang lại những lợi ích đáng kể và mở ra cơ hội đổi mới trong giải trí, marketing, giáo dục và nghiên cứu.\n\nTác động đến việc làm cũng rất đáng chú ý, đặc biệt với các ngành nghề văn phòng. Khi GenAI tự động hóa các tác vụ như viết, thiết kế, lập trình, và thậm chí cả soạn thảo tài liệu pháp lý hoặc y tế, ngày càng có nhiều tranh luận về khả năng thay thế việc làm. Trong khi các công nghệ này có thể nâng cao năng suất và tạo ra cơ hội sáng tạo mới, chúng cũng có thể gây xáo trộn lực lượng lao động và đòi hỏi phải đào tạo lại trên diện rộng.\n\nTính bền vững cũng là một vấn đề cấp bách. Việc huấn luyện và vận hành các mô hình GenAI lớn đòi hỏi nguồn lực tính toán đáng kể, dẫn đến tiêu thụ năng lượng cao và dấu chân carbon lớn. Tác động môi trường này đã thúc đẩy các lời kêu gọi về thiết kế mô hình hiệu quả hơn và hạ tầng thân thiện với môi trường hơn. Hầu hết các công cụ GenAI thực tế hiện nay dựa trên các mô hình nền tảng (foundation model), sau đó được tinh chỉnh cho các ứng dụng cụ thể. Lĩnh vực này cũng đang tiến tới các mô hình đa phương thức, có khả năng xử lý và tạo nội dung trên văn bản, hình ảnh và âm thanh, qua đó tạo ra các hệ thống AI phong phú và linh hoạt hơn. Các khung pháp lý, chẳng hạn Đạo luật AI của EU [EU AI Act], đang dần hình thành nhằm định hướng việc phát triển và sử dụng có trách nhiệm các công nghệ này.",
            "en": "Generative AI (GenAI) refers to AI-based systems specialized in creating new content, such as text, images, video, music, or complex data, while many also support classification and prediction. These systems learn from vast amounts of data to produce outputs that resemble their training data, enabling a wide range of creative and practical applications.\n\nThe main technologies behind GenAI include generative adversarial networks (GANs), diffusion models, and transformers. GANs use two neural networks in competition to create highly realistic synthetic data. Diffusion models generate content by gradually adding and then removing noise from data, resulting in high-quality outputs. Transformer models, which underpin LLM, utilize self-attention mechanisms to generate coherent and contextually relevant text, and are increasingly being adapted for multimodal tasks.\n\nBeyond their technical foundations, GenAI systems raise significant societal and ethical concerns. Misuse is a major concern: these models can be exploited to create deepfakes, spread misinformation, or generate convincing fraudulent content, thereby undermining trust in digital media and public discourse. The ease of producing synthetic content amplifies risks related to privacy, security, and manipulation, but it can bring notable benefits and opens opportunities for innovation in entertainment, marketing, education, and research.\n\nThe impact on employment is also notable, particularly among white-collar professions. As GenAI automates tasks such as writing, design, coding, and even legal or medical documentation, there is increasing debate about potential job displacement. While these technologies can boost productivity and foster new creative opportunities, they may also lead to workforce disruption and necessitate widespread reskilling.\n\nSustainability is another pressing issue. Training and running large GenAI models involve substantial computational resources, resulting in high energy consumption and a significant carbon footprint. This environmental impact has prompted calls for more efficient model designs and greener infrastructure. Most practical GenAI tools today are based on foundation models, which are then fine-tuned for specific applications. The field is also advancing toward multimodal models capable of processing and generating content across text, images, and audio, enabling richer, more flexible AI-based systems. Regulatory frameworks, such as the EU AI Act [EU AI Act], are emerging to guide the responsible development and use of these technologies."
           }
          },
@@ -4049,17 +4049,17 @@ window.ISTQB_DATA = {
          "code": "1.1.5",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "So sánh các lựa chọn phần cứng để triển khai hệ thống học máy",
           "en": "Compare the choices available for hardware to implement machine learning systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Phần cứng cho hệ thống học máy",
            "en": "Hardware for Machine Learning Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Nhiều loại phần cứng được sử dụng cho MLS. Các loại phần cứng khác nhau có thể được dùng cho huấn luyện và suy luận (inference). Ví dụ, một mô hình nhận dạng giọng nói có thể chạy trên điện thoại thông minh cấu hình thấp, mặc dù để huấn luyện nó có thể cần đến sức mạnh của điện toán đám mây.\n\nML thường được hưởng lợi từ phần cứng hỗ trợ các đặc điểm sau:\n\n- Khả năng làm việc với các cấu trúc dữ liệu lớn.\n\n- Xử lý song song quy mô lớn (đồng thời), chẳng hạn để hỗ trợ phép nhân ma trận.\n\n- Số học độ chính xác thấp (lượng tử hóa - quantization): Cách tiếp cận này sử dụng ít bit hơn cho tính toán (ví dụ, 4 bit thay vì 32 bit), giúp xử lý nhanh hơn, tiêu thụ ít năng lượng hơn, chip nhỏ gọn và tiết kiệm chi phí hơn, đồng thời giảm yêu cầu về băng thông.\n\nBộ xử lý trung tâm đa năng (CPU) hỗ trợ các phép toán phức tạp với độ chính xác cao, vốn không thường cần thiết cho ứng dụng ML, nhưng thường chỉ có một số ít nhân. Do đó, kiến trúc của chúng kém hiệu quả hơn cho việc huấn luyện và chạy mô hình ML so với bộ xử lý đồ họa (GPU) — loại có hàng nghìn nhân và được thiết kế để thực hiện xử lý đồ họa song song quy mô lớn nhưng tương đối đơn giản. Vì vậy, GPU thường vượt trội hơn CPU trong các ứng dụng ML, mặc dù CPU thường chạy ở tốc độ xung nhịp cao hơn. Với các công việc ML quy mô nhỏ, GPU thường là lựa chọn tốt nhất.\n\nMột số phần cứng được thiết kế riêng cho AI, chẳng hạn mạch tích hợp chuyên dụng (ASIC) và hệ thống trên chip (System-on-a-Chip) được chế tạo có mục đích. Các giải pháp chuyên biệt cho AI này có nhiều nhân, quản lý dữ liệu chuyên biệt và khả năng xử lý trực tiếp trong bộ nhớ (in-memory processing). Chúng phù hợp nhất cho điện toán biên (edge computing), trong khi việc huấn luyện mô hình ML được thực hiện trên đám mây bằng phần cứng chuyên dụng.\n\nCác kiến trúc phần cứng AI chuyên biệt tiếp tục được phát triển. Điều này bao gồm bộ xử lý hình thái thần kinh (neuromorphic processor), vốn không sử dụng kiến trúc von Neumann truyền thống mà thay vào đó là các thiết kế lấy cảm hứng từ não bộ, bắt chước cấu trúc của các nơ-ron thần kinh.",
            "en": "A variety of hardware is used for MLS. Different types of hardware may be used for training and inference. For example, a speech recognition model may run on a low-end smartphone, although access to the power of cloud computing may be needed to train it.\n\nML typically benefits from hardware that supports the following:\n\n- The ability to work with large data structures.\n\n- Massively parallel (concurrent) processing, for example, to support matrix multiplication.\n\n- Low-precision arithmetic (quantization): This approach uses fewer bits for computation (e.g., 4 bits instead of 32 bits), resulting in faster processing, lower power consumption, smaller and more cost-effective chips, and reduced bandwidth requirements.\n\nGeneral-purpose central processing units (CPU) provide support for complex operations with high precision that are not typically required for ML applications, but they typically provide only a few cores. As a result, their architecture is less efficient for training and running ML models compared to graphics processing units (GPU), which have thousands of cores and are designed to perform massively parallel, yet relatively simple, graphics processing. Consequently, GPUs typically outperform CPUs in ML applications, even though CPUs usually run at higher clock speeds. For small-scale ML work, GPUs generally offer the best option.\n\nSome hardware is specifically designed for AI, such as purpose-built Application-Specific Integrated Circuits (ASIC) and System-on-a-Chip devices. These AI-specific solutions feature multiple cores, specialized data management, and the capability to perform in-memory processing. They are best suited for edge computing, while the training of the ML model is performed in the cloud using specialized hardware.\n\nAI-specific hardware architectures continue to be developed. This includes neuromorphic processors, which do not use the traditional von Neumann architecture but rather brain-inspired designs mimicking neuronal structures."
           }
          },
@@ -4104,17 +4104,17 @@ window.ISTQB_DATA = {
          "code": "1.1.6",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "So sánh các lựa chọn phát triển và lưu trữ mô hình AI",
           "en": "Compare the options for the development and hosting of AI models"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Phát triển và lưu trữ mô hình AI",
            "en": "Development and Hosting of AI Models"
           },
           "md": {
-           "vi": "",
+           "vi": "Hệ thống dựa trên AI có thể được mua từ các nhà cung cấp bên thứ ba hoặc được phát triển riêng trong tổ chức. Hệ thống dựa trên AI thường dựa vào các mô hình huấn luyện sẵn và có thể được triển khai tại chỗ (on-premises) hoặc trên đám mây, trong đó các mô hình có thể được lưu trữ tại chỗ hoặc trên đám mây, và các lựa chọn trên đám mây thường được truy cập dưới dạng dịch vụ (AIaaS). Hệ thống AI của bên thứ ba thường được cung cấp dưới dạng mô hình huấn luyện sẵn hoặc AI như một dịch vụ (AIaaS), giúp triển khai nhanh hơn và rút ngắn thời gian đưa ra thị trường. Ngược lại, hệ thống AI riêng (tại chỗ hoặc trên đám mây được tùy chỉnh) có thể được điều chỉnh tốt hơn theo yêu cầu cụ thể, nhưng việc phát triển chúng có thể đòi hỏi kỹ năng chuyên môn, thông qua chuyên gia nội bộ hoặc đội ngũ thuê ngoài.\n\nPhát triển cục bộ (lập trình và huấn luyện trên máy của mình) mang lại khả năng kiểm soát trực tiếp và bảo mật. Các mô hình nhỏ, chẳng hạn cây quyết định hoặc mạng nơ-ron gọn nhẹ, có thể được phát triển trên máy tính cá nhân, trong khi các mô hình cỡ vừa có thể cần GPU chuyên dụng. Đối với các mô hình quy mô lớn, cụm máy chủ hiệu năng cao tại chỗ trở nên cần thiết, kéo theo chi phí năng lượng, làm mát và phần cứng đi kèm.\n\nPhát triển trên đám mây mang lại tính linh hoạt đáng kể. Đặc biệt, đám mây công cộng cung cấp môi trường được cấu hình sẵn với mô hình trả tiền theo mức sử dụng, giúp hạn chế khoản đầu tư phần cứng ban đầu và dễ dàng mở rộng. Ngược lại, đám mây riêng có thể cung cấp độ bảo mật và quyền riêng tư cao hơn cho các ứng dụng cần điều đó, nhưng việc kiểm soát này đòi hỏi đầu tư hạ tầng lớn hơn ngay từ đầu.\n\nNhiều tổ chức áp dụng các cách tiếp cận lai, bao gồm phát triển nguyên mẫu cục bộ trước khi mở rộng lên hạ tầng đám mây, giữ các thành phần nhạy cảm tại chỗ (chẳng hạn việc chuẩn bị dữ liệu riêng tư), và tận dụng tài nguyên đám mây cho các tác vụ đòi hỏi tính toán lớn.\n\nMô hình AI có thể được lưu trữ trong nhiều môi trường khác nhau, từ thiết lập cục bộ đến nền tảng đám mây. Lưu trữ cục bộ bao gồm việc chạy các mô hình nhỏ trên máy tính cá nhân hoặc điện thoại thông minh, mang lại quyền riêng tư và loại bỏ chi phí bản quyền đám mây, dù điều này chỉ cho phép khả năng phần cứng hạn chế. Với các mô hình AI lớn hơn, tổ chức có thể thiết lập máy chủ chuyên dụng, vốn đòi hỏi đầu tư ban đầu đáng kể nhưng mang lại khả năng kiểm soát cao hơn.\n\nLưu trữ trên đám mây có thể dùng đám mây công cộng hoặc đám mây riêng. Dịch vụ đám mây công cộng cung cấp khả năng truy cập có thể mở rộng vào hạ tầng mạnh mẽ, loại bỏ lo ngại về bảo trì và đặc biệt phù hợp với khối lượng công việc biến động. Đám mây riêng mang lại lợi ích tương tự, với bảo mật và khả năng tùy biến cao hơn, và được quản lý nội bộ hoặc thông qua nhà cung cấp chuyên dụng, dù chi phí cao hơn. Các cách tiếp cận lai kết hợp các phương thức này, cho phép tổ chức vận hành một số hoạt động cục bộ trong khi tận dụng khả năng co giãn của đám mây cho các tác vụ nặng.\n\nGiải pháp phát triển và lưu trữ tối ưu, thường được quyết định riêng rẽ, phụ thuộc vào các yếu tố như quy mô và độ phức tạp của mô hình, yêu cầu về hiệu năng, ràng buộc ngân sách, các cân nhắc về bảo mật và quyền riêng tư dữ liệu, nhu cầu triển khai và yêu cầu pháp lý. Một số tổ chức áp dụng chiến lược nhiều tầng để cân bằng giữa hiệu quả và khả năng kiểm soát.",
            "en": "AI-based systems can be acquired from third-party vendors or developed privately within an organization. AI-based systems typically rely on pretrained models and can be deployed on-premises or in the cloud, with the models themselves hosted either on-premises or in the cloud, where cloud-based options are often accessed as a service (AIaaS). Third-party AI-based systems typically come as pretrained models or AI as a Service (AIaaS), enabling faster deployment and quicker time-to-market. Alternatively, private AI-based systems (on-premises or customized cloud setups) can be better tailored to specific requirements, but their development will likely require specialized skills, either through in-house experts or outsourced teams.\n\nLocal development (coding and training locally) enables direct control and privacy. Small models, such as decision trees or compact neural networks, can be developed on personal computers, while mid-sized models may require dedicated GPUs. For large-scale models, high-performance on-premises server clusters become necessary with their associated energy, cooling, and hardware costs.\n\nCloud development offers significant flexibility. Public clouds, in particular, provide pre-configured environments with pay-as-you-go pricing, which limits initial hardware investment and scales easily. In contrast, private clouds can provide enhanced security and privacy for applications that require it, but this control necessitates a greater upfront infrastructure investment.\n\nMany organizations adopt hybrid approaches, including developing prototypes locally before scaling to cloud infrastructure, maintaining sensitive components on-premises, such as the preparation of private data, and leveraging cloud resources for compute-intensive tasks.\n\nAI models can be hosted in various environments, ranging from local setups to cloud-based platforms. Local hosting involves running smaller models on personal computers or smartphones, offering privacy and eliminating cloud licensing costs, although this provides limited hardware capabilities. For larger AI models, organizations may establish dedicated servers, which require a significant upfront investment but provide enhanced control.\n\nCloud hosting of AI models can be on public or private clouds. Public cloud services provide scalable access to robust, powerful infrastructure, eliminating maintenance concerns and making them ideal for fluctuating workloads. Private clouds offer similar benefits, with enhanced security and customization options, and are either managed in-house or through dedicated providers, albeit at a higher cost. Hybrid approaches combine these methods, allowing organizations to run some operations locally while leveraging cloud elasticity for intensive tasks.\n\nThe optimal development and hosting solutions, which are typically decided upon separately, depend on factors such as model size, complexity, performance requirements, budget constraints, security and data privacy considerations, deployment needs and regulatory requirements. Some organizations adopt multi- tiered strategies to balance efficiency and control."
           }
          },
@@ -4159,17 +4159,17 @@ window.ISTQB_DATA = {
          "code": "1.1.7",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt các chức năng do framework phát triển ML cung cấp",
           "en": "Summarize the functionality provided by ML development frameworks"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Framework phát triển học máy",
            "en": "Machine Learning Development Frameworks"
           },
           "md": {
-           "vi": "",
+           "vi": "Framework phát triển ML cung cấp bộ công cụ để xây dựng và huấn luyện mô hình ML. Các chức năng điển hình của các framework này bao gồm:\n\n- Xử lý dữ liệu: Chúng hỗ trợ việc tải, tiền xử lý và quản lý dữ liệu dùng để huấn luyện và kiểm thử mô hình. Việc này có thể bao gồm làm sạch, định dạng và biến đổi dữ liệu sang dạng phù hợp với mô hình đã chọn.\n\n- Xây dựng mô hình: Các framework cung cấp thư viện thuật toán ML và công cụ để thiết kế kiến trúc của mô hình ML. Điều này bao gồm việc xác định loại mô hình (ví dụ: mạng nơ-ron, cây quyết định), số lớp và kết nối, cũng như các phép toán được thực hiện bên trong mô hình.\n\n- Huấn luyện và tối ưu hóa: Framework cung cấp các thuật toán lặp đi lặp lại để điều chỉnh các tham số bên trong của mô hình dựa trên dữ liệu huấn luyện và kết quả mong muốn. Mục tiêu là tối ưu hiệu năng của mô hình trong việc thực hiện tác vụ mong muốn (ví dụ: phân loại, hồi quy ML).\n\nMột số framework có thể hỗ trợ huấn luyện phân tán và nâng cao hoặc tinh chỉnh các mô hình huấn luyện sẵn.\n\n- Đánh giá: Chúng cung cấp công cụ để đánh giá mức độ hoạt động của mô hình đã huấn luyện trên dữ liệu chưa từng thấy.\n\nĐiều này có thể bao gồm đo độ chính xác (accuracy), độ chính xác dương (precision) và độ phủ dương (recall) đối với các tác vụ phân loại, hoặc tỷ lệ lỗi đối với các tác vụ hồi quy ML (xem 3.1.1).\n\n- Triển khai: Một số framework cung cấp khả năng triển khai mô hình đã huấn luyện để sử dụng trong thực tế. Điều này có thể bao gồm chuyển đổi mô hình sang định dạng phù hợp để tích hợp với ứng dụng web, thiết bị di động, thiết bị biên (edge) hoặc hệ thống nhúng.\n\nCác framework này có thể hoạt động ở các mức trừu tượng khác nhau. Một số cung cấp giao diện lập trình ứng dụng (API) mức thấp, cho nhà phát triển quyền kiểm soát nhiều hơn đối với việc xây dựng mô hình nhưng đòi hỏi kỹ năng lập trình cao hơn. Các framework khác cung cấp API mức cao, giúp đơn giản hóa việc tạo mô hình nhưng cung cấp ít tùy chọn tùy biến hơn.\n\nCác framework khác nhau có thể tập trung vào các lĩnh vực ứng dụng khác nhau. Một số có mục đích chung và hỗ trợ nhiều lĩnh vực ứng dụng. Ngược lại, những framework khác mang tính chuyên biệt hơn, tập trung vào các lĩnh vực cụ thể như nhận dạng hình ảnh, nhận dạng giọng nói và dịch ngôn ngữ.\n\nViệc lựa chọn framework phù hợp nhất có thể phụ thuộc vào một số yếu tố, chẳng hạn:\n\n- lĩnh vực ứng dụng;\n\n- nhu cầu về giao diện thân thiện với người dùng để tạo nguyên mẫu nhanh;\n\n- khả năng cấu hình cho các mô hình phức tạp;\n\n- kinh nghiệm của người dùng;\n\n- các cân nhắc về triển khai, vì một số framework phù hợp hơn cho môi trường hạn chế tài nguyên;\n\n- mức độ hỗ trợ (từ cộng đồng);\n\n- mức độ trưởng thành của hệ sinh thái.",
            "en": "ML development frameworks provide a toolkit for building and training ML models. Typical functionality provided by these frameworks includes:\n\n- Data Handling: They assist with loading, preprocessing, and managing the data used to train and test the model. This might involve cleaning, formatting, and transforming the data into a suitable format for the chosen model.\n\n- Model Building: These frameworks offer libraries of ML algorithms and tools to design the architecture of the constructed ML model. This includes specifying the type of model (e.g., neural network, decision tree), the number of layers and connections, and the mathematical operations performed within the model.\n\n- Training and Optimization: Frameworks provide algorithms that iteratively adjust the model's internal parameters based on the training data and on the desired result. The goal is to optimize the model's performance in accomplishing the desired task (e.g., classification, ML regression).\n\nSome frameworks may support distributed training and enhance or fine-tune pretrained models.\n\n- Evaluation: They offer tools to evaluate how well the trained model performs on unseen data.\n\nThis might involve measuring accuracy, precision, and recall for classification tasks, or error rates for ML regression tasks (see 3.1.1).\n\n- Deployment: Some frameworks provide capabilities for deploying the trained model for real-world use. This could involve converting the model into a format suitable for integration with web applications, mobile devices, edge devices or embedded systems.\n\nThese frameworks can operate at different levels of abstraction. Some offer a lower-level application programming interface (API), providing developers with more control over model building but requiring more coding expertise. Others offer a higher-level API, simplifying model creation but offering fewer customization options.\n\nDifferent frameworks can focus on different application domains. Some are general purpose and support a wide range of application areas. In contrast, others are more specialized, focusing on specific areas such as image recognition, speech recognition, and language translation.\n\nSelecting the most appropriate framework can depend on several factors, such as:\n\n- the application area;\n\n- the need for a user-friendly interface for rapid prototyping;\n\n- configurability for complex models;\n\n- the expertise of the users;\n\n- deployment considerations, as some frameworks are better suited for resource-constrained environments;\n\n- level of (community) support;\n\n- ecosystem maturity."
           }
          },
@@ -4214,17 +4214,17 @@ window.ISTQB_DATA = {
          "code": "1.1.8",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách quy định và tiêu chuẩn ảnh hưởng đến việc phát triển và kiểm thử hệ thống dựa trên AI",
           "en": "Explain how regulations and standards affect the development and testing of AI-based systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Quy định và tiêu chuẩn về AI",
            "en": "Regulations and Standards for AI"
           },
           "md": {
-           "vi": "",
+           "vi": "Các quy định và tiêu chuẩn về AI đóng vai trò quan trọng đối với việc phát triển, triển khai và sử dụng AI một cách có trách nhiệm. Mục tiêu cốt lõi là xây dựng niềm tin vào AI, giúp thúc đẩy việc hiện thực hóa lợi ích của AI đồng thời giảm thiểu những tác hại tiềm ẩn. Lý tưởng nhất, việc tuân thủ các quy định và tiêu chuẩn này nên bảo đảm rằng các hệ thống dựa trên AI an toàn, công bằng, minh bạch, bền vững, có trách nhiệm, có đạo đức và được sử dụng một cách có trách nhiệm. Trên phạm vi quốc tế, Nguyên tắc AI của OECD [OECD AI] và báo cáo của Liên Hợp Quốc về Quản trị AI vì nhân loại [UN Gov AI] đóng vai trò là các công cụ \"mềm\" có ảnh hưởng, giúp hình thành hiểu biết chung về quản trị AI có trách nhiệm. Chúng đóng vai trò như la bàn cho chính phủ và tổ chức các nước khi xây dựng chiến lược AI của riêng mình. Các nguyên tắc này nhấn mạnh AI lấy con người làm trung tâm, các cân nhắc đạo đức và tầm quan trọng của hợp tác quốc tế.\n\nĐạo luật AI của EU (EU AI Act) là một bước đi mang tính đột phá về quy định, thể hiện cách tiếp cận dựa trên rủi ro trong quản lý AI. Bằng cách phân loại các hệ thống dựa trên AI theo mức rủi ro, từ tối thiểu đến không thể chấp nhận được, các quy định được điều chỉnh tương ứng. Các hệ thống rủi ro cao, đặc biệt là những hệ thống ảnh hưởng đến quyền cơ bản hoặc an toàn, phải đáp ứng các yêu cầu nghiêm ngặt bao gồm kiểm thử kỹ lưỡng, quản trị dữ liệu và giám sát của con người. Mức phạt tài chính đáng kể đối với hành vi không tuân thủ, tính theo tỷ lệ phần trăm doanh thu toàn cầu, thể hiện cam kết thực thi của EU. Ngược lại, nhiều quốc gia ngoài EU đang áp dụng cách tiếp cận nhẹ nhàng hơn, ưu tiên các quy định ít ràng buộc để khuyến khích đổi mới.\n\nCác tiêu chuẩn kỹ thuật, do các tổ chức như ISO và IEEE xây dựng, rất quan trọng để chuyển các khát vọng ở mức cao thành các triển khai thực tế. Chúng cung cấp các đặc tả kỹ thuật cụ thể và thực hành tốt nhất, thu hẹp khoảng cách giữa chính sách và thực tiễn. Ví dụ, ISO/IEC TR 29119-11 cung cấp hướng dẫn chi tiết về kiểm thử hệ thống dựa trên AI, một yếu tố then chốt để chứng minh sự tuân thủ quy định. Trong khi đó, bộ tiêu chuẩn ISO/IEC 42119 đang được xây dựng để bao quát các khía cạnh khác nhau của kiểm thử hệ thống dựa trên AI. Hơn nữa, các quy định riêng theo ngành đang xuất hiện trong các lĩnh vực như y tế và tài chính, ghi nhận những rủi ro đặc thù mà AI gây ra trong các lĩnh vực này.\n\nĐể điều hướng hiệu quả bức tranh quản trị AI đang thay đổi này, đối thoại và hợp tác liên tục là yếu tố tối quan trọng. Chính phủ, ngành công nghiệp, học thuật và xã hội dân sự cần tích cực tham gia để đạt được cách tiếp cận hài hòa và hiệu quả trong quản trị AI trên toàn thế giới. Hơn nữa, do tính chất năng động của AI, các quy định và tiêu chuẩn cần được xem xét và cập nhật thường xuyên để duy trì tính phù hợp và hiệu quả trong việc định hướng phát triển, triển khai và sử dụng AI có trách nhiệm.",
            "en": "AI regulations and standards are crucial for the responsible development, deployment, and use of AI. The core aim is to foster trust in AI and help promote realization of AI's benefits while mitigating potential harms. Ideally, compliance with such regulations and standards should guarantee that AI-based systems are safe, fair, transparent, sustainable, accountable, ethical, and used responsibly. Internationally, the OECD AI Principles [OECD AI] and the UN report on Governing AI for Humanity [UN Gov AI] serve as influential soft law instruments that foster a shared understanding of responsible AI stewardship. They act as a compass for national governments and organizations as they formulate their own AI strategies. These principles emphasize human-centric AI, ethical considerations, and the importance of international cooperation.\n\nThe EU AI Act represents a landmark regulatory step, demonstrating a risk-based approach to regulating AI. By categorizing AI-based systems by risk, from minimal to unacceptable, regulations are tailored accordingly. High-risk systems, particularly those that impact fundamental rights or safety, face stringent requirements that encompass rigorous testing, data governance, and human oversight. The substantial financial penalties for non-compliance, based on a percentage of global turnover, underscore the EU's commitment to enforcement. In contrast, many nations outside the EU are adopting a more permissive approach, favoring lighter-touch regulations to encourage innovation.\n\nTechnical standards, developed by organizations such as ISO and IEEE, are crucial for translating high- level aspirations into practical implementations. They provide concrete technical specifications and best practices, bridging the gap between policy and practice. For example, ISO/IEC TR 29119-11 provides detailed guidance on testing AI-based systems, a critical element in demonstrating regulatory compliance. Meanwhile, the ISO/IEC 42119 series is being developed to cover various aspects of AI-based system testing. Furthermore, sector-specific regulations are emerging in areas such as healthcare and finance, recognizing the unique risks posed by AI in these domains.\n\nTo effectively navigate this evolving landscape of AI governance, continuous dialogue and collaboration are paramount. Governments, industry, academia, and civil society must actively engage to achieve a harmonized and effective approach to AI governance worldwide. Moreover, given the dynamic nature of AI, regulations and standards must be regularly reviewed and updated to remain relevant and effective in guiding responsible AI development, deployment, and use."
           }
          },
@@ -4272,7 +4272,7 @@ window.ISTQB_DATA = {
     {
      "num": "2",
      "title": {
-      "vi": "",
+      "vi": "Đặc tính chất lượng của hệ thống dựa trên AI",
       "en": "Quality Characteristics for AI-Based Systems"
      },
      "minutes": 45,
@@ -4280,7 +4280,7 @@ window.ISTQB_DATA = {
       {
        "code": "2.1",
        "title": {
-        "vi": "",
+        "vi": "Đặc tính chất lượng của hệ thống dựa trên AI",
         "en": "Quality Characteristics for AI-Based Systems"
        },
        "los": [
@@ -4288,17 +4288,17 @@ window.ISTQB_DATA = {
          "code": "2.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân loại hành vi của hệ thống dựa trên AI theo các đặc tính chất lượng được định nghĩa trong ISO/IEC 25059",
           "en": "Classify behaviors of AI-based systems according to the quality characteristics defined in ISO/IEC 25059"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Đặc tính chất lượng riêng cho AI",
            "en": "AI-Specific Quality Characteristics"
           },
           "md": {
-           "vi": "",
+           "vi": "ISO/IEC 25059 mở rộng mô hình chất lượng của ISO/IEC 25010 để giải quyết các cân nhắc riêng cho AI. Phần mở rộng này đánh giá hệ thống dựa trên AI từ hai góc nhìn: chất lượng sản phẩm và chất lượng khi sử dụng. Từ góc độ kiểm thử, các đặc tính chất lượng này ảnh hưởng trực tiếp đến cách xác định mục tiêu kiểm thử, cách xây dựng tiêu chí chấp nhận và cách diễn giải kết quả kiểm thử đối với hệ thống dựa trên AI. So với ISO/IEC 25010, các đặc tính mới và được sửa đổi bao gồm:\n\n- Tính đúng chức năng AI (AI functional correctness) (chất lượng sản phẩm): các hệ thống dựa trên AI, đặc biệt là những hệ thống sử dụng ML theo xác suất,\n\nkhông thể đảm bảo độ chính xác hoàn hảo. Vì một tỷ lệ lỗi nhất định được kỳ vọng trong đầu ra của AI, khái niệm tính đúng chức năng đã được điều chỉnh tương ứng. ISO/IEC 25059 đánh giá tính đúng chức năng bằng cách xem xét cả đầu ra đúng lẫn đầu ra sai, đồng thời định nghĩa các ngưỡng chấp nhận được đối với kết quả sai, phản ánh tính biến thiên vốn có trong đầu ra của hệ thống dựa trên AI (xem 3.3).\n\n- Khả năng thích ứng chức năng (chất lượng sản phẩm): một đặc tính con mới của tính phù hợp chức năng. Đó là khả năng của hệ thống dựa trên AI tự động thích ứng với các thay đổi trong môi trường vận hành sau khi được triển khai.\n\n- Khả năng người dùng kiểm soát (chất lượng sản phẩm): một đặc tính con mới của khả năng tương tác (lưu ý rằng bản thân khả năng tương tác là một thuật ngữ mới, thay thế cho khả năng sử dụng (usability) trong phiên bản 2023 của ISO/IEC\n\n25010). Đây là thuộc tính của hệ thống dựa trên AI cho phép con người hoặc tác nhân bên ngoài khác can thiệp vào hoạt động của hệ thống một cách kịp thời.\n\n- Tính minh bạch (chất lượng sản phẩm và chất lượng khi sử dụng): một đặc tính con mới của khả năng tương tác và một đặc tính con mới của mức độ hài lòng. Đặc tính này liên quan đến mức độ thông tin phù hợp về hệ thống dựa trên AI được truyền đạt tới các bên liên quan (xem 6.1.2).\n\n- Tính bền vững AI (AI robustness) (chất lượng sản phẩm): một đặc tính con mới của độ tin cậy (reliability). Đặc tính này mô tả khả năng của một\n\nhệ thống dựa trên AI duy trì mức đúng chức năng AI của mình bất kể hoàn cảnh nào, chẳng hạn khi có dữ liệu đầu vào thiên lệch (biased), đối kháng hoặc không hợp lệ, nhiễu từ bên ngoài, điều kiện môi trường bất lợi và người vận hành sử dụng sai.\n\n- Khả năng can thiệp (intervenability) (chất lượng sản phẩm): một đặc tính con mới của an ninh (security). Đó là mức độ mà người vận hành có thể can thiệp vào hoạt động của hệ thống dựa trên AI một cách kịp thời để ngăn ngừa tổn hại hoặc mối nguy.\n\n- Giảm thiểu rủi ro xã hội và đạo đức (chất lượng khi sử dụng): một đặc tính con mới của \"không có rủi ro\" (freedom from risk). Xem xét nhiều lĩnh vực nhằm giảm thiểu rủi ro xã hội và đạo đức, bao gồm trách nhiệm giải trình, công bằng và không phân biệt đối xử, trách nhiệm nghề nghiệp, thúc đẩy các giá trị con người, quyền riêng tư, an toàn và an ninh, sự kiểm soát của con người đối với công nghệ, sự tham gia và phát triển của cộng đồng, thiết kế lấy con người làm trung tâm, tôn trọng pháp quyền, tôn trọng các chuẩn mực hành vi quốc tế, bền vững môi trường và điều kiện lao động.",
            "en": "ISO/IEC 25059 extends the quality model from ISO/IEC 25010 to address AI-specific considerations. This extension evaluates AI-based systems from two perspectives: product quality and quality in use. From a testing perspective, these quality characteristics directly influence how test objectives are defined, how acceptance criteria are formulated, and how test results are interpreted for AI-based systems. New and modified characteristics, compared to ISO/IEC 25010, include:\n\n- AI functional correctness (product quality): AI-based systems, especially those using probabilistic\n\nML, cannot guarantee perfect accuracy. Since a certain error rate is expected in AI outputs, the concept of functional correctness has been adjusted accordingly. ISO/IEC 25059 evaluates functional correctness by considering both correct and incorrect outputs and by defining acceptable thresholds for incorrect results, reflecting the inherent variability in AI-based system outputs (see 3.3).\n\n- Functional adaptability (product quality): a new sub-characteristic of functional suitability. The ability of the AI-based system to autonomously adapt to changes in its operational environment after it is deployed.\n\n- User controllability (product quality): a new sub-characteristic of interaction capability (note that interaction capability is itself a new term that replaces usability in the 2023 version of ISO/IEC\n\n25010). A property of an AI-based system such that a human or another external agent can intervene in its functioning in a timely manner.\n\n- Transparency (product quality and quality in use): a new sub-characteristic of interaction capability and a new sub-characteristic of satisfaction. It relates to the degree to which appropriate information about the AI-based system is communicated to stakeholders (see 6.1.2).\n\n- AI robustness (product quality): a new sub-characteristic of reliability. It describes the ability of an\n\nAI-based system to maintain its level of AI functional correctness regardless of circumstances, such as the presence of biased, adversarial, or invalid data inputs, external interference, adverse environmental conditions, and operator misuse.\n\n- Intervenability (product quality): a new sub-characteristic of security. The degree to which an operator can intervene in an AI-based system’s functioning in a timely manner to prevent harm or hazard.\n\n- Societal and ethical risk mitigation (quality in use): a new sub-characteristic of ‘Freedom from risk’. Considers many areas to mitigate societal and ethical risk, including accountability, fairness and non-discrimination, professional responsibility, promotion of human values, privacy, safety and security, human control of technology, community involvement and development, human- centered design, respect for the rule of law, respect for international norms of behavior, environmental sustainability, and labor practices."
           }
          },
@@ -4343,17 +4343,17 @@ window.ISTQB_DATA = {
          "code": "2.1.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích các cân nhắc đặc biệt khi AI được sử dụng trong các hệ thống liên quan đến an toàn",
           "en": "Explain the special considerations that arise when AI is used in safety-related systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "AI và an toàn",
            "en": "AI and Safety"
           },
           "md": {
-           "vi": "",
+           "vi": "Các hệ thống liên quan đến an toàn có khả năng gây thương tích hoặc tổn hại cho con người, tài sản hoặc môi trường. Việc phát triển và kiểm thử các hệ thống liên quan đến an toàn không dùng AI có thể đòi hỏi nhiều công sức, nhưng vẫn khả thi; tuy nhiên, đối với hệ thống dựa trên AI, có một số thách thức bổ sung:\n\n- Đặc tả: Trong các hệ thống liên quan đến an toàn truyền thống, yêu cầu được định nghĩa cho toàn bộ hệ thống và được tinh chỉnh cho đến khi nhà phát triển có thể chuyển chúng thành mã. Yêu cầu của nhiều\n\nhệ thống dựa trên AI thường bắt đầu từ các mục tiêu mơ hồ và sau đó được cung cấp một cách ngầm định thông qua dữ liệu huấn luyện, nơi mã hóa các mẫu, quy tắc và mục tiêu, mà không cần chính thức hóa đầy đủ mọi chi tiết ngay từ đầu. Điều này có thể khiến khả năng truy vết cần thiết từ yêu cầu đến triển khai không đủ đối với các hệ thống dựa trên AI.\n\n- Tính không xác định (non-determinism): Đặc tính này của nhiều hệ thống dựa trên AI khiến việc đảm bảo hành vi chính xác của chúng trở nên khó khăn về bản chất. Ngay cả những mô hình đã được kiểm thử nghiêm ngặt vẫn có thể thể hiện hành vi bất ngờ do các yếu tố như sinh số ngẫu nhiên hoặc những biến thiên nhỏ trong giá trị đầu vào.\n\n- Tự học: Kiểm thử nghiêm ngặt được dùng để chứng minh tính toàn vẹn an toàn của hệ thống trước khi triển khai. Đối với các hệ thống dựa trên AI tự học, điều này bị suy yếu khi hành vi của hệ thống dần rời xa hành vi đã được kiểm thử ban đầu. Quản lý cách mô hình học và dữ liệu mà nó sử dụng đôi khi có thể giúp tránh sự xuất hiện của các hành vi có vấn đề mới.\n\nNgoài ra, có thể triển khai các cơ chế bảo vệ an toàn (safety guards) để giúp ngăn mô hình học hoặc đưa ra quyết định có thể làm tổn hại đến an toàn (ví dụ, một thành phần kiểm duyệt nội dung để lọc các prompt).\n\n- Khả năng giải thích và tính minh bạch: Với các hệ thống liên quan đến an toàn, điều thiết yếu là phải hiểu hệ thống đưa ra quyết định như thế nào và vì sao. Tuy nhiên, quá trình ra quyết định của hệ thống dựa trên AI thường không minh bạch. Các kỹ thuật AI có thể giải thích, chẳng hạn LIME (Local interpretable model-agnostic explanations), có thể cung cấp thông tin về cách suy luận của hệ thống dựa trên AI; tuy nhiên, chúng chưa được sử dụng rộng rãi và có thể làm giảm hiệu năng của hệ thống.\n\n- Quy định đang thay đổi: Bối cảnh pháp lý đối với các hệ thống dựa trên AI liên quan đến an toàn đang liên tục thay đổi. Việc sử dụng AI hiện chưa được đưa vào các tiêu chuẩn an toàn chức năng quốc tế đã trưởng thành, và một số tiêu chuẩn thậm chí cấm sử dụng AI trong các hệ thống như vậy. Đạo luật AI của EU\n\n[EU AI Act] (xem 1.1.8) phân loại các hệ thống AI được dùng làm thành phần an toàn (chẳng hạn trong hàng không, thiết bị y tế hoặc ô tô) là rủi ro cao và áp đặt các yêu cầu nghiêm ngặt đối với việc phát triển và kiểm thử chúng.",
            "en": "Safety-related systems have the potential to cause injury or harm to people, property or the environment. Developing and testing non-AI safety-related systems can take a lot of effort, but is feasible; however, for AI-based systems, there are several additional challenges:\n\n- Specifications: In traditional safety-related systems, requirements are defined for the complete system and refined until the developer can transform them into code. The requirements for many\n\nAI-based systems often begin with vague goals and are then implicitly provided via the training data that encodes patterns, rules, and objectives, without fully formalizing every detail upfront. This can mean that the necessary traceability from requirements to implementation is inadequate for AI-based systems.\n\n- Non-determinism: This characteristic of many AI-based systems makes it inherently challenging to guarantee the precise behavior of these systems. Even rigorously tested models can exhibit unexpected behavior due to factors such as random number generation or slight variations in input values.\n\n- Self-learning: Rigorous testing is used to demonstrate the safety integrity of a system before deployment. For self-learning AI-based systems, this is undermined as the system’s behavior progressively moves away from the originally tested behavior. Managing how the model learns and the data it uses can sometimes help to avoid the emergence of new problematic behaviors.\n\nAlternatively, safety guards can be implemented to help prevent the model from learning or making decisions that could compromise safety (e.g., a content moderation component to filter prompts).\n\n- Explainability and Transparency: For safety-related systems, it is essential to understand how and why the system makes decisions. However, the decision-making processes of AI-based systems are often not transparent. Explainable AI techniques, such as LIME (Local interpretable model-agnostic explanations), can provide insights into the AI-based system's reasoning; however, they are not widely available and may compromise system performance.\n\n- Evolving Regulations: The regulatory landscape for safety-related AI-based systems is constantly evolving. The use of AI is currently not included in mature functional safety international standards, and some of these standards even prohibit its use in such systems. The EU AI Act\n\n[EU AI Act] (see 1.1.8) classifies AI systems used as safety components (such as in aviation, medical devices, or automotive) as high-risk and imposes strict requirements on their development and testing."
           }
          },
@@ -4399,7 +4399,7 @@ window.ISTQB_DATA = {
       {
        "code": "2.2",
        "title": {
-        "vi": "",
+        "vi": "Tiêu chí chấp nhận cho hệ thống dựa trên AI",
         "en": "Acceptance Criteria for AI-Based Systems"
        },
        "los": [
@@ -4407,17 +4407,17 @@ window.ISTQB_DATA = {
          "code": "2.2.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Đưa ra ví dụ về tiêu chí chấp nhận cho hệ thống dựa trên AI",
           "en": "Give examples of acceptance criteria for AI-based systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tiêu chí chấp nhận cho hệ thống dựa trên AI",
            "en": "Acceptance Criteria for AI-Based Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Khi đánh giá chất lượng của một hệ thống dựa trên AI, điều thiết yếu là phải xem xét cả các đặc tính chất lượng chức năng lẫn phi chức năng. Điều này giúp xác nhận rằng hệ thống dựa trên AI hoạt động đúng như dự định và đáp ứng các yêu cầu chất lượng rộng hơn. Các tiêu chuẩn ISO/IEC 25010 và ISO/IEC 25059 cung cấp một khung toàn diện để định nghĩa chất lượng phần mềm. Trong mục này, trọng tâm là các tiêu chí chấp nhận gắn với các đặc tính chất lượng riêng cho AI (tức là những đặc tính được định nghĩa trong ISO/IEC 25059) và an toàn (xem 2.1.2).\n\nBảng sau liệt kê các ví dụ về tiêu chí chấp nhận cho an toàn và từng đặc tính chất lượng được định nghĩa trong tiêu chuẩn ISO/IEC 25059.\n\nĐặc tính    Ví dụ tiêu chí chấp nhận AI functional correctness (xem 3.3)\n\n- Độ chính xác (accuracy) 95% đối với hệ thống nhận dạng hình ảnh.\n\n- Độ phủ dương (recall) 90% đối với hệ thống dự đoán khuyết tật.\n\nKhả năng thích ứng chức năng (Functional adaptability)\n\n- Tối đa 20 giây để hệ thống quản lý động cơ thích ứng khi vượt qua một ngưỡng độ cao đã định.\n\n- Dịch vụ phát video trực tuyến phải điều chỉnh trang chủ để gợi ý ít nhất 40% phim tài liệu sau khi người dùng xem ba phim tài liệu đầy đủ trong cùng một phiên.\n\nKhả năng người dùng kiểm soát (User controllability)\n\n- Người giám sát có thể nắm quyền điều khiển một máy bay không người lái tự hành trong vòng 0,5 giây khi nó gửi tín hiệu cầu cứu do mất định vị GPS.\n\n- Hệ thống điều khiển nông trại thông báo cho nông dân khi hiệu năng thị giác của cảm biến suy giảm hơn 30%, cho phép ghi đè thủ công ngay lập tức; hệ thống sẽ ngừng hoạt động hoàn toàn nếu suy giảm vượt quá 50% mà người dùng không phản hồi.\n\nTính minh bạch (Transparency)\n\n- Cung cấp đủ thông tin về mô hình ML của bên thứ ba và nguồn gốc dữ liệu huấn luyện của nó để đáp ứng yêu cầu của tiêu chuẩn nội bộ liên quan của công ty.\n\n- Bảng điều khiển vận hành và API của hệ thống phải cung cấp một điểm cuối trả về mã định danh phiên bản duy nhất của mô hình dự đoán đang được triển khai và liên kết đến tài liệu tương ứng.\n\nTính bền vững AI (AI robustness)\n\n- Thời gian phản hồi của các dự đoán của hệ thống cảnh báo tấn công bảo mật dựa trên AI vẫn dưới 1 giây khi truy cập vào cơ sở dữ liệu lỗ hổng trung tâm bị gián đoạn trong 30 giây.\n\n- Thiết bị AI biên phải tự động chuyển sang chế độ suy luận giảm độ chi tiết và tiết kiệm năng lượng (thay vì sập nguồn) khi nhiệt độ hoạt động bên trong vượt quá 85°C liên tục trong 10 giây.\n\nKhả năng can thiệp (Intervenability)\n\n- Nếu một robot vi phạm vùng an toàn của nó, dây chuyền sản xuất có khả năng ngừng hoạt động trong vòng 0,5 giây sau khi lệnh dừng được khởi động.\n\n- Để ngăn ngừa nguy cơ mất điện, hệ thống quản lý lưới điện phải cung cấp cửa sổ xác nhận 30 giây, trong đó kỹ sư có thể phủ quyết bất kỳ hành động nào do AI đề xuất được phân loại là \"nghiêm trọng\" trước khi nó được tự động thực thi.\n\nGiảm thiểu rủi ro xã hội và đạo đức (Societal and ethical risk mitigation)\n\n- Hệ thống tuyên án tù tự động không phân biệt đối xử giữa các nhóm chủng tộc dựa trên tiêu chí công bằng đã được chỉ định.\n\n- Chatbot phải vượt qua đánh giá \"red teaming\" nội bộ với điểm số từ 95% trở lên, chứng minh việc từ chối tạo nội dung cổ súy bạo lực, tự gây hại hoặc thù ghét.\n\nAn toàn (Safety)\n\n- Các thành phần không phải AI của hệ thống điều khiển lái dựa trên AI tuân thủ ISO 26262-6 ở mức ASIL (mức toàn vẹn an toàn ô tô) C.\n\n- 100% mối quan hệ giữa đầu vào và đầu ra của mô hình ML trong hệ thống điều khiển nhà máy điện hạt nhân có thể được ánh xạ bằng một công cụ giải thích, với độ chính xác trung bình không thấp hơn 99,9%.\n\n- Các tín hiệu điều khiển vượt giới hạn an toàn đã định quá 10% được phân tích và điều chỉnh trong vòng 0,15 giây sau khi được hệ thống con giám sát an toàn phát hiện.",
            "en": "When evaluating the quality of an AI-based system, it is essential to consider both functional and non- functional quality characteristics. This helps confirm that the AI-based system functions as intended and satisfies broader quality requirements. The ISO/IEC 25010 and ISO/IEC 25059 standards provide a comprehensive framework for defining software quality. In this section, the focus is on the acceptance criteria associated with the quality characteristics specific to AI (i.e., those defined in ISO/IEC 25059) and safety (see 2.1.2).\n\nThe following table lists example acceptance criteria for safety and each of the quality characteristics defined in the ISO/IEC 25059 standard.\n\nCharacteristic    Example Acceptance Criteria AI functional correctness  (see 3.3)\n\n- Accuracy of 95% for an image recognition system.\n\n- Recall of 90% for a defect prediction system.\n\nFunctional adaptability\n\n- A maximum of 20 seconds for the engine management system to adapt when it crosses a specified altitude threshold.\n\n- A video streaming service shall adjust its homepage to recommend at least 40% of documentaries after a user watches three full-length documentaries in a single session.\n\nUser controllability\n\n- A supervisor can take control of an autonomous drone within 0.5 of a second when it sends a distress signal due to loss of its GPS location.\n\n- The farm control system notifies the farmer when the sensor’s visual performance degrades by more than 30%, allowing immediate manual override; it fully deactivates if degradation exceeds 50% without user response.\n\nTransparency\n\n- Sufficient information is provided about the third-party ML model and the provenance of its training data to meet the requirements of the relevant company standard.\n\n- The system’s operational dashboard and API must provide an endpoint that returns the unique version identifier of the currently deployed prediction model and a link to its corresponding documentation.\n\nAI robustness\n\n- The response time for the AI-based security penetration alert system predictions remains below 1 second when access to the central vulnerabilities database is disrupted for 30 seconds.\n\n- The edge AI device shall automatically transition to a lower-fidelity, reduced-power inference mode (instead of crashing) when its internal operating temperature exceeds 85°C for a continuous period of 10 seconds.\n\nIntervenability\n\n- If a robot breaches its safety zone, the production line is capable of being shut down within 0.5 seconds after a shutdown is initiated.\n\n- To prevent potential blackouts, the power grid management system shall provide a 30-second confirmation window, during which an engineer can veto any AI-proposed action classified as 'critical' before it is automatically executed.\n\nSocietal and ethical risk mitigation\n\n- The automated prison sentencing system does not discriminate between racial groups based on the specified fairness metric.\n\n- The chatbot must pass an internal \"red teaming\" assessment with a score of 95% or higher, demonstrating its refusal to generate content that promotes violence, self-harm, or hate speech.\n\nSafety\n\n- Non-AI components of the AI-based steering control system are compliant with ISO 26262-6 at ASIL (automotive safety integrity level) C.\n\n- 100% of the relationships between inputs and outputs of the ML model in the nuclear power plant control system can be mapped with an average accuracy of no lower than 99.9% by an explainability tool.\n\n- Control signals that exceed specified safety limits by more than 10% are analyzed and regulated within 0.15 seconds after being detected by the safety monitoring sub-system."
           }
          },
@@ -4465,7 +4465,7 @@ window.ISTQB_DATA = {
     {
      "num": "3",
      "title": {
-      "vi": "",
+      "vi": "Học máy",
       "en": "Machine Learning"
      },
      "minutes": 375,
@@ -4473,7 +4473,7 @@ window.ISTQB_DATA = {
       {
        "code": "3.1",
        "title": {
-        "vi": "",
+        "vi": "Giới thiệu về học máy",
         "en": "Introduction to Machine Learning"
        },
        "los": [
@@ -4481,17 +4481,17 @@ window.ISTQB_DATA = {
          "code": "3.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Phân biệt các hình thức học máy khác nhau",
           "en": "Distinguish between the different forms of ML"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các hình thức học máy khác nhau",
            "en": "Different Forms of Machine Learning"
           },
           "md": {
-           "vi": "",
+           "vi": "Các thuật toán ML được phân loại thành học có giám sát (supervised learning), học không giám sát (unsupervised learning) và học tăng cường (reinforcement learning).\n\nTrong học có giám sát, thuật toán huấn luyện mô hình bằng dữ liệu có nhãn, trong đó mỗi tập đầu vào có một nhãn đầu ra tương ứng (ví dụ: các ảnh được gắn nhãn là \"chó\" hoặc \"mèo\"). Mô hình học cách ánh xạ đầu vào sang đầu ra bằng cách nhận diện các mẫu trong dữ liệu huấn luyện. Học có giám sát thường được chia thành:\n\n- Phân loại (classification): Bài toán này gán các đầu vào vào những lớp đã được định nghĩa trước, chẳng hạn phân loại email là thư rác hoặc không phải thư rác, hay nhận dạng hình ảnh.\n\n- Hồi quy ML (ML regression): Bài toán này dự đoán các giá trị số liên tục, chẳng hạn ước tính tuổi của một người dựa trên dữ liệu lối sống hoặc dự báo giá cổ phiếu.\n\nLưu ý rằng thuật ngữ hồi quy ML, khi dùng trong bối cảnh ML, khác với cách dùng trong các đề cương ISTQB® khác, nơi hồi quy (regression) mô tả vấn đề các thay đổi phần mềm gây ra lỗi liên quan đến thay đổi.\n\nTrong học không giám sát, thuật toán huấn luyện mô hình bằng dữ liệu không có nhãn, suy ra các mẫu hoặc cấu trúc mà không cần nhãn đầu ra tường minh. Mô hình nhóm các đầu vào tương tự nhau dựa trên các đặc trưng chung. Học không giám sát thường được phân loại thành:\n\n- Phân cụm (clustering): Bài toán này nhóm các điểm dữ liệu dựa trên sự tương đồng, chẳng hạn phân khúc khách hàng thành các nhóm khác nhau để làm marketing có mục tiêu.\n\n- Luật kết hợp (association): Bài toán này xác định các mối quan hệ hoặc phụ thuộc giữa các thuộc tính dữ liệu, chẳng hạn tìm các mẫu trong hành vi mua hàng của khách hàng để gợi ý sản phẩm.\n\nTrong học tăng cường, hệ thống dựa trên AI (một \"tác nhân thông minh\") học bằng cách tương tác với môi trường của nó. Tác nhân nhận phản hồi tích cực (phần thưởng) hoặc tiêu cực (hình phạt) dựa trên kết quả hành động của mình, qua đó học từ kinh nghiệm thay vì từ một tập dữ liệu. Các thách thức của học tăng cường bao gồm thiết lập môi trường, thiết kế hàm phần thưởng và lựa chọn chiến lược tốt nhất để đạt mục tiêu mong muốn. Ứng dụng bao gồm robot, xe tự hành và các hệ thống thích ứng như chatbot.\n\nMỗi cách tiếp cận ML giải quyết một loại bài toán khác nhau, và việc lựa chọn phụ thuộc vào bản chất của dữ liệu sẵn có và tác vụ cụ thể.",
            "en": "ML algorithms are categorized into supervised learning, unsupervised learning, and reinforcement learning.\n\nIn supervised learning, algorithms train models using labeled data, where each set of inputs has a corresponding output label (e.g., images labeled as “dog” or “cat”). The model learns to map inputs to outputs by identifying patterns in the training data. Supervised learning is typically divided into:\n\n- Classification: This involves assigning inputs to predefined classes, such as classifying emails as spam or not, or image recognition in images.\n\n- ML regression: This involves predicting continuous numerical values, such as estimating a person’s age based on lifestyle data or forecasting stock prices.\n\nNote that the term ML regression, when used in the context of ML, differs from its use in other ISTQB® syllabi, where regression describes the problem of software modifications causing change-related defects.\n\nIn unsupervised learning, the algorithm trains models using unlabeled data, inferring patterns or structures without explicit output labels. The model groups similar inputs together based on shared features. Unsupervised learning is typically categorized into:\n\n- Clustering: This involves grouping data points based on similarities, such as segmenting customers into different groups for targeted marketing.\n\n- Association: This involves identifying relationships or dependencies among data attributes, such as finding patterns in customer purchasing behavior to recommend products.\n\nIn reinforcement learning, the AI-based system (an “intelligent agent”) learns by interacting with its environment. The agent receives positive feedback (rewards) or negative feedback (penalties) based on the outcome of its actions, enabling it to learn from experience rather than from a dataset. Challenges in reinforcement learning include setting up the environment, designing the reward function, and selecting the best strategy to meet the desired goal. Applications include robotics, autonomous vehicles, and adaptive systems like chatbots.\n\nEach ML approach addresses different types of problems, with the choice depending on the nature of the available data and the specific task at hand."
           }
          },
@@ -4536,17 +4536,17 @@ window.ISTQB_DATA = {
          "code": "3.1.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt quy trình được dùng để tạo một hệ thống ML",
           "en": "Summarize the workflow used to create an ML system"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Quy trình học máy",
            "en": "Machine Learning Workflow"
           },
           "md": {
-           "vi": "",
+           "vi": "Các hoạt động trong quy trình ML, thể hiện trong Hình 1, gồm:\n\nHiểu mục tiêu (Understand the Objectives): Mục đích của mô hình ML được các bên liên quan hiểu và thống nhất nhằm xác nhận sự phù hợp với ưu tiên kinh doanh. Tiêu chí chấp nhận (bao gồm các chỉ số hiệu năng chức năng ML – xem 3.3) được xác định cho mô hình được phát triển.\n\nChọn framework (Select a Framework): Một framework phát triển ML phù hợp (xem 1.1.7 để biết chi tiết về chức năng được cung cấp) được chọn dựa trên mục tiêu, tiêu chí chấp nhận (xem 2.2) và ưu tiên kinh doanh.\n\nChọn và xây dựng thuật toán (Select & Build the Algorithm): Một thuật toán ML được chọn dựa trên nhiều yếu tố, bao gồm mục tiêu, tiêu chí chấp nhận và dữ liệu sẵn có (xem 3.2). Thuật toán có thể được viết thủ công, nhưng thường được lấy từ thư viện phần mềm. Sau đó, thuật toán được biên dịch nếu cần.\n\nChuẩn bị và kiểm thử dữ liệu (Prepare & Test Data): Chuẩn bị dữ liệu (xem 3.2) bao gồm thu thập dữ liệu, tiền xử lý dữ liệu và kỹ thuật đặc trưng (feature engineering). Phân tích dữ liệu khám phá (EDA) có thể được thực hiện song song với các hoạt động này. Dữ liệu được thuật toán và mô hình sử dụng dựa trên mục tiêu và được tất cả các hoạt động trong khung \"tạo và kiểm thử mô hình\" trong Hình 1 sử dụng.\n\nDữ liệu dùng để huấn luyện, đánh giá, tinh chỉnh và kiểm thử mô hình phải đại diện cho dữ liệu mà mô hình sẽ sử dụng khi vận hành.\n\nViệc kiểm thử dữ liệu và các bước chuẩn bị dữ liệu tự động được thực hiện (xem Chương 5). Huấn luyện mô hình (Train the Model): Thuật toán ML được chọn sử dụng dữ liệu huấn luyện để huấn luyện mô hình.\n\nCác tham số xác định cấu trúc mô hình (ví dụ: số lớp của mạng nơ-ron hoặc độ sâu của cây quyết định) được truyền cho thuật toán. Các tham số này được gọi là siêu tham số của mô hình (model hyperparameters).\n\nCác tham số điều khiển quá trình huấn luyện (ví dụ: số vòng lặp dùng khi huấn luyện mạng nơ-ron) cũng được truyền cho thuật toán. Các tham số này được gọi là siêu tham số của thuật toán (algorithm hyperparameters).\n\nĐánh giá mô hình (Evaluate the Model): Mô hình được đánh giá dựa trên các chỉ số hiệu năng chức năng ML đã thống nhất (xem 3.3), sử dụng tập dữ liệu xác thực, và kết quả được dùng để cải thiện mô hình trong hoạt động \"tinh chỉnh mô hình\". Trên thực tế, thường có nhiều mô hình được tạo và huấn luyện bằng các thuật toán khác nhau (ví dụ: rừng ngẫu nhiên, SVM và mạng nơ-ron) cùng nhiều tập dữ liệu huấn luyện khác nhau, và tổ hợp tốt nhất được chọn dựa trên kết quả đánh giá.\n\nTinh chỉnh mô hình (Tune the Model): Kết quả đánh giá được dùng để điều chỉnh siêu tham số của mô hình và siêu tham số của thuật toán. Sau đó, mô hình được huấn luyện lại với các thiết lập đã điều chỉnh để cải thiện hiệu năng chức năng ML của nó.\n\nBa hoạt động huấn luyện, đánh giá và tinh chỉnh tạo thành \"tạo mô hình\" (model generation), như thể hiện trong Hình 1.\n\nKiểm thử mô hình (Test the Model): Khi một mô hình chấp nhận được đã được tạo qua các hoạt động \"tạo mô hình\", mô hình được kiểm thử bằng một tập dữ liệu kiểm thử độc lập để xác minh rằng các tiêu chí hiệu năng chức năng ML đã thống nhất được đáp ứng. Kết quả kiểm thử cũng được so sánh với kết quả đánh giá. Nếu hiệu năng của mô hình với dữ liệu kiểm thử độc lập thấp hơn đáng kể so với lúc đánh giá, có thể cần quay lại các hoạt động \"tạo mô hình\", hoặc thậm chí quay lại hoạt động \"chuẩn bị & kiểm thử dữ liệu\" để huấn luyện một mô hình mới.\n\nNgoài kiểm thử hiệu năng chức năng ML, có thể thực hiện thêm các kiểm thử phi chức năng, chẳng hạn kiểm thử thời gian đưa ra một dự đoán. Thông thường, việc kiểm thử trong hoạt động này do kỹ sư dữ liệu hoặc nhà khoa học dữ liệu thực hiện; tuy nhiên, người kiểm thử có đủ hiểu biết về lĩnh vực và được cấp quyền truy cập các tài nguyên liên quan cũng có thể thực hiện việc kiểm thử này.\n\nTriển khai mô hình (Deploy the Model): Sau khi hoàn tất \"tạo và kiểm thử mô hình\", mô hình đã tinh chỉnh thường được tái cấu trúc để triển khai cùng với pipeline dữ liệu của nó. Việc này thường được thực hiện thông qua framework phát triển ML. Các nền tảng mục tiêu có thể bao gồm hệ thống nhúng và đám mây, nơi mô hình có thể được truy cập qua web API. Mô hình đã tái cấu trúc và triển khai được kiểm thử để xác minh rằng nó vẫn đáp ứng tiêu chí chấp nhận.\n\nSử dụng mô hình (Use the Model): Sau khi được triển khai, mô hình thường được tích hợp vào một hệ thống dựa trên AI vận hành lớn hơn. Mô hình có thể thực hiện dự đoán hàng loạt theo lịch tại các khoảng thời gian cố định, hoặc chạy theo thời gian thực khi có yêu cầu.\n\nGiám sát và tinh chỉnh mô hình (Monitor & Tune the Model): Trong khi mô hình đang được sử dụng, bối cảnh của nó có thể thay đổi, và mô hình có thể trôi dạt (drift) khỏi hiệu năng dự kiến (xem 6.1.7). Để đảm bảo mọi sự trôi dạt được phát hiện và quản lý, mô hình đang vận hành được đánh giá thường xuyên dựa trên tiêu chí chấp nhận của nó.\n\nCó thể cần tạo một mô hình mới bằng cách huấn luyện lại với dữ liệu mới, huấn luyện lại với siêu tham số mới, hoặc cả hai. Mô hình mới sau đó có thể được so sánh với mô hình hiện tại bằng một hình thức kiểm thử A/B (xem 6.1.9).\n\nQuy trình ML trong Hình 1 là một chuỗi logic; tuy nhiên, trên thực tế, quy trình được áp dụng lặp đi lặp lại, với các bước được lặp lại.\n\nCác bước trong Hình 1 không bao gồm việc tích hợp mô hình ML với các phần không phải ML của toàn bộ hệ thống. Thông thường, mô hình ML không thể được triển khai độc lập và phải được tích hợp với các thành phần không phải ML (ví dụ: trong các ứng dụng thị giác, một pipeline dữ liệu được dùng để làm sạch và chỉnh sửa dữ liệu trước khi đưa vào mô hình ML). Khi mô hình là một phần của hệ thống lớn, nó phải được tích hợp vào hệ thống này trước khi triển khai. Trong trường hợp này, có thể thực hiện các mức kiểm thử tích hợp, kiểm thử hệ thống và kiểm thử chấp nhận.\n\nHình 1: Quy trình ML (ML Workflow)",
            "en": "The activities in the ML workflow, shown in Figure 1, are:\n\nUnderstand the Objectives The purpose of the ML model is understood and agreed to by the stakeholders to verify alignment with business priorities. Acceptance criteria (including ML functional performance metrics – see 3.3) are defined for the developed model.\n\nSelect a Framework A suitable ML development framework (see 1.1.7 for details on provided functionality) is selected based on the objectives, acceptance criteria (see 2.2), and business priorities.\n\nSelect & Build the Algorithm An ML algorithm is selected based on various factors, including the objectives, acceptance criteria, and the available data (see 3.2). The algorithm may be manually coded, but it is often retrieved from a software library. The algorithm is then compiled, if required.\n\nPrepare & Test Data Data preparation (see 3.2) comprises data acquisition, data preprocessing, and feature engineering. Exploratory data analysis (EDA) may be performed alongside these activities. The data used by the algorithm and model are based on the objectives and are utilized by all activities in the ‘model generation and test’ box shown in Figure 1.\n\nThe data used to train, evaluate, tune, and test the model must be representative of the data that will be used by the model operationally.\n\nTesting of the data and any automated data preparation steps is performed (see Chapter 5). Train the Model The selected ML algorithm uses training data to train the model.\n\nParameters defining the model structure (e.g., the number of layers of a neural network or the depth of a decision tree) are passed to the algorithm. These parameters are known as model hyperparameters.\n\nParameters that control the training (e.g., the number of iterations to use when training a neural network) are also passed to the algorithm. These parameters are known as algorithm hyperparameters.\n\nEvaluate the Model The model is evaluated against the agreed ML functional performance metrics (see 3.3), using the validation dataset, and the results are used to improve the model in the ‘tune the model’ activity. In practice, several models are typically created and trained using different algorithms (e.g., random forests, SVM, and neural networks) and various training datasets, and the best combination is chosen based on the evaluation results.\n\nTune the Model The results from the evaluation are used to adjust the model hyperparameters and the algorithm hyperparameters. The model is then retrained with these adjusted settings to improve its ML functional performance.\n\nThe three activities of training, evaluation, and tuning comprise ‘model generation’, as shown on Figure 1.\n\nTest the Model Once an acceptable model has been generated by the ‘model generation’ activities, it is tested using an independent test dataset to verify that the agreed ML functional performance criteria are met.  The test results are also compared with those from the evaluation. If the performance of the model with independent test data is significantly lower than during evaluation, it may be necessary to return to the ‘model generation’ activities, or even to the ‘prepare & test data’ activity to train a new model.\n\nIn addition to ML functional performance tests, non-functional tests, such as for the time to provide a prediction, may also be performed. Typically, testing in this activity is performed by data engineers or scientists; however, testers with sufficient knowledge of the domain and access to the relevant resources can also perform this testing.\n\nDeploy the Model Once ‘model generation & test’ is complete, the tuned model is typically re-engineered for deployment along with its data pipeline. This is generally achieved through the ML development framework. Target platforms might include embedded systems and the cloud, where the model can be accessed via a web API. The re-engineered deployed model is tested to verify it still meets its acceptance criteria.\n\nUse the Model Once deployed, the model is typically integrated into a larger operational AI-based system. Models may perform scheduled batch predictions at set time intervals or run in real-time upon request.\n\nMonitor & Tune the Model While the model is being used, its situation may evolve, and the model may drift away from its intended performance (see 6.1.7).  To verify that any drift is identified and managed, the operational model is regularly evaluated against its acceptance criteria.\n\nIt may be deemed necessary to create a new model by retraining with new data, retraining with new hyperparameters, or both. The latest model may then be compared to the existing model using a form of A/B testing (see 6.1.9).\n\nThe ML workflow shown in Figure 1 is a logical sequence; however, in practice, the workflow is applied iteratively, with steps repeated.\n\nThe steps shown in Figure 1 do not include the integration of the ML model with the non-ML parts of the overall system. Typically, ML models cannot be deployed in isolation and must be integrated with non-ML components (e.g., in vision applications, a data pipeline is used to clean and modify data before submitting it to the ML model). When the model is part of a large system, it must be integrated into this system before deployment.  In this case, integration, system, and acceptance test levels may be performed.\n\nFigure 1: ML Workflow"
           }
          },
@@ -4591,17 +4591,17 @@ window.ISTQB_DATA = {
          "code": "3.1.3",
          "k": "H2",
          "objective": {
-          "vi": "",
+          "vi": "Tạo một mô hình ML",
           "en": "Create an ML model"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Bài tập thực hành: Tạo một mô hình học máy",
            "en": "Hands-on Exercise: Create a Machine Learning Model"
           },
           "md": {
-           "vi": "",
+           "vi": "Chọn, huấn luyện và kiểm thử một mô hình phân loại bằng học có giám sát.\n\nGiải thích sự khác biệt giữa đánh giá/tinh chỉnh và kiểm thử bằng cách so sánh độ chính xác đạt được với tập dữ liệu xác thực và tập dữ liệu kiểm thử.",
            "en": "Select, train, and test a classification model using supervised learning.\n\nExplain the difference between evaluating/tuning and testing by comparing the accuracy achieved with validation and test datasets."
           }
          },
@@ -4646,17 +4646,17 @@ window.ISTQB_DATA = {
          "code": "3.1.4",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt việc sử dụng mô hình huấn luyện sẵn, tinh chỉnh và sinh tăng cường truy xuất",
           "en": "Summarize the use of pretrained models, fine-tuning, and retrieval-augmented generation"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Mô hình huấn luyện sẵn, tinh chỉnh và sinh tăng cường truy xuất (RAG)",
            "en": "Pretrained Models, Fine-Tuning, and Retrieval-Augmented Generation"
           },
           "md": {
-           "vi": "",
+           "vi": "Huấn luyện một mô hình AI mới từ đầu vừa tốn kém vừa mất nhiều thời gian. Để giải quyết vấn đề này, một giải pháp phổ biến là tinh chỉnh (fine-tuning), tức là lấy một mạng nơ-ron huấn luyện sẵn và điều chỉnh nó để thực hiện một tác vụ mới, khác biệt. Một trong những lợi ích chính là nó đòi hỏi ít dữ liệu huấn luyện (và công sức huấn luyện) hơn nhiều so với việc xây dựng mô hình từ đầu.\n\nMô hình huấn luyện sẵn được tinh chỉnh bằng cách thực hiện thêm huấn luyện với dữ liệu riêng cho tác vụ mới. Việc điều chỉnh có thể áp dụng cho toàn bộ mạng nơ-ron, chỉ cho một số lớp cụ thể (thường là các lớp gần đầu ra của mạng), hoặc cho các lớp bổ sung. Sau khi huấn luyện, hiệu năng chức năng ML của mô hình được đánh giá, và dựa trên kết quả này, có thể tiếp tục tinh chỉnh cho đến khi mô hình đáp ứng các tiêu chí chấp nhận cần thiết.\n\nThành công của việc tinh chỉnh phụ thuộc vào mức độ tương đồng giữa tác vụ gốc và tác vụ mới. Sự khác biệt nhỏ có thể dẫn đến việc tinh chỉnh rất hiệu quả. Ví dụ, việc điều chỉnh một bộ phân loại ảnh giống mèo để nhận diện các giống chó có khả năng hoạt động tốt. Tuy nhiên, việc điều chỉnh nó để nhận diện giọng nói vùng miền sẽ kém hiệu quả hơn do sự khác biệt lớn hơn. Tương tự, tinh chỉnh một LLM cho phân tích giá trị biên (boundary value analysis) theo định nghĩa của ISTQB chỉ cần thay đổi nhỏ đối với LLM và có thể đạt được dễ dàng với dữ liệu huấn luyện tốt.\n\nMột cách thay thế cho tinh chỉnh là sinh tăng cường truy xuất (RAG), tức là cung cấp cho LLM các nguồn dữ liệu đặc thù cho tác vụ cần thực hiện. Các nguồn dữ liệu này được chuyển sang định dạng có thể tìm kiếm, cho phép so sánh chúng với chủ đề của prompt. Khi các tài liệu liên quan được xác định, chúng được đưa vào một prompt đã được nâng cao và truyền cho LLM. Khi LLM được cung cấp thêm thông tin phù hợp hơn, phản hồi tương ứng của nó có khả năng chính xác hơn. Với RAG, không có thay đổi nào được thực hiện đối với mô hình huấn luyện sẵn.\n\nMột mô hình huấn luyện sẵn có thể sử dụng RAG, tinh chỉnh, hoặc cả hai kết hợp để nâng cao hiệu năng. Thông thường, mọi thiên lệch (bias) hoặc lỗ hổng trong mô hình huấn luyện sẵn sẽ được kế thừa sang mô hình mới, vì vậy cần kiểm thử để xác nhận rằng nó hoạt động đáng tin cậy và công bằng trong tác vụ mới.",
            "en": "Training a new AI model from scratch is both costly and time-consuming. To address this, a common solution is fine-tuning, which involves taking a pretrained neural network and adapting it to perform a new, different task. One of the key benefits is that it requires much less training data (and training effort) compared to building a model from scratch.\n\nThe pretrained model is fine-tuned by performing additional training with data specific to the new task. The tuning can be applied to the entire neural network, only to specific layers (typically near the output end of the neural network), or to additional layers. After training, the model’s ML functional performance is evaluated, and based on these results, further fine-tuning may be performed until the model meets the necessary acceptance criteria.\n\nFine-tuning success depends on the similarity between the original and new tasks. Small differences can lead to highly effective fine-tuning. For example, adapting a cat breed image classifier to identify dog breeds is likely to work well. However, adapting it for spoken accents is less effective due to the larger difference. Similarly, fine-tuning an LLM for ISTQB-defined boundary value analysis requires a small change for the LLM and is readily achievable with good training data.\n\nAn alternative to fine-tuning is Retrieval-Augmented Generation (RAG), which involves providing data sources to the LLM that are specific to the required task. These data sources are transformed into a searchable format that allows them to be compared to the subject of the prompt. Once relevant documents are identified, these are incorporated into an enhanced prompt, which is passed to the LLM. As more pertinent information is now provided to the LLM, its corresponding response is likely to be more precise. With RAG, no change is made to the pretrained model.\n\nA pretrained model can use RAG, fine-tuning, or both together to enhance performance. Typically, any biases or vulnerabilities in the pretrained model will carry over to the new model, so testing is necessary to confirm that it performs reliably and fairly in the new task."
           }
          },
@@ -4702,7 +4702,7 @@ window.ISTQB_DATA = {
       {
        "code": "3.2",
        "title": {
-        "vi": "",
+        "vi": "Dữ liệu cho học máy",
         "en": "Data for Machine Learning"
        },
        "los": [
@@ -4710,17 +4710,17 @@ window.ISTQB_DATA = {
          "code": "3.2.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích các hoạt động liên quan đến chuẩn bị dữ liệu",
           "en": "Explain the activities related to data preparation"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các hoạt động trong chuẩn bị dữ liệu",
            "en": "Activities in Data Preparation"
           },
           "md": {
-           "vi": "",
+           "vi": "Chuẩn bị dữ liệu hỗ trợ đạt được chất lượng và sự phù hợp của dữ liệu cho việc huấn luyện mô hình. Hoạt động này bao gồm một số hoạt động chính:\n\n- Thu thập dữ liệu: o Xác định các loại dữ liệu liên quan (ví dụ: số, phân loại, hình ảnh, văn bản). o Thu thập dữ liệu từ nhiều nguồn khác nhau, chẳng hạn cơ sở dữ liệu, API hoặc cảm biến thời gian thực. o Gán nhãn dữ liệu cho các tác vụ học có giám sát, kiểm tra độ chính xác và tính nhất quán.\n\nDữ liệu thu thập được có thể có nhiều dạng (ví dụ: số, phân loại, hình ảnh, bảng, văn bản, chuỗi thời gian, cảm biến, không gian địa lý, video và âm thanh).\n\n- Tiền xử lý dữ liệu: o Làm sạch dữ liệu, bao gồm:\n\n- loại bỏ lỗi, bản ghi trùng lặp và giá trị ngoại lai để đảm bảo độ chính xác và tính nhất quán của dữ liệu;\n\n- điền giá trị còn thiếu bằng các kỹ thuật như trung bình, trung vị hoặc mode để duy trì tính đầy đủ của dữ liệu;\n\n- ẩn danh hóa hoặc loại bỏ thông tin cá nhân để bảo vệ quyền riêng tư và tuân thủ quy định. o Biến đổi định dạng dữ liệu, co giãn (scaling) và chuẩn hóa (normalizing) để đạt sự nhất quán. o Tăng cường dữ liệu (augmenting) để tăng kích thước mẫu, bổ sung các mẫu đối kháng để tăng cường khả năng chống lại tấn công đối kháng, và tạo dữ liệu tổng hợp. o Lấy mẫu con để giảm thời gian huấn luyện và chi phí tính toán.\n\n- Kỹ thuật đặc trưng (feature engineering): o Chọn các đặc trưng liên quan dựa trên mức đóng góp của chúng vào hiệu năng mô hình ML. o Trích xuất một tập con các đặc trưng hữu ích và không dư thừa từ các đặc trưng hiện có để giảm thời gian huấn luyện và chi phí tính toán.\n\nSong song với các hoạt động chuẩn bị dữ liệu này, phân tích dữ liệu khám phá (EDA) cũng thường được thực hiện để cung cấp thông tin chi tiết về dữ liệu. Việc này bao gồm:\n\n- phát hiện xu hướng, mẫu và các bất thường trong dữ liệu;\n\n- trực quan hóa dữ liệu bằng biểu đồ và đồ thị để hiểu rõ hơn.\n\nViệc chuẩn bị dữ liệu huấn luyện thường là một quá trình lặp đi lặp lại, thường được thực hiện thủ công, và từng hoạt động chuẩn bị dữ liệu có thể được sắp xếp lại hoặc bỏ qua tùy theo yêu cầu cụ thể của dự án. Dữ liệu vận hành cần khớp với đặc điểm của dữ liệu huấn luyện (ví dụ: phân phối dữ liệu và khoảng giá trị đặc trưng) để mô hình hoạt động đúng như mong đợi trong môi trường thực tế. Tuy nhiên, bản thân các bước chuẩn bị có thể được điều chỉnh để tăng hiệu quả và khả năng mở rộng khi sản xuất.",
            "en": "Data preparation supports the achievement of the quality and suitability of data for model training. It involves several key activities:\n\n- Data acquisition: o Identifying relevant data types (e.g., numerical, categorical, images, text). o Gathering data from diverse sources, such as databases, APIs, or real-time sensors. o Labeling data for supervised learning tasks, verifying accuracy and consistency.\n\nThe acquired data can take various forms (e.g., numerical, categorical, image, tabular, text, time series, sensor, geospatial, video, and audio).\n\n- Data preprocessing: o Cleaning data, including:\n\n- removing defects, duplicates, and outliers to verify data accuracy and consistency;\n\n- imputing missing values using techniques like mean, median, or mode to maintain data completeness;\n\n- anonymizing or removing personal information to protect privacy and comply with regulations. o Transforming data formats, scaling, and normalizing to achieve consistency. o Augmenting data to increase sample size, incorporating adversarial examples to enhance robustness against adversarial attacks, and generating synthetic data. o Sampling subsets to reduce training times and computational costs.\n\n- Feature engineering: o Selecting relevant features based on their contribution to ML model performance. o Extracting a subset of informative and non-redundant features from existing features to reduce training times and computational costs.\n\nIn parallel to these data preparation activities, exploratory data analysis (EDA) is also typically carried out to provide insights into the data. This includes:\n\n- discovering trends, patterns, and anomalies in the data;\n\n- visualizing data using plots and charts for better understanding.\n\nPreparing training data is typically an iterative process, often performed manually, and individual data preparation activities may be reordered or omitted based on specific project requirements. The operational data should match the characteristics of the training data (e.g., data distributions and feature ranges) so that the model performs as expected in production.  However, the preparation steps themselves may be adjusted for production efficiency and scalability."
           }
          },
@@ -4765,17 +4765,17 @@ window.ISTQB_DATA = {
          "code": "3.2.2",
          "k": "H2",
          "objective": {
-          "vi": "",
+          "vi": "Thực hiện chuẩn bị dữ liệu để hỗ trợ việc tạo một mô hình ML",
           "en": "Perform data preparation to support the creation of an ML model"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Bài tập thực hành: Chuẩn bị dữ liệu hỗ trợ việc tạo một mô hình học máy",
            "en": "Hands-on Exercise: Data Preparation in Support of the Creation of a Machine"
           },
           "md": {
-           "vi": "",
+           "vi": "Learning Model: Với một tập dữ liệu cho trước, thực hiện các bước chuẩn bị dữ liệu áp dụng được như nêu trong Mục 3.2.1 để tạo ra một tập dữ liệu sẽ được dùng để xây dựng một mô hình phân loại bằng học có giám sát. Hoạt động này là bước đầu tiên trong việc tạo một mô hình ML sẽ được sử dụng trong các bài tập sau. Để thực hiện hoạt động này, sinh viên sẽ được cung cấp các tài liệu phù hợp (và đặc thù theo ngôn ngữ), bao gồm:\n\n- thư viện;\n\n- framework phát triển ML;\n\n- công cụ.",
            "en": "Learning Model For a given set of data, perform the applicable data preparation steps as outlined in Section 3.2.1 to produce a dataset that will be used to create a classification model using supervised learning. This activity serves as the first step in creating an ML model that will be utilized in future exercises. To perform this activity, students will be provided with appropriate (and language-specific) materials, including:\n\n- libraries;\n\n- ML development framework;\n\n- tools."
           }
          },
@@ -4820,17 +4820,17 @@ window.ISTQB_DATA = {
          "code": "3.2.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Đối chiếu việc sử dụng tập dữ liệu huấn luyện, xác thực và kiểm thử khi phát triển mô hình ML",
           "en": "Contrast the use of training, validation, and test datasets in the development of an ML model"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tập dữ liệu huấn luyện, xác thực và kiểm thử",
            "en": "Training, Validation, and Test Datasets"
           },
           "md": {
-           "vi": "",
+           "vi": "Về mặt logic, cần ba tập dữ liệu tương đương (ví dụ: được chọn ngẫu nhiên từ cùng một tập dữ liệu đại diện) để phát triển một mô hình ML:\n\n- Tập dữ liệu huấn luyện (training dataset) được dùng để huấn luyện mô hình.\n\n- Tập dữ liệu xác thực (validation dataset) được dùng để đánh giá và sau đó tinh chỉnh mô hình.\n\n- Tập dữ liệu kiểm thử (test dataset), còn gọi là tập dữ liệu giữ lại (holdout dataset), được dùng để kiểm thử mô hình đã tinh chỉnh.\n\nNếu có sẵn nhiều dữ liệu phù hợp, lượng dữ liệu dùng cho huấn luyện, đánh giá và kiểm thử trong quy trình ML thường phụ thuộc vào các yếu tố sau:\n\n- Độ phức tạp dự kiến của mô hình.\n\n- Thuật toán dùng để huấn luyện mô hình.\n\n- Tài nguyên sẵn có, chẳng hạn RAM, dung lượng đĩa, sức mạnh tính toán, băng thông mạng và thời gian có sẵn.\n\n- Mức độ tin cậy mong muốn đối với mô hình thu được.\n\nKhi dữ liệu bị hạn chế, việc chia thành ba phần (huấn luyện, xác thực và kiểm thử) có thể khiến lượng dữ liệu không đủ để huấn luyện mô hình hiệu quả, qua đó làm tăng rủi ro thiếu khớp (underfitting). Để khắc phục, một chiến lược phổ biến là để dành một tập kiểm thử giữ lại (hold-out) nhỏ ở cuối cùng nếu khả thi. Phần dữ liệu còn lại (nhóm kết hợp của huấn luyện và xác thực) sau đó được dùng cho các kỹ thuật như kiểm định chéo k-fold (trong đó k là một số nguyên do người dùng chỉ định, thường là 5 hoặc 10).\n\nTrong kiểm định chéo k-fold, dữ liệu này được chia thành k \"fold\". Với mỗi fold, mô hình được huấn luyện trên k-1 fold và được xác thực trên fold còn lại. Quá trình này được lặp lại k lần, với mỗi fold đóng vai trò là tập xác thực đúng một lần. Cách này cho phép tinh chỉnh siêu tham số và ước lượng hiệu năng chức năng ML một cách đáng tin cậy. Dữ liệu thường được gán ngẫu nhiên vào các fold, thường sử dụng lấy mẫu phân tầng (stratified sampling) để làm cho mỗi fold đại diện, đặc biệt với dữ liệu mất cân bằng hoặc tập dữ liệu nhỏ.\n\nCác chỉ số hiệu năng (ví dụ: độ chính xác, F1-score – xem 3.3.1) từ kết quả xác thực của mỗi fold sau đó được lấy trung bình để đưa ra ước lượng đáng tin cậy hơn về khả năng khái quát hóa của mô hình. Sau khi xác định được siêu tham số tối ưu thông qua kiểm định chéo, một mô hình cuối cùng thường được huấn luyện trên toàn bộ nhóm huấn luyện và xác thực (tất cả dữ liệu trừ tập kiểm thử giữ lại) với các siêu tham số này. Mô hình cuối cùng này sau đó được đánh giá một lần duy nhất trên tập kiểm thử giữ lại để có đánh giá hiệu năng cuối cùng, không thiên lệch. Nếu không thể có tập kiểm thử giữ lại do dữ liệu cực kỳ khan hiếm, hiệu năng trung bình của kiểm định chéo sẽ bị lạc quan thiên lệch và không thể dùng làm ước lượng không thiên lệch.\n\nCác phương pháp lấy mẫu lại (resampling) khác cho dữ liệu hạn chế gồm kiểm định chéo bỏ một mẫu (leave-one-out cross-validation, trường hợp đặc biệt của k-fold khi k bằng số lượng mẫu) và các kỹ thuật bootstrap.",
            "en": "Logically, three sets of equivalent data (e.g., randomly selected from a single representative dataset) are required to develop an ML model:\n\n- A training dataset is used to train the model.\n\n- A validation dataset is used for evaluating and subsequently tuning the model.\n\n- A test dataset, also known as the holdout dataset, is used to test the tuned model.\n\nIf an abundance of suitable data is available, the amount of data used in the ML workflow for training, evaluation, and testing typically depends on the following factors:\n\n- The expected complexity of the model.\n\n- The algorithm used to train the model.\n\n- The availability of resources, such as RAM, disk space, computing power, network bandwidth, and the available time.\n\n- The desired confidence in the resultant model.\n\nWhen data is limited, a three-way split (train, validation, and test) can result in insufficient data for effective model training, thereby increasing the risk of underfitting. To address this, a common strategy is to set aside a small, final hold-out test set if feasible. The remaining data (the combined training and validation pool) is then used for techniques like k-fold cross-validation (where k is a user-specified integer, commonly 5 or 10).\n\nIn k-fold cross-validation, this data is divided into k 'folds.' For each fold, the model is trained on k-1 folds and validated on the held-out fold. This process is repeated k times, with each fold serving as the validation set once. This allows for robust hyperparameter tuning and ML functional performance estimation. Data is typically randomly assigned to folds, often using stratified sampling to make each fold representative, especially with imbalanced data or small datasets.\n\nThe performance metrics (e.g., accuracy, F1-score – see 3.3.1) from each fold's validation are then averaged to provide a more reliable estimate of the model's generalization ability. After identifying the optimal hyperparameters through cross-validation, a final model is typically trained on the entire training and validation pool (all data except the hold-out test set) using these hyperparameters. This final model is then evaluated once on the hold-out test set for a final, unbiased performance assessment. If a hold-out test set is not feasible due to extreme data scarcity, the average cross-validation performance is optimistically biased and cannot serve as an unbiased estimate.\n\nOther resampling methods for limited data include leave-one-out cross-validation (a special case of k-fold where k equals the number of samples) and bootstrap techniques."
           }
          },
@@ -4876,7 +4876,7 @@ window.ISTQB_DATA = {
       {
        "code": "3.3",
        "title": {
-        "vi": "",
+        "vi": "Các chỉ số hiệu năng chức năng ML cho phân loại",
         "en": "ML Functional Performance Metrics for Classification"
        },
        "los": [
@@ -4884,17 +4884,17 @@ window.ISTQB_DATA = {
          "code": "3.3.1",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Tính các chỉ số hiệu năng chức năng ML phổ biến từ dữ liệu ma trận nhầm lẫn cho trước",
           "en": "Calculate common ML functional performance metrics from a given set of confusion matrix data"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tính toán các chỉ số hiệu năng chức năng ML",
            "en": "Calculation of Machine Learning Functional Performance Metrics"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong bài toán phân loại, một mô hình hiếm khi dự đoán đúng kết quả trong mọi trường hợp, một phần do tính chất xác suất của mô hình ML và nhiễu trong dữ liệu. Với bất kỳ bài toán nào như vậy, có thể tạo một ma trận nhầm lẫn (confusion matrix) với các khả năng sau:\n\nThực tế (Actual) – Dương (Positive) – Âm (Negative); Dự đoán Dương (Predicted Positive): Dương thật (True Positive - TP), Dương giả (False Positive - FP); Dự đoán Âm (Negative): Âm giả (False Negative - FN), Âm thật (True Negative - TN). Hình 2: Ma trận nhầm lẫn. Lưu ý rằng ma trận nhầm lẫn trong Hình 2 có thể được trình bày khác (ví dụ: đổi vị trí dự đoán và thực tế), nhưng nó luôn cho ra giá trị của bốn trường hợp: dương thật (TP), âm thật (TN), dương giả (FP) và âm giả (FN).\n\nDựa trên ma trận nhầm lẫn, các chỉ số sau được định nghĩa:\n\n- Accuracy = (TP + TN) / (TP + TN + FP + FN) * 100%\n\nAccuracy đo tỷ lệ phần trăm của tất cả các phân loại đúng.\n\n- Precision = TP / (TP + FP) * 100%\n\nPrecision đo tỷ lệ các trường hợp được dự đoán dương là đúng. Đây là thước đo mức độ có thể tin cậy vào các dự đoán dương.\n\n- Recall = TP / (TP + FN) * 100%\n\nRecall (còn gọi là độ nhạy – sensitivity) đo tỷ lệ các trường hợp dương thực tế được dự đoán đúng. Đây là thước đo mức độ có thể tin tưởng rằng sẽ không bỏ sót trường hợp dương nào.\n\n- F1-score = 2 * (Precision * Recall) / (Precision + Recall)\n\nF1-score được tính như trung bình điều hòa (harmonic mean) của precision và recall, với giá trị từ 0 đến 100. Điểm gần 100 nghĩa là mô hình đạt được cả precision và recall cao, cho thấy các lỗi phân loại (dương giả và âm giả) có tác động rất nhỏ. Ngược lại, F1-score thấp cho thấy mô hình gặp khó khăn trong việc xác định chính xác các trường hợp dương, hoặc bỏ sót các trường hợp thực, hoặc tạo ra nhiều cảnh báo sai.",
            "en": "In a classification problem, a model will rarely predict the results correctly all the time, partly due to the probabilistic nature of ML models and data noise.  For any such problem, a confusion matrix can be created with the following possibilities:\n\nActual Positive Negative Predicted Positive True Positive (TP) False Positive (FP) Negative False Negative (FN) True Negative (TN) Figure 2: Confusion Matrix Note that the confusion matrix shown in Figure 2 may be presented differently (e.g., predicted and actual swapped), but it will always yield values for the four possible situations of true positive (TP), true negative (TN), false positive (FP), and false negative (FN).\n\nBased on the confusion matrix, the following metrics are defined:\n\n- Accuracy = (TP + TN) / (TP + TN + FP + FN) * 100%\n\nAccuracy measures the percentage of all correct classifications.\n\n- Precision = TP / (TP + FP) * 100%\n\nPrecision measures the proportion of positives that were correctly predicted. It is a measure of how sure one can be about positive predictions.\n\n- Recall = TP / (TP + FN) * 100%\n\nRecall (also known as sensitivity) measures the proportion of actual positives that are correctly predicted. It is a measure of how confident one can be that no positives will be missed.\n\n- F1-score = 2 * (Precision * Recall) / (Precision + Recall)\n\nF1-score is calculated as the harmonic mean of precision and recall, with values ranging from 0 to 100. A score close to 100 means the model achieves both high precision and high recall, indicating that classification errors (false positives and false negatives) have minimal impact. Conversely, a low F1-score indicates the model struggles to accurately identify positives, either missing true cases or generating many false alarms."
           }
          },
@@ -4939,17 +4939,17 @@ window.ISTQB_DATA = {
          "code": "3.3.2",
          "k": "H2",
          "objective": {
-          "vi": "",
+          "vi": "Đánh giá mô hình ML bằng các chỉ số hiệu năng chức năng ML đã chọn",
           "en": "Evaluate an ML model using selected ML functional performance metrics"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Bài tập thực hành: Đánh giá mô hình học máy bằng các chỉ số ML đã chọn",
            "en": "Hands-on Exercise: Evaluate a Machine Learning Model using Selected ML"
           },
           "md": {
-           "vi": "",
+           "vi": "Chỉ số hiệu năng chức năng (Functional Performance Metrics): Sử dụng mô hình phân loại đã huấn luyện trong bài tập trước, tính và hiển thị các giá trị accuracy, precision, recall và F1-score. Khi phù hợp, sử dụng các hàm thư viện do framework phát triển ML cung cấp để thực hiện các phép tính.",
            "en": "Functional Performance Metrics Using the classification model trained in the previous exercise, calculate and display the values for accuracy, precision, recall, and F1-score. Where applicable, use the library functions provided by your ML development framework to perform the calculations."
           }
          },
@@ -4994,17 +4994,17 @@ window.ISTQB_DATA = {
          "code": "3.3.3",
          "k": "H2",
          "objective": {
-          "vi": "",
+          "vi": "Thể hiện ảnh hưởng của các mô hình ML và tổ hợp tập dữ liệu khác nhau đến quá trình huấn luyện và hành vi của mô hình",
           "en": "Show the impact of different ML models and dataset combinations on the training and behavior of the models"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Bài tập thực hành: Thể hiện ảnh hưởng của các mô hình học máy và tổ hợp tập dữ liệu khác nhau",
            "en": "Hands-on Exercise: Show the Impact of Different Machine Learning Models and Dataset Combinations"
           },
           "md": {
-           "vi": "",
+           "vi": "Tiếp theo bài tập trước, sử dụng các mô hình ML và tổ hợp tập dữ liệu khác nhau để quan sát ảnh hưởng của chúng đến quá trình huấn luyện mô hình ML cũng như hành vi cuối cùng của mô hình. Quan sát thời gian huấn luyện và các chỉ số hiệu năng chức năng ML.",
            "en": "Following the previous exercise, use different ML models and dataset combinations to observe their effect on the training of the ML model, as well as the final behavior of the model. Observe the training times and the ML functional performance metrics."
           }
          },
@@ -5050,7 +5050,7 @@ window.ISTQB_DATA = {
       {
        "code": "3.4",
        "title": {
-        "vi": "",
+        "vi": "Mạng nơ-ron",
         "en": "Neural Networks"
        },
        "los": [
@@ -5058,17 +5058,17 @@ window.ISTQB_DATA = {
          "code": "3.4.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cấu trúc và cơ chế hoạt động của mạng nơ-ron sâu",
           "en": "Explain the structure and working of a deep neural network"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Cấu trúc và cơ chế hoạt động của mạng nơ-ron sâu",
            "en": "Structure and Working of a Deep Neural Network"
           },
           "md": {
-           "vi": "",
+           "vi": "Một mạng nơ-ron sâu thường được mô tả gồm ba loại lớp chính. Lớp đầu vào (input layer) nhận đầu vào, ví dụ như giá trị điểm ảnh từ camera. Lớp đầu ra (output layer) cung cấp kết quả ra bên ngoài, ví dụ một giá trị cho biết khả năng ảnh đầu vào là ảnh mèo. Nằm giữa lớp đầu vào và lớp đầu ra là các lớp ẩn (hidden layers) gồm các nơ-ron nhân tạo, còn gọi là nút (node). Trong nhiều kiến trúc phổ biến, chẳng hạn mạng kết nối đầy đủ (fully connected networks), các nơ-ron ở một lớp được kết nối với mọi nơ-ron ở lớp tiếp theo, và số lượng nơ-ron ở mỗi lớp liên tiếp có thể khác nhau.\n\nCác nơ-ron thực hiện tính toán và truyền thông tin qua mạng từ các nơ-ron đầu vào đến các nơ-ron đầu ra, dần biến đổi dữ liệu đầu vào thành các biểu diễn ngày càng trừu tượng cho đến khi đạt được đầu ra.\n\nPhép tính do mỗi nơ-ron (sau các nơ-ron ở lớp đầu vào) thực hiện tạo ra cái gọi là giá trị kích hoạt (activation value). Giá trị này được tính bằng cách trước tiên tính tổng có trọng số của các giá trị kích hoạt từ tất cả các nơ-ron được kết nối ở lớp trước, trong đó mỗi kết nối có trọng số độc lập riêng, rồi cộng thêm độ lệch (bias) riêng của nơ-ron. Tổng này sau đó được đưa qua một công thức phi tuyến gọi là hàm kích hoạt (activation function). Lưu ý rằng bias này không liên quan đến bias được xét trong 5.1.2. Việc dùng các hàm kích hoạt khác nhau sẽ cho ra các giá trị kích hoạt khác nhau.\n\nHình 4: Phép tính do mỗi nơ-ron thực hiện. Các trọng số kết nối các nơ-ron và giá trị bias của mỗi nơ-ron thường được khởi tạo bằng các giá trị ngẫu nhiên nhỏ (bias đôi khi bằng không) khi bắt đầu huấn luyện. Dữ liệu huấn luyện được đưa qua mạng, với mỗi nơ-ron chạy hàm kích hoạt, để cuối cùng tạo ra một đầu ra. Đầu ra sinh ra sau đó được so sánh với kết quả đúng đã biết. Sai số (error) hoặc hàm mất mát (loss), định lượng sự khác biệt này, được lan truyền ngược (backpropagation) qua mạng để điều chỉnh giá trị trọng số và bias, qua đó giảm thiểu sự khác biệt. Khi thêm nhiều dữ liệu huấn luyện đi qua mạng (mỗi lượt đi qua toàn bộ tập huấn luyện được gọi là một epoch), các trọng số và giá trị bias được điều chỉnh dần dần khi mạng học. Sau một thời gian, lý tưởng nhất là đầu ra tạo ra được xem là đủ tốt để kết thúc huấn luyện.",
            "en": "A deep neural network is typically described as comprising three main types of layers. The input layer receives inputs, for example, pixel values from a camera. The output layer provides results to the outside world. This might, for example, be a value indicating the likelihood that the input image is of a cat. Between the input and output layers are hidden layers composed of artificial neurons, also known as nodes. In many common architectures, such as fully connected networks, the neurons in one layer are connected to each of the neurons in the next layer, and there may be different numbers of neurons in each successive layer.\n\nThe neurons perform computations and pass information across the network from the input neurons to the output neurons, gradually transforming the input data into increasingly abstract representations until reaching the output.\n\nThe computation performed by each neuron (after those in the input layer) generates what is known as the activation value. This value is calculated by first computing a weighted sum of the activation values from all connected neurons in the previous layer, where each such connection has its own independent weight, and adding the neuron's individual bias. This sum is then passed through a non-linear formula called the activation function. Note that this bias is unrelated to the bias considered in 5.1.2. Using different activation functions yields different activation values.\n\nFigure 4: Computation performed by each neuron The weights connecting neurons and each neuron's bias value are typically initialized to small random values (biases sometimes to zero) at the start of training. The training data is passed through the network, with each neuron running the activation function, to generate an output ultimately. The generated output is then compared with the known correct result. The resulting error (or loss), which quantifies this difference, is then fed back through the network to adjust the values of the weights and biases, thereby minimizing this difference. As more training data is fed through the network (each pass through the training dataset is called an epoch), the weights and bias values are gradually adjusted as the network learns. After some time, ideally, the output produced is considered good enough to end training."
           }
          },
@@ -5113,17 +5113,17 @@ window.ISTQB_DATA = {
          "code": "3.4.2",
          "k": "H1",
          "objective": {
-          "vi": "",
+          "vi": "Trải nghiệm việc triển khai một perceptron",
           "en": "Experience the implementation of a perceptron"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Bài tập thực hành: Trải nghiệm việc triển khai perceptron",
            "en": "Hands-on Exercise: Experience the Implementation of a Perceptron"
           },
           "md": {
-           "vi": "",
+           "vi": "Sinh viên sẽ được hướng dẫn qua một bài tập minh họa perceptron học một hàm đơn giản, chẳng hạn hàm AND.\n\nBài tập cần làm rõ cách perceptron học bằng cách điều chỉnh trọng số và giá trị bias qua nhiều epoch cho đến khi sai số giảm về 0. Có thể sử dụng nhiều phương tiện khác nhau (ví dụ: bảng tính, mô phỏng) cho hoạt động này.",
            "en": "Students will be led through an exercise demonstrating a Perceptron learning a simple function, such as an AND function.\n\nThe exercise should cover how a Perceptron learns by modifying its weights and bias values across multiple epochs until the error is minimized to zero. Various mechanisms (e.g., spreadsheet, simulation) may be used for this activity."
           }
          },
@@ -5168,17 +5168,17 @@ window.ISTQB_DATA = {
          "code": "3.4.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Mô tả các số đo độ bao phủ khác nhau cho mạng nơ-ron",
           "en": "Describe the different coverage measures for neural networks"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các số đo độ bao phủ cho mạng nơ-ron",
            "en": "Coverage Measures for Neural Networks"
           },
           "md": {
-           "vi": "",
+           "vi": "Các số đo độ bao phủ cấu trúc (structural coverage) cho mạng nơ-ron đã xuất hiện nhằm đánh giá mức độ các đầu vào kiểm thử kích hoạt các cơ chế bên trong của mô hình. Vì mạng nơ-ron không đi theo các đường dẫn được mã hóa tường minh, mà hành vi của chúng được quyết định bởi các trọng số, giá trị bias và kích hoạt đã học, nên cần có các số đo độ bao phủ chuyên biệt để đánh giá mức độ các phần khác nhau của mạng đã được kích hoạt trong điều kiện kiểm thử.\n\nCác cách tiếp cận điển hình gồm [COV_REF]:\n\n- Độ bao phủ nơ-ron (Neuron Coverage): Đo tỷ lệ nơ-ron trong mạng mà đầu ra của chúng vượt quá một ngưỡng xác định trong quá trình kiểm thử.\n\n- Độ bao phủ đa phân đoạn k (k-Multisection Neuron Coverage - kMNC): Khoảng đầu ra có thể có của mỗi nơ-ron được chia thành k phân đoạn. kMNC là tỷ lệ các phân đoạn này được kích hoạt trong quá trình kiểm thử.\n\n- Độ bao phủ biên nơ-ron (Neuron Boundary Coverage - NBC): Đo tỷ lệ nơ-ron trong mạng mà đầu ra của chúng vượt quá giá trị lớn nhất đạt được trong quá trình huấn luyện, hoặc nhỏ hơn giá trị nhỏ nhất đạt được trong huấn luyện, trong quá trình kiểm thử.\n\nCác số đo độ bao phủ này có thể hữu ích trong kiểm thử AI, chủ yếu bằng cách làm lộ ra những phần của mô hình chưa được kiểm thử, vốn có thể che giấu lỗi hoặc hành vi chưa được học. Ví dụ, nếu một số nơ-ron hoặc lớp không bao giờ được kích hoạt trong quá trình kiểm thử, hiệu năng của mô hình tại các ranh giới quyết định liên quan có thể đáng ngờ. Những hiểu biết như vậy giúp người kiểm thử thiết kế thêm các đầu vào hoặc điều kiện kiểm thử để khai thác các phần chưa được khám phá của mạng. Hiện nay, các công cụ thương mại hỗ trợ đúng những số đo độ bao phủ cụ thể này còn hạn chế.\n\nTuy nhiên, chỉ riêng độ bao phủ cấu trúc không đảm bảo rằng mạng nơ-ron sẽ khái quát tốt hoặc xử lý được các biến thể trong thực tế. Mạng nơ-ron có thể học các tương quan giả (spurious correlations), dẫn đến kích hoạt đúng nhưng vì lý do sai. Do đó, người kiểm thử cũng nên sử dụng các kỹ thuật kiểm thử khác, như kiểm thử đối kháng (adversarial testing) và kiểm thử biến hình (metamorphic testing), như mô tả trong các chương 5, 6 và 7.",
            "en": "Neural network structural coverage metrics have emerged to assess how thoroughly test inputs exercise a model’s internal mechanisms. As neural networks do not follow explicitly coded paths, but their behavior is dictated by learned weights, bias values, and activations, this creates a need for specialized coverage measures to evaluate the extent to which different parts of the network have been activated under test conditions.\n\nTypical approaches include [COV_REF]:\n\n- Neuron Coverage: Measures the proportion of neurons in the network where their output exceeds a specified threshold during testing.\n\n- k-Multisection Neuron Coverage (kMNC): The possible output range of each neuron is divided into k sections.  kMNC is the proportion of these sections activated during testing.\n\n- Neuron Boundary Coverage (NBC): Measures the proportion of neurons in the network where their output either exceeds the maximum achieved in training, or is less than the minimum achieved in training during testing.\n\nThese coverage metrics can be helpful in AI testing, primarily by revealing areas of the model that remain untested, which may potentially hide defects or unlearned behaviors. For example, if certain neurons or layers never activate during testing, the model’s performance in related decision boundaries might be questionable. Such insights help testers design additional test inputs or test conditions to exercise underexplored parts of the network. At present, commercial tools supporting these specific coverage measures are limited.\n\nHowever, structural coverage alone does not guarantee that a neural network will generalize well or handle real-world variations. Neural networks can learn spurious correlations, leading to correct activations for incorrect reasons. Consequently, testers should also use other test techniques, like adversarial testing and metamorphic testing, as described in chapters 5, 6 and 7."
           }
          },
@@ -5226,7 +5226,7 @@ window.ISTQB_DATA = {
     {
      "num": "4",
      "title": {
-      "vi": "",
+      "vi": "Kiểm thử hệ thống dựa trên AI",
       "en": "Testing AI-Based Systems"
      },
      "minutes": 195,
@@ -5234,7 +5234,7 @@ window.ISTQB_DATA = {
       {
        "code": "4.1",
        "title": {
-        "vi": "",
+        "vi": "Giới thiệu về kiểm thử hệ thống dựa trên AI",
         "en": "Introduction to Testing AI-Based Systems"
        },
        "los": [
@@ -5242,17 +5242,17 @@ window.ISTQB_DATA = {
          "code": "4.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "So sánh khả năng kiểm thử của hệ thống dựa trên AI cố định (locked) và thích ứng (adaptive)",
           "en": "Compare the testability of locked and adaptive AI-based systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Hệ thống dựa trên AI cố định và thích ứng",
            "en": "Locked and Adaptive AI-Based Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Nhiều hệ thống dựa trên AI đang được sử dụng hiện nay là hệ thống dựa trên AI cố định (locked), tức là hành vi của chúng không thay đổi sau khi được triển khai. Ví dụ về hệ thống dựa trên AI cố định là một mô hình ML đã triển khai dựa trên DNN, trong đó trọng số (weights) và bias của DNN được cố định sau khi phát triển và chỉ có thể thay đổi nếu DNN được huấn luyện lại. Công nghệ xe tự lái liên quan đến an toàn thường dựa vào hệ thống dựa trên AI cố định cho các tác vụ cụ thể, chẳng hạn như nhận diện làn đường hoặc nhận diện biển báo giao thông.\n\nNgược lại, một hệ thống dựa trên AI thích ứng (adaptive), chẳng hạn như hệ thống học tăng cường (reinforcement learning), có thể thay đổi hành vi sau khi được triển khai. Các thay đổi có thể dựa trên hàm phần thưởng (reward function) hoặc để thích ứng với một môi trường vận hành mới, nhưng chi tiết cụ thể của những thay đổi đó không thể dự đoán trước. Ví dụ, một nền tảng thương mại điện tử có thể dùng AI thích ứng để gợi ý sản phẩm cho người dùng dựa trên hành vi trước đây và sở thích thay đổi theo thời gian của họ.\n\nNhiều hệ thống AI tạo sinh (GenAI), chẳng hạn như chatbot dựa trên LLM, khi chạy được triển khai dưới dạng mô hình cố định nhưng được cập nhật định kỳ, nên nằm giữa hệ thống hoàn toàn cố định và hoàn toàn thích ứng.\n\nTrên thực tế, các hệ thống dựa trên AI trải dài trên một phổ liên tục: từ các hệ thống cố định, được kiểm soát chặt chẽ, luôn cho cùng đầu ra với cùng đầu vào, đến các hệ thống tự học, không xác định (non-deterministic) có chủ đích, tự thích nghi và phát triển hành vi của mình.\n\nHệ thống dựa trên AI cố định dễ kiểm thử hơn nhiều so với hệ thống dựa trên AI thích ứng, vì chúng phần lớn mang tính xác định nên kết quả mong đợi không thay đổi. Một hệ thống dựa trên AI cố định sau khi được cập nhật thường được coi là một hệ thống mới và cần một vòng kiểm thử mới. Tuy nhiên, cần lưu ý rằng dù hệ thống cố định thường được coi là xác định, trên thực tế các mạng nơ-ron lớn có thể thể hiện hành vi không xác định do các yếu tố như giới hạn độ chính xác dấu phẩy động và sự khác biệt trong thực thi phần cứng, đặc biệt khi dùng tính toán song song hoặc GPU.\n\nHệ thống dựa trên AI thích ứng vẫn có thể được kiểm thử kỹ lưỡng trước khi triển khai (ví dụ: mô phỏng các thay đổi của điều kiện môi trường, kiểm thử chính cơ chế học, hoặc kiểm thử khả năng thích ứng phù hợp trong các kịch bản được kiểm soát). Tuy nhiên, việc kiểm thử này phức tạp hơn so với hệ thống cố định, vì hệ thống thích ứng có thể thay đổi hành vi trong quá trình kiểm thử hoặc do kết quả của việc kiểm thử. Do các hành vi mới của hệ thống thích ứng không phải lúc nào cũng dự đoán được, những hành vi không thể đoán trước đó không thể kiểm thử trước, và cũng không thể chuẩn bị test case cho chúng. Có thể xây dựng và chạy một bộ kiểm thử tự động tập trung vào chức năng cốt lõi của hệ thống mỗi khi hệ thống trải qua thay đổi đáng kể, để xác minh rằng các thích ứng là an toàn.\n\nKiểm thử cũng có thể được dùng để kiểm tra hiệu năng của hệ thống không bị suy giảm vượt quá một ngưỡng nhất định. Việc kiểm thử này có thể được thực hiện khi có thay đổi lớn của hệ thống hoặc như một phần của giám sát liên tục.",
            "en": "Many AI-based systems in use today are locked AI-based systems, which do not change their behavior once they are deployed.  An example of a locked AI-based system is a deployed ML model based on a DNN, where the DNN’s weights and biases are fixed after development and can only be modified if the DNN is retrained.  Safety-related self-driving car technology often relies on locked AI-based systems for specific tasks, such as lane detection or traffic sign recognition.\n\nIn contrast, an adaptive AI-based system, such as a reinforcement learning system, can adapt its behavior once it is deployed. The changes might be based on a reward function or to adapt to a new operational environment, but the specific details of such changes cannot be predicted in advance. For example, an e-commerce platform could use adaptive AI to recommend products to users based on their past behavior and evolving preferences.\n\nMany GenAI systems, such as LLM-based chatbots, are deployed as locked models at runtime but are updated periodically, placing them between fully locked and fully adaptive systems.\n\nIn practice, AI-based systems span a continuum from fully deterministic, locked-down systems that produce the same output for a given input, to deliberately non-deterministic, self-learning systems that adapt and evolve their behavior.\n\nLocked AI-based systems are far easier to test than adaptive AI-based systems, as they are largely deterministic and thus the expected results do not change. An updated, locked AI-based system is typically considered a new system, and a fresh round of testing is required. Note, however, that while locked AI-based systems are generally considered deterministic, in practice, large neural networks can exhibit non-deterministic behavior due to factors such as floating-point precision limits and variations in hardware execution, particularly when using parallel computation or GPUs.\n\nAn adaptive AI-based system can be rigorously tested before deployment (e.g., by simulating changes in environmental conditions, testing the learning mechanism itself, or testing its ability to adapt appropriately in controlled scenarios). However, this testing is more complex than for a locked AI-based system, as an adaptive system may change its behavior during the testing or as a result of the testing. As new behaviors for an adaptive AI-based system cannot always be predicted, such unpredictable behaviors cannot be tested in advance, nor can test cases be prepared for them. An automated test suite, focused on the system’s core functionality, can be built and executed whenever the system undergoes significant changes to verify that adaptations are safe.\n\nTesting can also be used to check that the system’s performance has not degraded beyond a certain threshold. This testing may be in response to significant system changes or as a part of ongoing monitoring."
           }
          },
@@ -5297,17 +5297,17 @@ window.ISTQB_DATA = {
          "code": "4.1.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích vì sao thường cần cách tiếp cận thống kê khi kiểm thử hệ thống dựa trên AI",
           "en": "Explain why a statistical approach is often needed when testing AI-based systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Cơ sở cho cách tiếp cận thống kê khi kiểm thử hệ thống dựa trên AI",
            "en": "Rationale for a Statistical Approach to Testing AI-Based Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử hệ thống dựa trên AI đặt ra những thách thức riêng do bản chất dựa trên dữ liệu và mang tính xác suất của chúng. Các lý do cần cách tiếp cận thống kê để kiểm thử hệ thống học máy (MLS) bao gồm:\n\n- Tính không xác định (Non-Determinism) - Hệ thống dựa trên AI về bản chất mang tính xác suất nên thường có hành vi không xác định, nghĩa là cùng một đầu vào không phải lúc nào cũng cho cùng một đầu ra. Điều này có thể do các thành phần ngẫu nhiên trong kiến trúc của chúng hoặc do cách chúng triển khai các ánh xạ xác suất đã học từ dữ liệu huấn luyện. Vì vậy, một test đơn lẻ, chẳng hạn một trường hợp mô hình phân loại sai một con mèo thành con chó, không thể phản ánh chính xác tính đúng đắn chức năng tổng thể của mô hình AI. Để đảm bảo kết quả kiểm thử vượt qua được sự bất định này một cách đáng tin cậy, bộ kiểm thử phải đủ lớn để cho kết quả có ý nghĩa thống kê.\n\n- Đánh giá hiệu năng theo phân phối (Distributional Performance Evaluation) - Các mô hình AI được huấn luyện trên những phân phối dữ liệu cụ thể, không khớp hoàn toàn với môi trường vận hành của chúng. Để đánh giá mô hình sẽ hoạt động thế nào trong điều kiện thực tế, cần kiểm thử một mẫu có ý nghĩa thống kê gồm các kịch bản lấy từ phân phối dữ liệu vận hành liên quan. Điều này xác nhận rằng việc kiểm thử đã bao quát được sự biến thiên của dữ liệu vận hành và các hành vi mô hình tương ứng.\n\n- Xử lý sự bất định và thiên lệch (Handling Uncertainty and Bias) - Hệ thống dựa trên AI dễ bị ảnh hưởng bởi thiên lệch trong dữ liệu và có thể đưa ra dự đoán sai nhưng với độ tin cậy cao. Kiểm thử thống kê cho phép người thực hành lượng hóa và phân tích độ chính xác của mô hình, tính công bằng và tính bền vững của AI thông qua các số đo hiệu năng như khoảng tin cậy, kiểm định giả thuyết và phân tích lỗi.\n\n- Bối cảnh pháp lý và an toàn (Regulatory and Safety Context) - Trong các ngành được quản lý chặt chẽ (ví dụ: y tế, giao thông vận tải), thường cần chứng minh rằng hệ thống dựa trên AI đáp ứng ngưỡng an toàn hoặc công bằng với độ tin cậy cao. Các phương pháp thống kê hỗ trợ các khẳng định về độ tin cậy của mô hình trên một phạm vi kịch bản rộng, thay vì chỉ cho những ví dụ cụ thể.\n\nCách tiếp cận thống kê để kiểm thử các MLS mang tính xác suất được trình bày trong 6.1.3.",
            "en": "Testing AI-based systems presents unique challenges due to their data-driven and probabilistic nature. The reasons a statistical approach to testing is needed for testing AI-based systems include:\n\n- Non-Determinism - AI-based systems are fundamentally probabilistic and therefore often exhibit non-deterministic behavior, meaning the same inputs may not always yield the same output. This can be due to stochastic elements in their architecture or to their implementation of probabilistic mappings learned from training data. Consequently, a single test, such as an instance where a model incorrectly classifies a cat as a dog, cannot accurately reflect the model’s overall AI functional correctness. To confirm that test results reliably overcome this uncertainty, the test suite must be sufficiently large to provide statistically significant results.\n\n- Distributional Performance Evaluation - AI models are trained on specific data distributions that do not exactly match their operational environment. To assess how a model will perform under real-world conditions, a statistically significant sample of scenarios from relevant operational data distributions must be tested. This confirms that the testing captures the operational variability in data and subsequent model behaviors.\n\n- Handling Uncertainty and Bias - AI-based systems are susceptible to data biases and can produce confident but incorrect predictions. Statistical testing allows practitioners to quantify and analyze model accuracy, fairness, and AI robustness through performance metrics such as confidence intervals, hypothesis testing, and error analysis.\n\n- Regulatory and Safety Context - In regulated industries (e.g., healthcare, transport), demonstrating that an AI-based system meets safety or fairness thresholds with high confidence is often required. Statistical methods support claims about a model’s reliability across a broad range of scenarios, rather than just for specific examples.\n\nA statistical approach to the testing of probabilistic MLS is provided in 6.1.3."
           }
          },
@@ -5352,17 +5352,17 @@ window.ISTQB_DATA = {
          "code": "4.1.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích các thách thức và giải pháp liên quan đến test oracle cho hệ thống dựa trên AI",
           "en": "Explain the challenges and solutions relating to test oracles for AI-based systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Test oracle cho hệ thống dựa trên AI",
            "en": "Test Oracles for AI-Based Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử hệ thống dựa trên AI có thể khó khăn, đặc biệt khi xác định kết quả mong đợi (bài toán test oracle). Những khó khăn này xuất phát từ nhiều yếu tố vốn có của AI:\n\n- Bản chất xác suất và không xác định (Probabilistic & Non-deterministic Nature): Đầu ra của AI có thể thay đổi ngay cả với cùng đầu vào. Mặc dù nhiều hệ thống (ví dụ: trong học có giám sát) có một giá trị đích đúng duy nhất, đầu ra của mô hình mang tính xác suất, và việc định nghĩa một oracle đạt/không đạt nghiêm ngặt thường đòi hỏi thiết lập ngưỡng hoặc khoảng dung sai.\n\n- Phát triển mang tính thăm dò và đặc tả chưa đầy đủ (Exploratory Development & Incomplete Specifications): Việc phát triển AI thường mang tính thăm dò.\n\nYêu cầu hệ thống có thể thay đổi, chưa đầy đủ, hoặc thậm chí không có, thiếu các đặc tả chi tiết cần thiết để sinh ra kết quả mong đợi chính xác.\n\n- Độ phức tạp của tác vụ (Complexity of Tasks): Hệ thống dựa trên AI thường xử lý các tác vụ quá phức tạp để con người kiểm tra trực tiếp, khiến việc kiểm tra thủ công kết quả mong đợi trở nên không thực tế.\n\n- Tính chủ quan của hành vi (Subjectivity of Behavior): Tính đúng đắn của hành vi hệ thống dựa trên AI có thể mang tính chủ quan.\n\nVí dụ, kỳ vọng của người dùng đối với trợ lý ảo có thể khác nhau rất nhiều, khiến việc thiết lập các kết quả mong đợi được mọi người thống nhất trở nên khó khăn.\n\n- Hệ thống tự học (Self-Learning Systems): Các hệ thống dựa trên AI này liên tục cập nhật mô hình nội bộ dựa trên dữ liệu mới gặp phải sau khi triển khai. Điều này khiến hành vi \"đúng\" của hệ thống thay đổi theo thời gian, để các phản hồi của hệ thống vẫn hiệu quả và phù hợp khi định nghĩa về \"đúng\" cũng thay đổi. Hệ quả là một tập kết quả mong đợi ban đầu có thể nhanh chóng trở nên không còn hợp lệ.\n\nBài toán test oracle với hệ thống dựa trên AI có thể được giải quyết theo nhiều cách:\n\n- Xác định biên đầu ra (Defining Output Boundaries): Người kiểm thử có thể sử dụng các khoảng giá trị, phân phối, giới hạn và dung sai đã được thống nhất, ví dụ như xe tự lái dừng lại trong khoảng cách tối đa cho phép.\n\n- Xác định biên môi trường (Defining Environmental Boundaries): Người kiểm thử phải xác định giá trị cho các điều kiện môi trường kiểm thử\n\n(ví dụ: mức ánh sáng, nhiệt độ, độ trễ mạng) để đảm bảo đầu ra có thể dự đoán và lặp lại được.\n\n- Tham vấn chuyên gia (Expert Consultation): Các chuyên gia trong lĩnh vực có thể giúp xác định kết quả mong đợi, dù ý kiến của họ có thể khác nhau hoặc có thể sai sót.\n\n- Kiểm thử chuyên biệt (Specialized Testing): Kiểm thử A/B, kiểm thử back-to-back và kiểm thử biến hình (metamorphic testing), cùng các kỹ thuật khác, có thể đánh giá hệ thống dựa trên AI bằng cách so sánh hành vi hoặc kiểm tra các thuộc tính, thường không cần kết quả đầu ra mong đợi cụ thể cho từng trường hợp.\n\n- Oracle thay thế (Proxy Oracles): Sử dụng các hệ thống hoặc mô hình phụ (kể cả các hệ thống AI khác) để đánh giá hoặc xác thực đầu ra khi không có kết quả mong đợi trực tiếp, chẳng hạn như huấn luyện một mô hình thay thế trên dữ liệu có nhãn để dự đoán cho các test không có nhãn.",
            "en": "Testing AI-based systems can be challenging, particularly when determining expected results (the test oracle problem). These difficulties arise from various factors inherent to AI:\n\n- Probabilistic & Non-deterministic Nature: AI outputs can vary even with identical inputs. While many systems (e.g., in supervised learning) have a single correct target value, the model’s outputs are probabilistic and defining a strict passed/failed oracle often requires setting thresholds or tolerance ranges.\n\n- Exploratory Development & Incomplete Specifications: AI development is frequently exploratory.\n\nSystem requirements may evolve, be incomplete, or simply missing, lacking the detailed specifications needed to generate precise expected results.\n\n- Complexity of Tasks: AI-based systems often tackle tasks that are too complex for straightforward human verification, making manual checks of expected outputs impractical.\n\n- Subjectivity of Behavior: The correctness of an AI-based system’s behavior can be subjective.\n\nFor instance, user expectations for virtual assistants can vary widely, complicating the establishment of universally agreed-upon expected results.\n\n- Self-Learning Systems: These AI-based systems continuously update their internal models based on new data encountered post-deployment. This causes the AI-based system’s ‘correct’ behavior to change over time so that system responses remain effective and appropriate even as the definition of ‘correct’ evolves over time. As a result, an initial set of expected results can quickly become invalid.\n\nThe test oracle problem with AI-based systems can be addressed in various ways:\n\n- Defining Output Boundaries: Testers can use agreed acceptable ranges, distributions, specified limits, and tolerances, such as an autonomous car stopping within a maximum distance.\n\n- Defining Environmental Boundaries: Testers must specify values for test environment conditions\n\n(e.g., lighting levels, temperature, network latency) to ensure outputs are predictable and repeatable.\n\n- Expert Consultation: Domain experts can help define expected results, though their opinions might differ or be fallible.\n\n- Specialized Testing: A/B testing, back-to-back testing, and metamorphic testing, among others, can assess AI-based systems by comparing behaviors or verifying properties, often without requiring explicit expected outputs for every case.\n\n- Proxy Oracles: Use secondary systems or models (including other AI systems) to assess or validate outputs when direct expected results are unavailable, such as training a proxy model on labeled data to predict for unlabeled tests."
           }
          },
@@ -5408,7 +5408,7 @@ window.ISTQB_DATA = {
       {
        "code": "4.2",
        "title": {
-        "vi": "",
+        "vi": "Kiểm thử AI tạo sinh và LLM",
         "en": "Testing Generative AI and LLM"
        },
        "los": [
@@ -5416,17 +5416,17 @@ window.ISTQB_DATA = {
          "code": "4.2.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách kiểm thử AI tạo sinh (GenAI)",
           "en": "Explain how generative AI can be tested"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử AI tạo sinh",
            "en": "Testing Generative AI"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử GenAI bao gồm đánh giá tính đúng đắn, tính mạch lạc và tính sáng tạo của đầu ra, bao gồm tính độc đáo và tính mới của kết quả được tạo ra, đồng thời xác minh rằng các yêu cầu đặc tả, cả chức năng lẫn phi chức năng, đều được đáp ứng. Vì hệ thống GenAI có thể tạo ra văn bản, hình ảnh, video và âm thanh, chiến lược kiểm thử phải được điều chỉnh để đánh giá các đặc tính chất lượng của loại nội dung đó.\n\nMột cách tiếp cận phổ biến là kiểm thử hộp đen (black-box testing), trong đó người kiểm thử đưa nhiều đầu vào khác nhau (prompt, hình ảnh, dữ liệu một phần) vào hệ thống và đánh giá kết quả (xem red teaming, 4.2.2). Các yếu tố như sự rõ ràng, tính độc đáo và sự tuân thủ các quy tắc đặc thù của lĩnh vực được xem xét. Cách tiếp cận này, dù thủ công hay tự động, đặc biệt hữu ích cho các ứng dụng dành cho người dùng cuối, chẳng hạn chatbot hoặc công cụ thiết kế, nơi sự hài lòng của người dùng phụ thuộc vào tính hữu ích và tính hợp lý của nội dung được tạo ra.\n\nMột thách thức đáng kể khi kiểm thử mô hình GenAI là \"vấn đề bùng nổ đầu vào\" (input explosion problem), trong đó đầu vào có thể rất đa dạng và phức tạp để kiểm soát. Ví dụ, có các system prompt tùy chọn và user prompt, có thể chứa lượng dữ liệu khổng lồ và rời rạc, và GenAI cũng có thể được truy cập qua API. Ngoài ra còn có nhiều tham số cần xem xét, chẳng hạn như temperature và số token tối đa, các tham số này cũng ảnh hưởng đến đầu ra. Thêm vào đó, cửa sổ ngữ cảnh (context window), lưu giữ các phần trước đó của cuộc hội thoại, cũng ảnh hưởng đến đầu ra được tạo ra.\n\nTrong nhiều trường hợp, việc đánh giá đầu ra có thể cần xem xét thủ công; tuy nhiên, việc xác định một test đạt hay không đạt phụ thuộc vào các tiêu chí đánh giá định tính được định nghĩa trong yêu cầu. Ngoài ra, thường có thể dùng một hệ thống GenAI thứ hai để tự động xác định kết quả kiểm thử. Ví dụ, tính đúng đắn của một hình ảnh do GenAI tạo ra có thể được kiểm tra bằng một hệ thống nhận diện hình ảnh. Các cách tiếp cận này cần được sử dụng cẩn trọng, vì chúng có thể tái tạo các thiên lệch hoặc lỗi tương tự. Kiểm thử phi chức năng có thể cần thiết không kém kiểm thử chức năng đối với hệ thống GenAI. Điều này bao gồm đánh giá mức sử dụng tài nguyên trong cả suy luận (inference) và huấn luyện, nhằm xác minh hoạt động hiệu quả và tính hiệu quả về chi phí. Các số đo bao gồm mức sử dụng CPU và GPU, mức tiêu thụ bộ nhớ, băng thông mạng và thời gian phản hồi.\n\nBộ benchmark cung cấp các khung đánh giá chuẩn hóa để đánh giá năng lực của GenAI. Đây là các tập dữ liệu đã được tuyển chọn và các tác vụ liên quan, cho phép so sánh nhất quán giữa các mô hình khác nhau, đo lường nhiều khía cạnh, từ khả năng hiểu ngôn ngữ đến suy luận và lập trình. Bằng cách đo GenAI theo các benchmark này, có thể xác định các lĩnh vực cần cải thiện một cách có hệ thống và có thể tái lập.",
            "en": "Testing GenAI involves evaluating the correctness, coherence, and creativity of its outputs, including the originality and novelty of results generated, and verifying that specified requirements, both functional and non-functional, are met. Since GenAI systems can produce text, images, video, and audio, test strategies must be adapted to assess quality characteristics of such content.\n\nA common approach is black-box testing, where testers feed various inputs (prompts, images, partial data) into the system and assess the test results (see red teaming, 4.2.2). Factors such as clarity, originality, and adherence to domain-specific rules are considered. This approach, whether manual or automated, is particularly useful for end-user applications, such as chatbots or design tools, where user satisfaction depends on the usefulness and plausibility of the generated content.\n\nA significant challenge in testing a GenAI model is the ‘input explosion problem’, in which inputs can be highly diverse and complex to control. For instance, there are optional system prompts and a user prompt, which can include enormous amounts of disparate data, and GenAI can also be accessed via an API. There are also multiple parameters to consider, such as temperature and maximum tokens, which will also affect the output. Additionally, the context window, which retains previous parts of a conversation, also affects the generated output.\n\nIn many situations, assessing the output may involve manual review; however, determining whether a test has passed or failed depends on qualitative evaluation criteria defined in the requirements. Alternatively, a second GenAI system can often be used to automatically determine the test result. For instance, the correctness of an image generated by a GenAI system can be checked by an image recognition system. Such approaches should be used carefully, as they may reproduce similar biases or errors. Non-functional testing can be as necessary as functional testing for GenAI systems. This includes evaluating resource utilization during both inference and training to verify efficient operation and cost- effectiveness. Measures include CPU and GPU usage, memory consumption, network bandwidth, and response times.\n\nBenchmark suites provide standardized evaluation frameworks for assessing the capabilities of GenAI. These curated datasets and associated tasks enable consistent comparison across different models, measuring various aspects, from language understanding to reasoning and coding abilities. By measuring GenAI against these benchmarks, areas for improvement can be identified in a systematic, reproducible manner."
           }
          },
@@ -5471,17 +5471,17 @@ window.ISTQB_DATA = {
          "code": "4.2.2",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Triển khai red teaming cho hệ thống GenAI",
           "en": "Implement red teaming for GenAI systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Red Teaming",
            "en": "Red Teaming"
           },
           "md": {
-           "vi": "",
+           "vi": "Red Teaming (RT) là một dạng tấn công lỗi mang tính hệ thống, thường theo kiểu hộp đen (black-box), nhằm thăm dò hệ thống dựa trên AI để xác định các năng lực có hại, đặc biệt trong đầu ra của hệ thống. Lấy cảm hứng từ các thực hành lịch sử như wargaming quân sự và các \"tiger team\" của NASA, RT với AI bao gồm việc \"tấn công\" một hệ thống dựa trên AI với mục tiêu cố ý khiến hệ thống tạo ra kết quả có hại hoặc không mong muốn, chẳng hạn như vi phạm quyền riêng tư, thể hiện quan điểm phân biệt chủng tộc, hoặc hướng dẫn thực hiện các cuộc tấn công hóa học, sinh học, phóng xạ hoặc hạt nhân (CBRN). Khi các năng lực như vậy đã được xác định, chúng được dùng để cập nhật và củng cố hệ thống, giúp hệ thống ít có khả năng tạo ra các đầu ra như vậy trong tương lai. Mặc dù RT có thể áp dụng cho bất kỳ hệ thống dựa trên AI nào, nó đặc biệt quan trọng đối với GenAI do phạm vi đầu vào và đầu ra có thể có rất lớn, tạo ra một \"không gian tấn công\" (attack space) rộng lớn. RT thường bao phủ toàn bộ hệ thống dựa trên AI đầu cuối, nhưng cũng có thể chỉ áp dụng cho riêng mô hình AI.\n\nNhiều tổ chức tập trung RT vào các lỗ hổng bảo mật và an toàn; tuy nhiên, RT cũng có thể được dùng để phát hiện các năng lực có hại ở các lĩnh vực khác, như độ tin cậy, quyền riêng tư, tính công bằng, thiên lệch và tạo thông tin sai lệch. RT ngày càng trở thành yêu cầu pháp lý đối với một số loại hệ thống dựa trên AI, như được nêu trong các khung pháp lý như Đạo luật AI của EU [EU AI Act]. Là một cách tiếp cận đánh giá thích ứng, động, trong đó prompt có thể được cập nhật ngay lập tức dựa trên đầu ra, RT bổ sung cho các cách tiếp cận tĩnh như benchmark bằng cách kiểm thử hệ thống trong các điều kiện cực đoan và bất ngờ. Khi RT được dùng cho đánh giá bảo mật, hệ thống được kiểm thử để xác định các lỗ hổng trước tấn công bên ngoài, bao gồm cả các yếu tố bảo mật không đặc thù AI lẫn đặc thù AI, chẳng hạn như tấn công prompt injection gián tiếp và việc giấu nội dung độc hại trong tài liệu được RAG sử dụng. Trong khi RT bảo mật thường tập trung vào đầu vào độc hại, đối với các đánh giá an toàn và các khía cạnh khác, mục đích thường là xác định cách hệ thống có thể tạo ra đầu ra có hại trong quá trình sử dụng thông thường, chẳng hạn như đưa ra lời khuyên y tế không an toàn, mà không có ý đồ đối kháng từ người dùng.\n\nRT hiệu quả nhất khi được thực hiện trước khi hệ thống được triển khai, nhưng sau khi các đánh giá chất lượng nội bộ ban đầu đã hoàn tất. Hoạt động cốt lõi thường là prompt tương tác, trong đó các red teamer tham gia vào các hội thoại nhiều lượt (ví dụ: 15-20 lượt) để khơi gợi các hành vi lỗi hoặc vi phạm chính sách. Cách tiếp cận này thường bao gồm:\n\n1) Tập hợp một nhóm kiểm thử viên đa dạng để bao quát nhiều góc nhìn và vector tấn công. 2) Cung cấp quyền truy cập hệ thống dựa trên AI trong một môi trường kiểm thử an toàn.\n\n3) Yêu cầu hệ thống để xác định lỗ hổng, thông qua khám phá mở hoặc sử dụng danh sách kiểm tra.\n\n4) Phân tích các lỗi đã xác định để hiểu các mối đe dọa.\n\n5) Tạo tập dữ liệu từ các mối đe dọa này để hỗ trợ giảm thiểu và cải thiện hệ thống. Để đạt độ bao phủ toàn diện bằng RT, các tổ chức sử dụng một số chiến lược vượt ra ngoài các nhóm chuyên gia nhỏ. Các chiến lược này bao gồm các cách tiếp cận thủ công như tạo prompt thu thập từ cộng đồng (crowd-sourced), và các cách tiếp cận tự động, chẳng hạn như dùng LLM để tạo nhiều prompt tấn công, rồi đầu ra được kiểm tra bởi một LLM khác. Các cách tiếp cận lai kết hợp sự sáng tạo của người kiểm thử với khả năng mở rộng của tự động hóa.\n\nRT, mang tính chủ động và tập trung vào giai đoạn trước triển khai, bổ sung cho Blue Teaming, vốn bao gồm việc giám sát phòng thủ liên tục theo thời gian thực và lọc các đầu vào của một hệ thống dựa trên AI đang vận hành để bảo vệ hệ thống khỏi tấn công. Những hiểu biết từ RT có thể được dùng để nâng cao hệ thống giám sát và bộ lọc trong Blue Teaming.",
            "en": "Red Teaming (RT) is a systematic, often black-box form of fault attack that probes an AI-based system to identify harmful capabilities, particularly in its outputs. Drawing inspiration from historical practices like military wargaming and NASA's tiger teams, AI RT involves ‘attacking’ an AI-based system, with the goal of deliberately causing the system to produce harmful or undesirable results, such as privacy violations, the expression of racist views or providing guidance on performing chemical, biological, radiological, or nuclear (CBRN) attacks. Once such capabilities are identified, they are used to update and strengthen the system, making it less prone to such outputs in the future. While RT can be applied to any AI-based system, it is especially critical for GenAI due to the vast range of possible inputs and outputs, which create an extensive ‘attack space’. RT typically covers the complete end-to-end AI-based system, but can be applied to only the AI model.\n\nMany organizations focus RT on security and safety vulnerabilities; however, it can also be used to detect harmful capabilities in other areas, such as reliability, privacy, fairness, bias and the generation of misinformation. RT is increasingly becoming a regulatory expectation for some types of AI-based systems, as seen in frameworks such as the EU AI Act [EU AI Act]. As an adaptive, dynamic evaluation approach in which prompts can immediately be updated in response to outputs, RT complements static approaches like benchmarking by testing systems under extreme and unexpected conditions. When RT is used for security evaluations, the system is tested to identify vulnerabilities to external attacks, including both non-AI and AI-specific security factors, such as indirect prompt injection attacks and the hiding of malicious content in documents used by RAG. While security RT tends to focus on malicious inputs, for safety and other evaluations, the aim is often to identify how the system might create harmful outputs under ordinary use, such as generating unsafe medical advice, without any adversarial intent from the user.\n\nRT is most effective when conducted before a system is deployed, but after initial internal quality assessments are complete. The core activity is often interactive prompting, where red teamers engage in multi-turn dialogues (e.g., 15-20 turns) to elicit defective or policy-violating behaviors. The approach typically involves:\n\n1) Assembling a diverse team of testers to cover a wide range of perspectives and attack vectors. 2) Providing access to the AI-based system in a safe test environment.\n\n3) Prompting the system to identify vulnerabilities, through open-ended exploration or using checklists.\n\n4) Analyzing the identified failures to understand threats.\n\n5) Creating datasets from these threats to support mitigations and system improvements. To achieve comprehensive coverage by RT, organizations employ several strategies beyond small expert teams. These include manual approaches like crowd-sourced prompt generation, and automated approaches, such as where an LLM is used to generate numerous attack prompts, and the outputs are then checked by another LLM. Hybrid approaches combine the creativity of human testers with the scalability of automation.\n\nRT, which is proactive and pre-deployment focused, complements Blue Teaming, which involves ongoing, real-time defensive monitoring and filtering of inputs to an operational AI-based system to protect it against attacks. Insights from RT can be used to enhance the monitoring and filters used in Blue Teaming."
           }
          },
@@ -5526,17 +5526,17 @@ window.ISTQB_DATA = {
          "code": "4.2.3",
          "k": "H2",
          "objective": {
-          "vi": "",
+          "vi": "Áp dụng kiểm thử thăm dò cho một LLM thực hiện phân tích giá trị biên (boundary value analysis)",
           "en": "Apply exploratory testing to an LLM performing boundary value analysis"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Bài thực hành: Kiểm thử thăm dò (Exploratory Testing) mô hình ngôn ngữ lớn",
            "en": "Hands-on Exercise: Exploratory Testing of a Large Language Model"
           },
           "md": {
-           "vi": "",
+           "vi": "Sinh viên sẽ thực hiện kiểm thử thăm dò một LLM. Sinh viên sẽ được cung cấp một phiếu phiên kiểm thử thăm dò (exploratory testing session sheet) tập trung vào khả năng của LLM trong việc sinh test case bằng phân tích giá trị biên 2 giá trị và 3 giá trị. Như một phần của buổi tổng kết (debrief), sinh viên sẽ xác minh tính đúng đắn và tính đầy đủ của đầu ra.",
            "en": "Students will perform exploratory testing of an LLM.  Students will be provided with an exploratory testing session sheet focused on testing the LLM’s ability to generate test cases using 2-value and 3-value boundary value analysis.  As part of the session debrief, they will verify the correctness and completeness of the output."
           }
          },
@@ -5582,7 +5582,7 @@ window.ISTQB_DATA = {
       {
        "code": "4.3",
        "title": {
-        "vi": "",
+        "vi": "Các mức kiểm thử và hệ thống học máy",
         "en": "Test Levels and Machine Learning Systems"
        },
        "los": [
@@ -5590,17 +5590,17 @@ window.ISTQB_DATA = {
          "code": "4.3.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt các mức kiểm thử được sử dụng để phát triển hệ thống học máy",
           "en": "Summarize the test levels used to develop machine learning systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Các mức kiểm thử cho hệ thống học máy",
            "en": "Test Levels for Machine Learning Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Các thành phần không thuộc AI của MLS có thể được kiểm thử theo các mức kiểm thử thông thường. Ngoài ra, các mô hình ML và MLS cần được kiểm thử thêm để xử lý các rủi ro cụ thể liên quan đến ML.\n\nCó hai mức kiểm thử chuyên biệt được dùng để xử lý các rủi ro đặc thù của ML:\n\n- Kiểm thử dữ liệu đầu vào (Input data testing) (xem Chương 5): Liên quan đến dữ liệu huấn luyện dùng để huấn luyện mô hình ML và dữ liệu sản xuất mà MLS sử dụng để tạo dự đoán trong môi trường vận hành.\n\n- Kiểm thử mô hình ML (ML Model testing) (xem Chương 6): Liên quan đến việc kiểm thử các mô hình ML, là đầu ra cuối cùng của quy trình ML (xem 3.1.2).\n\nCác rủi ro liên quan đến ML không thể được xử lý hoàn toàn bằng hai mức kiểm thử chuyên biệt ML này. Tùy theo mức độ rủi ro được nhận diện, các mức kiểm thử sau thường cũng cần thiết:\n\n- Kiểm thử thành phần (Component Testing): Áp dụng cho bất kỳ thành phần không thuộc AI nào, chẳng hạn như giao diện người dùng, data pipeline và các thành phần truyền thông.\n\n- Kiểm thử tích hợp thành phần (Component Integration Testing): Bao gồm kiểm thử rằng các đầu vào từ data pipeline được mô hình nhận đúng như mong đợi, và các dự đoán do mô hình tạo ra được trao đổi với các thành phần liên quan của hệ thống (ví dụ: giao diện người dùng) và được sử dụng đúng cách.\n\nKhi AI được cung cấp dưới dạng dịch vụ (xem 1.1.6), kiểm thử API của dịch vụ được cung cấp được thực hiện như một phần của kiểm thử tích hợp thành phần.\n\n- Kiểm thử hệ thống (System Testing): Bao gồm kiểm thử xác nhận (confirmation testing) rằng hiệu năng chức năng ML từ giai đoạn kiểm thử mô hình ban đầu không bị ảnh hưởng xấu khi mô hình được nhúng vào một hệ thống hoàn chỉnh.\n\nKiểm thử này đặc biệt quan trọng khi mô hình ML đã bị thay đổi có chủ đích (ví dụ: nén một DNN để giảm kích thước). Kiểm thử phi chức năng cũng được bao gồm, ví dụ như kiểm thử hiệu quả hiệu năng về thời gian cần thiết để đưa ra một dự đoán từ một hệ thống dựa trên AI hoàn chỉnh.\n\n- Kiểm thử tích hợp hệ thống (System Integration Testing): Tập trung vào xác minh các giao diện và trao đổi dữ liệu giữa hệ thống dựa trên AI\n\nvà các hệ thống hoặc dịch vụ bên ngoài, sử dụng một môi trường đại diện cho điều kiện vận hành.\n\n- Kiểm thử chấp nhận (Acceptance Testing): Khi AI được dùng như một dịch vụ, có thể cần kiểm thử chấp nhận để xác định mức độ phù hợp của dịch vụ với hệ thống dự kiến và liệu, ví dụ, các tiêu chí hiệu năng chức năng ML đã đạt được hay chưa.",
            "en": "The non-AI components of an MLS can be tested using conventional test levels. In addition, ML models and MLS require further testing to address the specific risks associated with ML.\n\nTwo specialized test levels are used to address ML-specific risks:\n\n- Input data testing (see Chapter 5): Concerned with the training data used for training an ML model and the production data used by an MLS to generate a prediction in the operational environment.\n\n- ML Model testing (see Chapter 6): Concerned with the testing of the ML models, which are the ultimate output of the ML workflow (see 3.1.2).\n\nThe risks associated with ML cannot all be addressed using these two ML-specific test levels. The following test levels are also typically required, depending on the perceived risks:\n\n- Component Testing: Applicable to any non-AI components, such as user interface, data pipeline and communication components.\n\n- Component Integration Testing: Includes testing that the inputs from the data pipeline are received as expected by the model and that any predictions generated by the model are exchanged with the relevant system components (e.g., the user interface) and used correctly.\n\nWhere AI is provided as a service (see 1.1.6), API testing of the provided service is performed as part of component integration testing.\n\n- System Testing: Includes confirmation testing that the ML functional performance from the initial model testing is not adversely affected when the model is embedded within a complete system.\n\nThis testing is especially important when the ML model has been deliberately changed (e.g., by compressing a DNN to reduce its size). Non-functional testing is also covered, for example, testing the performance efficiency of the time required to deliver a prediction from a complete AI- based system.\n\n- System Integration Testing: Focuses on verifying the interfaces and data exchanges between the\n\nAI-based system and external systems or services, using an environment representative of operational conditions.\n\n- Acceptance Testing: Where AI is used as a service, acceptance testing may be needed to determine the suitability of the service for the intended system and whether, for example, ML functional performance criteria have been achieved."
           }
          },
@@ -5645,17 +5645,17 @@ window.ISTQB_DATA = {
          "code": "4.3.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách áp dụng kiểm thử dựa trên rủi ro cho hệ thống học máy",
           "en": "Explain how risk-based testing is applied to machine learning systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử dựa trên rủi ro cho hệ thống học máy",
            "en": "Risk-Based Testing of Machine Learning Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử dựa trên rủi ro nên được áp dụng cho tất cả các hệ thống, bất kể có thành phần AI hay không. Hầu hết các khung pháp lý, dù đã công bố hay đang được xây dựng, đều yêu cầu cách tiếp cận dựa trên rủi ro trong việc phát triển và quản lý hệ thống dựa trên AI. Vì hệ thống dựa trên AI gây ra những rủi ro đặc thù, việc kiểm thử chúng khác với kiểm thử hệ thống không dựa trên AI.\n\nKhông có cách chuẩn nào để phân loại rủi ro ML; tuy nhiên, các rủi ro đặc thù ML gắn liền với cả quá trình phát triển MLS (rủi ro dự án) và bản thân MLS (rủi ro sản phẩm). Một cách phân loại các rủi ro này là dựa theo quy trình ML và chia thành ba lĩnh vực chính:\n\n- Phát triển (Development) - liên quan đến thuật toán ML, việc phát triển mô hình và framework phát triển ML. Các ví dụ về rủi ro dự án bao gồm lựa chọn thuật toán không tối ưu, lựa chọn phương pháp đánh giá kém, và lỗ hổng bảo mật của framework. Xem Chương 7 để biết thêm chi tiết.\n\n- Dữ liệu đầu vào (Input data) - liên quan đến việc cung cấp dữ liệu huấn luyện cho ML và việc cung cấp dữ liệu sản xuất được mô hình sử dụng trong môi trường vận hành. Các ví dụ về rủi ro sản phẩm bao gồm dữ liệu huấn luyện bị thiên lệch, lỗi của data pipeline, và dữ liệu huấn luyện không đại diện. Xem Chương 5 để biết thêm chi tiết.\n\n- Mô hình (Model) - liên quan đến mô hình ML được tạo ra. Các ví dụ về rủi ro sản phẩm bao gồm việc không đạt được các số đo hiệu năng chức năng ML yêu cầu, mô hình bị quá khớp (overfitting), và khả năng bị tác động bởi các ví dụ đối kháng (adversarial examples). Xem Chương 6 để biết thêm chi tiết.\n\nMột cách khác để phân loại rủi ro liên quan đến AI là theo các đặc tính chất lượng được định nghĩa trong ISO/IEC 25059.\n\nCó nhiều hình thức kiểm thử khác nhau giải quyết các rủi ro này và được thiết kế riêng cho việc kiểm thử MLS. Ví dụ: kiểm thử data pipeline, kiểm thử đối kháng, và rà soát tính phù hợp của thuật toán/mô hình. Đề cương này đề cập đến một số trong số đó ở các chương 5, 6 và 7.",
            "en": "Risk-based testing should be applied to all systems, regardless of whether they contain AI components or not. Most regulatory frameworks, whether published or in development, require a risk-based approach to the development and management of AI-based systems. As AI-based systems pose unique risks, testing them differs from that of non-AI-based systems.\n\nThere is no standard way to categorize ML risks; however, ML-specific risks are associated with both the development of the MLS (project risks) and with the MLS itself (product risks). One way of categorizing these risks is to use the ML workflow and divide it into three main areas:\n\n- Development - concerned with the ML algorithm, the development of the model, and the ML development framework. Example project risks include sub-optimal algorithm selection, poor selection of evaluation approach, and framework security vulnerabilities. See Chapter 7 for more details.\n\n- Input data - concerned with providing training data to support ML and the provision of production data used by the model in its operational environment.  Examples of product risks include biased training data, data-pipeline defects, and unrepresentative training data. See Chapter 5 for more details.\n\n- Model - concerned with the generated ML model. Example product risks include failure to achieve required ML functional performance measures, an overfitted model, and susceptibility to adversarial examples. See Chapter 6 for more details.\n\nAnother way of categorizing risks associated with AI is according to the quality characteristics defined in ISO/IEC 25059.\n\nSeveral forms of testing are available that address these risks and are specifically designed for the testing of MLS. For instance, data pipeline testing, adversarial testing, and review of algorithm/model suitability. This syllabus covers several of these in chapters 5, 6, and 7."
           }
          },
@@ -5703,7 +5703,7 @@ window.ISTQB_DATA = {
     {
      "num": "5",
      "title": {
-      "vi": "",
+      "vi": "Kiểm thử dữ liệu đầu vào cho hệ thống học máy",
       "en": "Input Data Testing for Machine Learning Systems"
      },
      "minutes": 180,
@@ -5711,7 +5711,7 @@ window.ISTQB_DATA = {
       {
        "code": "5.1",
        "title": {
-        "vi": "",
+        "vi": "Kiểm thử dữ liệu đầu vào cho hệ thống học máy",
         "en": "Input Data Testing for Machine Learning Systems"
        },
        "los": [
@@ -5719,17 +5719,17 @@ window.ISTQB_DATA = {
          "code": "5.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Đưa ra ví dụ về các cách tiếp cận kiểm thử được dùng để giảm thiểu rủi ro dữ liệu đầu vào cho hệ thống học máy",
           "en": "Give examples of test approaches used for the risk mitigation of input data for a machine learning system"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Rủi ro dữ liệu đầu vào và biện pháp giảm thiểu",
            "en": "Input Data Risks and Mitigations"
           },
           "md": {
-           "vi": "",
+           "vi": "Bảng sau liệt kê các ví dụ về rủi ro dữ liệu đầu vào và kiểm thử tương ứng có thể dùng để giảm thiểu rủi ro:\n\nRủi ro tiềm ẩn Biện pháp giảm thiểu khả thi Lỗi trong dữ liệu huấn luyện dẫn đến thiên lệch Vấn đề trong thuật toán, mô hình hoặc framework phát triển ML gây ra sự bất công mang tính hệ thống Kiểm thử thiên lệch – xem 5.1.2 Dữ liệu huấn luyện thu thập từ nguồn không đáng tin cậy Dữ liệu được quản lý kém Kiểm thử nguồn gốc dữ liệu (data provenance testing) Dữ liệu huấn luyện bị đầu độc (poisoned) Kiểm thử A/B – xem 6.1.9 Kiểm thử nguồn gốc dữ liệu EDA – xem 3.2.1 Tấn công như một phần của red teaming – xem 4.2.2 Tập dữ liệu không nhất quán nội tại Dữ liệu nằm ngoài phạm vi cho phép Sai kiểu dữ liệu Kiểm thử ràng buộc tập dữ liệu – xem 5.1.5 Lựa chọn đặc trưng (feature) không tối ưu Kiểm thử đặc trưng Tập dữ liệu mất cân bằng do không bao phủ đủ tất cả các lớp mục tiêu Tập dữ liệu bị lệch do tăng cường dữ liệu (data augmentation) Dữ liệu bị thiếu Kiểm thử tính đại diện của dữ liệu – xem 5.1.4 Dữ liệu huấn luyện chỉ tập trung vào một tập con các trường hợp sử dụng Không bao phủ toàn bộ dải giá trị trong tập dữ liệu Hướng dẫn gán nhãn kém Dữ liệu mơ hồ Chú thích kém dẫn đến nhãn không chính xác hoặc không nhất quán Kiểm thử tính đúng đắn của nhãn – xem 5.1.6 Thiết kế hoặc tích hợp kém dẫn đến lỗi data pipeline Chất lượng dữ liệu bị lỗi làm ảnh hưởng đến đầu ra của data pipeline Suy giảm hiệu năng trong vận hành data pipeline Vi phạm bảo mật hoặc thay đổi không kiểm soát ảnh hưởng đến data pipeline Kiểm thử data pipeline – xem 5.1.3",
            "en": "The following table lists examples of input data risks and corresponding testing that could be used for risk mitigation:\n\nPotential Risks Possible Risk Mitigations Defects in the training data leading to bias Problems within the algorithm, model, or ML development framework that introduce systemic unfairness Testing for bias – see 5.1.2 Training data acquired from untrustworthy sources Data is poorly managed Data provenance testing Poisoned training data  A/B testing – see 6.1.9 Data provenance testing EDA – see 3.2.1 Attacks as part of red teaming – see 4.2.2 Internally inconsistent dataset Out of range data Wrong data types Dataset constraint testing – see 5.1.5 Sub-optimal feature selection Feature testing Imbalanced dataset due to insufficient coverage of all target classes Skewed dataset through data augmentation Missing data Data representativeness testing – see 5.1.4 Training data focused on a subset of all use cases Full range of values not covered in the dataset Poor labelling guidelines Ambiguous data Poor annotation leading to inaccurate or inconsistent labels Label correctness testing – see 5.1.66 Poor design or integration leading to data pipeline failures Data quality defects compromising data pipeline outputs Performance degradation in the operational use of the data pipeline Security breaches or uncontrolled changes impacting the data pipeline Data pipeline testing – see 5.1.3"
           }
          },
@@ -5774,17 +5774,17 @@ window.ISTQB_DATA = {
          "code": "5.1.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách kiểm thử thiên lệch (bias)",
           "en": "Explain how to test for bias"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử thiên lệch (bias)",
            "en": "Testing for Bias"
           },
           "md": {
-           "vi": "",
+           "vi": "Thiên lệch (bias) trong MLS là sự khác biệt không ngẫu nhiên, không công bằng trong cách đối xử dựa trên các thuộc tính nhạy cảm như giới tính, tuổi tác hoặc chủng tộc, điều này thường là bất hợp pháp và khiến hệ thống trở nên phân biệt đối xử.\n\nKiểm thử thiên lệch trong MLS đòi hỏi phải hiểu các nguồn tiềm ẩn của nó, chủ yếu bao gồm:\n\n- Lỗi trong dữ liệu huấn luyện, chẳng hạn như thiếu tính đại diện, lệch lịch sử, hoặc cố ý đầu độc dữ liệu (thiên lệch dữ liệu - data bias).\n\n- Lỗi bên trong thuật toán, mô hình hoặc framework phát triển, gây ra sự bất công mang tính hệ thống, chẳng hạn như thuật toán dùng một ngưỡng quyết định điểm tín dụng trong hệ thống phê duyệt khoản vay (thiên lệch thuật toán - algorithmic bias).\n\nCác cách tiếp cận kiểm thử để phát hiện thiên lệch bao gồm:\n\n- Rà soát toàn bộ quy trình ML, đặc biệt là bước chuẩn bị dữ liệu (data preparation), để xác định khả năng đưa thiên lệch vào hệ thống.\n\n- Rà soát tài liệu tập dữ liệu để xác định và giảm thiểu các nguồn bất công tiềm ẩn, bằng cách xem xét dữ liệu được thu thập và gán nhãn như thế nào, và những nhóm dân cư nào được đại diện.\n\n- Phân tích tĩnh cả chương trình chuẩn bị dữ liệu lẫn mã triển khai mô hình để phát hiện các anti-pattern hoặc việc xử lý sai các thuộc tính nhạy cảm.\n\n- EDA trên dữ liệu huấn luyện bằng các phương pháp trực quan hóa và phân cụm để làm lộ ra dữ liệu mất cân bằng, phân phối lệch, hoặc các nhóm bất thường giữa các thuộc tính nhạy cảm khác nhau.\n\n- Kiểm thử động để phát hiện thiên lệch trong mô hình ML bằng cách đưa một tập dữ liệu đã biết là không thiên lệch và đại diện qua hệ thống, rồi phân tích dự đoán để tìm các khác biệt có ý nghĩa thống kê về kết quả giữa các nhóm nhạy cảm khác nhau. Cách này xác định thiên lệch trong đầu ra của mô hình, bất kể thiên lệch được đưa vào trong quá trình huấn luyện dữ liệu hay trong quá trình phát triển mô hình.\n\n- Kiểm thử nhãn đúng đắn (xem 5.1.6) để xác định việc gán nhãn sai gây ra các liên kết không đúng giữa thuộc tính và kết quả đối với các thuộc tính nhạy cảm cụ thể.\n\n- Phân tích tác động không cân xứng (Disparate impact analysis):\n\n1. Xác định các thuộc tính nhạy cảm của mô hình.\n\n2. Sinh các phản thực tế (counterfactual) cho các thuộc tính nhạy cảm (ví dụ: các kịch bản trong đó giới tính trong đơn xin vay được đổi từ nam sang nữ).\n\n3. Sinh đầu ra của mô hình bằng cách đưa các counterfactual vào mô hình.\n\n4. Phân tích kết quả của nhiều lần kiểm thử để đạt được kết quả có ý nghĩa thống kê, từ đó xác định liệu việc thay đổi một thuộc tính nhạy cảm có làm thay đổi kết quả của mô hình hay không, qua đó cho thấy sự tồn tại của thiên lệch.\n\nLưu ý: Phân tích tác động không cân xứng cũng có thể áp dụng cho các tổ hợp của nhiều thuộc tính nhạy cảm, cho phép phát hiện thiên lệch ẩn liên quan đến các tổ hợp thuộc tính. Tuy nhiên, cần đảm bảo các ví dụ counterfactual không phi thực tế, vì khi đó mô hình có thể phản ứng với chính các ví dụ đó thay vì với thiên lệch tiềm ẩn.",
            "en": "Bias in an MLS refers to non-random, unfair differences in treatment based on sensitive attributes like gender, age, or race, which is often unlawful and renders the system discriminatory.\n\nTesting for bias in an MLS involves understanding its potential sources, which primarily include:\n\n- Defects in the training data, such as unrepresentativeness, historical skews, or deliberate poisoning (data bias).\n\n- Defects within the algorithm, model, or development framework that introduce systemic unfairness, such as an algorithm using a decision threshold for credit scores in a loan approval system (algorithmic bias).\n\nTest approaches for detecting bias include the following:\n\n- Reviews of the overall ML workflow, and especially the data preparation, to identify their potential for introducing bias.\n\n- Reviews of dataset documentation to identify and mitigate potential sources of unfairness by examining how the data was collected, annotated, and what populations are represented.\n\n- Static analysis of both data preparation programs and the model implementation code to identify anti-patterns or the mishandling of sensitive attributes.\n\n- EDA of training data by using visualization and clustering methods to reveal imbalanced data, skewed distributions, or anomalous groupings across different sensitive attributes.\n\n- Dynamic testing to help detect bias in an ML model by feeding a known unbiased and representative dataset through the system and analyzing its predictions for statistically significant differences in outcomes across various sensitive groups. This identifies bias in model outputs, regardless of whether the bias was introduced during data training or during model development.\n\n- Label correctness testing (see 5.1.6) to identify mislabeling that causes incorrect associations to be learned between attributes and outcomes for specific sensitive attributes.\n\n- Disparate impact analysis:\n\n1. Identify sensitive attributes for the model.\n\n2. Generate counterfactuals for the sensitive attributes. (e.g., example scenarios where gender is changed from male to female in a loan application).\n\n3. Generate model output by presenting it with the counterfactuals.\n\n4. Analyze the results of multiple tests to achieve a statistically significant result, which determines if changing a sensitive attribute causes the model results to change, signaling the presence of bias.\n\nNote: Disparate impact analysis can also be applied to combinations of sensitive attributes, allowing hidden bias associated with attribute combinations to be identified. However, take care to confirm that counterfactual examples are not unrealistic, as the model may then respond to them rather than to any underlying bias."
           }
          },
@@ -5829,17 +5829,17 @@ window.ISTQB_DATA = {
          "code": "5.1.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt các hình thức kiểm thử data pipeline khác nhau",
           "en": "Summarize the various forms of data pipeline testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử data pipeline",
            "en": "Data Pipeline Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử data pipeline hiệu quả là điều cần thiết không chỉ để đảm bảo độ tin cậy và hiệu năng của các hệ thống dựa trên dữ liệu, mà còn để duy trì chất lượng dữ liệu cao trong suốt toàn bộ quy trình ML (xem 3.1.2). Một cách tiếp cận nhiều lớp được áp dụng, bắt đầu bằng rà soát thiết kế data pipeline trong giai đoạn thiết kế. Kiểm thử thành phần bao gồm kiểm thử các thành phần thu nhận dữ liệu, script biến đổi và giao diện cảm biến. Kiểm thử này sử dụng rà soát mã, phân tích tĩnh và các kiểm thử đặc thù phần cứng để xác minh việc thu thập dữ liệu đáng tin cậy. Kiểm thử thành phần xác nhận logic biến đổi dữ liệu, kiểm tra việc triển khai các quy tắc xác thực dữ liệu, xác nhận xử lý lỗi vững chắc, và kiểm tra các lỗ hổng có thể bị khai thác để đưa mã độc hoặc dữ liệu bị đầu độc vào hệ thống.\n\nKiểm thử tích hợp thành phần xác minh luồng dữ liệu liền mạch qua các giao diện nội bộ và việc diễn giải đúng dữ liệu khi nó di chuyển qua pipeline. Nó phát hiện các lỗi phát sinh từ giao diện không khớp hoặc các giả định không đúng giữa các thành phần.\n\nKiểm thử hệ thống đánh giá pipeline đã được lắp ráp hoàn chỉnh, bắt đầu bằng kiểm thử khói (smoke testing) để xác nhận chức năng cơ bản của pipeline. Kiểm thử chức năng xác minh sự tuân thủ của pipeline với các yêu cầu đặc tả, bao gồm các biến đổi dữ liệu và định tuyến dữ liệu. Kiểm thử phi chức năng đánh giá hiệu năng dưới tải, khả năng mở rộng để xử lý khối lượng dữ liệu ngày càng tăng, và các biện pháp bảo mật để bảo vệ tính toàn vẹn dữ liệu. Kiểm thử tiêm lỗi (fault injection testing) đo độ vững chắc của pipeline bằng cách mô phỏng các đầu vào dữ liệu lỗi, đánh giá khả năng duy trì tính toàn vẹn dữ liệu của hệ thống khi gặp dữ liệu không mong đợi hoặc bị hỏng. Kiểm thử back-to-back (xem 6.1.10) so sánh pipeline vận hành với pipeline huấn luyện để xác minh hoạt động nhất quán.\n\nKiểm thử tích hợp hệ thống xác minh sự tương tác đúng đắn giữa data pipeline và các hệ thống hoặc dịch vụ bên ngoài, bao gồm nguồn dữ liệu, nền tảng lưu trữ, công cụ giám sát và các bên tiêu thụ hạ nguồn như mô hình ML.\n\nKiểm thử trong môi trường vận hành (testing in production) được thực hiện trên hệ thống vận hành. Kiểm thử back-to-back xác minh rằng hiệu năng nhất quán hoặc được cải thiện so với các phiên bản trước. Kiểm thử A/B (xem 6.1.9) cho phép so sánh các phiên bản pipeline mới với mốc tham chiếu (baseline), xác nhận các cải tiến đồng thời đảm bảo không có suy giảm trong luồng dữ liệu thực. Các công cụ có thể được tích hợp để liên tục giám sát và quan sát hành vi, hiệu năng và các lỗi tiềm ẩn của mô hình theo thời gian thực.\n\nRà soát quản lý cấu hình giúp xác minh rằng đúng phiên bản mã, cấu hình và tập dữ liệu của pipeline được sử dụng xuyên suốt quá trình huấn luyện, kiểm thử và sản xuất.\n\nCuối cùng, chiến lược kiểm thử phải phù hợp với mục đích của pipeline. Pipeline huấn luyện, thường là nguyên mẫu mang tính thăm dò, có ưu tiên khác với pipeline vận hành bền vững. Việc kiểm thử pipeline huấn luyện có thể tập trung vào tính toàn vẹn dữ liệu, trong khi kiểm thử pipeline vận hành ưu tiên độ tin cậy, hiệu năng và khả năng bảo trì.",
            "en": "Effective data pipeline testing is essential not only for confirming the reliability and performance of data- driven systems but also for maintaining high data quality throughout the entire ML workflow (see 3.1.2). A layered approach is employed, beginning with data-pipeline design reviews during the design phase. Component testing includes testing of data ingestion components, transformation scripts, and sensor interfaces. This testing uses code reviews, static analysis, and hardware-specific tests to verify reliable data capture. Component tests validate data transformation logic, test the implementation of data validation rules, confirm robust error handling, and test for vulnerabilities that could be exploited to introduce malware or poisoned data.\n\nComponent integration testing verifies the seamless flow of data across internal interfaces and the correct interpretation of data as it moves through the pipeline. It detects defects arising from mismatched interfaces or incorrect assumptions between components.\n\nSystem testing assesses the fully assembled pipeline, beginning with smoke testing to confirm basic pipeline functionality. Functional testing verifies the pipeline's compliance with specified requirements, including data transformations and data routing. Non-functional testing evaluates performance under load, scalability to handle increasing data volumes, and security measures to protect data integrity. Fault injection testing measures pipeline robustness by simulating defective data inputs, assessing the system’s ability to maintain data integrity when faced with unexpected or corrupted data. Back-to-back testing (see 6.1.10) compares the operational pipeline against the training pipeline to verify consistent functionality.\n\nSystem integration testing verifies correct interaction between the data pipeline and external systems or services, including data sources, storage platforms, monitoring tools, and downstream consumers such as ML models.\n\nTesting in production is performed on the operational system. Back-to-back testing verifies that performance is consistent or improved compared to previous versions. A/B testing (see 6.1.9) enables comparisons of new pipeline iterations against baselines, validating improvements while confirming no degradation in the live data stream. Tools can be integrated to continuously monitor and observe model behavior, performance, and potential defects in real time.\n\nConfiguration management reviews help verify that the correct pipeline code versions, configurations, and datasets are used across training, testing, and production.\n\nFinally, the test strategies must align with the pipeline's purpose. Training pipelines, often exploratory prototypes, have different priorities than robust operational pipelines. The testing of training pipelines may focus on data integrity, while operational pipeline testing prioritizes reliability, performance, and maintainability."
           }
          },
@@ -5884,17 +5884,17 @@ window.ISTQB_DATA = {
          "code": "5.1.4",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách kiểm thử tính đại diện của dữ liệu",
           "en": "Explain how to test for data representativeness"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử tính đại diện của dữ liệu",
            "en": "Testing for Data Representativeness"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử tính đại diện của dữ liệu xác định mức độ các đặc điểm của tập dữ liệu dùng để huấn luyện, xác thực và kiểm thử mô hình ML khớp với dữ liệu thực tế mà mô hình ML sẽ gặp khi vận hành. Kiểm thử này giải quyết nhiều dạng sai lệch biểu diễn, bao gồm tập dữ liệu lệch, dữ liệu bị thiếu, phân phối đặc trưng không cân đối, độ bao phủ không đầy đủ các kịch bản vận hành, và biểu diễn lớp mất cân bằng (xem 5.1.1).\n\nKiểm thử này thường bao gồm các bước sau:\n\n1. Xác định quần thể mục tiêu:\n\n- Hiểu các trường hợp sử dụng dự kiến và bối cảnh vận hành của MLS\n\n- Phân tích đặc điểm của người dùng cuối và môi trường vận hành\n\n- Xác định các phân phối dữ liệu vận hành dự kiến và các trường hợp biên quan trọng bằng cách: o tham vấn chuyên gia trong lĩnh vực để hiểu các mẫu dữ liệu thực tế o phân tích dữ liệu từ các hệ thống hiện có hoặc ứng dụng tương tự o sử dụng các tập dữ liệu benchmark từ nguồn đáng tin cậy (ví dụ: NIST, cơ sở dữ liệu ngành)\n\n- Áp dụng lấy mẫu phân tầng (stratified sampling) trên dữ liệu tham chiếu đại diện để tạo ra một mốc tham chiếu bao phủ tất cả các nhóm con liên quan trong miền mục tiêu\n\n2. Phân tích đặc điểm dữ liệu:\n\n- Áp dụng EDA (xem 3.2.1) cho: o các tập huấn luyện/kiểm thử đang được đánh giá về tính đại diện o tập dữ liệu tham chiếu biểu diễn dữ liệu vận hành dự kiến o trực quan hóa phân phối bằng biểu đồ histogram, biểu đồ phân tán và các kỹ thuật đồ họa khác\n\n- Kiểm tra các mối quan hệ giữa đặc trưng, đặc biệt là tương quan, để nhận diện các mẫu cần được bảo toàn\n\n- Xác định các bất thường tiềm ẩn, khoảng trống, hoặc sự tập trung bất thường trong dữ liệu\n\n3. Áp dụng các kỹ thuật đánh giá thống kê:\n\n- Sử dụng các kiểm định thống kê chính thức như Chi-squared và Kolmogorov-Smirnov để so sánh phân phối [STATS]\n\n- Kiểm tra sự mất cân bằng dữ liệu, đặc biệt trong các bài toán phân loại\n\n- Xác minh độ bao phủ đầy đủ cho cả các kịch bản điển hình lẫn các trường hợp biên/ranh giới\n\nKiểm thử tính đại diện của dữ liệu nên được thực hiện trước khi huấn luyện mô hình để tránh xây dựng mô hình trên dữ liệu không đại diện. Sau khi triển khai, các thuộc tính của dữ liệu đầu vào vận hành cần được giám sát liên tục để phát hiện những thay đổi có thể cho thấy hiện tượng trôi dạt (drift) dữ liệu so với phân phối dữ liệu huấn luyện ban đầu (xem 6.1.7 về kiểm thử trôi dạt).",
            "en": "Data representativeness testing determines how closely the characteristics of the datasets used for training, validation, and testing ML models match the real-world data that the ML model will encounter in operation.  This testing addresses various forms of misrepresentation, including skewed datasets, missing data, disproportionate feature distributions, inadequate coverage of operational scenarios, and imbalanced class representation (see 5.1.1).\n\nThis testing typically includes the following steps:\n\n1. Define the target population:\n\n- Understand the intended use cases and operational context of the MLS\n\n- Analyze the characteristics of end users and operational environments\n\n- Identify the expected operational data distributions and critical edge cases by: o consulting domain experts to understand real-world data patterns o analyzing data from existing systems or similar applications o using benchmark datasets from trusted sources (e.g., NIST, industry databases)\n\n- Apply stratified sampling to the representative reference data to create a baseline that covers all relevant subgroups in the target domain\n\n2. Analyze data characteristics:\n\n- Apply EDA (see 3.2.1) to: o training/test datasets being evaluated for representativeness o reference dataset that represents the expected operational data o visualize distributions through histograms, scatter plots, and other graphical techniques\n\n- Examine feature relationships, and correlations in particular, to identify patterns that should be preserved\n\n- Identify potential anomalies, gaps, or unusual concentrations in the data\n\n3. Apply statistical assessment techniques:\n\n- Use formal statistical tests such as Chi-squared and Kolmogorov-Smirnov to compare distributions [STATS]\n\n- Check for data imbalances, particularly in classification problems\n\n- Verify adequate coverage of both typical scenarios and edge/boundary cases\n\nTesting for data representativeness should be performed before model training to prevent building models on unrepresentative data. After deployment, the properties of operational input data should be continuously monitored to detect changes that might indicate data drift from the original training data distributions (see 6.1.7 on drift testing)."
           }
          },
@@ -5939,17 +5939,17 @@ window.ISTQB_DATA = {
          "code": "5.1.5",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Áp dụng kiểm thử ràng buộc tập dữ liệu",
           "en": "Apply dataset constraint testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử ràng buộc tập dữ liệu",
            "en": "Dataset Constraint Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử ràng buộc tập dữ liệu xác minh xem dữ liệu trong một tập dữ liệu có tuân thủ các quy tắc hoặc ràng buộc đã được định nghĩa trước hay không. Mục tiêu là xác nhận tính toàn vẹn và nhất quán của dữ liệu dùng trong ML. Ví dụ, có thể thực hiện kiểm tra tính nhất quán của các giá trị trong một tập dữ liệu.\n\nCác ràng buộc trên dữ liệu thường được tìm thấy trong lược đồ cơ sở dữ liệu (database schema). Lược đồ cơ sở dữ liệu xác định cấu trúc, kiểu dữ liệu và quan hệ của dữ liệu. Tương tự, đối với tập dữ liệu ML, có thể định nghĩa một tập ràng buộc đóng vai trò là mô hình logic của dữ liệu trong tập dữ liệu, và các ràng buộc này phải được thỏa mãn nếu dữ liệu là đúng. Có nhiều cách phân loại ràng buộc tập dữ liệu. Một ràng buộc có thể áp dụng cho một giá trị đơn của một thuộc tính, xuất hiện trong một bản ghi đơn (ràng buộc giá trị đơn), ví dụ:\n\n- Missing – kiểm tra giá trị bị thiếu và thuộc tính bị thiếu.\n\n- Range – kiểm tra một giá trị có nằm trong một khoảng cho trước hay không.\n\n- Type – kiểm tra giá trị thuộc tính có khớp với kiểu được chỉ định hay không (ví dụ: nếu một thuộc tính được khai báo là số nguyên, thì giá trị cung cấp không được là chuỗi hoặc số thực).\n\nNgược lại, một ràng buộc có thể áp dụng trên nhiều giá trị, thường là xét các giá trị của một thuộc tính trên nhiều bản ghi (ràng buộc nhiều giá trị), ví dụ:\n\n- Sum – kiểm tra tổng của tất cả các giá trị bằng, vượt quá hoặc không vượt quá một giá trị xác định\n\n(ví dụ: tổng số điểm được trao trong một chặng đua Công thức 1 không được vượt quá 102 và phải lớn hơn 50,5 điểm).\n\n- Count – kiểm tra số lượng giá trị không rỗng của các thuộc tính hoặc bản ghi bằng, vượt quá hoặc không vượt quá một giá trị xác định.\n\n- Duplicate – kiểm tra các giá trị hoặc bản ghi giống hệt hoặc gần giống nhau trong tập dữ liệu và áp đặt giới hạn về số lượng được phép (thường là không).\n\n- Useful – kiểm tra xem một thuộc tính có chứa một số giá trị lặp lại hay không; nếu mọi bản ghi đều duy nhất\n\n(như ID hoặc dấu thời gian), thuộc tính đó thường không cung cấp mẫu hữu ích nào để mô hình ML học.\n\n- Outlier – xác định các giá trị có thể được coi là ngoại lai (outlier) về mặt thống kê.\n\nMột dạng đặc biệt của ràng buộc nhiều giá trị có thể so sánh các giá trị khác nhau (ràng buộc so sánh), ví dụ:\n\n- Greater Than – kiểm tra một giá trị của thuộc tính này có lớn hơn một giá trị của thuộc tính thứ hai hay không\n\n(ví dụ: số dòng mã của một chương trình lớn hơn số dòng mã có lỗi của chương trình đó).\n\n- Correlate – kiểm tra xem các giá trị của một thuộc tính có tương quan với các giá trị của thuộc tính thứ hai hay không\n\n(ví dụ: mọi sinh viên có giá trị thuộc tính điểm (marks) ít nhất cao hơn trung bình 1,33 độ lệch chuẩn cũng đều có giá trị 'A' ở thuộc tính điểm chữ (grade)).\n\nViệc kiểm tra dữ liệu theo các ràng buộc đã định nghĩa có thể thực hiện thủ công. Tuy nhiên, quy mô hoạt động và kích thước thường rất lớn của tập dữ liệu đòi hỏi việc này phải được tự động hóa như một phần của data pipeline. Khi được triển khai trong pipeline, công cụ thực hiện kiểm thử ràng buộc tập dữ liệu có thể cung cấp báo cáo cho nhà khoa học dữ liệu (đối với các bất thường trong dữ liệu huấn luyện) hoặc cho nhân viên vận hành (đối với các vấn đề trong dữ liệu vận hành).",
            "en": "Dataset constraint testing verifies whether the data in a dataset adheres to predefined rules or constraints. The goal is to confirm the integrity and consistency of the data used in ML. For instance, a test of the consistency of values in a dataset could be carried out.\n\nConstraints on data are typically found in database schemas. A database schema defines the structure, types, and relationships of the data.  Similarly, for ML datasets, a set of constraints can be defined that act as a logical model of the data in the dataset, which should be satisfied if the data are correct. There are several ways of categorizing dataset constraints. A constraint can be applied to a single value for an attribute, which is found in a single instance (a single-value constraint), for example:\n\n- Missing – tests for missing values and missing attributes.\n\n- Range – tests that a value is in a given range.\n\n- Type – tests that an attribute value matches the specified type (e.g., that if an attribute is specified as an integer, the provided value is not a string or real number).\n\nAlternatively, a constraint can apply across multiple values, typically considering the values for a single attribute across several instances (a multi-value constraint), for example:\n\n- Sum – tests that the sum of all values equals, exceeds, or does not exceed a specified value\n\n(e.g., the total value of all points awarded for a Formula 1 race cannot exceed 102, and must exceed 50.5 points).\n\n- Count – tests that the count of all non-null values for attributes or instances equals, exceeds, or does not exceed a specified value.\n\n- Duplicate – tests for identical or near identical attribute values or instances in a dataset and enforces a limit on how many are allowed (often zero).\n\n- Useful – tests that an attribute contains some repeated values, as if every entry is unique (like an\n\nID or timestamp), typically provides no useful patterns to be learned for an ML model.\n\n- Outlier – identifies any values that could be considered as statistical outliers.\n\nA special form of multi-value constraint can compare different values (a comparison constraint), for example:\n\n- Greater Than – tests that one value for an attribute is greater than a value for a second attribute\n\n(e.g., the count of lines of code for a program exceeds its count of lines of code with defects).\n\n- Correlate – tests that the values for one attribute correlate with the values for a second attribute\n\n(e.g., all students with a marks attribute value at least 1.33 standard deviations above the mean also have a value of ‘A’ for their grade attribute).\n\nTesting data against the defined constraints can be performed manually. Still, the scale of the activity and the typically large size of the dataset would require this to be automated as part of the data pipeline. When implemented as part of the pipeline, the tool that implements dataset constraint testing can provide reports to data scientists (for training data anomalies) or to operations staff (for operational data problems)."
           }
          },
@@ -5994,17 +5994,17 @@ window.ISTQB_DATA = {
          "code": "5.1.6",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích kiểm thử tính đúng đắn của nhãn",
           "en": "Explain label correctness testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử tính đúng đắn của nhãn",
            "en": "Label Correctness Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Tính đúng đắn của nhãn dữ liệu là yếu tố thiết yếu trong học có giám sát. Nhãn không chính xác hoặc không nhất quán trực tiếp làm suy giảm hiệu năng và khả năng khái quát hóa của mô hình ML.\n\nCác cách tiếp cận phổ biến để kiểm thử tính đúng đắn của nhãn dữ liệu bao gồm:\n\n- Rà soát của chuyên gia (Expert Review): Chuyên gia trong lĩnh vực hoặc người chú thích được đào tạo rà soát thủ công một mẫu dữ liệu đã gán nhãn.\n\nHọ đánh giá độ chính xác của nhãn dựa trên kiến thức chuyên môn và hướng dẫn gán nhãn.\n\n- Chú thích nhiều lần (Multiple Annotation): Các điểm dữ liệu được gán nhãn độc lập bởi nhiều người chú thích và so sánh bằng một dạng kiểm thử back-to-back (xem 6.1.10). Các điểm bất đồng làm nổi bật các lỗi cần điều tra và xử lý. Mức độ đồng thuận giữa các người chú thích (IAA) có thể được đo bằng các số đo như Cohen's Kappa hoặc tỷ lệ đồng thuận đơn giản [STATS]. Điểm IAA thấp có thể cho thấy lỗi trong hướng dẫn gán nhãn, dữ liệu mơ hồ, hoặc chất lượng chú thích kém.\n\n- Ưu tiên theo rủi ro cho rà soát và chú thích (Risk-Based Prioritization for Review and Annotation): Cả rà soát của chuyên gia lẫn chú thích nhiều lần đều có thể được tập trung bằng cách tiếp cận dựa trên rủi ro để xác định các mẫu cần rà soát và chú thích nhiều lần. Việc ưu tiên có thể dựa trên khả năng gán nhãn sai, chẳng hạn các điểm dữ liệu mơ hồ (ví dụ: không rõ thuộc loại nào hoặc nằm gần ranh giới giữa các lớp), và dữ liệu có khả năng ảnh hưởng lớn nhất đến sự thành công hoặc an toàn của ứng dụng.\n\n- Phân tích phân phối dữ liệu (Data Distribution Analysis): Khi có các tập dữ liệu tương tự, so sánh phân phối nhãn của tập dữ liệu đang kiểm thử với các tập dữ liệu đó có thể phát hiện bất thường và các nhãn có khả năng sai.\n\n- Kiểm thử tự động dựa trên quy tắc (Automated Rule-Based Tests): Các kiểm thử tự động có thể được triển khai dựa trên các quy tắc hoặc ràng buộc nhãn định sẵn cho một số tác vụ nhất định. Ví dụ, kiểm tra rằng các hộp bao (bounding box, là các hình chữ nhật dùng để định vị đối tượng trong ảnh) không chồng lấn nhau hoặc vượt ra ngoài biên ảnh.\n\n- Phân tích mất mát của mô hình (Model Loss Analysis): Các điểm dữ liệu có mất mát (loss) cao trong quá trình huấn luyện mô hình – nghĩa là dự đoán của mô hình cho các điểm này lệch đáng kể so với nhãn thật – có thể cho thấy gán nhãn sai. Mất mát cao phản ánh sai số lớn, cho thấy mô hình khó học nhãn được gán và chỉ ra một lỗi tiềm ẩn.\n\n- Phân tích điểm tin cậy của mô hình (Model Confidence Score Analysis): Các điểm dữ liệu có độ tin cậy dự đoán thấp từ một mô hình đã huấn luyện có thể bị gán nhãn sai, mơ hồ, hoặc nằm ngoài phân phối dữ liệu huấn luyện của mô hình.\n\nKết hợp nhiều cách tiếp cận thường là hiệu quả nhất. Ví dụ, rà soát của chuyên gia có giá trị trong việc thiết lập hướng dẫn gán nhãn rõ ràng ngay từ đầu. Điểm IAA từ chú thích nhiều lần sau đó có thể tinh chỉnh quy trình gán nhãn. Tiếp theo, các cách tiếp cận dựa trên mô hình có thể tiếp tục phát hiện các lỗi nhãn tiềm ẩn khi mô hình được phát triển.",
            "en": "Data label correctness is essential in supervised learning. Inaccurate or inconsistent labels directly undermine the performance and generalization of ML models.\n\nCommon approaches to data label correctness testing include:\n\n- Expert Review: Domain experts or trained annotators manually review a sample of labelled data.\n\nThey evaluate label accuracy using their domain knowledge and guidelines.\n\n- Multiple Annotation: Data points are independently labelled by multiple annotators and compared using a form of back-to-back testing (see 6.1.10). Disagreements highlight defects that need investigation and resolution. The inter-annotator agreement (IAA) can be measured using metrics such as Cohen's Kappa or simple percentage agreement [STATS]. Low IAA scores can indicate defects in labelling guidelines, ambiguous data, or poor annotation.\n\n- Risk-Based Prioritization for Review and Annotation: Both expert reviews and multiple annotations can be focused using a risk-based approach to identify samples for review and multiple annotations. Prioritization can be based on the likelihood of mislabeling, such as with ambiguous data points (e.g., it is unclear to which category they belong or are near a boundary between classes), and the data that is most likely to impact the application's success or safety.\n\n- Data Distribution Analysis: When comparable datasets exist, comparing the label distribution of the dataset under test to similar datasets can reveal anomalies and potentially incorrect labels.\n\n- Automated Rule-Based Tests: Automated tests can be implemented based on predefined label rules or constraints for certain tasks. For instance, verifying that bounding boxes (rectangles used to locate objects in images) do not overlap or extend beyond image boundaries.\n\n- Model Loss Analysis: Data points exhibiting high loss during model training – meaning the model’s predictions for these points deviate substantially from their true labels – can indicate mislabeling. High loss reflects significant error, indicating the model struggles to learn the assigned label and pointing to a potential defect.\n\n- Model Confidence Score Analysis: Data points with low prediction confidence from a trained model may be mislabeled, ambiguous, or lie outside the model's training data distribution.\n\nUsing a combination of approaches is often most effective. For example, expert reviews are valuable in establishing clear labelling guidelines early on. IAA scores from multiple annotations can then refine the labelling process. Subsequently, model-based approaches can further identify potential label defects as the model continues to develop."
           }
          },
@@ -6049,17 +6049,17 @@ window.ISTQB_DATA = {
          "code": "5.1.7",
          "k": "H2",
          "objective": {
-          "vi": "",
+          "vi": "Thực hiện kiểm thử dữ liệu đầu vào cho các tập dữ liệu ML",
           "en": "Perform input data testing for ML datasets"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Bài thực hành: Kiểm thử dữ liệu đầu vào",
            "en": "Hands-on Exercise: Input Data Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Với một tập dữ liệu cho trước (ví dụ: dữ liệu có cấu trúc, dạng bảng), thực hiện kiểm thử dữ liệu đầu vào đối với các vấn đề như dữ liệu bị thiếu, dữ liệu trùng lặp và dữ liệu ngoại lai (outlier).",
            "en": "For a given dataset (e.g., structured, tabular data), perform input data testing for things like missing data, duplicate data, and outliers."
           }
          },
@@ -6107,7 +6107,7 @@ window.ISTQB_DATA = {
     {
      "num": "6",
      "title": {
-      "vi": "",
+      "vi": "Kiểm thử mô hình cho hệ thống học máy",
       "en": "Model Testing for Machine Learning Systems"
      },
      "minutes": 225,
@@ -6115,7 +6115,7 @@ window.ISTQB_DATA = {
       {
        "code": "6.1",
        "title": {
-        "vi": "",
+        "vi": "Kiểm thử mô hình cho hệ thống học máy",
         "en": "Model Testing for Machine Learning Systems"
        },
        "los": [
@@ -6123,17 +6123,17 @@ window.ISTQB_DATA = {
          "code": "6.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Nêu ví dụ về các cách tiếp cận kiểm thử được dùng để giảm thiểu rủi ro của mô hình ML",
           "en": "Give examples of test approaches used for risk mitigation of ML models"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Rủi ro của mô hình học máy và biện pháp giảm thiểu",
            "en": "Machine Learning Model Risks and Mitigations"
           },
           "md": {
-           "vi": "",
+           "vi": "Bảng sau liệt kê ví dụ về rủi ro của mô hình ML và kiểm thử tương ứng có thể dùng để giảm thiểu rủi ro:\n\nRủi ro tiềm ẩn Biện pháp giảm thiểu rủi ro khả dĩ Mô hình ML thiên lệch hoặc không công bằng Kiểm thử thiên lệch (bias) – xem 5.1.2 Mô hình phi đạo đức Kiểm thử hệ thống về đạo đức Ví dụ đối kháng Kiểm thử đối kháng – xem 6.1.4 Mô hình quá khớp Kiểm thử quá khớp – xem 6.1.8 Mô hình thiếu khớp Kiểm thử thiếu khớp – xem 6.1.8 Trôi dạt dữ liệu không chấp nhận được Trôi dạt khái niệm không chấp nhận được Kiểm thử trôi dạt – xem 6.1.7 Mô hình gây ra tác dụng phụ Kiểm thử tác dụng phụ Mô hình thể hiện hành vi reward hacking Kiểm thử reward hacking Lỗi API của mô hình Kiểm thử API – xem 7.1.2 Không đạt được các chỉ số hiệu năng chức năng của mô hình ML yêu cầu (ví dụ: thiếu độ chính xác, độ phủ dương) Sai chức năng Khuyết tật phi chức năng Kiểm thử biến hình – xem 6.1.5 Bài toán test oracle Kiểm thử biến hình – xem 6.1.5 Kiểm thử back-to-back – xem 6.1.10 Kiểm thử A/B – xem 6.1.9 Yêu cầu hệ thống kém Rà soát yêu cầu Red teaming – xem 4.2.2 Kiểm thử khám phá (exploratory testing) Thiếu tính bền vững của mô hình AI trước đầu vào không mong đợi Kiểm thử đối kháng – xem 6.1.4 Kiểm thử fuzz Hiệu năng hiệu suất của mô hình ML không đầy đủ Kiểm thử hiệu năng Tài liệu mô hình kém (ví dụ: về chức năng, độ chính xác, giao diện) Rà soát tài liệu mô hình – xem 6.1.2 Các cập nhật mô hình đưa vào lỗi Kiểm thử back-to-back – xem 6.1.10 Cập nhật mô hình làm giảm hiệu năng chức năng của mô hình ML Kiểm thử A/B – xem 6.1.9 Mô hình sau cập nhật gây lỗi ngay khi triển khai Kiểm thử smoke Mô hình sau cập nhật gây hồi quy Kiểm thử hồi quy Lỗ hổng bảo mật Lỗ hổng an toàn Vi phạm quyền riêng tư Đầu ra có hại hoặc không mong muốn (ví dụ: quan điểm phân biệt chủng tộc, hướng dẫn nguy hiểm) Red teaming – xem 4.2.2",
            "en": "The following table lists examples of ML model risks and corresponding testing that could be used for risk mitigation:\n\nPotential Risk Possible Risk Mitigation Biased or unfair ML model Testing for bias – see 5.1.2 Unethical model Ethical system testing Adversarial examples Adversarial testing – see 6.1.4 Overfitted model Testing for overfitting – see 6.1.8 Underfitted model Testing for underfitting – see 6.1.8 Unacceptable data drift Unacceptable concept drift Drift testing – see 6.1.7 Model causes side-effects Side-effects testing Model exhibits reward hacking  Reward hacking testing Model API defect API testing – see 7.1.2 Failure to achieve required ML model performance measures (e.g., lack of accuracy, recall) Functional incorrectness Non-functional defects Metamorphic testing – see 6.1.5 Test oracle problem Metamorphic testing – see 6.1.5 Back-to-back testing – see 6.1.10 A/B testing – see 6.1.9 Poor system requirements Requirements review Red teaming – see 4.2.2 Exploratory testing Lack of model AI robustness due to unexpected inputs Adversarial testing – see 6.1.4 Fuzz testing Inadequate ML model performance efficiency Performance testing Poor model documentation (e.g., function, accuracy, interface) Model documentation review – see 6.1.2 Model updates introduce defects Back-to-back testing – see 6.1.10 Model updates decrease ML model functional performance A/B testing – see 6.1.9 Deployment of updated model causes immediate failure Smoke testing Deployment of updated model causes regression Regression testing Security vulnerabilities Safety vulnerabilities Privacy violations Harmful or undesirable outputs (e.g., racist views, dangerous guidance) Red teaming – see 4.2.2"
           }
          },
@@ -6178,17 +6178,17 @@ window.ISTQB_DATA = {
          "code": "6.1.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích mục đích và trọng tâm của việc rà soát tài liệu mô hình ML",
           "en": "Explain the purpose and focus of reviewing ML model documentation"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Tài liệu mô hình học máy và rà soát tài liệu",
            "en": "Machine Learning Model Documentation and Review"
           },
           "md": {
-           "vi": "",
+           "vi": "Tài liệu toàn diện cho mô hình ML không chỉ là thủ tục hình thức; đó là một nguồn tài nguyên quan trọng. Khác với các hệ thống mà mã nguồn có thể được kiểm tra trực tiếp, MLS đặt ra những thách thức riêng do mã do máy sinh ra khó hiểu, bản chất hộp đen của mô hình và sự phụ thuộc vào dữ liệu. Mô hình cũng thường xuyên được cập nhật, vì vậy tài liệu trở thành công cụ chính để nhà phát triển, tester và cơ quan quản lý hiểu, đánh giá và tin cậy các hệ thống dựa trên AI. Tính minh bạch đóng vai trò trung tâm trong việc hỗ trợ sự hiểu biết này, cho phép các bên liên quan truy vết hành vi mô hình, logic quyết định và nguồn gốc dữ liệu xuyên suốt vòng đời AI.\n\nTài liệu được chuẩn hóa giúp cải thiện giao tiếp, hỗ trợ ra quyết định có căn cứ và xác minh chất lượng, khả năng bảo trì của mô hình ML. Điều này ngày càng quan trọng đối với tuân thủ quy định, như được thể hiện qua các khung pháp lý như Đạo luật AI của EU (EU AI Act), vốn nhấn mạnh nghĩa vụ minh bạch đòi hỏi tài liệu rõ ràng về các quyết định, giới hạn và các biện pháp khả năng giải thích của mô hình. Đối với hệ thống rủi ro cao, vượt qua kiểm toán tài liệu thường là điều kiện tiên quyết để triển khai; còn đối với mọi hệ thống, việc rà soát kỹ lưỡng giúp xác minh chất lượng.\n\nCó nhiều khung tài liệu khác nhau, bao gồm Model Cards, cung cấp tổng quan ngắn gọn về mục đích sử dụng dự kiến, kết quả đánh giá và các cân nhắc đạo đức của mô hình [MODEL_DOC], và Datasheets for Datasets, cung cấp định dạng chuẩn để mô tả tập dữ liệu, bao gồm động cơ, thành phần, quy trình thu thập và mục đích sử dụng [DATA_DOC].\n\nDanh sách sau nêu các nội dung thường được kỳ vọng trong tài liệu mô hình ML toàn diện, được cấu trúc để nhà phát triển và tester có thể dùng như một danh sách kiểm tra thực tế nhằm đạt được tính đầy đủ, rõ ràng và khả năng kiểm thử:\n\n- Chung (General): Định danh, mô tả, nhà phát triển, phiên bản, ngày, liên hệ, giấy phép, yêu cầu phần cứng\n\n- Thiết kế (Design): Giả định, quyết định kỹ thuật, thuật toán ML\n\n- Sử dụng (Usage): Mục đích dự kiến, mục đích sử dụng chính/phụ, người dùng, cách tự học, thiên lệch, đạo đức, an toàn, tính minh bạch, ngưỡng, nền tảng, trôi dạt dữ liệu, trôi dạt khái niệm\n\n- Tập dữ liệu (Datasets): Đặc trưng, nguồn, thu thập, khả năng truy cập, tiền xử lý, mục đích sử dụng, nội dung, nhãn, kích thước, quyền riêng tư, bảo mật, thiên lệch/tính công bằng, hạn chế\n\n- Kiểm thử (Testing): Chi tiết tập dữ liệu kiểm thử, tính độc lập của kiểm thử, kết quả kiểm thử, hoạt động kiểm thử (ví dụ: chức năng, đối kháng)\n\n- Chức năng (Functional): Chỉ số đo lường, tập dữ liệu xác thực, ngưỡng, hiệu năng thực tế.\n\n- Phi chức năng (Non-Functional): Khả năng mở rộng, độ tin cậy, tính sẵn sàng, hiệu năng hiệu suất (ví dụ: độ trễ, mức sử dụng tài nguyên), khả năng bảo trì, tính bền vững của AI.\n\n- Vận hành (Operational): Kế hoạch triển khai, môi trường triển khai, tài nguyên tính toán, chỉ số/cảnh báo giám sát, chiến lược huấn luyện lại, kế hoạch cập nhật và hoàn tác (rollback) mô hình, kế hoạch ngừng sử dụng, bảo mật\n\n(rủi ro đối kháng), các phương pháp khả năng giải thích. Rà soát tài liệu theo các danh sách kiểm tra như vậy là một hoạt động kiểm thử cốt lõi, nhằm:\n\n- Xác định thông tin còn thiếu, không chính xác và không nhất quán.\n\n- Cải thiện tính rõ ràng và khả năng đọc.\n\n- Nâng cao khả năng bảo trì bằng cách xác định phần tài liệu cần được cải thiện.\n\n- Cung cấp đủ thông tin cho các hoạt động kiểm thử và triển khai.\n\n- Xác minh rằng mọi yêu cầu pháp lý liên quan đã được đáp ứng.",
            "en": "Comprehensive documentation for ML models is not just a formality; it is a critical resource. Unlike systems where source code can be inspected directly, MLS present unique challenges due to the limited understandability of machine-generated code, the inherent black-box nature of models, and their dependency on data. Models are also frequently updated, so documentation becomes the main tool for developers, testers, and regulators to understand, evaluate, and trust AI-based systems. Transparency plays a central role in enabling this understanding, allowing stakeholders to trace model behavior, decision logic, and data lineage throughout the AI lifecycle.\n\nStandardized documentation improves communication, supports informed decision-making, and verifies the quality and maintainability of ML models. It is increasingly important for regulatory compliance, as evidenced by frameworks such as the EU AI Act, which emphasizes transparency obligations that require clear documentation of model decisions, limitations, and interpretability measures. For high-risk systems, passing a documentation audit is often a prerequisite for deployment, while for all systems, a thorough review helps verify quality.\n\nSeveral documentation frameworks exist, including Model Cards, which provide concise overviews of a model’s intended uses, evaluation results, and ethical considerations [MODEL_DOC], and Datasheets for Datasets, which offer standardized formats for describing datasets, including their motivation, composition, collection process, and uses [DATA_DOC].\n\nThe following list outlines the typical contents expected for comprehensive ML model documentation, structured so that it can be used as a practical checklist by both developers and testers to help achieve completeness, clarity, and testability:\n\n- General: Identifiers, description, developer, version, date, contact, license, hardware needs\n\n- Design: Assumptions, technical decisions, ML algorithm\n\n- Usage: Intended purpose, primary/secondary uses, users, self-learning approach, bias, ethics, safety, transparency, thresholds, platform, data drift, concept drift\n\n- Datasets: Features, source, collection, availability, preprocessing, use, content, labels, size, privacy, security, bias/fairness, restrictions\n\n- Testing: Test dataset details, independence of testing, test results, test activities (e.g., functional, adversarial)\n\n- Functional: Measures, validation dataset, thresholds, actual performance.\n\n- Non-Functional: Scalability, reliability, availability, performance efficiency (e.g., latency, resource utilization), maintainability, AI robustness.\n\n- Operational: Deployment plan, deployment environment, computational resources, monitoring metrics/alerts, retraining strategy, model update/rollback plan, deprecation plan, security\n\n(adversarial risks), explainability methods Reviewing documentation against such checklists is a core test activity, aiming to:\n\n- Identify missing information, inaccuracies, and inconsistencies.\n\n- Improve clarity and readability.\n\n- Enhance maintainability by identifying where documentation needs improvement.\n\n- Provide sufficient information for test and deployment activities.\n\n- Verify that all relevant regulatory requirements have been met."
           }
          },
@@ -6233,17 +6233,17 @@ window.ISTQB_DATA = {
          "code": "6.1.3",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách kiểm thử hiệu năng chức năng ML được thực hiện đối với hệ thống học máy có tính xác suất",
           "en": "Explain how ML functional performance testing is carried out for probabilistic machine learning systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử hiệu năng chức năng ML của hệ thống học máy có tính xác suất",
            "en": "ML Functional Performance Testing of Probabilistic Machine Learning Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử hiệu năng chức năng ML đánh giá mức độ mô hình ML thực hiện các chức năng dự kiến bằng cách đo các chỉ số như độ chính xác (accuracy), độ phủ dương (recall), độ chính xác dương (precision) và F1-score (xem 3.3), rồi so sánh kết quả với tiêu chí chấp nhận đã định.\n\nKiểm thử cho MLS có tính xác suất vượt ra ngoài trạng thái đạt/không đạt đơn lẻ, mà đo lường thống kê hiệu năng của mô hình so với tiêu chí chấp nhận [STATS]. Cách tiếp cận này cần thiết để xử lý tính không xác định vốn có của MLS, bằng cách đánh giá hành vi trên một tập dữ liệu lớn và đại diện (xem 4.1.2).\n\nĐiều kiện tiên quyết cho kiểm thử này là có các tiêu chí chấp nhận được định nghĩa bằng thuật ngữ thống kê. Thay vì một mục tiêu đơn giản, một yêu cầu có thể quy định một chỉ số hiệu năng, một biên sai số (margin of error - MoE) và một mức tin cậy (confidence level - CL). Yêu cầu như vậy có thể được dùng để xác định số lượng kiểm thử tối thiểu. Khi số lượng kiểm thử tăng lên, có hai lựa chọn:\n\n- Giữ cố định CL thì MoE sẽ giảm. Điều này có nghĩa là kết quả kiểm thử trở nên chính xác hơn.\n\n- Giữ cố định MoE thì CL sẽ tăng. Điều này có nghĩa là kết quả kiểm thử trở nên chắc chắn hơn.\n\nVí dụ, một tiêu chí có thể là “độ chính xác 98% với MoE ±4% ở mức CL 95%”. Để xác nhận độ chính xác đo được có MoE tối đa ±4% ở mức CL 95%, cần một cỡ mẫu gồm 601 test case. Con số này được tính bằng công thức cỡ mẫu để ước lượng tỷ lệ của tổng thể. Cỡ mẫu này dựa trên giả định thận trọng rằng độ chính xác thực có thể nằm ở bất kỳ đâu từ 0% đến 100%, cho ra độ không chắc chắn lớn nhất nhưng vẫn bảo đảm MoE ±4% trong mọi trường hợp. Để đạt độ chính xác mục tiêu 98%, ít nhất 589 trong số 601 test case phải đạt. Nếu sau khi chạy hết 601 test case, độ chính xác quan sát được là 98%, thì MoE đo được ở mức CL 95% sẽ hẹp hơn ±4% (khoảng ±1,1%), vì phương sai thấp hơn ở mức độ chính xác cao. MoE được tính bằng công thức biên sai số cho tỷ lệ mẫu. Điều này có nghĩa là khi kiểm thử, không phải lúc nào cũng cần chạy hết 601 test case. Kiểm thử tuần tự (sequential testing) cung cấp một khung thống kê chính thức cho việc dừng sớm này. Thay vì luôn chạy toàn bộ mẫu cố định, các phương pháp này phân tích kết quả khi chúng tích lũy và dừng sớm khi có đủ bằng chứng ủng hộ mục tiêu độ chính xác (hoặc bác bỏ nó). Nếu độ chính xác quan sát được luôn ở mức cao (ví dụ: không thấp hơn 98%), thì độ không chắc chắn thống kê sẽ giảm khi chạy thêm test. Trong tình huống đó, MoE ±4% ở mức CL 95% đạt được sau khoảng 170 test case, cho phép kết thúc kiểm thử sớm hơn.\n\nLƯU Ý: Các công thức và phép tính số trong ví dụ này (cho cỡ mẫu, biên sai số và khoảng tin cậy) chỉ được cung cấp để minh họa và hiểu; người học sẽ không được yêu cầu tự suy ra hoặc tính các giá trị này bằng công thức thống kê trong kỳ thi. Với hệ thống an toàn tới hạn, có thể áp dụng yêu cầu độ tin cậy nghiêm ngặt hơn, chẳng hạn “độ tin cậy 99% với mức tin cậy 95%”, yêu cầu 299 test case và tất cả phải đạt để đáp ứng tiêu chí. Để xác thực các tiêu chí này, kiểm thử cần một tập dữ liệu kiểm thử lớn, hoàn toàn độc lập với tập dữ liệu huấn luyện và tập dữ liệu xác thực. Tập dữ liệu kiểm thử này phải là mẫu đại diện của miền đầu vào vận hành (xem 5.1.4) để bảo đảm việc đánh giá phản ánh điều kiện thực tế. Sau đó, các test case được thực thi bằng mô hình ML trong một framework phát triển ML có khả năng phân tích thống kê. Cuối cùng, kết quả tổng hợp được diễn giải và báo cáo kèm độ tin cậy thống kê, chứ không phải chỉ như một tỷ lệ đạt/không đạt đơn giản. Ví dụ, một báo cáo kiểm thử cuối cùng sẽ nêu: “Mô hình đạt độ chính xác 94% ±4% ở mức CL 95%”. Điều này giúp các bên liên quan hiểu phạm vi hiệu năng vận hành dự kiến và đưa ra quyết định có căn cứ về việc hiệu năng chức năng ML của mô hình có đủ để triển khai hay không.",
            "en": "ML functional performance testing evaluates how well an ML model performs its intended functions by measuring metrics such as accuracy, recall, precision, and F1-score (see 3.3) and comparing the results against defined acceptance criteria.\n\nThis testing for probabilistic MLS moves beyond a single passed/failed status to statistically measure a model's performance against its acceptance criteria [STATS]. This approach is necessary to address the non-determinism inherent in MLS by evaluating behavior across a large, representative dataset (see 4.1.2).\n\nA precondition for this testing is having acceptance criteria defined in statistical terms. Instead of a simple target, a requirement might specify a performance metric, a margin of error (MoE), and a confidence level (CL). Such a requirement can be used to determine the minimum number of tests required. As the number of tests increases, there are two options:\n\n- Fix the CL and the MoE will decrease. This means the test result becomes more precise.\n\n- Fix the MoE and the CL will increase. This means the test result becomes more certain.\n\nFor example, a criterion might be “98% accuracy with a MoE of ±4% at a 95% CL”. To confirm that the measured accuracy has a maximum MoE of ±4% at the 95% CL, a sample size of 601 test cases is required. This is calculated using the sample size formula for estimating a population proportion. This sample size is based on the conservative assumption that the true accuracy could be anywhere between 0% and 100%, which produces the largest possible uncertainty but still guarantees the ±4% MoE under all conditions. To meet the target accuracy of 98%, at least 589 of the 601 test cases must pass. If, after running all 601 test cases, the observed accuracy is 98%, then the measured MoE at the 95% CL will be narrower than ±4% (approximately ±1.1%), because variance is lower at high accuracy levels. The MoE is computed using the margin of error formula for a sample proportion. This means that when testing, it is not always necessary to run all 601 test cases. Sequential testing provides a formal statistical framework for this early stopping. Instead of always running the full fixed sample, these approaches analyze results as they accumulate and stop early when sufficient evidence supports the accuracy target (or rejects it). If the observed accuracy remains consistently high (e.g., no less than 98%), then the statistical uncertainty decreases as more tests are run. In that situation, the required MoE of ±4% at the 95% CL is reached after about 170 test cases, allowing testing to conclude earlier.\n\nNOTE: The formulae and numerical calculations in this example (for sample size, margin of error, and confidence intervals) are provided for illustration and understanding only; candidates will not be required to derive or compute these values using statistical formulae in the exam. For safety-critical systems, a stricter reliability requirement might be used, such as “99% reliability with 95% confidence,” which would require 299 test cases, all of which must pass to meet the criteria. To validate these criteria, testing requires a large test dataset that is completely independent of the training and validation datasets. This test dataset must be a representative sample of the operational input domain (see 5.1.4) to verify that the evaluation reflects real-world conditions. The test cases are then executed using the ML model within an ML development framework capable of statistical analysis. Finally, the aggregated results are interpreted and reported with statistical confidence, not as a simple passed/failed ratio. A final test report would state, for example, “The model achieved an accuracy of 94% ±4% at the 95% CL.” This allows stakeholders to understand the range of expected operational performance and make an informed decision on whether the model’s ML functional performance is acceptable for deployment."
           }
          },
@@ -6288,17 +6288,17 @@ window.ISTQB_DATA = {
          "code": "6.1.4",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Tóm tắt kiểm thử đối kháng đối với hệ thống học máy",
           "en": "Summarize adversarial testing of machine learning systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử đối kháng cho hệ thống học máy",
            "en": "Adversarial Testing of Machine Learning Systems"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử đối kháng là việc cố ý đưa cho mô hình các nhiễu loạn trên dữ liệu đầu vào, thường không thể nhận biết bằng mắt người. Những đầu vào này được thiết kế để khiến mô hình đưa ra dự đoán sai, và nếu thành công thì được gọi là ví dụ đối kháng. Do đó, các đầu vào kiểm thử đối kháng, và các ví dụ đối kháng tiềm ẩn, thường là những phiên bản được chỉnh sửa nhẹ của đầu vào hợp lệ khiến mô hình phân loại sai.\n\nViệc phát hiện lỗ hổng thông qua kiểm thử đối kháng giúp nhà phát triển bổ sung các biện pháp bảo vệ và làm mô hình bền vững hơn trước các ví dụ đối kháng. Đó có thể là các ví dụ đối kháng vô tình mà mô hình gặp phải, hoặc các cuộc tấn công đối kháng liên quan đến việc sử dụng có chủ đích các ví dụ đối kháng. Việc tạo ra các đầu vào kiểm thử đối kháng hiệu quả về mặt kỹ thuật rất phức tạp, và việc luôn cập nhật các kỹ thuật tấn công đang phát triển là một thách thức liên tục.\n\nKiểm thử đối kháng có thể được thực hiện bằng kiểm thử hộp đen, tập trung vào hành vi đầu vào và đầu ra của mô hình mà không cần biết cấu trúc bên trong. Điều này có thể đạt được bằng cách xây dựng một mô hình tương đương có cấu trúc bên trong đã biết, từ đó tạo ra các đầu vào kiểm thử đối kháng dựa trên kiến thức về cấu trúc bên trong. Sau đó, dựa trên giả định rằng các mô hình tương đương có chung ranh giới phân loại (tức là tính chuyển giao - transferability), các kiểm thử đối kháng có thể được áp dụng cho mô hình gốc. Ngược lại, có thể dùng cách tiếp cận vét cạn (brute force) với số lượng rất lớn kiểm thử, với hy vọng một số kiểm thử ngẫu nhiên sẽ trùng với một ví dụ đối kháng.\n\nKiểm thử đối kháng cũng có thể được thực hiện bằng kiểm thử hộp trắng. Việc hiểu cấu trúc bên trong của mô hình ML (kiến trúc, tham số, quá trình huấn luyện) thường giúp dễ dàng hơn trong việc tạo ra các ví dụ đối kháng. Kiểm thử đối kháng có thể được thực hiện thủ công bằng cách tạo các ví dụ đối kháng cụ thể, hoặc thông qua các thuật toán tự động sinh ra số lượng lớn biến thể để tìm các đầu vào đối kháng hiệu quả.",
            "en": "Adversarial testing involves deliberately providing the model with perturbations to the input data that are often imperceptible to humans. These inputs are designed to cause the model to make incorrect predictions, and, if successful, are called adversarial examples. Thus, the test inputs for adversarial testing, and thus potential adversarial examples, often consist of slightly modified versions of legitimate inputs that cause the model to misclassify them.\n\nIdentification of vulnerabilities through adversarial testing allows developers to incorporate safeguards and make the model more robust against adversarial examples.  These may be accidental adversarial examples it encounters, or they may be adversarial attacks that involve the malicious use of adversarial examples. Generating effective test inputs for adversarial testing is technically complex, and staying up- to-date with evolving attack techniques is an ongoing challenge.\n\nAdversarial testing can be performed using black-box testing, focusing on the model's input and output behavior without requiring knowledge of its internal workings. This can be achieved by creating an equivalent model for which the internals are known, from which adversarial test inputs can be created through knowledge of its internal workings. Then, based on the assumption that equivalent models share classification boundaries (i.e. transferability), the adversarial tests can be applied to the original model. In contrast, a brute force approach using a vast number of tests can be used in the hope that some random tests will coincide with an adversarial example.\n\nAdversarial testing can also be performed using white-box testing. Understanding an ML model's internals (architecture, parameters, training process) typically makes it easier to craft adversarial examples. Adversarial testing can be done manually by crafting specific adversarial examples or through automated algorithms that generate large numbers of variations to find effective adversarial inputs."
           }
          },
@@ -6343,17 +6343,17 @@ window.ISTQB_DATA = {
          "code": "6.1.5",
          "k": "K3",
          "objective": {
-          "vi": "",
+          "vi": "Sử dụng kiểm thử biến hình để suy ra test case cho một tình huống cho trước",
           "en": "Use metamorphic testing to derive test cases for a given scenario"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử biến hình (Metamorphic Testing)",
            "en": "Metamorphic Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử biến hình (metamorphic testing - MT) là một kỹ thuật kiểm thử trong đó các test case mới (test case theo sau - follow-up) được suy ra từ một test case nguồn đã đạt trước đó. Một hoặc nhiều test case theo sau được tạo ra bằng cách biến đổi (metamorphize) test case nguồn thông qua một quan hệ biến hình (metamorphic relation - MR). MR dựa trên một thuộc tính của chức năng yêu cầu của đối tượng kiểm thử, và mô tả cách một thay đổi trong đầu vào của test case được phản ánh trong kết quả mong đợi của chính test case đó.\n\nMT có thể dùng cho hầu hết các đối tượng kiểm thử và có thể áp dụng cho cả kiểm thử chức năng lẫn phi chức năng. Tester xác minh các mục tiêu kiểm thử như tính nhất quán (kết quả đầu ra thống nhất với các đầu vào liên quan), tính đơn điệu (kết quả đầu ra thay đổi theo một chiều xác định khi đầu vào thay đổi) và tính bất biến (kết quả đầu ra ổn định trước các nhiễu loạn). MT đặc biệt hữu ích khi việc tạo kết quả mong đợi gặp khó khăn vì không có test oracle đủ chi phí hợp lý. Đây là trường hợp của một số MLS xử lý dữ liệu lớn, hoặc các hệ thống mà tester không rõ mô hình ML đưa ra dự đoán như thế nào, điều thường xảy ra. Trong lĩnh vực AI và ML, kiểm thử biến hình đã được sử dụng để kiểm thử nhận dạng hình ảnh, công cụ tìm kiếm, tối ưu hóa tuyến đường và nhận dạng giọng nói.\n\nMT thường được chọn thay cho kiểm thử dựa trên test oracle truyền thống khi:\n\n- không tồn tại kết quả đầu ra đáng tin cậy do mô hình không minh bạch hoặc do quy mô dữ liệu;\n\n- hệ thống là hộp đen; hoặc\n\n- các thuộc tính quan hệ (thay vì giá trị tuyệt đối) đã đủ để tạo độ tin cậy.\n\nMT thường dựa trên một test case nguồn đã đạt, và cũng hữu ích khi không thể tạo ra kết quả mong đợi. Ví dụ, khi chương trình cài đặt một hàm quá phức tạp để tester con người có thể tái hiện và dùng làm test oracle, như với một số MLS phức tạp. Trong tình huống này, MT có thể được dùng để tạo ra các test case mà khi chạy sẽ cho ra một tập kết quả, và mối quan hệ giữa các kết quả (thay vì giá trị thực tế của chúng) được kiểm tra tính hợp lệ. Với hình thức MT này, nếu các quan hệ giữa kết quả kiểm thử đúng, thì điều đó giúp tăng độ tin cậy vào chương trình. Ví dụ, một MLS đánh giá rủi ro dự đoán tuổi thọ, trong đó việc tăng số điếu thuốc lá hút mỗi ngày phải làm giảm dự đoán (tính đơn điệu).\n\nTester suy ra các MR từ kiến thức miền, yêu cầu hoặc thuộc tính của miền (ví dụ: định luật vật lý). Các MR có thể được xác thực qua rà soát của chuyên gia, chạy trên các mô hình tham chiếu và kiểm tra mức độ bao phủ các trường hợp biên.\n\nMR không đúng (ví dụ: bỏ sót các tương tác phức tạp giữa các biến) hoặc tập MR không đầy đủ có thể dẫn đến sự tự tin giả tạo. MT phát hiện các lỗi về quan hệ nhưng không phát hiện được tất cả các lỗi tuyệt đối, vì vậy nên được dùng kết hợp với các kỹ thuật kiểm thử khác.",
            "en": "Metamorphic testing (MT) is a test technique in which new (follow-up) test cases are derived from a previously passed source test case. One or more follow-up test cases are generated by changing (metamorphizing) the source test case using a metamorphic relation (MR). The MR is based on a property of a required function of the test object, and it describes how a change in a test case’s inputs is reflected in the same test case’s expected results.\n\nMT can be used for most test objects and can be applied to both functional and non-functional testing. Testers verify test objectives such as consistency (outputs align across related inputs), monotonicity (outputs change directionally with input), and invariance (outputs remain stable under perturbations). It is particularly useful where the generation of expected results is problematic because an affordable test oracle is unavailable. This is the case with some MLS that use big data, or with systems where testers are unclear about how the ML model derives its predictions, which is often the case. In the area of AI and ML, metamorphic testing has been used for testing image recognition, search engines, route optimization, and voice recognition.\n\nMT is typically selected over traditional oracle-based testing when:\n\n- no reliable expected outputs exist due to model opacity or data scale;\n\n- the system is a black box; or\n\n- relational properties (not absolute values) suffice for confidence.\n\nMT is often based on a source test case that passed, and it can also be useful when it is not possible to generate an expected result. For instance, where the program implements a function that is too complex for a human tester to replicate and to use as a test oracle, such as with some complex MLS. In this situation, MT can be used to generate test cases which, when run, will create a set of outputs where the relationships between the outputs (rather than their actual values) are checked for validity. With this form of MT, if the relationships between test outputs hold true, it provides improved confidence in the program. For example, a risk-assessment MLS that predicts an age at death, where increasing the number of cigarettes smoked should decrease the prediction (monotonicity).\n\nTesters derive MRs from domain knowledge, requirements, or domain properties (e.g., laws of physics). MRs can be validated by expert review, running them on reference models and checking coverage of edge cases.\n\nIncorrect MRs (e.g., overlooking complex interactions between variables) or incomplete sets of MRs can lead to false confidence. MT detects relational flaws but not all absolute errors, so it should be used in combination with other test techniques."
           }
          },
@@ -6398,17 +6398,17 @@ window.ISTQB_DATA = {
          "code": "6.1.6",
          "k": "H2",
          "objective": {
-          "vi": "",
+          "vi": "Áp dụng kiểm thử biến hình",
           "en": "Apply metamorphic testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Bài tập thực hành: Áp dụng kiểm thử biến hình",
            "en": "Hands-on Exercise: Apply Metamorphic Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Trong bài tập này, sinh viên sẽ có kinh nghiệm thực hành các nội dung sau:\n\n- Suy ra một số MR cho một MLS cho trước. Các MR này nên bao gồm một số MR mà kết quả mong đợi của test case nguồn và test case theo sau là giống nhau, và một số MR mà kết quả mong đợi là khác nhau.\n\n- Tạo các test case nguồn cho MLS. Các test case này không nhất thiết phải chắc chắn đạt, nhưng sinh viên cần được nhắc nhở về các giới hạn của MT khi không có sẵn test case nguồn đã đạt.\n\n- Sử dụng các MR đã suy ra và các test case nguồn đã tạo để suy ra các test case theo sau.\n\n- Chạy các test case theo sau.",
            "en": "In this exercise, students will gain practical experience of the following:\n\n- Deriving several MRs for a given MLS. These MRs should include some in which the expected results of the source and follow-up test cases are the same, and some in which they are different.\n\n- Generating source test cases for the MLS. These do not have to be guaranteed to pass, but students should be reminded of the limitations of MT when source test cases that passed are unavailable.\n\n- Using the derived MRs and generated source test cases to derive follow-up test cases.\n\n- Running the follow-up test cases."
           }
          },
@@ -6453,17 +6453,17 @@ window.ISTQB_DATA = {
          "code": "6.1.7",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách kiểm thử trôi dạt được sử dụng đối với hệ thống học máy đang vận hành",
           "en": "Explain how drift testing is used on operational machine learning systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử trôi dạt (Drift Testing)",
            "en": "Drift Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử trôi dạt có thể được dùng để xác định hai dạng trôi dạt trong các MLS đang vận hành:\n\n- Trôi dạt dữ liệu (data drift) - xảy ra khi các thuộc tính thống kê của dữ liệu đầu vào vận hành thay đổi theo thời gian.\n\nVí dụ, dữ liệu đầu vào hiện đã khác đáng kể so với dữ liệu mà mô hình được huấn luyện, do các yếu tố như thay đổi hành vi người dùng hoặc tính mùa vụ. Chẳng hạn, bộ lọc thư rác gặp các loại tấn công lừa đảo (phishing) mới chưa từng tồn tại trong quá trình huấn luyện.\n\n- Trôi dạt khái niệm (concept drift) - xảy ra khi mối quan hệ giữa dữ liệu đầu vào và đầu ra đúng thay đổi theo thời gian. Điều này có nghĩa là các mẫu hoặc quy tắc mà mô hình học ban đầu không còn phản ánh thực tế hiện tại. Ví dụ, do các quy định tài chính mới, một loại giao dịch trước đây được coi là 'rủi ro thấp' nay có thể bị phân loại là 'rủi ro cao'. Ý nghĩa của dữ liệu đã thay đổi, khiến ranh giới quyết định đã học của mô hình trở nên lỗi thời, dẫn đến suy giảm độ chính xác dự đoán.\n\nKiểm thử trôi dạt động (dynamic drift testing) phụ thuộc vào việc có sẵn phản hồi từ người dùng, cung cấp sự thật nền (ground truth) hiện tại. Sự thật nền hiện tại này được so sánh với đầu ra của mô hình, rồi chênh lệch giữa hai bên được xác định và so với một giá trị ngưỡng. Phản hồi của người dùng có thể trực tiếp hoặc gián tiếp. Với một hệ thống gợi ý phim, ví dụ về phản hồi trực tiếp là khi người dùng đánh giá một gợi ý. Ví dụ về phản hồi gián tiếp cho cùng hệ thống là dữ liệu về các bộ phim người dùng đã xem.\n\nKiểm thử trôi dạt tĩnh (static drift testing) không phụ thuộc vào sự thật nền hiện tại, mà thay vào đó so sánh các thuộc tính thống kê của phân phối dữ liệu đầu vào và dữ liệu đầu ra dự đoán bằng một phép kiểm định như Kolmogorov-Smirnov [STATS]. Sự khác biệt đáng kể ở một trong hai phân phối này là dấu hiệu cho thấy đã xảy ra trôi dạt.",
            "en": "Drift testing can be used to identify two forms of drift in operational MLS:\n\n- Data drift - occurs when the statistical properties of the operational input data change over time.\n\nFor instance, input data is now significantly different from the data the model is trained on, due to factors like shifts in user behavior or seasonality. For example, a spam filter encounters new types of phishing attacks that did not exist during its training.\n\n- Concept drift - occurs when the relationship between the input data and the correct output changes over time. This means the model’s originally learned patterns or rules no longer reflect the current reality. For instance, due to new financial regulations, a transaction type previously considered 'low-risk' might now be classified as 'high-risk'. The meaning of the data has changed, causing the model's learned decision boundaries to become outdated, leading to a decline in its predictive accuracy.\n\nDynamic drift testing relies on the availability of feedback from the users, which provides the current ground truth. This current ground truth is compared with the model’s output, and the difference between the two is determined and compared against a threshold value. User feedback can be direct or indirect. For a film recommendation system, an example of direct feedback is when the user rates a recommendation. An example of indirect feedback for the same system would be extracted from the data on the films the user has watched.\n\nStatic drift testing is not dependent on the current ground truth but instead compares the statistical properties of the input and predicted output data distributions using a test such as Kolmogorov-Smirnov [STATS]. A significant difference in either of these distributions is an indicator that drift has occurred."
           }
          },
@@ -6508,17 +6508,17 @@ window.ISTQB_DATA = {
          "code": "6.1.8",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách phát hiện quá khớp và thiếu khớp bằng kiểm thử",
           "en": "Explain how overfitting and underfitting are detected by testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử quá khớp và thiếu khớp",
            "en": "Testing for Overfitting and Underfitting"
           },
           "md": {
-           "vi": "",
+           "vi": "Quá khớp (overfitting) và thiếu khớp (underfitting) là hai trong ba kết quả có thể gặp ở mô hình ML, kết quả thứ ba là mô hình “khớp đúng” (right-fitting). Việc kiểm thử quá khớp và thiếu khớp nên diễn ra trong quá trình huấn luyện, đánh giá và tinh chỉnh.\n\nQuá khớp xảy ra khi mô hình học dữ liệu huấn luyện quá kỹ, đến mức nắm bắt cả nhiễu trong dữ liệu thay vì mẫu cơ bản. Điều này dẫn đến khả năng tổng quát hóa kém trên dữ liệu mới, chưa từng thấy. Để kiểm thử quá khớp, hiệu năng chức năng ML của mô hình được đánh giá trên một tập dữ liệu kiểm thử riêng, không được sử dụng trong quá trình huấn luyện. Tập dữ liệu kiểm thử này nên bao gồm một số ví dụ ít phổ biến, khó có khả năng đã được dùng trong huấn luyện. Mô hình có thể đang quá khớp nếu nó hoạt động kém hơn đáng kể trên tập kiểm thử so với tập xác thực.\n\nThiếu khớp xảy ra khi mô hình quá đơn giản để nắm bắt cấu trúc cơ bản của dữ liệu, hoặc khi dữ liệu huấn luyện không chứa các đặc trưng phản ánh một mối quan hệ quan trọng giữa đầu vào và đầu ra, dẫn đến hiệu năng chức năng ML kém trên cả tập huấn luyện và tập xác thực. Trong quá trình kiểm thử, thiếu khớp có thể được phát hiện bằng cách đánh giá các chỉ số hiệu năng chức năng ML của mô hình như độ chính xác, độ chính xác dương, độ phủ dương hoặc F1-score. Nếu các chỉ số này liên tục thấp trên cả tập huấn luyện và tập xác thực, điều đó cho thấy mô hình đang thiếu khớp.\n\nQuan sát trực quan các đường cong học (learning curve) của mô hình cũng có thể giúp phát hiện thiếu khớp. Nếu lỗi trên tập huấn luyện và tập xác thực vẫn cao và tương đối gần nhau, mà không cải thiện đáng kể khi quá trình huấn luyện tiến triển, điều đó cho thấy thiếu khớp.\n\nTóm lại, việc phát hiện quá khớp và thiếu khớp trong quá trình kiểm thử bao gồm đánh giá hiệu năng chức năng ML của mô hình trên dữ liệu xác thực, phân tích các chỉ số hiệu năng chức năng ML và kiểm tra các đường cong học.",
            "en": "Overfitting and underfitting are two of the three possible outcomes encountered in ML models, with the third being a “right-fitting” model. Testing for overfitting and underfitting should occur during training, evaluation, and tuning.\n\nOverfitting occurs when a model learns the training data too well, to the extent that it captures noise in the data rather than the underlying pattern. This results in poor generalization of new, unseen data. To test for overfitting, the model’s ML functional performance is evaluated on a separate test dataset that was not used during training. This test dataset should include some less common examples unlikely to have been used during training. The model might be overfitting if it performs significantly worse on the test dataset than on the validation dataset.\n\nUnderfitting occurs when a model is too simple to capture the underlying structure of the data or when the training data does not contain features that reflect an important relationship between inputs and outputs, resulting in poor ML functional performance on both the training and validation datasets. During testing, underfitting can be detected by evaluating the model’s ML functional performance metrics such as accuracy, precision, recall, or F1 score. If these metrics are consistently low on both the training and validation sets, it suggests that the model is underfitting.\n\nVisual inspection of the model’s learning curves can also help detect underfitting. If the training and validation errors remain high and relatively close together, without significant improvement as training progresses, it indicates underfitting.\n\nIn summary, detecting overfitting and underfitting during testing involves evaluating the model’s ML functional performance on validation data, analyzing ML functional performance metrics, and examining learning curves."
           }
          },
@@ -6563,17 +6563,17 @@ window.ISTQB_DATA = {
          "code": "6.1.9",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích cách kiểm thử A/B được sử dụng trong bối cảnh hệ thống học máy",
           "en": "Explain how A/B testing is used in the context of machine learning systems AI-6.1.10 (K2)  Explain how back-to-back testing is used in the context of machine learning systems"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử A/B",
            "en": "A/B Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Kiểm thử A/B là một cách tiếp cận trong đó phản hồi của hai biến thể của chương trình (A và B) đối với cùng một đầu vào được so sánh, nhằm xác định biến thể nào tốt hơn. Đây là một cách tiếp cận kiểm thử thống kê, thường đòi hỏi so sánh kết quả của nhiều lần chạy kiểm thử để xác định sự khác biệt giữa các chương trình.\n\nMột ví dụ đơn giản của cách tiếp cận này là gửi hai ưu đãi quảng cáo qua email đến một danh sách tiếp thị được chia thành hai nhóm. Một nửa danh sách nhận ưu đãi A, nửa còn lại nhận ưu đãi B; hiệu quả của mỗi ưu đãi giúp quyết định nên dùng ưu đãi nào trong tương lai. Nhiều công ty thương mại điện tử và công ty dựa trên web sử dụng kiểm thử A/B trong môi trường production, chuyển hướng các người tiêu dùng khác nhau đến các chức năng khác nhau, để xác định sở thích của người tiêu dùng. Kiểm thử A/B là một cách tiếp cận giải quyết bài toán test oracle, thường bằng cách dùng hệ thống hiện có làm test oracle một phần. Kiểm thử A/B không sinh ra test case và không đưa ra hướng dẫn về cách thiết kế kiểm thử, mặc dù đầu vào vận hành thường được đưa vào kiểm thử. Kiểm thử A/B có thể được dùng để kiểm thử các bản cập nhật của hệ thống dựa trên AI, miễn là có các tiêu chí chấp nhận đã thống nhất, chẳng hạn các chỉ số hiệu năng chức năng ML như mô tả trong 3.3. Mỗi khi hệ thống được cập nhật, kiểm thử A/B được dùng để xác định rằng biến thể được cập nhật hoạt động ngang bằng hoặc tốt hơn biến thể trước đó.\n\nCách tiếp cận kiểm thử này có thể dùng cho một bộ phân loại đơn giản, nhưng cũng có thể dùng cho các hệ thống phức tạp hơn nhiều. Ví dụ, một bản cập nhật nhằm cải thiện hiệu quả của hệ thống định tuyến giao thông thành phố thông minh có thể được kiểm thử bằng kiểm thử A/B, chẳng hạn bằng cách so sánh thời gian di chuyển trung bình của hai biến thể hệ thống trong hai tuần liên tiếp.\n\nKiểm thử A/B cũng có thể được dùng để kiểm thử các hệ thống tự học. Khi hệ thống thực hiện một thay đổi, các kiểm thử tự động được chạy, và các đặc tính hệ thống thu được được so sánh với trạng thái trước khi thay đổi. Nếu hệ thống được cải thiện, thay đổi được chấp nhận; nếu không, hệ thống quay lại trạng thái trước đó. Các kỹ thuật thống kê phổ biến nhất cho kiểm thử A/B là t-test, z-test, kiểm định chi bình phương (chi-squared test) và kiểm định Mann-Whitney U [STATS].\n\n6.1.10 Kiểm thử Back-to-Back Kiểm thử back-to-back cung cấp một giải pháp thực tế cho bài toán test oracle.\n\nKiểm thử back-to-back liên quan đến việc sử dụng một phiên bản thay thế của hệ thống làm điểm tham chiếu (pseudo-oracle) và so sánh đầu ra của nó với đầu ra của hệ thống đang được kiểm thử khi cả hai nhận cùng đầu vào. Pseudo-oracle này có thể là một hệ thống hiện có, hoặc một hệ thống được phát triển riêng cho kiểm thử, nhưng điều này có chi phí.\n\nLý tưởng nhất, pseudo-oracle và hệ thống đang kiểm thử không nên chia sẻ các thành phần phần mềm chung. Nếu không, cả hai hệ thống có thể chứa cùng một lỗi, khiến đầu ra của chúng khớp nhau ngay cả khi cả hai đều sai. Điều này đặc biệt đáng lo ngại do các thành phần AI mã nguồn mở, có thể tái sử dụng được sử dụng rộng rãi trong phát triển MLS. Vì lý do này, pseudo-oracle thường được phát triển bởi một nhóm khác và lý tưởng là độc lập, có thể sử dụng các framework phát triển ML, thuật toán hoặc thiết lập mô hình khác nhau. Đôi khi, phần mềm thông thường có thể đóng vai trò pseudo-oracle nếu nó giải quyết cùng một bài toán. Khi thực hiện kiểm thử back-to-back chức năng, pseudo-oracle chỉ cần khớp với hành vi chức năng, không cần đáp ứng các yêu cầu phi chức năng giống như hệ thống đang được kiểm thử, do đó có khả năng chi phí xây dựng thấp hơn.\n\nCách tiếp cận kiểm thử này chỉ yêu cầu tạo ra đầu vào kiểm thử, không cần kết quả mong đợi, vì pseudo-oracle cung cấp điểm so sánh. Các đầu vào này có thể đến từ các test case hiện có, như bộ kiểm thử hồi quy, hoặc có thể được tạo tự động từ dữ liệu huấn luyện, cho phép chạy số lượng lớn kiểm thử nếu có hỗ trợ thực thi kiểm thử tự động.\n\nKiểm thử back-to-back mang lại giá trị đáng kể khi di chuyển một MLS sang môi trường mới, chẳng hạn chuyển từ phát triển sang production, và khi so sánh kết quả kiểm thử giữa các môi trường. Ngoài ra, cách tiếp cận kiểm thử này có thể phát hiện các lỗi tinh vi trong hành vi mô hình mà các cách tiếp cận kiểm thử khác có thể không nhận ra, đặc biệt khi so sánh phản hồi trên nhiều trường hợp biên hoặc đầu vào bất thường.\n\nMột khác biệt quan trọng giữa kiểm thử A/B (xem 6.1.9) và kiểm thử back-to-back là: kiểm thử A/B so sánh hai biến thể của cùng một MLS bằng các chỉ số hiệu năng chức năng ML và kỹ thuật thống kê, trong khi kiểm thử back-to-back dùng để phát hiện lỗi.",
            "en": "A/B testing is an approach where the response of two variants of the program (A and B) to the same inputs are compared with the purpose of determining which of the two variants is better.  It is a statistical testing approach that typically requires comparing test results from multiple test runs to determine differences between the programs.\n\nA simple example of this approach is where two promotional offers are emailed to a marketing list divided into two sets.  Half of the list gets offer A, and half gets offer B; the success of each offer helps decide which to use in the future.  Many e-commerce and web-based companies use A/B testing in production, diverting different consumers to different functionality, to help identify consumers’ preferences. A/B testing is one approach to addressing the test oracle problem, typically using the existing system as a partial test oracle. A/B testing does not generate test cases and provides no guidance on how the tests should be designed, although operational inputs are often incorporated into the tests. A/B testing can be used to test updates to an AI-based system, provided there are agreed-upon acceptance criteria, such as ML functional performance metrics, as described in 3.3. Whenever the system is updated, A/B testing is used to determine that the updated variant performs as well as, or better than, the previous variant.\n\nSuch a test approach can be used for a simple classifier but can also be used for testing far more complex systems. For example, an update to improve the effectiveness of a smart city transport routing system can be tested using A/B testing. For instance, by comparing average commute times for two variants of the system on consecutive weeks.\n\nA/B testing can also be used to test self-learning systems. When the system makes a change, automated tests are run, and the resulting system characteristics are compared with those before the change. If the system is improved, the change is accepted; otherwise, the system reverts to its previous state. The most popular statistical techniques for A/B testing are the t-test, z-test, chi-squared test, and Mann- Whitney U test [STATS].\n\n6.1.10 Back-to-Back Testing Back-to-back testing offers a practical solution to the test oracle problem.\n\nBack-to-back testing involves using an alternative version of the system as a reference point (a pseudo- oracle) and comparing its outputs with those of the system being tested when presented with the same inputs. This pseudo-oracle could be an existing system, or one developed specifically for testing, but this comes at a cost.\n\nIdeally, the pseudo-oracle and the system under test should not share common software components. Otherwise, both systems might contain the same defect, causing their outputs to match even when both are wrong. This can be particularly problematic given the widespread use of reusable, open-source AI components in MLS development. For this reason, the pseudo-oracle is often developed by a different and ideally independent team, perhaps using different ML development frameworks, algorithms, or model settings. Sometimes, conventional software can serve as a pseudo-oracle if it solves the same problem. When performing functional back-to-back testing, the pseudo-oracle only needs to match functional behavior. It does not need to meet the same non-functional requirements as the system being tested, potentially making it less expensive to build.\n\nThis test approach requires only generating test inputs, not expected results, since the pseudo-oracle provides the comparison point. These inputs can come from existing test cases, such as regression test suites, or can be automatically generated from training data, allowing for a large number of tests to be run if automated test execution is supported.\n\nBack-to-back testing provides significant value when migrating an MLS to a new environment, such as moving from development to production, and when comparing test results across environments. Additionally, this test approach can reveal subtle defects in model behavior that might not be apparent through other test approaches, especially when comparing responses across a wide range of edge cases or unusual inputs.\n\nOne significant difference between A/B testing (see 6.1.9) and back-to-back testing is the use of A/B testing to compare two variants of the same MLS using ML functional performance metrics and statistical techniques, versus the use of back-to-back testing to detect defects."
           }
          },
@@ -6621,7 +6621,7 @@ window.ISTQB_DATA = {
     {
      "num": "7",
      "title": {
-      "vi": "",
+      "vi": "Kiểm thử trong phát triển học máy",
       "en": "Machine Learning Development Testing"
      },
      "minutes": 30,
@@ -6629,7 +6629,7 @@ window.ISTQB_DATA = {
       {
        "code": "7.1",
        "title": {
-        "vi": "",
+        "vi": "Kiểm thử trong phát triển học máy",
         "en": "Machine Learning Development Testing"
        },
        "los": [
@@ -6637,17 +6637,17 @@ window.ISTQB_DATA = {
          "code": "7.1.1",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Nêu ví dụ về các cách tiếp cận kiểm thử được dùng để giảm thiểu rủi ro trong phát triển ML",
           "en": "Give examples of test approaches used for risk mitigation of ML development"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Rủi ro phát triển học máy và biện pháp giảm thiểu",
            "en": "Machine Learning Development Risks and Mitigations"
           },
           "md": {
-           "vi": "",
+           "vi": "Bảng sau liệt kê ví dụ về rủi ro trong phát triển ML và kiểm thử tương ứng có thể dùng để giảm thiểu rủi ro:\n\nRủi ro tiềm ẩn Biện pháp giảm thiểu rủi ro khả dĩ Sử dụng sai hoặc không đúng mục đích các API của thư viện hoặc framework (ví dụ: TensorFlow, PyTorch) Kiểm thử API – xem 7.1.2 Lựa chọn framework chưa tối ưu Rà soát mức độ phù hợp của framework Các vấn đề trong thuật toán, mô hình hoặc framework phát triển gây ra bất công mang tính hệ thống Kiểm thử thiên lệch (bias) – xem 5.1.2 Cài đặt hoặc build framework bị lỗi Kiểm thử smoke Cài đặt sai cách đánh giá của framework Rà soát mã đánh giá của framework Đối chiếu kết quả đánh giá của framework (ví dụ: với các benchmark thủ công) Hiệu năng hiệu suất kém (ví dụ: framework phản hồi chậm) Kiểm thử hiệu năng Khả năng sử dụng framework kém Kiểm thử khả năng sử dụng Lỗi trong một thư viện được framework sử dụng (ví dụ: lỗi trong PyTorch) Cài đặt thuật toán sai Kiểm thử back-to-back – xem 6.1.10 Lỗ hổng bảo mật trong framework Kiểm thử bảo mật Tài liệu người dùng của framework kém Rà soát tài liệu framework Lựa chọn thuật toán chưa tối ưu Rà soát mức độ phù hợp của thuật toán Kiểm thử A/B – xem 6.1.9 Lựa chọn siêu tham số (hyperparameter) chưa tối ưu (ví dụ: cấu trúc mạng, tốc độ học) Kiểm thử A/B – xem 6.1.9 Phân bổ dữ liệu vào tập huấn luyện, tập xác thực và tập kiểm thử bị sai Rà soát phân bổ dữ liệu Lựa chọn phương pháp đánh giá chưa phù hợp (ví dụ: k-fold cross-validation) Diễn giải sai kết quả kiểm thử do tính ngẫu nhiên của quá trình học Lỗi triển khai (ví dụ: do tạo ra một phiên bản đã được sửa đổi cho nền tảng đích) Kiểm thử smoke Kiểm thử A/B – xem 6.1.9 Mô hình đã triển khai không tương thích với môi trường vận hành Kiểm thử smoke Kiểm thử triển khai MLS – xem 7.1.2 Mô hình đã triển khai không cải thiện so với mô hình hiện tại Kiểm thử shadow – xem 7.1.2",
            "en": "The following table lists examples of ML development risks and corresponding testing that could be used for risk mitigation:\n\nPotential Risk Possible Risk Mitigation Incorrect or unintended use of library or framework APIs (e.g., TensorFlow, PyTorch) API testing – see 7.1.2 Sub-optimal framework selection Framework suitability review Problems within the algorithm, model, or development framework that introduce systemic unfairness Testing for bias – see 5.1.2 Defective framework installation or build Smoke testing Defective implementation of the evaluation by the framework Reviews of framework evaluation code Cross-check framework evaluation results (e.g., against manual benchmarks) Poor performance efficiency (e.g., framework is slow to respond) Performance testing Poor usability of the framework Usability testing Defect in a library used by the framework (e.g., defect in PyTorch) Defective algorithm implementation Back-to-back testing – see 6.1.10 Security vulnerabilities in the framework Security testing Poor user documentation for the framework Framework documentation review Sub-optimal algorithm selection Algorithm suitability review A/B testing – see 6.1.9 Sub-optimal hyperparameter selection (e.g., network structure, learning rate) A/B testing – see 6.1.9 Defective allocation of data to training, validation, and testing datasets Data allocation review Poor selection of evaluation approach (e.g., k-fold cross- validation) Incorrect interpretation of test results due to the stochastic nature of the learning process Deployment defect (e.g., from generating a modified version for a target platform) Smoke testing A/B testing – see 6.1.9 Deployed model is incompatible with the operational environment Smoke testing MLS deployment testing – see 7.1.2 Deployed model is no improvement over the current model Shadow testing – see 7.1.2"
           }
          },
@@ -6692,17 +6692,17 @@ window.ISTQB_DATA = {
          "code": "7.1.2",
          "k": "K2",
          "objective": {
-          "vi": "",
+          "vi": "Giải thích các hình thức kiểm thử triển khai hệ thống học máy khác nhau",
           "en": "Explain the various forms of ML system deployment testing"
          },
          "hands_on": null,
          "lesson": {
           "title": {
-           "vi": "",
+           "vi": "Kiểm thử triển khai hệ thống học máy",
            "en": "Machine Learning System Deployment Testing"
           },
           "md": {
-           "vi": "",
+           "vi": "Việc triển khai MLS bao gồm một số hoạt động kiểm thử chính nhằm xác minh rằng hệ thống dựa trên AI hoạt động đúng và đáng tin cậy trong môi trường đích (ví dụ: đám mây, thiết bị biên, thiết bị di động). Mỗi loại kiểm thử sau đây giải quyết các rủi ro cụ thể trong quá trình triển khai:\n\n- Kiểm thử khả năng cài đặt (installability testing) - xác minh rằng MLS có thể được cài đặt, cấu hình và sau đó gỡ bỏ thành công trên tất cả các môi trường được hỗ trợ. Điều này bao gồm kiểm tra các phụ thuộc hệ thống (ví dụ: driver GPU), khả năng tương thích với framework, và việc thực thi thành công các script cài đặt.\n\n- Kiểm thử hoàn tác (rollback testing) - xác minh khả năng của hệ thống trong việc quay trở lại thành công một trạng thái ổn định và hoạt động được trước đó sau một lần triển khai bị suy giảm hoặc thất bại. Kiểm thử này có thể chỉ bao gồm mô hình hoặc bao gồm toàn bộ hệ thống (ví dụ: bao gồm cả pipeline dữ liệu). Lưu ý rằng kiểm thử hoàn tác phải được thực hiện trước khi triển khai để xác nhận khả năng sẵn sàng hoàn tác.\n\n- Kiểm thử canary (canary testing) – xác thực các triển khai mới bằng cách đưa mô hình đã cập nhật đến một tập con nhỏ của lưu lượng production (ví dụ: 5% người dùng). Các chỉ số thời gian thực, như độ trễ, độ chính xác và tỷ lệ lỗi, được giám sát để phát hiện suy giảm trước khi triển khai toàn bộ.\n\n- Kiểm thử shadow (shadow testing) - chạy một mô hình mới song song với mô hình production hiện tại theo thời gian thực, định tuyến cùng các yêu cầu đến cả hai hệ thống mà không ảnh hưởng đến phản hồi thực tế. Cách này cho phép so sánh mô hình mới và cũ bằng dữ liệu thực trong một môi trường có kiểm soát và rủi ro thấp, và có thể phát hiện các lỗi như suy giảm hiệu năng và trôi dạt dữ liệu trước khi triển khai đầy đủ.\n\n- Kiểm thử chuyển đổi mô hình (model conversion testing) - xác minh rằng mô hình ML vẫn giữ được độ chính xác dự đoán, hành vi nhất quán và hiệu quả vận hành có thể chấp nhận được (ví dụ: tốc độ suy luận, mức sử dụng bộ nhớ) sau khi được chuyển từ định dạng huấn luyện ban đầu sang định dạng triển khai phù hợp với môi trường production đích.\n\n- Kiểm thử đa thiết bị (cross-device testing) - xác minh rằng MLS hoạt động đúng trên toàn bộ phạm vi mục tiêu triển khai dự kiến, từ thiết bị di động và thiết bị biên đến máy chủ đám mây.\n\n- Kiểm thử API (API testing) - xác minh rằng MLS cung cấp các giao diện được định nghĩa rõ ràng và tuân thủ tiêu chuẩn. Kiểm thử này xác nhận việc xử lý đúng đầu vào và đầu ra, thông báo lỗi, và các luồng tích hợp với hệ thống bên ngoài, như nguồn dữ liệu, client và pipeline.",
            "en": "Deploying MLS involves several key test activities focused on verifying the AI-based system functions correctly and reliably in its target environment (e.g., cloud, edge device, mobile). Each of the following test types addresses specific risks during deployment:\n\n- Installability testing - verifies that the MLS can be successfully installed, configured, and subsequently uninstalled across all supported environments. This includes testing system dependencies (e.g., GPU drivers), compatibility with frameworks, and successfully executing installation scripts.\n\n- Rollback testing - verifies the system’s capability to successfully revert to a previously stable and operational state following a degraded or failed deployment. This may only cover the model or cover the complete system (e.g., including the data pipeline). Note that rollback testing must be performed before deployment to confirm rollback readiness.\n\n- Canary testing – validates new deployments by releasing an updated model to a small subset of production traffic (e.g., 5% of users). Real-time metrics, such as latency, accuracy, and error rates, are monitored to detect regressions before a full rollout.\n\n- Shadow testing - runs a new model in parallel with the current production model in real-time, routing the same requests to both systems without affecting live responses. It allows comparing new and old models using live data in a controlled, low-risk environment and can uncover defects, such as performance regressions and data drift, before full deployment.\n\n- Model conversion testing - verifies that an ML model retains acceptable predictive accuracy, consistent behavior, and operational efficiency (e.g., inference speed, memory usage) after being converted from its original training format to a deployment format suitable for the target production environment.\n\n- Cross-device testing - verifies that the MLS performs correctly across its intended range of deployment targets, from mobile devices and edge devices to cloud servers.\n\n- API testing - verifies that the MLS exposes well-defined, standards-compliant interfaces. It validates correct handling of inputs and outputs, error messages, and integration workflows with external systems, such as data feeds, clients, and the pipeline."
           }
          },

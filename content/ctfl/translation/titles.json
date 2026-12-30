@@ -1,0 +1,34 @@
+{
+  "chapters": {
+    "1": "Nền tảng kiểm thử",
+    "2": "Kiểm thử trong suốt vòng đời phát triển phần mềm",
+    "3": "Kiểm thử tĩnh",
+    "4": "Phân tích và thiết kế kiểm thử",
+    "5": "Quản lý các hoạt động kiểm thử",
+    "6": "Công cụ kiểm thử"
+  },
+  "sections": {
+    "1.1": "Kiểm thử là gì?",
+    "1.2": "Vì sao cần kiểm thử?",
+    "1.3": "Các nguyên tắc kiểm thử",
+    "1.4": "Hoạt động kiểm thử, testware và vai trò kiểm thử",
+    "1.5": "Kỹ năng cần thiết và thực hành tốt trong kiểm thử",
+    "2.1": "Kiểm thử trong bối cảnh vòng đời phát triển phần mềm",
+    "2.2": "Các mức kiểm thử và loại kiểm thử",
+    "2.3": "Kiểm thử bảo trì",
+    "3.1": "Cơ sở kiểm thử tĩnh",
+    "3.2": "Quy trình phản hồi và rà soát",
+    "4.1": "Tổng quan kỹ thuật kiểm thử",
+    "4.2": "Kỹ thuật kiểm thử hộp đen",
+    "4.3": "Kỹ thuật kiểm thử hộp trắng",
+    "4.4": "Kỹ thuật kiểm thử dựa trên kinh nghiệm",
+    "4.5": "Các cách tiếp cận kiểm thử dựa trên cộng tác",
+    "5.1": "Lập kế hoạch kiểm thử",
+    "5.2": "Quản lý rủi ro",
+    "5.3": "Giám sát kiểm thử, kiểm soát kiểm thử và hoàn tất kiểm thử",
+    "5.4": "Quản lý cấu hình",
+    "5.5": "Quản lý khuyết tật",
+    "6.1": "Hỗ trợ công cụ cho kiểm thử",
+    "6.2": "Lợi ích và rủi ro của tự động hóa kiểm thử"
+  }
+}

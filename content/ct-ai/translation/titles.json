@@ -1,0 +1,26 @@
+{
+  "chapters": {
+    "1": "Giới thiệu về trí tuệ nhân tạo",
+    "2": "Đặc tính chất lượng của hệ thống dựa trên AI",
+    "3": "Học máy",
+    "4": "Kiểm thử hệ thống dựa trên AI",
+    "5": "Kiểm thử dữ liệu đầu vào cho hệ thống học máy",
+    "6": "Kiểm thử mô hình cho hệ thống học máy",
+    "7": "Kiểm thử trong phát triển học máy"
+  },
+  "sections": {
+    "1.1": "Giới thiệu về AI",
+    "2.1": "Đặc tính chất lượng của hệ thống dựa trên AI",
+    "2.2": "Tiêu chí chấp nhận cho hệ thống dựa trên AI",
+    "3.1": "Giới thiệu về học máy",
+    "3.2": "Dữ liệu cho học máy",
+    "3.3": "Các chỉ số hiệu năng chức năng ML cho phân loại",
+    "3.4": "Mạng nơ-ron",
+    "4.1": "Giới thiệu về kiểm thử hệ thống dựa trên AI",
+    "4.2": "Kiểm thử AI tạo sinh và LLM",
+    "4.3": "Các mức kiểm thử và hệ thống học máy",
+    "5.1": "Kiểm thử dữ liệu đầu vào cho hệ thống học máy",
+    "6.1": "Kiểm thử mô hình cho hệ thống học máy",
+    "7.1": "Kiểm thử trong phát triển học máy"
+  }
+}

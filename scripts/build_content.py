@@ -33,12 +33,14 @@ COURSE_SOURCES = {
         "vi": None,
         "lo_prefix": "AI",
         "authored": ROOT / "content/ct-ai/practice-quiz",
+        "translation": ROOT / "content/ct-ai/translation",
     },
     "ctfl": {
         "en": ROOT / "content/source/ctfl-v4.0.1-en.txt",
         "vi": None,
         "lo_prefix": "FL",
         "authored": ROOT / "content/ctfl/practice-quiz",
+        "translation": ROOT / "content/ctfl/translation",
     },
 }
 
@@ -280,6 +282,19 @@ def code_key(c):
     return tuple(map(int, c.split(".")))
 
 
+def load_translation(dirpath):
+    """Vietnamese texts: <dir>/chN.json holds {code: {title, objective, md}} and
+    <dir>/titles.json holds {"chapters": {num: title}, "sections": {code: title}}."""
+    units, titles = {}, {"chapters": {}, "sections": {}}
+    if dirpath and dirpath.exists():
+        for f in sorted(dirpath.glob("ch*.json")):
+            units.update(json.loads(f.read_text(encoding="utf-8")))
+        t = dirpath / "titles.json"
+        if t.exists():
+            titles = json.loads(t.read_text(encoding="utf-8"))
+    return units, titles
+
+
 def load_authored(dirpath):
     out = {}
     if dirpath and dirpath.exists():
@@ -300,6 +315,7 @@ def build_course(meta):
     else:
         vi_ch, vi_sec, vi_units, vi_los = {}, {}, {}, {}
     authored = load_authored(src["authored"])
+    tr_units, tr_titles = load_translation(src.get("translation"))
 
     unit_codes = sorted(set(los) | set(hos) | set(vi_los), key=code_key)
     problems = [f"{c}: no practice/quiz authored" for c in unit_codes if c not in authored]
@@ -324,26 +340,26 @@ def build_course(meta):
                     "code": c,
                     "k": lo.get("k") or (ho["h"] if ho else ""),
                     "objective": {
-                        "vi": vi_los.get(c, {}).get("text", ""),
+                        "vi": tr_units.get(c, {}).get("objective") or vi_los.get(c, {}).get("text", ""),
                         "en": los.get(c, {}).get("text") or (ho["text"] if ho else ""),
                     },
                     "hands_on": ({"code": "HO-" + c, "h": ho["h"], "text": ho["text"]}
                                  if (ho and c in los) else None),
                     "lesson": {
-                        "title": {"vi": vi_u.get("title", ""), "en": en_u.get("title", "")},
-                        "md": {"vi": vi_u.get("md", ""), "en": en_u.get("md", "")},
+                        "title": {"vi": tr_units.get(c, {}).get("title") or vi_u.get("title", ""), "en": en_u.get("title", "")},
+                        "md": {"vi": tr_units.get(c, {}).get("md") or vi_u.get("md", ""), "en": en_u.get("md", "")},
                     },
                     "practice": authored.get(c, {}).get("practice", {}),
                     "quiz": authored.get(c, {}).get("quiz", {}),
                 })
             sections.append({
                 "code": sc,
-                "title": {"vi": vi_sec.get(sc, ""), "en": en_sec.get(sc, "")},
+                "title": {"vi": tr_titles.get("sections", {}).get(sc) or vi_sec.get(sc, ""), "en": en_sec.get(sc, "")},
                 "los": sorted(lo_objs, key=lambda x: code_key(x["code"])),
             })
         chapters.append({
             "num": num,
-            "title": {"vi": ch_vi.get("title", ""), "en": ch_en.get("title", "")},
+            "title": {"vi": tr_titles.get("chapters", {}).get(num) or ch_vi.get("title", ""), "en": ch_en.get("title", "")},
             "minutes": ch_vi.get("minutes") or ch_en.get("minutes", 0),
             "sections": [s for s in sections if s["los"]],
         })

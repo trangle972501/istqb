@@ -1,0 +1,344 @@
+[
+  {
+    "id": "1",
+    "question": "Hãy ghép mỗi loại công nghệ AI (1-4) với mô tả ĐÚNG của nó (A-D):\n1. Symbolic AI\n2. Học máy cổ điển (Classical machine learning)\n3. Học sâu (Deep learning)\n4. AI tạo sinh (Generative AI)\n\nA. Sử dụng mạng nơ-ron để tự động học các đặc trưng từ dữ liệu.\nB. Sử dụng các hệ thống dựa trên luật để mô phỏng cách ra quyết định của con người.\nC. Sử dụng học sâu để tạo ra dữ liệu mới bằng cách học từ dữ liệu huấn luyện của nó.\nD. Sử dụng cách tiếp cận dựa trên dữ liệu, đòi hỏi phải lựa chọn đặc trưng (feature selection).",
+    "options": [
+      "a) 1D, 2B, 3A, 4C",
+      "b) 1D, 2C, 3B, 4A",
+      "c) 1C, 2B, 3D, 4A",
+      "d) 1B, 2D, 3A, 4C"
+    ],
+    "explaination": {
+      "a) 1D, 2B, 3A, 4C": "Sai! Symbolic AI dựa trên luật (B), không phải D, và học máy cổ điển là cách tiếp cận dựa trên dữ liệu có lựa chọn đặc trưng (D), không phải B.",
+      "b) 1D, 2C, 3B, 4A": "Sai! Học máy cổ điển là D, không phải C, và học sâu là A, không phải B.",
+      "c) 1C, 2B, 3D, 4A": "Sai! Symbolic AI là B, không phải C, và học sâu là A, không phải D.",
+      "d) 1B, 2D, 3A, 4C": "Đúng! Symbolic AI sử dụng hệ thống dựa trên luật để mô phỏng cách ra quyết định của con người, biểu diễn tri thức bằng các ký hiệu và luật logic (1B).\n Học máy cổ điển sử dụng cách tiếp cận dựa trên dữ liệu, đòi hỏi chuẩn bị dữ liệu, lựa chọn đặc trưng và huấn luyện mô hình (2D). \nHọc sâu sử dụng mạng nơ-ron (các cấu trúc học máy) để tự động học đặc trưng từ dữ liệu (3A). \nAI tạo sinh sử dụng các kỹ thuật học sâu để tạo ra dữ liệu mới bằng cách học và bắt chước các mẫu từ dữ liệu huấn luyện của nó (4C)."
+    },
+    "src": "1e8329a4904f1d12"
+  },
+  {
+    "id": "2",
+    "question": "Trong lĩnh vực mô hình ngôn ngữ lớn (LLM), phát biểu nào sau đây GIẢI THÍCH TỐT NHẤT tại sao giới hạn của cửa sổ ngữ cảnh (context window) ảnh hưởng đến khả năng xử lý văn bản của LLM?",
+    "options": [
+      "a) Vì cửa sổ ngữ cảnh hạn chế các chuỗi xử lý theo thời gian, khiến LLM không thể duy trì tính nhất quán theo trình tự thời gian trong quá trình phân tích văn bản dài.",
+      "b) Vì cửa sổ ngữ cảnh ngăn cản khả năng đối chiếu chéo, hạn chế khả năng của LLM trong việc liên kết thông tin giữa nhiều nguồn tài liệu khác nhau cùng lúc.",
+      "c) Vì cửa sổ ngữ cảnh buộc LLM phải loại bỏ thông tin trước đó, trong khi thông tin này có thể chứa các chi tiết liên quan cần thiết để hiểu nội dung phía sau.",
+      "d) Vì cửa sổ ngữ cảnh giới hạn các mức độ phân tích cú pháp, ngăn LLM điều chỉnh giữa cách phân tích ở mức ký tự và cách phân tích ở mức tài liệu."
+    ],
+    "explaination": {
+      "a) Vì cửa sổ ngữ cảnh hạn chế các chuỗi xử lý theo thời gian, khiến LLM không thể duy trì tính nhất quán theo trình tự thời gian trong quá trình phân tích văn bản dài.": "Sai! Cửa sổ ngữ cảnh giới hạn lượng văn bản có thể được xem xét cùng một lúc, chứ không kiểm soát trình tự thời gian.",
+      "b) Vì cửa sổ ngữ cảnh ngăn cản khả năng đối chiếu chéo, hạn chế khả năng của LLM trong việc liên kết thông tin giữa nhiều nguồn tài liệu khác nhau cùng lúc.": "Sai! Cửa sổ ngữ cảnh giới hạn phạm vi của đầu vào hiện tại, không phải việc đối chiếu chéo giữa các tài liệu.",
+      "c) Vì cửa sổ ngữ cảnh buộc LLM phải loại bỏ thông tin trước đó, trong khi thông tin này có thể chứa các chi tiết liên quan cần thiết để hiểu nội dung phía sau.": "Đúng! Khi văn bản vượt quá cửa sổ ngữ cảnh, mô hình không thể xem xét toàn bộ cùng một lúc và thực tế sẽ bỏ qua các token nằm ngoài cửa sổ.",
+      "d) Vì cửa sổ ngữ cảnh giới hạn các mức độ phân tích cú pháp, ngăn LLM điều chỉnh giữa cách phân tích ở mức ký tự và cách phân tích ở mức tài liệu.": "Sai! Cửa sổ ngữ cảnh không quyết định mức độ phân tích cú pháp; nó chỉ giới hạn lượng văn bản được xử lý cùng một lúc."
+    },
+    "src": "7feac5b59b207255"
+  },
+  {
+    "id": "3",
+    "question": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT về tokenization (tách token) trong xử lý văn bản cho LLM?",
+    "options": [
+      "a) Tokenization chuyển đổi các token thành vector nhiều chiều để nắm bắt ý nghĩa của chúng.",
+      "b) Tokenization tạo ra các khối xây dựng được dùng để hiểu và tạo ra văn bản.",
+      "c) Tokenization tạo ra các phản hồi phù hợp với ngữ cảnh bằng mạng nơ-ron.",
+      "d) Tokenization dự đoán token tiếp theo trong một chuỗi dựa trên các mối quan hệ đã học."
+    ],
+    "explaination": {
+      "a) Tokenization chuyển đổi các token thành vector nhiều chiều để nắm bắt ý nghĩa của chúng.": "Sai! Mô tả này là về embedding, không phải tokenization.",
+      "b) Tokenization tạo ra các khối xây dựng được dùng để hiểu và tạo ra văn bản.": "Đúng! Tokenization tách văn bản thành các đơn vị nhỏ hơn (token), là các khối xây dựng mà LLM dùng để hiểu và tạo ra văn bản.",
+      "c) Tokenization tạo ra các phản hồi phù hợp với ngữ cảnh bằng mạng nơ-ron.": "Sai! Mô tả này là chức năng chung của LLM, không phải của tokenization.",
+      "d) Tokenization dự đoán token tiếp theo trong một chuỗi dựa trên các mối quan hệ đã học.": "Sai! Mô tả này là cách LLM tạo ra văn bản, không phải tokenization."
+    },
+    "src": "210a279a2942c9f9"
+  },
+  {
+    "id": "4",
+    "question": "Trong ngữ cảnh kiểm thử phần mềm, phát biểu nào trong số các phát biểu (i-v) dưới đây về LLM nền tảng (foundation), LLM được tinh chỉnh theo chỉ dẫn (instruction-tuned) và LLM suy luận (reasoning) là ĐÚNG?\n\ni. LLM nền tảng vượt trội trong việc tạo ca kiểm thử từ các yêu cầu cấp cao mà không cần đầu vào có cấu trúc.\nii. LLM suy luận vượt trội trong việc tạo kịch bản kiểm thử tuân thủ nghiêm ngặt các mẫu (template) đã được tổ chức định sẵn.\niii. LLM được tinh chỉnh theo chỉ dẫn vượt trội trong việc tự động ưu tiên thực thi kiểm thử dựa trên phản hồi của người dùng theo thời gian thực.\niv. LLM suy luận vượt trội trong việc tổng hợp dữ liệu từ các báo cáo khuyết tật để phát hiện xu hướng và ưu tiên nỗ lực kiểm thử.\nv. LLM được tinh chỉnh theo chỉ dẫn vượt trội trong việc tạo ca kiểm thử tuân thủ cú pháp Gherkin.",
+    "options": [
+      "a) i, ii và iii",
+      "b) ii, iii và iv",
+      "c) i, ii và v",
+      "d) iv và v"
+    ],
+    "explaination": {
+      "a) i, ii và iii": "Sai! Các phát biểu i, ii và iii đều không đúng.\n i. Không chính xác. Mặc dù LLM nền tảng có thể tạo ca kiểm thử, chúng không vốn dĩ 'vượt trội' trong tác vụ này nếu không có đầu vào có cấu trúc. Việc tạo ca kiểm thử mà không có đầu vào có cấu trúc làm sai lệch đánh giá về năng lực của chúng. \n ii. Không chính xác. Việc tạo kịch bản kiểm thử theo mẫu đòi hỏi thực thi các chỉ dẫn rõ ràng, đó là vai trò của LLM được tinh chỉnh theo chỉ dẫn, không phải LLM suy luận. LLM suy luận chuyên về suy diễn logic và giải quyết vấn đề, không phải tuân thủ mẫu cứng nhắc.\n iii. Không chính xác. LLM được tinh chỉnh theo chỉ dẫn được thiết kế để làm theo các prompt có cấu trúc, không phải để tự đưa ra quyết định. Việc ưu tiên kiểm thử dựa trên phản hồi đòi hỏi suy luận, vốn nằm ngoài phạm vi của chúng.",
+      "b) ii, iii và iv": "Sai! Các phát biểu ii và iii không đúng. \n ii. Không chính xác. Việc tạo kịch bản kiểm thử theo mẫu đòi hỏi thực thi các chỉ dẫn rõ ràng, đó là vai trò của LLM được tinh chỉnh theo chỉ dẫn, không phải LLM suy luận. LLM suy luận chuyên về suy diễn logic và giải quyết vấn đề, không phải tuân thủ mẫu cứng nhắc.\n iii. Không chính xác. LLM được tinh chỉnh theo chỉ dẫn được thiết kế để làm theo các prompt có cấu trúc, không phải để tự đưa ra quyết định. Việc ưu tiên kiểm thử dựa trên phản hồi đòi hỏi suy luận, vốn nằm ngoài phạm vi của chúng.",
+      "c) i, ii và v": "Sai! Các phát biểu i và ii không đúng. \n i. Không chính xác. Mặc dù LLM nền tảng có thể tạo ca kiểm thử, chúng không vốn dĩ 'vượt trội' trong tác vụ này nếu không có đầu vào có cấu trúc. Việc tạo ca kiểm thử mà không có đầu vào có cấu trúc làm sai lệch đánh giá về năng lực của chúng. \n ii. Không chính xác. Việc tạo kịch bản kiểm thử theo mẫu đòi hỏi thực thi các chỉ dẫn rõ ràng, đó là vai trò của LLM được tinh chỉnh theo chỉ dẫn, không phải LLM suy luận. LLM suy luận chuyên về suy diễn logic và giải quyết vấn đề, không phải tuân thủ mẫu cứng nhắc.",
+      "d) iv và v": "Đúng! iv. Đúng. LLM suy luận được thiết kế rõ ràng để tổng hợp nhiều nguồn dữ liệu và thực hiện suy diễn logic, giải quyết vấn đề và ra quyết định. Việc phát hiện xu hướng và ưu tiên nỗ lực kiểm thử phù hợp với vai trò của chúng trong phân tích theo ngữ cảnh và mô tả đã nêu.\n v. Đúng. LLM được tinh chỉnh theo chỉ dẫn được huấn luyện đặc biệt để làm theo chỉ dẫn, bao gồm tuân thủ định dạng, phong cách và quy tắc cú pháp được yêu cầu. Việc tạo ca kiểm thử phù hợp với cú pháp Gherkin là một tác vụ phù hợp tốt với năng lực của chúng."
+    },
+    "src": "5d7779b6f3d33f4d"
+  },
+  {
+    "id": "5",
+    "question": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT mối quan hệ giữa LLM đa phương thức (multimodal LLM) và mô hình ngôn ngữ-thị giác (vision-language model)?",
+    "options": [
+      "a) LLM đa phương thức là một tập con của các mô hình ngôn ngữ-thị giác, được thiết kế để xử lý đầu vào đa dạng.",
+      "b) Mô hình ngôn ngữ-thị giác là một tập con của LLM đa phương thức, tập trung vào dữ liệu hình ảnh và văn bản.",
+      "c) Mô hình ngôn ngữ-thị giác không liên quan đến LLM đa phương thức và chỉ tập trung vào giao diện người dùng.",
+      "d) LLM đa phương thức và mô hình ngôn ngữ-thị giác là các thuật ngữ có thể thay thế cho nhau."
+    ],
+    "explaination": {
+      "a) LLM đa phương thức là một tập con của các mô hình ngôn ngữ-thị giác, được thiết kế để xử lý đầu vào đa dạng.": "Sai! Điều ngược lại mới đúng: mô hình ngôn ngữ-thị giác là một tập con của LLM đa phương thức.",
+      "b) Mô hình ngôn ngữ-thị giác là một tập con của LLM đa phương thức, tập trung vào dữ liệu hình ảnh và văn bản.": "Đúng! Mô hình ngôn ngữ-thị giác tích hợp dữ liệu hình ảnh và văn bản, nên chúng là một tập con của LLM đa phương thức.",
+      "c) Mô hình ngôn ngữ-thị giác không liên quan đến LLM đa phương thức và chỉ tập trung vào giao diện người dùng.": "Sai! Mô hình ngôn ngữ-thị giác có liên quan chặt chẽ với LLM đa phương thức và bao quát cả dữ liệu hình ảnh lẫn văn bản.",
+      "d) LLM đa phương thức và mô hình ngôn ngữ-thị giác là các thuật ngữ có thể thay thế cho nhau.": "Sai! Hai khái niệm này có phạm vi khác nhau và không thể thay thế cho nhau."
+    },
+    "src": "9ecc6fa65c2943da"
+  },
+  {
+    "id": "6",
+    "question": "Trong các phương án sau, HAI phương án nào thể hiện các năng lực chính của LLM trong các tác vụ kiểm thử?",
+    "options": [
+      "a) Xác định các điểm mơ hồ và không nhất quán trong yêu cầu.",
+      "b) Tạo ra toàn bộ mã nguồn ứng dụng để triển khai.",
+      "c) Tự động thực thi tất cả các kịch bản kiểm thử mà không cần sự can thiệp của con người.",
+      "d) Thực hiện kiểm thử khám phá (exploratory testing) trên các ứng dụng phần mềm.",
+      "e) Tạo dữ liệu kiểm thử đa dạng với nhiều tổ hợp và giá trị biên khác nhau."
+    ],
+    "explaination": {
+      "a) Xác định các điểm mơ hồ và không nhất quán trong yêu cầu.": "Đúng! LLM có thể phân tích yêu cầu và xác định các điểm mơ hồ và không nhất quán.",
+      "b) Tạo ra toàn bộ mã nguồn ứng dụng để triển khai.": "Sai! Việc tạo toàn bộ mã nguồn ứng dụng không phải là năng lực chính của LLM trong các tác vụ kiểm thử.",
+      "c) Tự động thực thi tất cả các kịch bản kiểm thử mà không cần sự can thiệp của con người.": "Sai! LLM có thể hỗ trợ tự động hóa kiểm thử nhưng không thể thực thi hoặc tự động hóa hoàn toàn tất cả các kịch bản kiểm thử mà không có sự giám sát của con người.",
+      "d) Thực hiện kiểm thử khám phá (exploratory testing) trên các ứng dụng phần mềm.": "Sai! Kiểm thử khám phá phụ thuộc vào sự sáng tạo, kinh nghiệm và khả năng ra quyết định của con người.",
+      "e) Tạo dữ liệu kiểm thử đa dạng với nhiều tổ hợp và giá trị biên khác nhau.": "Đúng! LLM có thể tạo dữ liệu kiểm thử đa dạng, bao gồm các tổ hợp và giá trị biên."
+    },
+    "src": "7d643a6acf9cedec"
+  },
+  {
+    "id": "7",
+    "question": "Phát biểu nào sau đây GIẢI THÍCH TỐT NHẤT sự khác biệt giữa chatbot AI và các ứng dụng kiểm thử dựa trên LLM trong bối cảnh kiểm thử phần mềm?",
+    "options": [
+      "a) Chatbot AI phù hợp hơn với các tác vụ kiểm thử cụ thể, trong khi các ứng dụng kiểm thử dựa trên LLM tập trung vào tương tác ad hoc.",
+      "b) Cả chatbot AI và ứng dụng kiểm thử dựa trên LLM đều được thiết kế để thực hiện các tác vụ giống hệt nhau mà không có sự khác biệt về cấu hình.",
+      "c) Ứng dụng kiểm thử dựa trên LLM dựa vào các prompt hội thoại, trong khi chatbot AI cần được tích hợp vào các công cụ và quy trình kiểm thử.",
+      "d) Chatbot AI cung cấp giao diện hội thoại cho các tác vụ kiểm thử ad hoc, trong khi ứng dụng kiểm thử dựa trên LLM cung cấp giải pháp được tùy chỉnh cho các tác vụ kiểm thử cụ thể."
+    ],
+    "explaination": {
+      "a) Chatbot AI phù hợp hơn với các tác vụ kiểm thử cụ thể, trong khi các ứng dụng kiểm thử dựa trên LLM tập trung vào tương tác ad hoc.": "Sai! Điều ngược lại mới đúng: chatbot phù hợp với tương tác ad hoc, còn ứng dụng kiểm thử phù hợp với các tác vụ cụ thể.",
+      "b) Cả chatbot AI và ứng dụng kiểm thử dựa trên LLM đều được thiết kế để thực hiện các tác vụ giống hệt nhau mà không có sự khác biệt về cấu hình.": "Sai! Chúng có mục đích khác nhau và khả năng cấu hình khác nhau.",
+      "c) Ứng dụng kiểm thử dựa trên LLM dựa vào các prompt hội thoại, trong khi chatbot AI cần được tích hợp vào các công cụ và quy trình kiểm thử.": "Sai! Ứng dụng kiểm thử được tích hợp vào quy trình kiểm thử; chatbot được sử dụng thông qua các prompt hội thoại.",
+      "d) Chatbot AI cung cấp giao diện hội thoại cho các tác vụ kiểm thử ad hoc, trong khi ứng dụng kiểm thử dựa trên LLM cung cấp giải pháp được tùy chỉnh cho các tác vụ kiểm thử cụ thể.": "Đúng! Chatbot cung cấp giao diện hội thoại cho các tác vụ ad hoc, còn ứng dụng kiểm thử dựa trên LLM mang lại giải pháp được tùy chỉnh cho các nhu cầu cụ thể."
+    },
+    "src": "2a4135ab6d6df74b"
+  },
+  {
+    "id": "8",
+    "question": "Một tester đang xem xét một prompt có cấu trúc được dùng để nhận hỗ trợ từ LLM trong việc phân tích kiểm thử hiệu năng. Một thành phần của prompt này ghi: “Báo cáo kết quả từ các công cụ kiểm thử hiệu năng, nhật ký giám sát hệ thống trong thời gian sử dụng cao điểm, và các benchmark hiệu năng của ứng dụng từ các phiên bản trước”.\n\nMô tả này MOST LIKELY xuất hiện trong thành phần nào của cấu trúc prompt gồm sáu phần?",
+    "options": [
+      "a) Ngữ cảnh (Context)",
+      "b) Dữ liệu đầu vào (Input data)",
+      "c) Ràng buộc (Constraints)",
+      "d) Định dạng đầu ra (Output format)"
+    ],
+    "explaination": {
+      "a) Ngữ cảnh (Context)": "Sai! Ngữ cảnh cung cấp thông tin nền về hệ thống hoặc môi trường, không phải dữ liệu cụ thể cần phân tích.",
+      "b) Dữ liệu đầu vào (Input data)": "Đúng! Mô tả này liệt kê các nguồn dữ liệu thực tế mà LLM sẽ xử lý.",
+      "c) Ràng buộc (Constraints)": "Sai! Ràng buộc giới hạn cách thực hiện tác vụ; đoạn này liệt kê các nguồn dữ liệu.",
+      "d) Định dạng đầu ra (Output format)": "Sai! Định dạng đầu ra mô tả cách trình bày kết quả, còn đoạn này không đề cập đến việc trình bày."
+    },
+    "src": "44cff0d96f5a55b5"
+  },
+  {
+    "id": "9",
+    "question": "Một tester muốn LLM phân tích một đặc tả yêu cầu để tìm các khuyết tật tiềm ẩn. Trong prompt có cấu trúc mà tester đang dùng, có một dòng ghi: “Các khuyết tật tiềm ẩn phải được cung cấp dưới dạng bảng markdown với các cột sau: ID, tham chiếu yêu cầu, loại khuyết tật, mô tả, mức độ nghiêm trọng”.\n\nDòng này MOST LIKELY xuất hiện trong thành phần nào của cấu trúc prompt gồm sáu phần?",
+    "options": [
+      "a) Chỉ dẫn (Instructions)",
+      "b) Ràng buộc (Constraints)",
+      "c) Định dạng đầu ra (Output format)",
+      "d) Ngữ cảnh (Context)"
+    ],
+    "explaination": {
+      "a) Chỉ dẫn (Instructions)": "Sai! Chỉ dẫn nói tác vụ cần thực hiện là gì, còn dòng này nói kết quả cần được định dạng như thế nào.",
+      "b) Ràng buộc (Constraints)": "Sai! Dòng này không hạn chế việc phân tích, mà chỉ định định dạng trình bày.",
+      "c) Định dạng đầu ra (Output format)": "Đúng! Nó xác định cấu trúc đầu ra (bảng markdown và các cột của bảng).",
+      "d) Ngữ cảnh (Context)": "Sai! Dòng này không cung cấp thông tin nền; nó liên quan đến định dạng đầu ra."
+    },
+    "src": "3dddae7ca8c5ff8b"
+  },
+  {
+    "id": "10",
+    "question": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT sự khác biệt giữa kỹ thuật prompt chaining (chuỗi prompt), few-shot prompting (prompt với ít ví dụ) và meta prompting?",
+    "options": [
+      "a) Prompt chaining tập trung vào việc cung cấp ví dụ, few-shot prompting chia tác vụ thành các tác vụ con, và meta prompting tinh chỉnh prompt thủ công.",
+      "b) Few-shot prompting cung cấp hướng dẫn bằng ví dụ, prompt chaining chia tác vụ thành nhiều prompt, và meta prompting cho phép mô hình lặp lại việc tinh chỉnh chính các prompt của nó.",
+      "c) Meta prompting nhấn mạnh việc chia nhỏ tác vụ thành các bước, prompt chaining sử dụng ví dụ, và few-shot prompting tập trung vào tối ưu hóa prompt thủ công.",
+      "d) Prompt chaining cung cấp hướng dẫn không kèm ví dụ, few-shot cung cấp hướng dẫn có kèm ví dụ, và meta prompting dựa vào các prompt do tester định nghĩa."
+    ],
+    "explaination": {
+      "a) Prompt chaining tập trung vào việc cung cấp ví dụ, few-shot prompting chia tác vụ thành các tác vụ con, và meta prompting tinh chỉnh prompt thủ công.": "Sai! Các kỹ thuật bị hoán đổi: prompt chaining chia tác vụ thành các prompt, few-shot cung cấp ví dụ, còn meta prompting là việc tinh chỉnh do LLM thực hiện, không phải thủ công.",
+      "b) Few-shot prompting cung cấp hướng dẫn bằng ví dụ, prompt chaining chia tác vụ thành nhiều prompt, và meta prompting cho phép mô hình lặp lại việc tinh chỉnh chính các prompt của nó.": "Đúng! Few-shot đưa ra ví dụ, prompt chaining phân rã tác vụ thành nhiều prompt, và meta prompting để mô hình tinh chỉnh các prompt của chính nó.",
+      "c) Meta prompting nhấn mạnh việc chia nhỏ tác vụ thành các bước, prompt chaining sử dụng ví dụ, và few-shot prompting tập trung vào tối ưu hóa prompt thủ công.": "Sai! Mỗi kỹ thuật đều bị gán nhãn sai ở đây: meta prompting không phải là việc chia nhỏ các bước, và prompt chaining không dựa trên ví dụ.",
+      "d) Prompt chaining cung cấp hướng dẫn không kèm ví dụ, few-shot cung cấp hướng dẫn có kèm ví dụ, và meta prompting dựa vào các prompt do tester định nghĩa.": "Sai! Prompt chaining là phân rã theo từng bước, không phải hướng dẫn không kèm ví dụ, và meta prompting không chỉ dựa vào prompt do tester định nghĩa."
+    },
+    "src": "150d2765513cbb99"
+  },
+  {
+    "id": "11",
+    "question": "Chức năng chính của system prompt (prompt hệ thống) trong các tương tác với LLM là gì?",
+    "options": [
+      "a) Cung cấp một khung hành vi cho LLM trong toàn bộ cuộc hội thoại.",
+      "b) Cung cấp các câu hỏi hoặc chỉ dẫn cụ thể từ người dùng cho LLM.",
+      "c) Điều chỉnh động theo từng tương tác của người dùng và thiết lập ngữ cảnh của cuộc hội thoại.",
+      "d) Bao gồm đầu vào hiển thị của người dùng và thiết lập các quy tắc cho cuộc hội thoại."
+    ],
+    "explaination": {
+      "a) Cung cấp một khung hành vi cho LLM trong toàn bộ cuộc hội thoại.": "Đúng! System prompt được giữ nguyên trong suốt phiên làm việc và thiết lập khung cho cách LLM phản hồi.",
+      "b) Cung cấp các câu hỏi hoặc chỉ dẫn cụ thể từ người dùng cho LLM.": "Sai! Mô tả này là của user prompt, không phải system prompt.",
+      "c) Điều chỉnh động theo từng tương tác của người dùng và thiết lập ngữ cảnh của cuộc hội thoại.": "Sai! System prompt không thay đổi động; nó được giữ nguyên.",
+      "d) Bao gồm đầu vào hiển thị của người dùng và thiết lập các quy tắc cho cuộc hội thoại.": "Sai! System prompt là phần ẩn và không chứa đầu vào hiển thị của người dùng."
+    },
+    "src": "c217d5246b0074e9"
+  },
+  {
+    "id": "12",
+    "question": "Bạn được giao áp dụng cách tiếp cận kiểm thử sau cho một tập yêu cầu ổn định của một dự án mới: sinh các điều kiện kiểm thử (test condition), ưu tiên chúng theo mức độ rủi ro, và xác định các khoảng trống về độ phủ (coverage gap). Các yêu cầu đã được xem xét kỹ lưỡng để tìm khuyết tật.\n\nĐể áp dụng hiệu quả Generative AI nhằm triển khai cách tiếp cận kiểm thử này bằng kỹ thuật prompt chaining, bạn nên thực hiện theo chuỗi các bước nào (i-v)?\n\ni. Gửi các yêu cầu cho LLM và yêu cầu nó tạo ra các điều kiện kiểm thử dựa trên các yêu cầu đó.\nii. Cung cấp các điều kiện kiểm thử cho LLM, đảm bảo nó hiểu ngữ cảnh để ưu tiên, và yêu cầu nó ưu tiên các điều kiện kiểm thử tương ứng.\niii. Cung cấp các điều kiện kiểm thử đã được ưu tiên cho LLM và yêu cầu nó phân tích để xác định xem tất cả các khía cạnh của yêu cầu đã được đề cập trong các điều kiện kiểm thử hay chưa.\niv. Gửi các yêu cầu cho LLM và yêu cầu nó tạo ra các điều kiện kiểm thử đã được ưu tiên, đề cập đến tất cả các khía cạnh của yêu cầu.\nv. Gửi các yêu cầu cho LLM và yêu cầu nó phát hiện các mâu thuẫn và điểm mơ hồ trong các yêu cầu đó.",
+    "options": [
+      "a) i, ii và iii",
+      "b) iv và ii",
+      "c) i, iii và v",
+      "d) v và iv"
+    ],
+    "explaination": {
+      "a) i, ii và iii": "Đúng! \n i. Đúng vì nó đảm bảo quá trình bắt đầu bằng việc sinh các điều kiện kiểm thử từ yêu cầu, phù hợp với syllabus: phân tích kiểm thử với GenAI bao gồm việc sinh điều kiện kiểm thử dựa trên test basis, ví dụ như yêu cầu. \n ii. Đúng vì nó làm rõ nhu cầu về tiêu chí chấp nhận (điều kiện kiểm thử) để cải thiện đầu ra do LLM tạo ra, và tuân theo hướng dẫn của syllabus rằng LLM có thể ưu tiên các điều kiện kiểm thử theo mức độ rủi ro khi được cung cấp ngữ cảnh phù hợp. \n iii. Đúng vì nó hướng dẫn LLM thực hiện phân tích độ phủ để xác định xem tất cả các khía cạnh của yêu cầu có được bao phủ hay không, khớp với nội dung syllabus rằng LLM có thể phân tích độ phủ để xác định xem tất cả các khía cạnh của test basis đã được bao phủ hay chưa.",
+      "b) iv và ii": "Sai! \n iv. Không đúng vì việc dựa vào đầu vào tối thiểu mà không có hướng dẫn không phù hợp với kỹ thuật prompt chaining và không đảm bảo hiệu quả. Phương án này cố gắng làm mọi thứ trong một bước thay vì chia nhỏ.",
+      "c) i, iii và v": "Sai! \n v. Không đúng vì việc xác định khuyết tật không phải là trọng tâm của mục tiêu kiểm thử là sinh các điều kiện kiểm thử đã được ưu tiên và xác định khoảng trống độ phủ. Kịch bản nêu rõ các yêu cầu đã ổn định và đã được xem xét kỹ lưỡng để tìm khuyết tật (thường bao gồm các điểm mơ hồ và mâu thuẫn).",
+      "d) v và iv": "Sai! iv. Không đúng vì việc dựa vào đầu vào tối thiểu mà không có hướng dẫn không phù hợp với kỹ thuật prompt chaining và không đảm bảo hiệu quả. Phương án này cố gắng làm mọi thứ trong một bước thay vì chia nhỏ. \n v. Không đúng vì việc xác định khuyết tật không phải là trọng tâm của mục tiêu kiểm thử là sinh các điều kiện kiểm thử đã được ưu tiên và xác định khoảng trống độ phủ. Kịch bản nêu rõ các yêu cầu đã ổn định và đã được xem xét kỹ lưỡng để tìm khuyết tật (thường bao gồm các điểm mơ hồ và mâu thuẫn)."
+    },
+    "src": "df1a348d5bd25580"
+  },
+  {
+    "id": "13",
+    "question": "Hãy xét việc áp dụng kỹ thuật prompt có cấu trúc few-shot để sinh các ca kiểm thử theo kiểu Gherkin (tức là dựa trên kịch bản) cho user story và tiêu chí chấp nhận sau:\n- User story: “Với tư cách là người dùng, tôi muốn đặt lại mật khẩu để có thể lấy lại quyền truy cập vào tài khoản nếu tôi quên mật khẩu.”\n- Tiêu chí chấp nhận: “Khi người dùng gửi một địa chỉ email đã đăng ký thì họ sẽ nhận được email đặt lại mật khẩu.”\n\nBạn có thể dựa vào các ví dụ được định sẵn, bao gồm user story, tiêu chí chấp nhận và các ca kiểm thử theo Gherkin. Nhiệm vụ của bạn là tạo một prompt để hướng dẫn LLM sinh ra các ca kiểm thử chính xác, phù hợp với tiêu chí chấp nhận của user story trên.\n\nTrong các prompt sau, prompt nào PHÙ HỢP NHẤT với nhiệm vụ này?",
+    "options": [
+      "a) Prompt A\nRole: Hãy đóng vai một test analyst.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh các ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận, sử dụng các ví dụ được định sẵn sau đây làm hướng dẫn: << predefined examples >>.\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Dựa trên các thực hành tốt nhất để tạo ca kiểm thử.\nOutput Format: Sinh các ca kiểm thử kèm theo kết quả mong đợi.",
+      "b) Prompt B\nRole: Hãy đóng vai một test analyst chuyên về các ca kiểm thử theo kiểu Gherkin.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh các ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận, sử dụng các ví dụ được định sẵn sau đây làm hướng dẫn: << predefined examples >>.\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Sử dụng cú pháp \"Given-When-Then\" và đảm bảo sự phù hợp với tiêu chí chấp nhận.\nOutput Format: Tuân thủ định dạng ca kiểm thử kiểu Gherkin đã cho.",
+      "c) Prompt C\nRole: Hãy đóng vai một test analyst.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh các ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận. Dựa trên các thực hành tốt nhất để tạo ca kiểm thử.\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Sử dụng cú pháp \"Given-When-Then\" và đảm bảo sự phù hợp với tiêu chí chấp nhận.\nOutput Format: Tuân thủ định dạng ca kiểm thử kiểu Gherkin đã cho.",
+      "d) Prompt D\nRole: Hãy đóng vai một test analyst.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh ít nhất hai ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận. Tập trung vào các trường hợp biên (edge case).\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Đảm bảo tất cả các ca kiểm thử tuân theo cú pháp \"Given-When-Then\".\nOutput Format: Tuân thủ định dạng ca kiểm thử kiểu Gherkin đã cho."
+    ],
+    "explaination": {
+      "a) Prompt A\nRole: Hãy đóng vai một test analyst.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh các ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận, sử dụng các ví dụ được định sẵn sau đây làm hướng dẫn: << predefined examples >>.\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Dựa trên các thực hành tốt nhất để tạo ca kiểm thử.\nOutput Format: Sinh các ca kiểm thử kèm theo kết quả mong đợi.": "Sai! Prompt này sử dụng các ví dụ được định sẵn nhưng không yêu cầu cú pháp Given-When-Then và dựa vào các thực hành tốt nhất mơ hồ.",
+      "b) Prompt B\nRole: Hãy đóng vai một test analyst chuyên về các ca kiểm thử theo kiểu Gherkin.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh các ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận, sử dụng các ví dụ được định sẵn sau đây làm hướng dẫn: << predefined examples >>.\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Sử dụng cú pháp \"Given-When-Then\" và đảm bảo sự phù hợp với tiêu chí chấp nhận.\nOutput Format: Tuân thủ định dạng ca kiểm thử kiểu Gherkin đã cho.": "Đúng! Prompt này toàn diện: sử dụng các ví dụ được định sẵn để hướng dẫn theo few-shot, yêu cầu cú pháp Given-When-Then, và đảm bảo sự phù hợp với tiêu chí chấp nhận.",
+      "c) Prompt C\nRole: Hãy đóng vai một test analyst.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh các ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận. Dựa trên các thực hành tốt nhất để tạo ca kiểm thử.\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Sử dụng cú pháp \"Given-When-Then\" và đảm bảo sự phù hợp với tiêu chí chấp nhận.\nOutput Format: Tuân thủ định dạng ca kiểm thử kiểu Gherkin đã cho.": "Sai! Prompt này không sử dụng các ví dụ được định sẵn, nên không phải là few-shot prompting.",
+      "d) Prompt D\nRole: Hãy đóng vai một test analyst.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh ít nhất hai ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận. Tập trung vào các trường hợp biên (edge case).\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Đảm bảo tất cả các ca kiểm thử tuân theo cú pháp \"Given-When-Then\".\nOutput Format: Tuân thủ định dạng ca kiểm thử kiểu Gherkin đã cho.": "Sai! Prompt này tập trung vào các trường hợp biên và bỏ qua việc bao phủ toàn diện cũng như việc sử dụng các ví dụ."
+    },
+    "src": "5a90b189e1a50cbc"
+  },
+  {
+    "id": "14",
+    "question": "Bạn được giao nhiệm vụ áp dụng prompt có cấu trúc để phân tích kết quả kiểm thử hồi quy (regression testing). Đây là bản nháp ban đầu của prompt:\nRole: Hãy đóng vai một test analyst.\nContext: Phân tích kết quả kiểm thử hồi quy thô từ một chu kỳ thực thi kiểm thử gần đây.\nInstruction: Xác định các điểm không khớp (discrepancy) trong kết quả kiểm thử.\nInput Data: Sử dụng tệp đính kèm chứa kết quả kiểm thử thô.\nConstraints: Sử dụng danh sách các bất thường đã biết để đối chiếu.\nOutput Format: Cung cấp danh sách các điểm không khớp dưới dạng bảng.\n\nBạn được yêu cầu cải thiện prompt này. Trong các cải tiến sau, cải tiến nào sẽ phù hợp NHẤT với các thực hành tốt nhất của prompt engineering có cấu trúc để phân tích toàn diện báo cáo kiểm thử hồi quy?",
+    "options": [
+      "a) Thêm một bước để nhóm các vấn đề tương tự và đối chiếu các phát hiện với danh sách bất thường đã biết.",
+      "b) Quy định vai trò là một regression test analyst chuyên về thông tin có thể hành động (actionable insights).",
+      "c) Mở rộng chỉ dẫn để bao gồm việc tách kết quả mong đợi và kết quả thực tế, nhóm các vấn đề, và làm nổi bật các điểm không khớp.",
+      "d) Đưa vào tham chiếu đến các nguyên tắc kiểm thử hồi quy như \"Given-When-Then\" trong phần ràng buộc."
+    ],
+    "explaination": {
+      "a) Thêm một bước để nhóm các vấn đề tương tự và đối chiếu các phát hiện với danh sách bất thường đã biết.": "Sai! Phương án này đề cập đến việc nhóm và đối chiếu nhưng bỏ sót các bước quan trọng khác như tách kết quả mong đợi và kết quả thực tế.",
+      "b) Quy định vai trò là một regression test analyst chuyên về thông tin có thể hành động (actionable insights).": "Sai! Phương án này làm rõ vai trò nhưng không mở rộng các chỉ dẫn hay các bước có cấu trúc.",
+      "c) Mở rộng chỉ dẫn để bao gồm việc tách kết quả mong đợi và kết quả thực tế, nhóm các vấn đề, và làm nổi bật các điểm không khớp.": "Đúng! Phương án này mở rộng chỉ dẫn với đầy đủ các bước phân tích quan trọng: tách kết quả mong đợi và kết quả thực tế, nhóm các vấn đề, và làm nổi bật các điểm không khớp.",
+      "d) Đưa vào tham chiếu đến các nguyên tắc kiểm thử hồi quy như \"Given-When-Then\" trong phần ràng buộc.": "Sai! Phương án này thêm các ràng buộc không liên quan đến việc phân tích kiểm thử hồi quy."
+    },
+    "src": "33e2b577a74a3443"
+  },
+  {
+    "id": "15",
+    "question": "Bạn đang sử dụng LLM để hỗ trợ chuẩn bị các số liệu kiểm thử có thể hành động (actionable test metrics) từ dữ liệu thô. Các số liệu bao gồm tiến độ kiểm thử, xu hướng khuyết tật và độ phủ, được hiển thị bằng đồ thị và giải thích bằng văn bản. Mục tiêu của bạn là cải thiện quy trình kiểm thử để đảm bảo các số liệu được tạo ra chính xác, có thể hành động và dễ diễn giải đối với các bên liên quan.\n\nDưới đây là bản nháp ban đầu của prompt dùng để chỉ dẫn AI:\nRole: Hãy đóng vai một test manager.\nContext: Bạn được cung cấp dữ liệu thô từ các công cụ kiểm thử.\nInstruction: Sinh các số liệu tiến độ kiểm thử, số liệu xu hướng khuyết tật và số liệu độ phủ từ dữ liệu thô.\nInput Data: Sử dụng tệp đính kèm chứa kết quả kiểm thử thô.\nConstraints: Đảm bảo đầu ra ngắn gọn và dễ hiểu.\nOutput Format: Hiển thị các số liệu trên một dashboard.\n\nBạn được yêu cầu cải thiện prompt này. Trong các cải tiến sau, cải tiến nào sẽ nâng cao TỐT NHẤT khả năng của LLM trong việc tạo ra các số liệu chính xác và có thể hành động?",
+    "options": [
+      "a) Quy định vai trò là một test manager tập trung vào thông tin có thể hành động và hỗ trợ ra quyết định, đảm bảo phân tích toàn diện dữ liệu kiểm thử.",
+      "b) Thêm một chỉ dẫn để đưa vào các số liệu được tạo ra những rủi ro tiềm ẩn được xác định từ các xu hướng, cùng với đánh giá tác động và mức độ ưu tiên của chúng.",
+      "c) Mở rộng định dạng đầu ra để bao gồm một bản tóm tắt bằng ngôn ngữ đơn giản, diễn giải các số liệu và nêu các bước tiếp theo cho các bên liên quan.",
+      "d) Nhấn mạnh ràng buộc rằng đầu ra cũng phải dễ diễn giải đối với các bên liên quan, sử dụng ngôn ngữ rõ ràng và tránh thuật ngữ chuyên môn trong toàn bộ phản hồi."
+    ],
+    "explaination": {
+      "a) Quy định vai trò là một test manager tập trung vào thông tin có thể hành động và hỗ trợ ra quyết định, đảm bảo phân tích toàn diện dữ liệu kiểm thử.": "Sai! Làm rõ vai trò không bổ sung một chỉ dẫn cụ thể nào giúp cải thiện độ chính xác hoặc khả năng diễn giải.",
+      "b) Thêm một chỉ dẫn để đưa vào các số liệu được tạo ra những rủi ro tiềm ẩn được xác định từ các xu hướng, cùng với đánh giá tác động và mức độ ưu tiên của chúng.": "Sai! Phân tích rủi ro có thể làm phân tán sự chú ý khỏi các số liệu cốt lõi và không giúp kết quả dễ hiểu đối với các bên liên quan.",
+      "c) Mở rộng định dạng đầu ra để bao gồm một bản tóm tắt bằng ngôn ngữ đơn giản, diễn giải các số liệu và nêu các bước tiếp theo cho các bên liên quan.": "Đúng! Bản tóm tắt bằng ngôn ngữ đơn giản diễn giải các số liệu và nêu các bước tiếp theo, trực tiếp hỗ trợ sự hiểu biết và khả năng hành động của các bên liên quan.",
+      "d) Nhấn mạnh ràng buộc rằng đầu ra cũng phải dễ diễn giải đối với các bên liên quan, sử dụng ngôn ngữ rõ ràng và tránh thuật ngữ chuyên môn trong toàn bộ phản hồi.": "Sai! Phương án này nhắc lại một ràng buộc đã có mà không đưa ra hướng dẫn cụ thể về cách đạt được khả năng diễn giải."
+    },
+    "src": "9ca48844756786b7"
+  },
+  {
+    "id": "16",
+    "question": "Mục tiêu của bạn là tạo các ca kiểm thử cho một hệ thống dựa trên AI, hệ thống này gặp vấn đề test oracle khiến bạn không thể xác định kết quả mong đợi. Bạn chỉ có thể dựa vào một vài ca kiểm thử hiện có đã biết kết quả mong đợi. Thông qua phân tích phù hợp, bạn đã xác định được một tập các quy tắc biến đổi được định nghĩa rõ ràng, mô tả cách thay đổi đầu vào ảnh hưởng đến kết quả mong đợi. Các quy tắc này có thể được áp dụng cho tất cả các ca kiểm thử hiện có. Bạn quyết định dựa vào Generative AI, cung cấp cho một LLM các thông tin sau: các ca kiểm thử hiện có cùng đầu vào và kết quả mong đợi, mô tả rõ ràng về các quy tắc biến đổi, và hướng dẫn sinh thêm ca kiểm thử bằng cách áp dụng chính xác các quy tắc này cho các ca kiểm thử hiện có liên quan. Với các thông tin đã nêu, LLM đã chọn có thể trực tiếp sinh thêm các ca kiểm thử phù hợp với kỳ vọng của bạn.\n\nTrong các kỹ thuật prompting sau, kỹ thuật nào PHÙ HỢP NHẤT để đạt mục tiêu trong kịch bản này?",
+    "options": [
+      "a) Few-shot prompting",
+      "b) Prompt chaining",
+      "c) Meta prompting",
+      "d) Zero-shot prompting"
+    ],
+    "explaination": {
+      "a) Few-shot prompting": "Đúng! Các ca kiểm thử hiện có cùng kết quả mong đợi đóng vai trò là ví dụ, cho LLM thấy cách áp dụng các quy tắc biến đổi để sinh ca kiểm thử mới.",
+      "b) Prompt chaining": "Sai! Prompt chaining có thể hoạt động nhưng sẽ làm phức tạp hóa một tác vụ đơn giản một cách không cần thiết.",
+      "c) Meta prompting": "Sai! Meta prompting có thể hoạt động nhưng không trực tiếp và cụ thể bằng few-shot cho tác vụ này.",
+      "d) Zero-shot prompting": "Sai! Zero-shot sẽ không sử dụng các ca kiểm thử hiện có làm ví dụ, nên sẽ kém hiệu quả hơn."
+    },
+    "src": "977363800f25ec92"
+  },
+  {
+    "id": "17",
+    "question": "Bạn đang sử dụng Generative AI để hỗ trợ kiểm thử một ứng dụng phần mềm giải trí. Mô hình Generative AI sinh ra các ca kiểm thử cho các kịch bản tương tác người dùng, kịch bản kiểm thử cho các tương tác API, và dữ liệu kiểm thử tổng hợp để xử lý các trường hợp biên.\n\nĐể đánh giá hiệu quả hoạt động của mô hình Generative AI một cách hiệu quả và để tinh chỉnh prompt, tổ hợp số liệu và hành động nào sau đây đảm bảo tốt NHẤT việc đánh giá toàn diện và cải thiện?",
+    "options": [
+      "a) Đánh giá tính đa dạng của các ca kiểm thử để đảm bảo các kịch bản đầu vào đa dạng, và sử dụng tỷ lệ thành công khi thực thi kiểm thử để xác nhận chức năng của các kịch bản kiểm thử API đã sinh.",
+      "b) Áp dụng số liệu độ chính xác và độ đầy đủ để kiểm tra các ca kiểm thử theo yêu cầu của ứng dụng giải trí, và dựa vào hiệu quả thời gian để so sánh các kịch bản kiểm thử do AI sinh với nỗ lực kiểm thử thủ công.",
+      "c) Tập trung vào độ chính xác (precision) để đảm bảo dữ liệu kiểm thử được sinh đáp ứng các tiêu chuẩn tuân thủ của ứng dụng giải trí, trong khi mức độ phù hợp ngữ cảnh và tỷ lệ thành công khi thực thi kiểm thử đánh giá sự phù hợp và khả năng sử dụng của các kịch bản kiểm thử.",
+      "d) Ưu tiên tính liên quan và mức độ phù hợp ngữ cảnh cho mọi đầu ra để duy trì tính nhất quán với yêu cầu của ứng dụng giải trí, và bổ sung số liệu đa dạng để mở rộng độ phủ các trường hợp biên."
+    ],
+    "explaination": {
+      "a) Đánh giá tính đa dạng của các ca kiểm thử để đảm bảo các kịch bản đầu vào đa dạng, và sử dụng tỷ lệ thành công khi thực thi kiểm thử để xác nhận chức năng của các kịch bản kiểm thử API đã sinh.": "Đúng! Tính đa dạng bao phủ các kịch bản khác nhau và trường hợp biên, còn tỷ lệ thành công khi thực thi kiểm thử đánh giá độ tin cậy của các kịch bản kiểm thử API.",
+      "b) Áp dụng số liệu độ chính xác và độ đầy đủ để kiểm tra các ca kiểm thử theo yêu cầu của ứng dụng giải trí, và dựa vào hiệu quả thời gian để so sánh các kịch bản kiểm thử do AI sinh với nỗ lực kiểm thử thủ công.": "Sai! Hiệu quả thời gian riêng lẻ không đánh giá được độ phủ hay độ tin cậy khi thực thi.",
+      "c) Tập trung vào độ chính xác (precision) để đảm bảo dữ liệu kiểm thử được sinh đáp ứng các tiêu chuẩn tuân thủ của ứng dụng giải trí, trong khi mức độ phù hợp ngữ cảnh và tỷ lệ thành công khi thực thi kiểm thử đánh giá sự phù hợp và khả năng sử dụng của các kịch bản kiểm thử.": "Sai! Độ chính xác và mức độ phù hợp ngữ cảnh không giải quyết được tính đa dạng hay đánh giá đầy đủ việc thực thi kịch bản kiểm thử API.",
+      "d) Ưu tiên tính liên quan và mức độ phù hợp ngữ cảnh cho mọi đầu ra để duy trì tính nhất quán với yêu cầu của ứng dụng giải trí, và bổ sung số liệu đa dạng để mở rộng độ phủ các trường hợp biên.": "Sai! Nếu không có tỷ lệ thành công khi thực thi hoặc độ chính xác, các khía cạnh quan trọng của việc đánh giá sẽ bị bỏ sót."
+    },
+    "src": "56e3b2671f62e115"
+  },
+  {
+    "id": "18",
+    "question": "Kỹ thuật nào sau đây để đánh giá và tinh chỉnh prompt lặp đi lặp lại là PHÙ HỢP NHẤT để xác định lý do LLM liên tục sinh ra các ca kiểm thử có kết quả mong đợi sai, mâu thuẫn với yêu cầu đầu vào, từ đó cung cấp thông tin để tối ưu prompt và ngăn các lỗi tương tự?",
+    "options": [
+      "a) Phân tích đầu ra (Output analysis)",
+      "b) Kiểm thử A/B các prompt",
+      "c) Điều chỉnh độ dài và mức độ cụ thể của prompt",
+      "d) Tích hợp phản hồi của người dùng"
+    ],
+    "explaination": {
+      "a) Phân tích đầu ra (Output analysis)": "Đúng! Phân tích đầu ra xem xét các kết quả để tìm sai sót và không nhất quán, từ đó cho thấy lý do prompt đã dẫn LLM đi sai.",
+      "b) Kiểm thử A/B các prompt": "Sai! Kiểm thử A/B so sánh các phiên bản prompt; nó không chẩn đoán nguyên nhân gây ra kết quả mong đợi sai.",
+      "c) Điều chỉnh độ dài và mức độ cụ thể của prompt": "Sai! Thay đổi độ dài và mức độ cụ thể có thể cải thiện phản hồi nhưng không trực tiếp giải quyết nguyên nhân gây ra kết quả mong đợi sai.",
+      "d) Tích hợp phản hồi của người dùng": "Sai! Phản hồi của người dùng hỗ trợ tính hữu ích và độ rõ ràng nhưng không trực tiếp giải quyết nguyên nhân gây ra kết quả mong đợi sai."
+    },
+    "src": "e4f6aec95eb4d8d1"
+  },
+  {
+    "id": "19",
+    "question": "Hallucination (ảo giác) trong ngữ cảnh đầu ra của LLM là gì?",
+    "options": [
+      "a) Một lỗi logic khi LLM không thực hiện chính xác quy trình suy luận nhiều bước.",
+      "b) Một thiên lệch (bias) trong đầu ra của LLM do dữ liệu huấn luyện ưu ái một số quan điểm nhất định.",
+      "c) Việc LLM tạo ra đầu ra không liên quan hoặc sai sự thật cho một tác vụ nhất định.",
+      "d) Hạn chế của LLM trong việc hiểu các quan điểm không phải tiếng Anh trong các tác vụ sinh kiểm thử."
+    ],
+    "explaination": {
+      "a) Một lỗi logic khi LLM không thực hiện chính xác quy trình suy luận nhiều bước.": "Sai! Mô tả này là về lỗi suy luận, không phải hallucination.",
+      "b) Một thiên lệch (bias) trong đầu ra của LLM do dữ liệu huấn luyện ưu ái một số quan điểm nhất định.": "Sai! Mô tả này là về bias (thiên lệch), không phải hallucination.",
+      "c) Việc LLM tạo ra đầu ra không liên quan hoặc sai sự thật cho một tác vụ nhất định.": "Đúng! Hallucination là đầu ra sai sự thật hoặc không liên quan đến tác vụ đã cho.",
+      "d) Hạn chế của LLM trong việc hiểu các quan điểm không phải tiếng Anh trong các tác vụ sinh kiểm thử.": "Sai! Mô tả này là về thiên lệch do đại diện chưa đầy đủ trong dữ liệu huấn luyện, không phải hallucination."
+    },
+    "src": "e0229e54582145a6"
+  },
+  {
+    "id": "20",
+    "question": "Bạn đang sử dụng Generative AI để tạo ca kiểm thử cho một ứng dụng thương mại điện tử (e-shop). Các tính năng sau đã được nêu rõ trong bản tóm tắt dự án:\n• quản lý giỏ hàng\n• áp dụng mã giảm giá\n• sinh email xác nhận đơn hàng\n\nDựa trên các thông tin này, ca kiểm thử nào sau đây do AI sinh ra CÓ KHẢ NĂNG CAO NHẤT là một hallucination?",
+    "options": [
+      "a) Kiểm tra rằng người dùng có thể thêm nhiều sản phẩm vào giỏ hàng và tiến hành thanh toán.",
+      "b) Kiểm tra rằng người dùng không thể áp dụng mã giảm giá đã hết hạn trong quá trình thanh toán.",
+      "c) Kiểm tra rằng người dùng nhận được email xác nhận sau khi đặt hàng thành công.",
+      "d) Kiểm tra rằng người dùng có thể tạo danh sách yêu thích (wishlist) để lưu các sản phẩm yêu thích xem sau."
+    ],
+    "explaination": {
+      "a) Kiểm tra rằng người dùng có thể thêm nhiều sản phẩm vào giỏ hàng và tiến hành thanh toán.": "Sai! Quản lý giỏ hàng được nêu rõ trong bản tóm tắt, nên ca kiểm thử này có liên quan.",
+      "b) Kiểm tra rằng người dùng không thể áp dụng mã giảm giá đã hết hạn trong quá trình thanh toán.": "Sai! Áp dụng mã giảm giá được nêu rõ trong bản tóm tắt, nên ca kiểm thử này có liên quan.",
+      "c) Kiểm tra rằng người dùng nhận được email xác nhận sau khi đặt hàng thành công.": "Sai! Email xác nhận đơn hàng được nêu rõ trong bản tóm tắt, nên ca kiểm thử này hợp lệ.",
+      "d) Kiểm tra rằng người dùng có thể tạo danh sách yêu thích (wishlist) để lưu các sản phẩm yêu thích xem sau.": "Đúng! Wishlist không được đề cập trong bản tóm tắt dự án, nên đây là ca kiểm thử có khả năng bị hallucination cao nhất."
+    },
+    "src": "d9a9f7979510aa41"
+  }
+]

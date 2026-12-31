@@ -1,0 +1,359 @@
+[
+  {
+    "id": "1",
+    "question": "Trong các ví dụ sau, đâu là ví dụ tốt nhất về một khuyết tật gây ra tác hại?",
+    "options": [
+      "1. Khuyết tật về khả năng sử dụng khiến người dùng không hài lòng",
+      "2. Khuyết tật khiến thời gian phản hồi chậm khi chạy báo cáo",
+      "3. Khuyết tật khiến nước thải chưa xử lý bị xả thẳng ra đại dương",
+      "4. Khuyết tật hồi quy khiến cửa sổ ứng dụng trên màn hình hiển thị màu xanh lá"
+    ],
+    "explaination": {
+      "1. Khuyết tật về khả năng sử dụng khiến người dùng không hài lòng": "Sai! Chỉ gây ra sự không hài lòng, không gây tác hại trực tiếp về môi trường hay thể chất.",
+      "2. Khuyết tật khiến thời gian phản hồi chậm khi chạy báo cáo": "Sai! Chỉ gây ra độ trễ về hiệu năng và sự bất tiện.",
+      "3. Khuyết tật khiến nước thải chưa xử lý bị xả thẳng ra đại dương": "Đúng! Việc xả nước thải chưa xử lý trực tiếp gây hại cho môi trường và là mối nguy hiểm cho sức khỏe cộng đồng.",
+      "4. Khuyết tật hồi quy khiến cửa sổ ứng dụng trên màn hình hiển thị màu xanh lá": "Sai! Chỉ là một vấn đề giao diện nhỏ."
+    },
+    "src": "dee0c4e565d8d1e5"
+  },
+  {
+    "id": "2",
+    "question": "Điều nào sau đây giúp ngăn khuyết tật tái diễn?",
+    "options": [
+      "1. Luân chuyển lập trình viên để giữ động lực làm việc",
+      "2. Xác định các điều kiện môi trường đã gây ra sự cố",
+      "3. Cải tiến quy trình dựa trên phân tích nguyên nhân gốc",
+      "4. Ưu tiên xử lý các khuyết tật tái diễn cao hơn khuyết tật mới"
+    ],
+    "explaination": {
+      "1. Luân chuyển lập trình viên để giữ động lực làm việc": "Sai! Cách này không giải quyết các thiếu sót của quy trình.",
+      "2. Xác định các điều kiện môi trường đã gây ra sự cố": "Sai! Giúp tái hiện khuyết tật, nhưng chỉ cải tiến quy trình mới ngăn được việc tái diễn.",
+      "3. Cải tiến quy trình dựa trên phân tích nguyên nhân gốc": "Đúng! Xác định nguyên nhân gốc của khuyết tật và cải tiến quy trình một cách có hệ thống sẽ ngăn các khuyết tật tương tự xảy ra trong tương lai.",
+      "4. Ưu tiên xử lý các khuyết tật tái diễn cao hơn khuyết tật mới": "Sai! Ưu tiên sắp xếp chỉ giúp xử lý các khuyết tật hiện có, còn cải tiến quy trình mới ngăn được việc tái diễn."
+    },
+    "src": "fe63a0ecb8e6d1a6"
+  },
+  {
+    "id": "3",
+    "question": "Người kiểm thử cần có đặc điểm nào để làm việc thành công với nhóm dự án?",
+    "options": [
+      "1. Kỹ năng giao tiếp mang tính xây dựng",
+      "2. Phong cách lãnh đạo độc đoán",
+      "3. Tính cách hướng ngoại",
+      "4. Mạng lưới quan hệ rộng trong tổ chức"
+    ],
+    "explaination": {
+      "1. Kỹ năng giao tiếp mang tính xây dựng": "Đúng! Người kiểm thử phải trình bày kết quả phát hiện lỗi, rủi ro và kết quả kiểm thử một cách mang tính xây dựng, khéo léo để thúc đẩy sự hợp tác.",
+      "2. Phong cách lãnh đạo độc đoán": "Sai! Phong cách này cản trở tinh thần làm việc nhóm.",
+      "3. Tính cách hướng ngoại": "Sai! Kiểu tính cách không liên quan.",
+      "4. Mạng lưới quan hệ rộng trong tổ chức": "Sai! Đây không phải là năng lực cốt lõi của kiểm thử."
+    },
+    "src": "dddf6e5728cbcbd9"
+  },
+  {
+    "id": "4",
+    "question": "Mức kiểm thử nào chủ yếu nhằm xây dựng niềm tin thay vì tìm khuyết tật?",
+    "options": [
+      "1. Kiểm thử đơn vị",
+      "2. Kiểm thử tích hợp",
+      "3. Kiểm thử hệ thống",
+      "4. Kiểm thử chấp nhận"
+    ],
+    "explaination": {
+      "1. Kiểm thử đơn vị": "Sai! Tập trung tìm khuyết tật trong từng đơn vị riêng lẻ.",
+      "2. Kiểm thử tích hợp": "Sai! Tập trung tìm khuyết tật tại các giao diện kết nối.",
+      "3. Kiểm thử hệ thống": "Sai! Tập trung tìm khuyết tật so với yêu cầu của hệ thống.",
+      "4. Kiểm thử chấp nhận": "Đúng! Kiểm thử chấp nhận (ví dụ UAT) chủ yếu nhằm xây dựng niềm tin rằng hệ thống đã sẵn sàng triển khai vận hành và đáp ứng nhu cầu nghiệp vụ."
+    },
+    "src": "5aa1ca6dd1261a18"
+  },
+  {
+    "id": "5",
+    "question": "Nếu bạn cần bổ sung kiểm thử tích hợp hệ thống (system integration testing) làm một mức kiểm thử cho dự án, thì mức này nên đứng ngay sau mức kiểm thử nào?",
+    "options": [
+      "1. Thành phần",
+      "2. Tích hợp thành phần",
+      "3. Hệ thống",
+      "4. Chấp nhận"
+    ],
+    "explaination": {
+      "1. Thành phần": "Sai!",
+      "2. Tích hợp thành phần": "Sai!",
+      "3. Hệ thống": "Đúng! Kiểm thử tích hợp hệ thống (SIT) kiểm tra việc tích hợp giữa hệ thống đang được kiểm thử với các hệ thống bên ngoài, và về mặt logic diễn ra sau kiểm thử hệ thống độc lập.",
+      "4. Chấp nhận": "Sai!"
+    },
+    "src": "d040a89d9848596a"
+  },
+  {
+    "id": "6",
+    "question": "Lập trình viên tham gia nhiều nhất ở mức kiểm thử nào?",
+    "options": [
+      "1. Thành phần",
+      "2. Tương thích",
+      "3. Chấp nhận",
+      "4. Chuyển đổi"
+    ],
+    "explaination": {
+      "1. Thành phần": "Đúng! Kiểm thử thành phần (kiểm thử đơn vị) chủ yếu do lập trình viên viết, thực thi và bảo trì.",
+      "2. Tương thích": "Sai!",
+      "3. Chấp nhận": "Sai! Do người dùng và các bên liên quan nghiệp vụ điều khiển.",
+      "4. Chuyển đổi": "Sai!"
+    },
+    "src": "ebc92023b87cb234"
+  },
+  {
+    "id": "7",
+    "question": "Nếu bạn kiểm thử để đảm bảo phần mềm dễ phân tích và dễ thay đổi, bạn đang thực hiện loại kiểm thử phi chức năng nào?",
+    "options": [
+      "1. Tính khả chuyển",
+      "2. Chức năng",
+      "3. Khả năng sử dụng",
+      "4. Khả năng bảo trì"
+    ],
+    "explaination": {
+      "1. Tính khả chuyển": "Sai! Đánh giá mức độ dễ dàng chuyển phần mềm giữa các môi trường.",
+      "2. Chức năng": "Sai! Đánh giá hành vi chức năng.",
+      "3. Khả năng sử dụng": "Sai! Đánh giá mức độ dễ dàng khi người dùng vận hành.",
+      "4. Khả năng bảo trì": "Đúng! Khả năng bảo trì đo lường mức độ dễ dàng sửa đổi, gỡ lỗi, phân tích hoặc cải tiến một sản phẩm phần mềm."
+    },
+    "src": "a8163ca8b64d9ac2"
+  },
+  {
+    "id": "8",
+    "question": "Đặc điểm quan trọng của các ca kiểm thử dùng cho kiểm thử hồi quy là gì?",
+    "options": [
+      "1. Chúng tập trung kiểm thử những phần phức tạp và khó kiểm thử của phần mềm",
+      "2. Chúng có thể lặp lại và có thể tự động hóa để chạy qua nhiều bản phát hành",
+      "3. Chúng đòi hỏi nỗ lực bảo trì lớn cho mỗi bản phát hành",
+      "4. Chúng chỉ dùng cho một bản phát hành rồi bị loại bỏ để bộ kiểm thử luôn mới"
+    ],
+    "explaination": {
+      "1. Chúng tập trung kiểm thử những phần phức tạp và khó kiểm thử của phần mềm": "Sai!",
+      "2. Chúng có thể lặp lại và có thể tự động hóa để chạy qua nhiều bản phát hành": "Đúng! Bộ kiểm thử hồi quy phải có thể lặp lại, ổn định và tái sử dụng qua các bản phát hành để xác minh rằng thay đổi không gây ra tác dụng phụ.",
+      "3. Chúng đòi hỏi nỗ lực bảo trì lớn cho mỗi bản phát hành": "Sai!",
+      "4. Chúng chỉ dùng cho một bản phát hành rồi bị loại bỏ để bộ kiểm thử luôn mới": "Sai! Ca kiểm thử hồi quy được tái sử dụng, không bị loại bỏ."
+    },
+    "src": "89d7b91e2284470d"
+  },
+  {
+    "id": "9",
+    "question": "Điều nào sau đây là yếu tố kích hoạt kiểm thử bảo trì?",
+    "options": [
+      "1. Một sản phẩm phần mềm mới đang được phát triển và đã phát hiện lỗi trong kiểm thử đơn vị",
+      "2. Một sản phẩm phần mềm mới đang được phát triển và sẽ hoạt động trên nhiều nền tảng",
+      "3. Một thành phần của sản phẩm phần mềm đang vận hành đã bị gỡ bỏ",
+      "4. Một thành phần của sản phẩm phần mềm đang vận hành có lượng sử dụng cao"
+    ],
+    "explaination": {
+      "1. Một sản phẩm phần mềm mới đang được phát triển và đã phát hiện lỗi trong kiểm thử đơn vị": "Sai! Thuộc kiểm thử trong giai đoạn phát triển ban đầu.",
+      "2. Một sản phẩm phần mềm mới đang được phát triển và sẽ hoạt động trên nhiều nền tảng": "Sai! Thuộc kiểm thử trong giai đoạn phát triển ban đầu.",
+      "3. Một thành phần của sản phẩm phần mềm đang vận hành đã bị gỡ bỏ": "Đúng! Việc sửa đổi, di chuyển hoặc gỡ bỏ thành phần trong hệ thống đang vận hành sẽ kích hoạt kiểm thử bảo trì.",
+      "4. Một thành phần của sản phẩm phần mềm đang vận hành có lượng sử dụng cao": "Sai!"
+    },
+    "src": "4456f9c1805857be"
+  },
+  {
+    "id": "10",
+    "question": "Phương pháp nào sau đây hiệu quả để tìm khuyết tật sớm trong vòng đời phần mềm?",
+    "options": [
+      "1. Phân tích tĩnh",
+      "2. Kiểm thử hệ thống",
+      "3. Kiểm thử chấp nhận của người dùng",
+      "4. Kiểm thử xác nhận triển khai"
+    ],
+    "explaination": {
+      "1. Phân tích tĩnh": "Đúng! Kiểm thử tĩnh (rà soát và phân tích tĩnh mã nguồn, tài liệu) có thể thực hiện rất sớm, trước cả khi có thể thực thi động.",
+      "2. Kiểm thử hệ thống": "Sai! Diễn ra muộn hơn trong quá trình phát triển.",
+      "3. Kiểm thử chấp nhận của người dùng": "Sai! Diễn ra gần thời điểm phát hành.",
+      "4. Kiểm thử xác nhận triển khai": "Sai!"
+    },
+    "src": "1b8e005ccdeb152d"
+  },
+  {
+    "id": "11",
+    "question": "Một lợi ích tiềm năng khi sử dụng công cụ tự động hóa kiểm thử là gì?",
+    "options": [
+      "1. Chất lượng báo cáo khuyết tật sẽ được cải thiện",
+      "2. Dễ dàng truy cập số liệu thống kê về tiến độ kiểm thử",
+      "3. Không cần dung lượng đĩa để theo dõi các phiên bản của artifact kiểm thử",
+      "4. Giảm lưu lượng mạng được tạo ra"
+    ],
+    "explaination": {
+      "1. Chất lượng báo cáo khuyết tật sẽ được cải thiện": "Sai! Công cụ không tự nhiên cải thiện cách viết báo cáo khuyết tật.",
+      "2. Dễ dàng truy cập số liệu thống kê về tiến độ kiểm thử": "Đúng! Các công cụ quản lý và thực thi tự động tổng hợp sẵn các chỉ số, xu hướng thực thi và số liệu tiến độ.",
+      "3. Không cần dung lượng đĩa để theo dõi các phiên bản của artifact kiểm thử": "Sai!",
+      "4. Giảm lưu lượng mạng được tạo ra": "Sai!"
+    },
+    "src": "fd0fd4af09e1a8e4"
+  },
+  {
+    "id": "12",
+    "question": "Yếu tố then chốt nào quyết định sự thành công của việc rà soát sản phẩm công việc?",
+    "options": [
+      "1. Giới hạn số lượng khuyết tật được phát hiện",
+      "2. Xác định mục tiêu rõ ràng cho buổi rà soát",
+      "3. Gắn việc rà soát với đánh giá hiệu suất",
+      "4. Mời tham gia tự do mà không phân vai trò người tham gia"
+    ],
+    "explaination": {
+      "1. Giới hạn số lượng khuyết tật được phát hiện": "Sai!",
+      "2. Xác định mục tiêu rõ ràng cho buổi rà soát": "Đúng! Có mục tiêu rõ ràng và cụ thể cho buổi rà soát giúp người tham gia tập trung vào các mục tiêu cần đạt.",
+      "3. Gắn việc rà soát với đánh giá hiệu suất": "Sai! Gắn rà soát kỹ thuật với đánh giá cá nhân tạo ra tâm lý đối đầu và thiếu hợp tác.",
+      "4. Mời tham gia tự do mà không phân vai trò người tham gia": "Sai!"
+    },
+    "src": "e6618b35ed9d55ae"
+  },
+  {
+    "id": "13",
+    "question": "Kết quả mong đợi của ca kiểm thử nên được xác định khi nào?",
+    "options": [
+      "1. Khi viết ca kiểm thử, trước khi thực thi",
+      "2. Khi thực thi ca kiểm thử",
+      "3. Khi đánh giá rủi ro",
+      "4. Khi xác định điều kiện kiểm thử"
+    ],
+    "explaination": {
+      "1. Khi viết ca kiểm thử, trước khi thực thi": "Đúng! Kết quả mong đợi phải được xác định trước trong giai đoạn thiết kế kiểm thử để tránh thiên kiến xác nhận (confirmation bias) khi thực thi.",
+      "2. Khi thực thi ca kiểm thử": "Sai! Nếu xác định trong lúc thực thi sẽ dẫn đến việc chấp nhận kết quả thực tế là đúng.",
+      "3. Khi đánh giá rủi ro": "Sai!",
+      "4. Khi xác định điều kiện kiểm thử": "Sai!"
+    },
+    "src": "1cab95cc4482e232"
+  },
+  {
+    "id": "14",
+    "question": "Kỹ thuật kiểm thử hộp đen nào tập trung bao phủ mọi tổ hợp của các điều kiện kích hoạt?",
+    "options": [
+      "1. Kiểm thử chuyển trạng thái",
+      "2. Phân vùng tương đương",
+      "3. Phân tích giá trị biên",
+      "4. Kiểm thử bảng quyết định"
+    ],
+    "explaination": {
+      "1. Kiểm thử chuyển trạng thái": "Sai! Tập trung vào các thay đổi trạng thái dựa trên đầu vào.",
+      "2. Phân vùng tương đương": "Sai! Tập trung vào các tập phân vùng dữ liệu đầu vào.",
+      "3. Phân tích giá trị biên": "Sai! Tập trung vào các điều kiện biên.",
+      "4. Kiểm thử bảng quyết định": "Đúng! Bảng quyết định kết hợp nhiều điều kiện đầu vào và quy tắc nghiệp vụ để kiểm tra các tổ hợp đầu vào phức tạp."
+    },
+    "src": "e2fb9f11184bdcf2"
+  },
+  {
+    "id": "15",
+    "question": "Ca sử dụng (use case) mô tả điều gì?",
+    "options": [
+      "1. Luồng quy trình nghiệp vụ",
+      "2. Luồng dữ liệu",
+      "3. Luồng điều khiển",
+      "4. Luồng mã nguồn"
+    ],
+    "explaination": {
+      "1. Luồng quy trình nghiệp vụ": "Đúng! Use case mô tả tương tác giữa tác nhân (actor) và hệ thống, thể hiện các luồng quy trình vận hành nghiệp vụ.",
+      "2. Luồng dữ liệu": "Sai!",
+      "3. Luồng điều khiển": "Sai!",
+      "4. Luồng mã nguồn": "Sai!"
+    },
+    "src": "b060873c6038f87a"
+  },
+  {
+    "id": "16",
+    "question": "Nếu bạn sử dụng một kỹ thuật kiểm thử để tìm các ca kiểm thử bị bỏ sót khi đã áp dụng các kỹ thuật kiểm thử chính thức, bạn đang thực hiện loại thiết kế kiểm thử nào?",
+    "options": [
+      "1. Dựa trên kinh nghiệm",
+      "2. Không chính thức",
+      "3. Dựa trên khuyết tật",
+      "4. Ad hoc"
+    ],
+    "explaination": {
+      "1. Dựa trên kinh nghiệm": "Đúng! Kiểm thử dựa trên kinh nghiệm (ví dụ kiểm thử khám phá hoặc đoán lỗi) tận dụng trực giác của người kiểm thử để bổ sung cho các kỹ thuật chính thức và phát hiện các trường hợp bị bỏ sót.",
+      "2. Không chính thức": "Sai!",
+      "3. Dựa trên khuyết tật": "Sai!",
+      "4. Ad hoc": "Sai!"
+    },
+    "src": "5535d8df6839ba19"
+  },
+  {
+    "id": "17",
+    "question": "Nếu bạn cần đạt một mức độ bao phủ mã nguồn nhất định cho sản phẩm phần mềm mà nhóm đang kiểm thử, bạn nên sử dụng loại kiểm thử nào?",
+    "options": [
+      "1. Dựa trên đặc tả",
+      "2. Dựa trên cấu trúc",
+      "3. Dựa trên kinh nghiệm",
+      "4. Dựa trên khuyết tật"
+    ],
+    "explaination": {
+      "1. Dựa trên đặc tả": "Sai! Đây là kỹ thuật hộp đen dựa trên yêu cầu.",
+      "2. Dựa trên cấu trúc": "Đúng! Kỹ thuật kiểm thử dựa trên cấu trúc (hộp trắng) trực tiếp đo lường độ bao phủ mã nội bộ, như độ bao phủ câu lệnh hoặc quyết định.",
+      "3. Dựa trên kinh nghiệm": "Sai!",
+      "4. Dựa trên khuyết tật": "Sai!"
+    },
+    "src": "9bafc53355369226"
+  },
+  {
+    "id": "18",
+    "question": "Nhiệm vụ chính của người kiểm thử trong giai đoạn lập kế hoạch và triển khai kiểm thử là gì?",
+    "options": [
+      "1. Phối hợp chiến lược kiểm thử với quản lý dự án",
+      "2. Xác định những kiểm thử nào nên tự động hóa",
+      "3. Thu thập và chuẩn bị dữ liệu dùng cho kiểm thử",
+      "4. Dùng kết quả kiểm thử để định hướng kế hoạch sau này"
+    ],
+    "explaination": {
+      "1. Phối hợp chiến lược kiểm thử với quản lý dự án": "Sai! Đây là nhiệm vụ quản lý kiểm thử.",
+      "2. Xác định những kiểm thử nào nên tự động hóa": "Sai! Đây là nhiệm vụ của quản lý kiểm thử hoặc kiến trúc sư.",
+      "3. Thu thập và chuẩn bị dữ liệu dùng cho kiểm thử": "Đúng! Người kiểm thử trực tiếp thiết lập dữ liệu kiểm thử, môi trường kiểm thử và các kịch bản kiểm thử.",
+      "4. Dùng kết quả kiểm thử để định hướng kế hoạch sau này": "Sai! Đây là nhiệm vụ của trưởng nhóm kiểm thử."
+    },
+    "src": "88039f8ff3b7cff5"
+  },
+  {
+    "id": "19",
+    "question": "Lịch thực thi kiểm thử nên được chốt vào thời điểm nào trong dự án?",
+    "options": [
+      "1. Trong giai đoạn lập kế hoạch kiểm thử",
+      "2. Trong giai đoạn phân tích và thiết kế kiểm thử",
+      "3. Trong giai đoạn triển khai kiểm thử và chuẩn bị thực thi",
+      "4. Trong giai đoạn thực thi kiểm thử"
+    ],
+    "explaination": {
+      "1. Trong giai đoạn lập kế hoạch kiểm thử": "Sai! Lịch ở mức tổng quát được lập tại giai đoạn này.",
+      "2. Trong giai đoạn phân tích và thiết kế kiểm thử": "Sai!",
+      "3. Trong giai đoạn triển khai kiểm thử và chuẩn bị thực thi": "Đúng! Các ca kiểm thử được sắp xếp thành quy trình thực thi và lên lịch trong giai đoạn triển khai kiểm thử.",
+      "4. Trong giai đoạn thực thi kiểm thử": "Sai! Lúc này đã quá muộn."
+    },
+    "src": "2908fc9ef5f4fe74"
+  },
+  {
+    "id": "20",
+    "question": "Hoạt động nào sau đây là một phần của lập kế hoạch kiểm thử?",
+    "options": [
+      "1. Xây dựng cách tiếp cận kiểm thử",
+      "2. Định nghĩa chiến lược kiểm thử",
+      "3. Lập lịch cho các công việc phân tích và thiết kế kiểm thử",
+      "4. Ước lượng kiểm thử"
+    ],
+    "explaination": {
+      "1. Xây dựng cách tiếp cận kiểm thử": "Sai! Thuộc cấp độ chiến lược.",
+      "2. Định nghĩa chiến lược kiểm thử": "Sai! Thuộc cấp độ tổ chức.",
+      "3. Lập lịch cho các công việc phân tích và thiết kế kiểm thử": "Đúng! Lập lịch cho các hoạt động phân tích, thiết kế và thực thi cụ thể là một nhiệm vụ chính của lập kế hoạch kiểm thử.",
+      "4. Ước lượng kiểm thử": "Sai! Đây là đầu vào của lập kế hoạch."
+    },
+    "src": "7d1faf02388c54e8"
+  },
+  {
+    "id": "21",
+    "question": "Nếu dự án sử dụng các lập trình viên có tay nghề cao và nhiều kinh nghiệm, ước lượng kiểm thử bị ảnh hưởng như thế nào?",
+    "options": [
+      "1. Chiến lược kiểm thử thay đổi hoàn toàn",
+      "2. Ước lượng kiểm thử có thể giảm do tỷ lệ khuyết tật dự kiến ở các bản build đầu tiên thấp hơn",
+      "3. Cấu trúc báo cáo kiểm thử thay đổi",
+      "4. Tự động hóa kiểm thử đòi hỏi thêm công sức"
+    ],
+    "explaination": {
+      "1. Chiến lược kiểm thử thay đổi hoàn toàn": "Sai!",
+      "2. Ước lượng kiểm thử có thể giảm do tỷ lệ khuyết tật dự kiến ở các bản build đầu tiên thấp hơn": "Đúng! Lập trình viên có tay nghề cao thường tạo ra mã nguồn chất lượng hơn ngay từ đầu, nên ước lượng giảm công sức gỡ lỗi và kiểm thử lại.",
+      "3. Cấu trúc báo cáo kiểm thử thay đổi": "Sai!",
+      "4. Tự động hóa kiểm thử đòi hỏi thêm công sức": "Sai!"
+    },
+    "src": "fa442c5d9697f225"
+  }
+]

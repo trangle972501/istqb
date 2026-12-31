@@ -3794,6 +3794,1670 @@ window.ISTQB_DATA = {
       }
      ]
     }
+   ],
+   "mockExams": [
+    {
+     "num": 1,
+     "title": {
+      "vi": "Đề 1",
+      "en": "Exam 1"
+     },
+     "questions": [
+      {
+       "id": "1",
+       "question": {
+        "vi": "Trong các ví dụ sau, đâu là ví dụ tốt nhất về một khuyết tật gây ra tác hại?",
+        "en": "Which of the following is the best example of a defect that causes harm?"
+       },
+       "options": {
+        "vi": [
+         "1. Khuyết tật về khả năng sử dụng khiến người dùng không hài lòng",
+         "2. Khuyết tật khiến thời gian phản hồi chậm khi chạy báo cáo",
+         "3. Khuyết tật khiến nước thải chưa xử lý bị xả thẳng ra đại dương",
+         "4. Khuyết tật hồi quy khiến cửa sổ ứng dụng trên màn hình hiển thị màu xanh lá"
+        ],
+        "en": [
+         "1. A usability defect that results in user dissatisfaction",
+         "2. A defect that causes slow response time when running reports",
+         "3. A defect that causes raw sewage to be dumped into the ocean",
+         "4. A regression defect that causes the desktop window to display in green"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Chỉ gây ra sự không hài lòng, không gây tác hại trực tiếp về môi trường hay thể chất.",
+         "Sai! Chỉ gây ra độ trễ về hiệu năng và sự bất tiện.",
+         "Đúng! Việc xả nước thải chưa xử lý trực tiếp gây hại cho môi trường và là mối nguy hiểm cho sức khỏe cộng đồng.",
+         "Sai! Chỉ là một vấn đề giao diện nhỏ."
+        ],
+        "en": [
+         "Incorrect! Causes dissatisfaction, not direct environmental or physical harm.",
+         "Incorrect! Causes performance delay/inconvenience.",
+         "Correct! Dumping raw sewage directly causes environmental harm and public health hazards.",
+         "Incorrect! A minor cosmetic issue."
+        ]
+       }
+      },
+      {
+       "id": "2",
+       "question": {
+        "vi": "Điều nào sau đây giúp ngăn khuyết tật tái diễn?",
+        "en": "Which of the following will help prevent defects from reoccurring?"
+       },
+       "options": {
+        "vi": [
+         "1. Luân chuyển lập trình viên để giữ động lực làm việc",
+         "2. Xác định các điều kiện môi trường đã gây ra sự cố",
+         "3. Cải tiến quy trình dựa trên phân tích nguyên nhân gốc",
+         "4. Ưu tiên xử lý các khuyết tật tái diễn cao hơn khuyết tật mới"
+        ],
+        "en": [
+         "1. Rotating developers to keep them motivated",
+         "2. Determining the environmental conditions that caused the failure",
+         "3. Improving processes based on root cause analysis",
+         "4. Prioritizing reoccurring defects higher than new defects"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cách này không giải quyết các thiếu sót của quy trình.",
+         "Sai! Giúp tái hiện khuyết tật, nhưng chỉ cải tiến quy trình mới ngăn được việc tái diễn.",
+         "Đúng! Xác định nguyên nhân gốc của khuyết tật và cải tiến quy trình một cách có hệ thống sẽ ngăn các khuyết tật tương tự xảy ra trong tương lai.",
+         "Sai! Ưu tiên sắp xếp chỉ giúp xử lý các khuyết tật hiện có, còn cải tiến quy trình mới ngăn được việc tái diễn."
+        ],
+        "en": [
+         "Incorrect! Does not address process flaws.",
+         "Incorrect! Helps reproduce the defect, but process improvements prevent recurrence.",
+         "Correct! Identifying the root cause of a defect and making structural process improvements prevents similar defects from occurring in the future.",
+         "Incorrect! Prioritization fixes existing defects, but process improvement stops recurrence."
+        ]
+       }
+      },
+      {
+       "id": "3",
+       "question": {
+        "vi": "Người kiểm thử cần có đặc điểm nào để làm việc thành công với nhóm dự án?",
+        "en": "Which characteristic must a tester possess in order to be successful when working with a project team?"
+       },
+       "options": {
+        "vi": [
+         "1. Kỹ năng giao tiếp mang tính xây dựng",
+         "2. Phong cách lãnh đạo độc đoán",
+         "3. Tính cách hướng ngoại",
+         "4. Mạng lưới quan hệ rộng trong tổ chức"
+        ],
+        "en": [
+         "1. Constructive communication skills",
+         "2. Authoritarian leadership style",
+         "3. Extroverted personality",
+         "4. Extensive organizational network"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Người kiểm thử phải trình bày kết quả phát hiện lỗi, rủi ro và kết quả kiểm thử một cách mang tính xây dựng, khéo léo để thúc đẩy sự hợp tác.",
+         "Sai! Phong cách này cản trở tinh thần làm việc nhóm.",
+         "Sai! Kiểu tính cách không liên quan.",
+         "Sai! Đây không phải là năng lực cốt lõi của kiểm thử."
+        ],
+        "en": [
+         "Correct! Testers must communicate defect findings, risks, and test results constructively and diplomatically to foster collaboration.",
+         "Incorrect! Hinder teamwork.",
+         "Incorrect! Personality type is irrelevant.",
+         "Incorrect! Not a core testing competency."
+        ]
+       }
+      },
+      {
+       "id": "4",
+       "question": {
+        "vi": "Mức kiểm thử nào chủ yếu nhằm xây dựng niềm tin thay vì tìm khuyết tật?",
+        "en": "Which testing level is primarily focused on building confidence rather than finding defects?"
+       },
+       "options": {
+        "vi": [
+         "1. Kiểm thử đơn vị",
+         "2. Kiểm thử tích hợp",
+         "3. Kiểm thử hệ thống",
+         "4. Kiểm thử chấp nhận"
+        ],
+        "en": [
+         "1. Unit testing",
+         "2. Integration testing",
+         "3. System testing",
+         "4. Acceptance testing"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tập trung tìm khuyết tật trong từng đơn vị riêng lẻ.",
+         "Sai! Tập trung tìm khuyết tật tại các giao diện kết nối.",
+         "Sai! Tập trung tìm khuyết tật so với yêu cầu của hệ thống.",
+         "Đúng! Kiểm thử chấp nhận (ví dụ UAT) chủ yếu nhằm xây dựng niềm tin rằng hệ thống đã sẵn sàng triển khai vận hành và đáp ứng nhu cầu nghiệp vụ."
+        ],
+        "en": [
+         "Incorrect! Focuses on finding defects in individual units.",
+         "Incorrect! Focuses on finding defects in interfaces.",
+         "Incorrect! Focuses on finding defects in system requirements.",
+         "Correct! Acceptance testing (e.g., UAT) primarily aims to build confidence that the system is ready for operational deployment and fulfills business needs."
+        ]
+       }
+      },
+      {
+       "id": "5",
+       "question": {
+        "vi": "Nếu bạn cần bổ sung kiểm thử tích hợp hệ thống (system integration testing) làm một mức kiểm thử cho dự án, thì mức này nên đứng ngay sau mức kiểm thử nào?",
+        "en": "If you need to add system integration testing as a test level for a particular project, what testing level should it directly follow?"
+       },
+       "options": {
+        "vi": [
+         "1. Thành phần",
+         "2. Tích hợp thành phần",
+         "3. Hệ thống",
+         "4. Chấp nhận"
+        ],
+        "en": [
+         "1. Component",
+         "2. Component integration",
+         "3. System",
+         "4. Acceptance"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Sai!",
+         "Đúng! Kiểm thử tích hợp hệ thống (SIT) kiểm tra việc tích hợp giữa hệ thống đang được kiểm thử với các hệ thống bên ngoài, và về mặt logic diễn ra sau kiểm thử hệ thống độc lập.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Incorrect!",
+         "Correct! System Integration Testing (SIT) tests integration between the system under test and external systems, which logically follows standalone System Testing.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "6",
+       "question": {
+        "vi": "Lập trình viên tham gia nhiều nhất ở mức kiểm thử nào?",
+        "en": "In which testing level are the developers most heavily involved?"
+       },
+       "options": {
+        "vi": [
+         "1. Thành phần",
+         "2. Tương thích",
+         "3. Chấp nhận",
+         "4. Chuyển đổi"
+        ],
+        "en": [
+         "1. Component",
+         "2. Compatibility",
+         "3. Acceptance",
+         "4. Conversion"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử thành phần (kiểm thử đơn vị) chủ yếu do lập trình viên viết, thực thi và bảo trì.",
+         "Sai!",
+         "Sai! Do người dùng và các bên liên quan nghiệp vụ điều khiển.",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Component testing (unit testing) is written, executed, and maintained primarily by developers.",
+         "Incorrect!",
+         "Incorrect! Driven by users/business stakeholders.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "7",
+       "question": {
+        "vi": "Nếu bạn kiểm thử để đảm bảo phần mềm dễ phân tích và dễ thay đổi, bạn đang thực hiện loại kiểm thử phi chức năng nào?",
+        "en": "If you are testing to ensure that the software will be easy to analyze and change, what type of non-functional testing are you conducting?"
+       },
+       "options": {
+        "vi": [
+         "1. Tính khả chuyển",
+         "2. Chức năng",
+         "3. Khả năng sử dụng",
+         "4. Khả năng bảo trì"
+        ],
+        "en": [
+         "1. Portability",
+         "2. Functional",
+         "3. Usability",
+         "4. Maintainability"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đánh giá mức độ dễ dàng chuyển phần mềm giữa các môi trường.",
+         "Sai! Đánh giá hành vi chức năng.",
+         "Sai! Đánh giá mức độ dễ dàng khi người dùng vận hành.",
+         "Đúng! Khả năng bảo trì đo lường mức độ dễ dàng sửa đổi, gỡ lỗi, phân tích hoặc cải tiến một sản phẩm phần mềm."
+        ],
+        "en": [
+         "Incorrect! Evaluates ease of transfer across environments.",
+         "Incorrect! Evaluates functional behavior.",
+         "Incorrect! Evaluates ease of user operation.",
+         "Correct! Maintainability measures how easily a software product can be modified, debugged, analyzed, or improved."
+        ]
+       }
+      },
+      {
+       "id": "8",
+       "question": {
+        "vi": "Đặc điểm quan trọng của các ca kiểm thử dùng cho kiểm thử hồi quy là gì?",
+        "en": "Which of the following is an important characteristic of tests used for regression testing?"
+       },
+       "options": {
+        "vi": [
+         "1. Chúng tập trung kiểm thử những phần phức tạp và khó kiểm thử của phần mềm",
+         "2. Chúng có thể lặp lại và có thể tự động hóa để chạy qua nhiều bản phát hành",
+         "3. Chúng đòi hỏi nỗ lực bảo trì lớn cho mỗi bản phát hành",
+         "4. Chúng chỉ dùng cho một bản phát hành rồi bị loại bỏ để bộ kiểm thử luôn mới"
+        ],
+        "en": [
+         "1. They focus on testing the intricate and difficult-to-test aspects of the software",
+         "2. They are repeatable and can be automated to run across multiple releases",
+         "3. They require significant maintenance effort for each release",
+         "4. They are used for one release and are then discarded to keep the test set fresh"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Bộ kiểm thử hồi quy phải có thể lặp lại, ổn định và tái sử dụng qua các bản phát hành để xác minh rằng thay đổi không gây ra tác dụng phụ.",
+         "Sai!",
+         "Sai! Ca kiểm thử hồi quy được tái sử dụng, không bị loại bỏ."
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! Regression test suites must be repeatable, stable, and reusable across software releases to verify that changes haven't introduced side effects.",
+         "Incorrect!",
+         "Incorrect! Regression tests are reused, not discarded."
+        ]
+       }
+      },
+      {
+       "id": "9",
+       "question": {
+        "vi": "Điều nào sau đây là yếu tố kích hoạt kiểm thử bảo trì?",
+        "en": "Which of the following is a trigger for maintenance testing?"
+       },
+       "options": {
+        "vi": [
+         "1. Một sản phẩm phần mềm mới đang được phát triển và đã phát hiện lỗi trong kiểm thử đơn vị",
+         "2. Một sản phẩm phần mềm mới đang được phát triển và sẽ hoạt động trên nhiều nền tảng",
+         "3. Một thành phần của sản phẩm phần mềm đang vận hành đã bị gỡ bỏ",
+         "4. Một thành phần của sản phẩm phần mềm đang vận hành có lượng sử dụng cao"
+        ],
+        "en": [
+         "1. A new software product is being developed and defects have been found in unit testing",
+         "2. A new software product is being developed and will work across multiple platforms",
+         "3. A component of an existing production software product has been removed",
+         "4. A component of an existing production software product has received high usage"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thuộc kiểm thử trong giai đoạn phát triển ban đầu.",
+         "Sai! Thuộc kiểm thử trong giai đoạn phát triển ban đầu.",
+         "Đúng! Việc sửa đổi, di chuyển hoặc gỡ bỏ thành phần trong hệ thống đang vận hành sẽ kích hoạt kiểm thử bảo trì.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Initial development testing.",
+         "Incorrect! Initial development testing.",
+         "Correct! Modifications, migrations, or retirements/removals of components in live production systems trigger maintenance testing.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "10",
+       "question": {
+        "vi": "Phương pháp nào sau đây hiệu quả để tìm khuyết tật sớm trong vòng đời phần mềm?",
+        "en": "Which of the following is an effective method for finding defects early in the software lifecycle?"
+       },
+       "options": {
+        "vi": [
+         "1. Phân tích tĩnh",
+         "2. Kiểm thử hệ thống",
+         "3. Kiểm thử chấp nhận của người dùng",
+         "4. Kiểm thử xác nhận triển khai"
+        ],
+        "en": [
+         "1. Static analysis",
+         "2. System testing",
+         "3. User acceptance testing",
+         "4. Implementation validation testing"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử tĩnh (rà soát và phân tích tĩnh mã nguồn, tài liệu) có thể thực hiện rất sớm, trước cả khi có thể thực thi động.",
+         "Sai! Diễn ra muộn hơn trong quá trình phát triển.",
+         "Sai! Diễn ra gần thời điểm phát hành.",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Static testing (reviews and static analysis of code/docs) can be performed very early before dynamic execution is even possible.",
+         "Incorrect! Occurs later in development.",
+         "Incorrect! Occurs near release.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "11",
+       "question": {
+        "vi": "Một lợi ích tiềm năng khi sử dụng công cụ tự động hóa kiểm thử là gì?",
+        "en": "What is one potential benefit of using a test automation tool?"
+       },
+       "options": {
+        "vi": [
+         "1. Chất lượng báo cáo khuyết tật sẽ được cải thiện",
+         "2. Dễ dàng truy cập số liệu thống kê về tiến độ kiểm thử",
+         "3. Không cần dung lượng đĩa để theo dõi các phiên bản của artifact kiểm thử",
+         "4. Giảm lưu lượng mạng được tạo ra"
+        ],
+        "en": [
+         "1. The quality of defects will improve",
+         "2. Ease of access to statistics about test progress",
+         "3. Disk space is not required to track versions of test artifacts",
+         "4. Less network traffic generated"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Công cụ không tự nhiên cải thiện cách viết báo cáo khuyết tật.",
+         "Đúng! Các công cụ quản lý và thực thi tự động tổng hợp sẵn các chỉ số, xu hướng thực thi và số liệu tiến độ.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Tools don't inherently improve defect writing.",
+         "Correct! Automated management and execution tools automatically aggregate metrics, execution trends, and progress statistics.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "12",
+       "question": {
+        "vi": "Yếu tố then chốt nào quyết định sự thành công của việc rà soát sản phẩm công việc?",
+        "en": "Which of the following is a key factor in the success of a work product review?"
+       },
+       "options": {
+        "vi": [
+         "1. Giới hạn số lượng khuyết tật được phát hiện",
+         "2. Xác định mục tiêu rõ ràng cho buổi rà soát",
+         "3. Gắn việc rà soát với đánh giá hiệu suất",
+         "4. Mời tham gia tự do mà không phân vai trò người tham gia"
+        ],
+        "en": [
+         "1. Limit the number of defects found",
+         "2. Define clear objectives for the review",
+         "3. Couple it to performance reviews",
+         "4. Open invitation without participant roles"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Có mục tiêu rõ ràng và cụ thể cho buổi rà soát giúp người tham gia tập trung vào các mục tiêu cần đạt.",
+         "Sai! Gắn rà soát kỹ thuật với đánh giá cá nhân tạo ra tâm lý đối đầu và thiếu hợp tác.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! Having well-defined, clear objectives for the review ensures participants focus on specific goals.",
+         "Incorrect! Linking technical reviews to personal evaluations creates hostility.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "13",
+       "question": {
+        "vi": "Kết quả mong đợi của ca kiểm thử nên được xác định khi nào?",
+        "en": "When should the expected results of a test case be defined?"
+       },
+       "options": {
+        "vi": [
+         "1. Khi viết ca kiểm thử, trước khi thực thi",
+         "2. Khi thực thi ca kiểm thử",
+         "3. Khi đánh giá rủi ro",
+         "4. Khi xác định điều kiện kiểm thử"
+        ],
+        "en": [
+         "1. When the test case is written, prior to execution",
+         "2. When the test case is executed",
+         "3. When the risk is assessed",
+         "4. When the test condition is identified"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kết quả mong đợi phải được xác định trước trong giai đoạn thiết kế kiểm thử để tránh thiên kiến xác nhận (confirmation bias) khi thực thi.",
+         "Sai! Nếu xác định trong lúc thực thi sẽ dẫn đến việc chấp nhận kết quả thực tế là đúng.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Expected results must be defined in advance during test design to avoid confirmation bias during test execution.",
+         "Incorrect! Defining them during execution leads to accepting actual output as correct.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "14",
+       "question": {
+        "vi": "Kỹ thuật kiểm thử hộp đen nào tập trung bao phủ mọi tổ hợp của các điều kiện kích hoạt?",
+        "en": "Which of the following black-box testing techniques focuses on covering all combinations of triggering conditions?"
+       },
+       "options": {
+        "vi": [
+         "1. Kiểm thử chuyển trạng thái",
+         "2. Phân vùng tương đương",
+         "3. Phân tích giá trị biên",
+         "4. Kiểm thử bảng quyết định"
+        ],
+        "en": [
+         "1. State transition testing",
+         "2. Equivalence partitioning",
+         "3. Boundary value analysis",
+         "4. Decision table testing"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tập trung vào các thay đổi trạng thái dựa trên đầu vào.",
+         "Sai! Tập trung vào các tập phân vùng dữ liệu đầu vào.",
+         "Sai! Tập trung vào các điều kiện biên.",
+         "Đúng! Bảng quyết định kết hợp nhiều điều kiện đầu vào và quy tắc nghiệp vụ để kiểm tra các tổ hợp đầu vào phức tạp."
+        ],
+        "en": [
+         "Incorrect! Focuses on state changes based on inputs.",
+         "Incorrect! Focuses on input data partition sets.",
+         "Incorrect! Focuses on edge conditions.",
+         "Correct! Decision tables combine various input conditions and business rules to verify complex combinations of inputs."
+        ]
+       }
+      },
+      {
+       "id": "15",
+       "question": {
+        "vi": "Ca sử dụng (use case) mô tả điều gì?",
+        "en": "What do use cases describe?"
+       },
+       "options": {
+        "vi": [
+         "1. Luồng quy trình nghiệp vụ",
+         "2. Luồng dữ liệu",
+         "3. Luồng điều khiển",
+         "4. Luồng mã nguồn"
+        ],
+        "en": [
+         "1. Process flows",
+         "2. Data flows",
+         "3. Control flows",
+         "4. Code flows"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Use case mô tả tương tác giữa tác nhân (actor) và hệ thống, thể hiện các luồng quy trình vận hành nghiệp vụ.",
+         "Sai!",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Use cases describe interactions between actors and the system, representing business operational process flows.",
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "16",
+       "question": {
+        "vi": "Nếu bạn sử dụng một kỹ thuật kiểm thử để tìm các ca kiểm thử bị bỏ sót khi đã áp dụng các kỹ thuật kiểm thử chính thức, bạn đang thực hiện loại thiết kế kiểm thử nào?",
+        "en": "If you are using a testing technique to identify test cases that were missed when you applied formal testing techniques, what type of test design are you doing?"
+       },
+       "options": {
+        "vi": [
+         "1. Dựa trên kinh nghiệm",
+         "2. Không chính thức",
+         "3. Dựa trên khuyết tật",
+         "4. Ad hoc"
+        ],
+        "en": [
+         "1. Experience-based",
+         "2. Informal",
+         "3. Defect-based",
+         "4. Ad hoc"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử dựa trên kinh nghiệm (ví dụ kiểm thử khám phá hoặc đoán lỗi) tận dụng trực giác của người kiểm thử để bổ sung cho các kỹ thuật chính thức và phát hiện các trường hợp bị bỏ sót.",
+         "Sai!",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Experience-based testing (e.g., exploratory or error guessing) leverages tester intuition to complement formal techniques and catch missed cases.",
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "17",
+       "question": {
+        "vi": "Nếu bạn cần đạt một mức độ bao phủ mã nguồn nhất định cho sản phẩm phần mềm mà nhóm đang kiểm thử, bạn nên sử dụng loại kiểm thử nào?",
+        "en": "If you need to attain a certain level of code coverage for a particular software product your team is testing, what type of testing should you use?"
+       },
+       "options": {
+        "vi": [
+         "1. Dựa trên đặc tả",
+         "2. Dựa trên cấu trúc",
+         "3. Dựa trên kinh nghiệm",
+         "4. Dựa trên khuyết tật"
+        ],
+        "en": [
+         "1. Specification-based",
+         "2. Structure-based",
+         "3. Experience-based",
+         "4. Defect-based"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là kỹ thuật hộp đen dựa trên yêu cầu.",
+         "Đúng! Kỹ thuật kiểm thử dựa trên cấu trúc (hộp trắng) trực tiếp đo lường độ bao phủ mã nội bộ, như độ bao phủ câu lệnh hoặc quyết định.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Black-box techniques derived from requirements.",
+         "Correct! Structure-based (white-box) testing techniques directly measure internal code coverage metrics (like statement or decision coverage).",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "18",
+       "question": {
+        "vi": "Nhiệm vụ chính của người kiểm thử trong giai đoạn lập kế hoạch và triển khai kiểm thử là gì?",
+        "en": "Which of the following is a primary task of a Tester during test planning and implementation?"
+       },
+       "options": {
+        "vi": [
+         "1. Phối hợp chiến lược kiểm thử với quản lý dự án",
+         "2. Xác định những kiểm thử nào nên tự động hóa",
+         "3. Thu thập và chuẩn bị dữ liệu dùng cho kiểm thử",
+         "4. Dùng kết quả kiểm thử để định hướng kế hoạch sau này"
+        ],
+        "en": [
+         "1. Coordinate the testing strategy with project managers",
+         "2. Determine what tests should be automated",
+         "3. Acquire and prepare data to be used for testing",
+         "4. Use test results to guide future planning"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là nhiệm vụ quản lý kiểm thử.",
+         "Sai! Đây là nhiệm vụ của quản lý kiểm thử hoặc kiến trúc sư.",
+         "Đúng! Người kiểm thử trực tiếp thiết lập dữ liệu kiểm thử, môi trường kiểm thử và các kịch bản kiểm thử.",
+         "Sai! Đây là nhiệm vụ của trưởng nhóm kiểm thử."
+        ],
+        "en": [
+         "Incorrect! Test Management task.",
+         "Incorrect! Test Management/Architect task.",
+         "Correct! Testers directly set up test data, test environments, and test scripts.",
+         "Incorrect! Test Manager task."
+        ]
+       }
+      },
+      {
+       "id": "19",
+       "question": {
+        "vi": "Lịch thực thi kiểm thử nên được chốt vào thời điểm nào trong dự án?",
+        "en": "At what point in the project should the test execution schedule be finalized?"
+       },
+       "options": {
+        "vi": [
+         "1. Trong giai đoạn lập kế hoạch kiểm thử",
+         "2. Trong giai đoạn phân tích và thiết kế kiểm thử",
+         "3. Trong giai đoạn triển khai kiểm thử và chuẩn bị thực thi",
+         "4. Trong giai đoạn thực thi kiểm thử"
+        ],
+        "en": [
+         "1. During test planning",
+         "2. During test analysis and design",
+         "3. During test implementation and execution setup",
+         "4. During test execution"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Lịch ở mức tổng quát được lập tại giai đoạn này.",
+         "Sai!",
+         "Đúng! Các ca kiểm thử được sắp xếp thành quy trình thực thi và lên lịch trong giai đoạn triển khai kiểm thử.",
+         "Sai! Lúc này đã quá muộn."
+        ],
+        "en": [
+         "Incorrect! High-level schedule created here.",
+         "Incorrect!",
+         "Correct! Test cases are ordered into test execution procedures and scheduled during test implementation.",
+         "Incorrect! Too late."
+        ]
+       }
+      },
+      {
+       "id": "20",
+       "question": {
+        "vi": "Hoạt động nào sau đây là một phần của lập kế hoạch kiểm thử?",
+        "en": "Which of the following activities is part of test planning?"
+       },
+       "options": {
+        "vi": [
+         "1. Xây dựng cách tiếp cận kiểm thử",
+         "2. Định nghĩa chiến lược kiểm thử",
+         "3. Lập lịch cho các công việc phân tích và thiết kế kiểm thử",
+         "4. Ước lượng kiểm thử"
+        ],
+        "en": [
+         "1. Test approach formulation",
+         "2. Test strategy definition",
+         "3. Scheduling test analysis and design tasks",
+         "4. Test estimation"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thuộc cấp độ chiến lược.",
+         "Sai! Thuộc cấp độ tổ chức.",
+         "Đúng! Lập lịch cho các hoạt động phân tích, thiết kế và thực thi cụ thể là một nhiệm vụ chính của lập kế hoạch kiểm thử.",
+         "Sai! Đây là đầu vào của lập kế hoạch."
+        ],
+        "en": [
+         "Incorrect! Strategy level.",
+         "Incorrect! Organizational level.",
+         "Correct! Scheduling specific analysis, design, and execution activities is a primary task of test planning.",
+         "Incorrect! An input to planning."
+        ]
+       }
+      },
+      {
+       "id": "21",
+       "question": {
+        "vi": "Nếu dự án sử dụng các lập trình viên có tay nghề cao và nhiều kinh nghiệm, ước lượng kiểm thử bị ảnh hưởng như thế nào?",
+        "en": "If the project is using highly skilled and experienced developers, how is test estimation affected?"
+       },
+       "options": {
+        "vi": [
+         "1. Chiến lược kiểm thử thay đổi hoàn toàn",
+         "2. Ước lượng kiểm thử có thể giảm do tỷ lệ khuyết tật dự kiến ở các bản build đầu tiên thấp hơn",
+         "3. Cấu trúc báo cáo kiểm thử thay đổi",
+         "4. Tự động hóa kiểm thử đòi hỏi thêm công sức"
+        ],
+        "en": [
+         "1. The test strategy changes completely",
+         "2. The test estimate may be reduced due to lower expected defect rates in initial builds",
+         "3. The test reporting structure changes",
+         "4. The test automation requires extra effort"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Lập trình viên có tay nghề cao thường tạo ra mã nguồn chất lượng hơn ngay từ đầu, nên ước lượng giảm công sức gỡ lỗi và kiểm thử lại.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! Highly skilled developers typically produce higher-quality initial code, reducing debugging and re-test effort in estimates.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "22",
+       "question": {
+        "vi": "Phương pháp ước lượng kiểm thử nào sau đây dựa trên số liệu từ dữ liệu lịch sử của các dự án tương tự?",
+        "en": "Which of the following test estimation approaches is based on metrics from historical data of similar projects?"
+       },
+       "options": {
+        "vi": [
+         "1. Dựa trên rủi ro",
+         "2. Dựa trên giá trị",
+         "3. Dựa trên chuyên gia",
+         "4. Dựa trên số liệu (Metrics-based)"
+        ],
+        "en": [
+         "1. Risk-based",
+         "2. Value-based",
+         "3. Expert-based",
+         "4. Metrics-based"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Sai!",
+         "Sai! Dựa vào ý kiến chủ quan của chuyên gia.",
+         "Đúng! Ước lượng dựa trên số liệu tính nỗ lực kiểm thử từ các chỉ số lịch sử của dự án trước đó (ví dụ: số khuyết tật/KLOC, thời gian thực thi trung bình của một ca kiểm thử)."
+        ],
+        "en": [
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect! Relies on subjective expert opinion.",
+         "Correct! Metrics-based estimation calculates testing effort based on historical metrics from past projects (e.g., defects/KLOC, average test case execution time)."
+        ]
+       }
+      },
+      {
+       "id": "23",
+       "question": {
+        "vi": "Tiêu chí sau đây phù hợp với mức kiểm thử nào?\n\"Không còn khuyết tật mức ưu tiên 1, 2 hoặc 3 nào ở trạng thái mở, và mọi khuyết tật mức ưu tiên 4 phải có phương án khắc phục tạm thời được ghi nhận đầy đủ và được phía nghiệp vụ chấp nhận.\"",
+        "en": "For what level of testing is the following criterion appropriate?\n\"No priority 1, 2, or 3 defects are open and all priority 4 defects must have a documented workaround and are accepted by the business.\""
+       },
+       "options": {
+        "vi": [
+         "1. Tiêu chí thoát kiểm thử đơn vị",
+         "2. Tiêu chí vào kiểm thử tích hợp",
+         "3. Tiêu chí thoát kiểm thử tích hợp",
+         "4. Tiêu chí thoát kiểm thử hệ thống"
+        ],
+        "en": [
+         "1. Exit from unit testing",
+         "2. Entrance to integration testing",
+         "3. Exit from integration testing",
+         "4. Exit from system testing"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Sai!",
+         "Sai!",
+         "Đúng! Tiêu chí thoát của kiểm thử hệ thống thường yêu cầu khắc phục các khuyết tật nghiêm trọng, còn các khuyết tật ưu tiên thấp đang mở phải có phương án khắc phục được phía nghiệp vụ chấp nhận."
+        ],
+        "en": [
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect!",
+         "Correct! System testing exit criteria frequently mandate that critical defects are fixed and low-priority open defects have accepted business workarounds."
+        ]
+       }
+      },
+      {
+       "id": "24",
+       "question": {
+        "vi": "Nếu bạn muốn theo dõi toàn bộ các thay đổi qua các phiên bản testware, bạn nên triển khai điều gì?",
+        "en": "If you want to track all changes to versions of your testware, what should you implement?"
+       },
+       "options": {
+        "vi": [
+         "1. Kiểm soát trình theo dõi (Tracker control)",
+         "2. Quản lý cấu hình (Configuration management)",
+         "3. Kiểm soát kiểm thử (Test control)",
+         "4. Báo cáo kiểm thử (Test reporting)"
+        ],
+        "en": [
+         "1. Tracker control",
+         "2. Configuration management",
+         "3. Test control",
+         "4. Test reporting"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Quản lý cấu hình đảm bảo mọi thành phần của testware (script, kế hoạch kiểm thử, bộ dữ liệu) đều được gán phiên bản, có thể truy vết và được kiểm soát.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! Configuration management ensures all items of testware (scripts, test plans, datasets) are versioned, traceable, and controlled.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "25",
+       "question": {
+        "vi": "Trong các phương án sau, đâu là một rủi ro dự án có thể đe dọa mục tiêu của dự án?",
+        "en": "Which of the following is a project risk that could threaten project objectives?"
+       },
+       "options": {
+        "vi": [
+         "1. Phần mềm không phát hiện được việc người dùng chọn một luồng công việc không hợp lệ",
+         "2. Quá trình chuyển đổi dữ liệu bị lỗi do định dạng dữ liệu không mong đợi",
+         "3. Môi trường kiểm thử chưa sẵn sàng đúng thời hạn",
+         "4. Phần mềm có một số vấn đề về khả năng sử dụng"
+        ],
+        "en": [
+         "1. The software fails to detect the selection of an invalid workflow path by a user",
+         "2. A data conversion is failing because of an unexpected data format",
+         "3. The test environment is not ready on time",
+         "4. There are several usability issues in the software"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là rủi ro sản phẩm.",
+         "Sai! Đây là rủi ro sản phẩm.",
+         "Đúng! Môi trường không sẵn sàng là rủi ro dự án điển hình, ảnh hưởng trực tiếp đến tiến độ và nguồn lực bàn giao của dự án.",
+         "Sai! Đây là rủi ro sản phẩm."
+        ],
+        "en": [
+         "Incorrect! Product risk.",
+         "Incorrect! Product risk.",
+         "Correct! Environmental unavailability is a classic project risk impacting project delivery schedules and resources.",
+         "Incorrect! Product risk."
+        ]
+       }
+      },
+      {
+       "id": "26",
+       "question": {
+        "vi": "Cách tiếp cận kiểm thử dựa trên rủi ro có thể giúp xác định điều gì?",
+        "en": "What can a risk-based approach to testing help identify?"
+       },
+       "options": {
+        "vi": [
+         "1. Các mức quyền truy cập hệ thống cần cấp cho người kiểm thử",
+         "2. Các kỹ thuật kiểm thử phù hợp và trọng tâm để phân bổ nỗ lực kiểm thử",
+         "3. Vai trò của trưởng nhóm kiểm thử trong dự án",
+         "4. Trách nhiệm đối với các sự cố xảy ra trên môi trường production"
+        ],
+        "en": [
+         "1. Levels of system access to provide to testers",
+         "2. Appropriate testing techniques and focus areas to allocate testing effort",
+         "3. Role of the test lead for the project",
+         "4. Responsibility for failures that occur in production"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Kiểm thử dựa trên rủi ro ưu tiên các khu vực có rủi ro cao, từ đó định hướng nơi cần tập trung nỗ lực kiểm thử và kỹ thuật nào nên áp dụng.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! Risk-based testing prioritizes high-risk areas, guiding where to focus testing effort and which techniques to employ.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "27",
+       "question": {
+        "vi": "Trong báo cáo sự cố (incident report), thuộc tính nào cho biết mức độ khẩn cấp hoặc mức độ ưu tiên kinh doanh của việc khắc phục khuyết tật?",
+        "en": "In an incident report, what attribute indicates the urgency or business priority of fixing the defect?"
+       },
+       "options": {
+        "vi": [
+         "1. Mức độ nghiêm trọng (Severity)",
+         "2. Rủi ro (Risk)",
+         "3. Mức độ ưu tiên (Priority)",
+         "4. Tác động (Impact)"
+        ],
+        "en": [
+         "1. Severity",
+         "2. Risk",
+         "3. Priority",
+         "4. Impact"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thuộc tính này đo lường tác động kỹ thuật lên hành vi của hệ thống.",
+         "Sai!",
+         "Đúng! Mức độ ưu tiên cho biết mức độ khẩn cấp cần khắc phục một sự cố hoặc khuyết tật.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Measures technical impact on system behavior.",
+         "Incorrect!",
+         "Correct! Priority indicates the degree of urgency to fix an incident or defect.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "28",
+       "question": {
+        "vi": "Công cụ nào sau đây phù hợp nhất để quản lý khuyết tật xuyên suốt vòng đời phần mềm?",
+        "en": "Which of the following tools would be most appropriate for managing defects throughout the software lifecycle?"
+       },
+       "options": {
+        "vi": [
+         "1. Công cụ quản lý cấu hình",
+         "2. Công cụ quản lý yêu cầu",
+         "3. Công cụ quản lý lỗi (Failure management tools)",
+         "4. Công cụ quản lý sự cố (Incident management tools)"
+        ],
+        "en": [
+         "1. Configuration management tools",
+         "2. Requirements management tools",
+         "3. Failure management tools",
+         "4. Incident management tools"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Công cụ này dùng để quản lý phiên bản.",
+         "Sai! Công cụ này dùng để quản lý yêu cầu.",
+         "Sai!",
+         "Đúng! Công cụ quản lý sự cố (hệ thống theo dõi khuyết tật) ghi nhận, theo dõi và quản lý các trạng thái trong vòng đời của khuyết tật."
+        ],
+        "en": [
+         "Incorrect! Manage versioning.",
+         "Incorrect! Manage requirements.",
+         "Incorrect!",
+         "Correct! Incident management tools (defect tracking systems) record, track, and manage defect lifecycle states."
+        ]
+       }
+      },
+      {
+       "id": "29",
+       "question": {
+        "vi": "Phát biểu nào sau đây TRÁI NGƯỢC với các nguyên tắc kiểm thử chuẩn của ISTQB?",
+        "en": "Which of the following statements is CONTRARY to standard ISTQB testing principles?"
+       },
+       "options": {
+        "vi": [
+         "1. Kiểm thử có thể cho thấy khuyết tật đang tồn tại, nhưng không thể chứng minh rằng không còn khuyết tật nào.",
+         "2. Kiểm thử vét cạn là khả thi khi sử dụng phân tích rủi ro.",
+         "3. Để phát hiện khuyết tật sớm, các hoạt động kiểm thử cần bắt đầu càng sớm càng tốt trong vòng đời phát triển phần mềm.",
+         "4. Tìm và sửa khuyết tật sẽ không có ích nếu hệ thống được xây dựng không sử dụng được và không đáp ứng nhu cầu người dùng."
+        ],
+        "en": [
+         "1. Testing can show that defects are present, but cannot prove that there are no defects.",
+         "2. Exhaustive testing is feasible when risk analysis is used.",
+         "3. To find defects early, testing activities shall start as early as possible in the software development lifecycle.",
+         "4. Finding and fixing defects does not help if the system built is unusable and does not fulfill user needs."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là nguyên tắc đúng.",
+         "Đúng (trái với nguyên tắc)! Nguyên tắc số 2 nêu rằng 'kiểm thử vét cạn là không khả thi', trừ các trường hợp rất đơn giản.",
+         "Sai! Đây là nguyên tắc đúng.",
+         "Sai! Đây là nguyên tắc đúng (ngộ nhận về việc không có lỗi)."
+        ],
+        "en": [
+         "Incorrect! True principle.",
+         "Correct (Contradicts principle)! Principle #2 states: 'Exhaustive testing is impossible' except for trivial cases.",
+         "Incorrect! True principle.",
+         "Incorrect! True principle (Absence-of-errors fallacy)."
+        ]
+       }
+      },
+      {
+       "id": "30",
+       "question": {
+        "vi": "Nếu lặp đi lặp lại cùng một bộ ca kiểm thử, cuối cùng bộ ca đó sẽ không còn tìm thấy khuyết tật mới nào. Nguyên tắc kiểm thử nào mô tả hiện tượng này?",
+        "en": "If the same tests are repeated over and over again, eventually the same set of test cases will no longer find any new defects. Which testing principle describes this phenomenon?"
+       },
+       "options": {
+        "vi": [
+         "1. Nghịch lý thuốc trừ sâu (Pesticide paradox)",
+         "2. Khuyết tật tập trung (Defect clustering)",
+         "3. Ngộ nhận không có lỗi (Absence-of-errors fallacy)",
+         "4. Kiểm thử sớm (Early testing)"
+        ],
+        "en": [
+         "1. Pesticide paradox",
+         "2. Defect clustering",
+         "3. Absence-of-errors fallacy",
+         "4. Early testing"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Nghịch lý thuốc trừ sâu cho rằng việc lặp lại các ca kiểm thử giống nhau sẽ làm giảm dần khả năng phát hiện khuyết tật, do đó cần cập nhật ca kiểm thử định kỳ.",
+         "Sai! Một số ít module chứa phần lớn khuyết tật.",
+         "Sai! Sản phẩm không sử dụng được dù không có khuyết tật nào.",
+         "Sai! Đây là việc kiểm thử sớm trong vòng đời."
+        ],
+        "en": [
+         "Correct! The Pesticide Paradox states that repeating identical tests over time leads to diminishing defect detection returns, requiring test cases to be periodically updated.",
+         "Incorrect! Small number of modules contain most defects.",
+         "Incorrect! Unusable product despite zero defects.",
+         "Incorrect! Testing early in the lifecycle."
+        ]
+       }
+      },
+      {
+       "id": "31",
+       "question": {
+        "vi": "Trong quy trình rà soát (review), ở hoạt động nào người rà soát đánh giá sản phẩm công việc và ghi nhận các khuyết tật tiềm ẩn, khuyến nghị và câu hỏi?",
+        "en": "In which review process activity are reviewers evaluating the work product and recording potential defects, recommendations, and questions?"
+       },
+       "options": {
+        "vi": [
+         "1. Khắc phục và báo cáo",
+         "2. Rà soát cá nhân (Individual review)",
+         "3. Lập kế hoạch",
+         "4. Truyền đạt và phân tích vấn đề"
+        ],
+        "en": [
+         "1. Fixing and reporting",
+         "2. Individual review",
+         "3. Planning",
+         "4. Issue communication and analysis"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Trong giai đoạn rà soát cá nhân (chuẩn bị cá nhân), người rà soát đọc sản phẩm công việc một cách độc lập để xác định và ghi lại các khuyết tật tiềm ẩn.",
+         "Sai!",
+         "Sai! Đây là giai đoạn họp và thảo luận."
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! During individual review (individual preparation), reviewers read the work product independently to identify and document candidate defects.",
+         "Incorrect!",
+         "Incorrect! Meeting/discussion phase."
+        ]
+       }
+      },
+      {
+       "id": "32",
+       "question": {
+        "vi": "Nếu bạn đang áp dụng kiểm thử dựa trên rủi ro, bạn đang sử dụng loại chiến lược/cách tiếp cận kiểm thử nào?",
+        "en": "If you are applying risk-based testing, which category of test strategy/approach are you using?"
+       },
+       "options": {
+        "vi": [
+         "1. Phân tích (Analytical)",
+         "2. Có phương pháp (Methodical)",
+         "3. Theo quy định (Regulatory)",
+         "4. Dựa trên mô hình (Model-based)"
+        ],
+        "en": [
+         "1. Analytical",
+         "2. Methodical",
+         "3. Regulatory",
+         "4. Model-based"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử dựa trên rủi ro là một chiến lược kiểm thử kiểu Analytical điển hình (kiểm thử dựa trên phân tích các yếu tố rủi ro).",
+         "Sai! Cách này sử dụng các checklist hoặc danh sách lỗi có cấu trúc.",
+         "Sai! Cách này được thúc đẩy bởi yêu cầu tuân thủ pháp lý.",
+         "Sai! Cách này sử dụng các mô hình hình thức như sơ đồ chuyển trạng thái."
+        ],
+        "en": [
+         "Correct! Risk-based testing is a classic Analytical test strategy (testing based on analysis of risk factors).",
+         "Incorrect! Uses structured checklists/error lists.",
+         "Incorrect! Driven by legal compliance.",
+         "Incorrect! Uses formal models like state diagrams."
+        ]
+       }
+      },
+      {
+       "id": "33",
+       "question": {
+        "vi": "Trong các loại rà soát chính thức hoặc không chính thức được ISTQB công nhận, đâu KHÔNG phải là một loại?",
+        "en": "Which of the following is NOT one of the recognized formal or informal review types in ISTQB?"
+       },
+       "options": {
+        "vi": [
+         "1. Rà soát không chính thức (Informal review)",
+         "2. Đi qua (Walkthrough)",
+         "3. Thanh tra (Inspection)",
+         "4. Rà soát hồi quy (Regression review)"
+        ],
+        "en": [
+         "1. Informal review",
+         "2. Walkthrough",
+         "3. Inspection",
+         "4. Regression review"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là loại rà soát chuẩn.",
+         "Sai! Đây là loại rà soát chuẩn.",
+         "Sai! Đây là loại rà soát chuẩn.",
+         "Đúng! 'Regression review' không phải là loại rà soát chuẩn trong ISTQB (các loại chuẩn gồm Informal, Walkthrough, Technical Review và Inspection)."
+        ],
+        "en": [
+         "Incorrect! Standard review type.",
+         "Incorrect! Standard review type.",
+         "Incorrect! Standard review type.",
+         "Correct! 'Regression review' is not a standard review type in ISTQB (standard types are Informal, Walkthrough, Technical Review, and Inspection)."
+        ]
+       }
+      },
+      {
+       "id": "34",
+       "question": {
+        "vi": "Một mục tiêu chính của kiểm thử trong các hoạt động Phát triển, Bảo trì và Vận hành phần mềm là gì?",
+        "en": "What is a primary objective of testing in Software Development, Maintenance, and Operations?"
+       },
+       "options": {
+        "vi": [
+         "1. Kiểm thử có thể được sử dụng để đánh giá và đo lường mức chất lượng",
+         "2. Kiểm thử đảm bảo mã nguồn không có lỗi cú pháp",
+         "3. Kiểm thử trực tiếp sửa các khuyết tật trong mã nguồn",
+         "4. Kiểm thử chứng minh phần mềm hoàn toàn không có lỗi"
+        ],
+        "en": [
+         "1. Testing can be used to assess and evaluate quality levels",
+         "2. Testing ensures that the code contains no syntax errors",
+         "3. Testing directly fixes source code defects",
+         "4. Testing proves that software is completely error-free"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Một mục tiêu quan trọng của kiểm thử là đo lường chất lượng phần mềm và đánh giá mức độ sẵn sàng của hệ thống.",
+         "Sai!",
+         "Sai! Gỡ lỗi (debugging) mới sửa khuyết tật; kiểm thử chỉ phát hiện ra chúng.",
+         "Sai! Kiểm thử cho thấy sự tồn tại của khuyết tật, không chứng minh được sự vắng mặt của khuyết tật."
+        ],
+        "en": [
+         "Correct! One major objective of testing is to measure software quality and evaluate system readiness.",
+         "Incorrect!",
+         "Incorrect! Debugging fixes defects, testing finds them.",
+         "Incorrect! Testing shows presence of defects, not absence."
+        ]
+       }
+      },
+      {
+       "id": "35",
+       "question": {
+        "vi": "Trong một buổi rà soát chính thức (formal review), phát biểu nào mô tả đúng vai trò của Người điều phối (Facilitator/Moderator)?",
+        "en": "In a formal review, which statement describes the role of the Facilitator (Moderator)?"
+       },
+       "options": {
+        "vi": [
+         "1. Xác định các khuyết tật tiềm ẩn trong sản phẩm công việc được rà soát",
+         "2. Thực hiện các quyết định kiểm soát của quản lý",
+         "3. Hòa giải, đảm bảo cuộc họp hiệu quả và dẫn dắt các thảo luận rà soát",
+         "4. Sửa các khuyết tật trong sản phẩm công việc được rà soát"
+        ],
+        "en": [
+         "1. Identify potential defects in the work product under review",
+         "2. Executes management control decisions",
+         "3. Mediates, ensures effective meetings, and leads the review discussions",
+         "4. Fixes defects in the work product under review"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là vai trò của người rà soát.",
+         "Sai! Đây là vai trò của quản lý.",
+         "Đúng! Người điều phối dẫn dắt cuộc họp rà soát, hòa giải các thảo luận và giữ cho cuộc họp đi đúng hướng.",
+         "Sai! Đây là vai trò của tác giả."
+        ],
+        "en": [
+         "Incorrect! Reviewer role.",
+         "Incorrect! Management role.",
+         "Correct! The facilitator/moderator leads the review meeting, mediates discussions, and keeps the meeting on track.",
+         "Incorrect! Author role."
+        ]
+       }
+      },
+      {
+       "id": "36",
+       "question": {
+        "vi": "Phát biểu nào sau đây mô tả đúng việc áp dụng ca kiểm thử bằng bảng quyết định (decision table)?",
+        "en": "Which of the following describes a valid decision table test case application?"
+       },
+       "options": {
+        "vi": [
+         "1. Đánh giá các tổ hợp của điều kiện boolean hoặc điều kiện rời rạc để xác định các quy tắc kết quả nghiệp vụ",
+         "2. Tính giá trị biên tuyến tính cho các số nguyên liên tục",
+         "3. Kiểm thử các đường thực thi câu lệnh trong mã nguồn",
+         "4. Đo độ trễ phản hồi của API"
+        ],
+        "en": [
+         "1. Evaluating combinations of boolean or discrete conditions to determine business outcome rules",
+         "2. Calculating linear boundary values for continuous integers",
+         "3. Testing code statement execution paths",
+         "4. Measuring API response latency"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Bảng quyết định ánh xạ có hệ thống các tổ hợp quy tắc của đầu vào rời rạc tới kết quả mong đợi.",
+         "Sai! Đây là phân tích giá trị biên (Boundary Value Analysis).",
+         "Sai! Đây là kiểm thử hộp trắng (White-box).",
+         "Sai! Đây là kiểm thử hiệu năng (Performance testing)."
+        ],
+        "en": [
+         "Correct! Decision tables specifically systematically map out rule combinations of discrete inputs to expected outcomes.",
+         "Incorrect! Boundary Value Analysis.",
+         "Incorrect! White-box testing.",
+         "Incorrect! Performance testing."
+        ]
+       }
+      },
+      {
+       "id": "37",
+       "question": {
+        "vi": "Các chiến lược/cách tiếp cận kiểm thử nào tương ứng với các mô tả được đưa ra?\n- S: Các cách tiếp cận tuân thủ quy trình (tuân thủ tiêu chuẩn)\n- T: Các cách tiếp cận heuristic (thực thi đồng thời)\n- U: Các cách tiếp cận tham vấn (lắng nghe chuyên gia công nghệ)\n- V: Các cách tiếp cận né tránh hồi quy (tái sử dụng tài liệu kiểm thử)",
+        "en": "Which test strategies/approaches correspond to the descriptions provided?\n- S: Process-compliant approaches (Adheres to standards)\n- T: Heuristic approaches (Runs execution concurrently)\n- U: Consultative approaches (Listens to technology experts)\n- V: Regression-averse approaches (Reuses test material)"
+       },
+       "options": {
+        "vi": [
+         "1. S -> Tuân thủ các tiêu chuẩn đặc thù của ngành; T -> Thực thi đồng thời; U -> Lắng nghe chuyên gia công nghệ; V -> Bao gồm việc tái sử dụng tài liệu kiểm thử hiện có",
+         "2. S -> Bao gồm việc tái sử dụng tài liệu kiểm thử hiện có; T -> Lắng nghe chuyên gia công nghệ",
+         "3. S -> Tuân thủ các tiêu chuẩn ngành; T -> Tái sử dụng tài liệu kiểm thử",
+         "4. S -> Thực thi đồng thời"
+        ],
+        "en": [
+         "1. S -> Adheres to industry-specific standards; T -> Runs execution concurrently; U -> Listens to technology experts; V -> Includes reuse of existing test material",
+         "2. S -> Includes reuse of existing test material; T -> Listens to technology experts",
+         "3. S -> Adheres to industry standards; T -> Reuses test material",
+         "4. S -> Runs execution concurrently"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Cách tiếp cận tuân thủ quy trình bám theo tiêu chuẩn; heuristic bao gồm kiểm thử khám phá (thực thi và đánh giá đồng thời); tham vấn dựa vào ý kiến chuyên gia; né tránh hồi quy tối đa hóa việc tái sử dụng tài liệu kiểm thử.",
+         "Sai!",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Process-compliant adheres to standards; Heuristic includes exploratory testing (concurrent execution/evaluation); Consultative relies on expert advice; Regression-averse maximizes test reuse.",
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "38",
+       "question": {
+        "vi": "Số lượng đường đi độc lập hoặc ca kiểm thử tối thiểu cần có để đạt 100% độ bao phủ câu lệnh trong một đồ thị luồng điều khiển chỉ chứa các đường đi tuyến tính là bao nhiêu?",
+        "en": "What is the minimum number of independent paths or test cases required to achieve 100% statement coverage in a control flow graph containing linear decision paths?"
+       },
+       "options": {
+        "vi": [
+         "1. Một đường đi nếu tất cả câu lệnh nằm trên một chuỗi tuần tự",
+         "2. Tất cả các tổ hợp có thể có của các nhánh",
+         "3. Vô số đường đi",
+         "4. Không có đường đi nào"
+        ],
+        "en": [
+         "1. Single path if all statements lie on a linear sequence",
+         "2. All possible combinations of branches",
+         "3. Infinite paths",
+         "4. Zero paths"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Độ bao phủ câu lệnh yêu cầu thực thi mỗi câu lệnh ít nhất một lần; nếu không có nhánh nào, một đường đi đã bao phủ 100%.",
+         "Sai! Cách này cần thiết cho độ bao phủ nhánh/đường đi.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Statement coverage requires executing every statement at least once; if no branches exist, one path covers 100%.",
+         "Incorrect! Required for branch/path coverage.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "39",
+       "question": {
+        "vi": "Công thức nào biểu diễn độ phức tạp chu trình (Cyclomatic Complexity) V(G), trong đó L = số cạnh, N = số nút, P = số đường đi độc lập?",
+        "en": "Which formula represents Cyclomatic Complexity V(G) where L = edges, N = nodes, and P = independent path?"
+       },
+       "options": {
+        "vi": [
+         "1. L - N + 2P",
+         "2. N - L + 2P",
+         "3. N - L + P",
+         "4. L - N + P"
+        ],
+        "en": [
+         "1. L - N + 2P",
+         "2. N - L + 2P",
+         "3. N - L + P",
+         "4. L - N + P"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Công thức chuẩn của độ phức tạp chu trình là V(G) = E - N + 2P (số cạnh - số nút + 2 × P).",
+         "Sai!",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! The standard formula for Cyclomatic Complexity is V(G) = E - N + 2P (Edges - Nodes + 2 * P).",
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "40",
+       "question": {
+        "vi": "Cần bao nhiêu ca kiểm thử để đạt 100% độ bao phủ 1-switch từ trạng thái X4?",
+        "en": "How many test cases are required to cover 100% 1 - switch coverage respectively from X4?"
+       },
+       "options": {
+        "vi": [
+         "a. 2",
+         "b. 3",
+         "c. 4",
+         "d. 5"
+        ],
+        "en": [
+         "a. 2",
+         "b. 3",
+         "c. 4",
+         "d. 5"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [
+        "content/ctfl/mock-exam/images/3.png"
+       ],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Sai!",
+         "Đúng! Độ bao phủ 1-switch yêu cầu thực thi tất cả các chuỗi hợp lệ gồm hai chuyển trạng thái liên tiếp (S1 -> S2 -> S3), thường mở rộng thành 4 ca kiểm thử tùy thuộc cấu trúc nhánh của cây trạng thái.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Incorrect!",
+         "Correct! 1-switch coverage requires executing all valid sequences of two consecutive state transitions (S1 -> S2 -> S3), which typically expands to 4 test cases depending on state tree branching.",
+         "Incorrect!"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "title": {
+      "vi": "Đề 2",
+      "en": "Exam 2"
+     },
+     "questions": [
+      {
+       "id": "41",
+       "question": {
+        "vi": "Cho bảng quyết định sau: Trong các ca kiểm thử và kết quả mong đợi sau đây, ca nào là HỢP LỆ?",
+        "en": "Given the following decision table: Which of the following test cases and expected results is VALID?"
+       },
+       "options": {
+        "vi": [
+         "a. Người 23 tuổi, nhóm bảo hiểm A Premium, phí là 90 và mức khấu trừ (excess) là 2,500.",
+         "b. Người 51 tuổi, nhóm bảo hiểm C, phí là 70 và mức khấu trừ là 500.",
+         "c. Người 31 tuổi, nhóm bảo hiểm B, phí là 90 và mức khấu trừ là 2,500.",
+         "d. Người 43 tuổi, nhóm bảo hiểm C, phí là 70 và mức khấu trừ là 1,000."
+        ],
+        "en": [
+         "a. 23 year old in insurance class A Premium is 90 and excess is 2,500.",
+         "b. 51 year old in insurance class C Premium is 70 and excess is 500.",
+         "c. 31 year old in insurance class B Premium is 90 and excess is 2,500.",
+         "d. 43 year old in insurance class C Premium is 70 and excess is 1,000."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [
+        "content/ctfl/mock-exam/images/1.png"
+       ],
+       "explain": {
+        "vi": [
+         "Đúng!",
+         "Sai!",
+         "Sai",
+         "Sai!"
+        ],
+        "en": [
+         "Correct!",
+         "Incorrect!",
+         "Incorrect",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "42",
+       "question": {
+        "vi": "Sơ đồ trên biểu diễn các đường đi sau trong mã nguồn: \n A.vwy \n B.vwz \n C.vxy \n D.vxz. \n Tổ hợp đường đi TỐI THIỂU nào cần thiết để đạt độ bao phủ câu lệnh (statement coverage) đầy đủ?",
+        "en": "The above diagram represents the following paths through the code: \n A.vwy \n B.vwz \n C.vxy \n D.vxz. \n What is the MINIMUM combination of paths required to provide full statement coverage?"
+       },
+       "options": {
+        "vi": [
+         "a. A",
+         "b. ABD",
+         "c. ABCD",
+         "d. ACD"
+        ],
+        "en": [
+         "a. A",
+         "b. ABD",
+         "c. ABCD",
+         "d. ACD"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [
+        "content/ctfl/mock-exam/images/2.png"
+       ],
+       "explain": {
+        "vi": [
+         "Sai",
+         "Đúng",
+         "Sai",
+         "Sai"
+        ],
+        "en": [
+         "Incorrect",
+         "Correct",
+         "Incorrect",
+         "Incorrect"
+        ]
+       }
+      }
+     ]
+    }
    ]
   },
   {
@@ -6744,6 +8408,11663 @@ window.ISTQB_DATA = {
          }
         }
        ]
+      }
+     ]
+    }
+   ],
+   "mockExams": [
+    {
+     "num": 1,
+     "title": {
+      "vi": "Đề 1",
+      "en": "Exam 1"
+     },
+     "questions": [
+      {
+       "id": "1",
+       "question": {
+        "vi": "Điều nào sau đây mô tả đúng nhất sự khác biệt chính giữa một hệ thống phần mềm thông thường và một hệ thống dựa trên AI?",
+        "en": "Which of the following best describes a primary difference between a conventional software system and an AI-based system?"
+       },
+       "options": {
+        "vi": [
+         "A. Hệ thống thông thường có tính không xác định (non-deterministic), trong khi hệ thống dựa trên AI luôn cho ra đầu ra giống hệt nhau với cùng đầu vào.",
+         "B. Hệ thống thông thường dựa vào các chỉ dẫn từng bước rõ ràng do lập trình viên viết sẵn, trong khi hệ thống dựa trên AI học các mẫu trực tiếp từ dữ liệu.",
+         "C. Hệ thống dựa trên AI không cần giám sát liên tục sau khi triển khai, trong khi hệ thống thông thường cần giám sát thủ công liên tục.",
+         "D. Hệ thống thông thường tự động thích ứng với những thay đổi trong môi trường vận hành, trong khi hệ thống dựa trên AI hoàn toàn tĩnh."
+        ],
+        "en": [
+         "A. Conventional systems are non-deterministic, whereas AI-based systems always produce identical outputs for given inputs.",
+         "B. Conventional systems rely on explicit step-by-step instructions written by developers, whereas AI-based systems learn patterns directly from data",
+         "C. AI-based systems do not require continuous monitoring after deployment, whereas conventional systems require constant manual oversight.",
+         "D. Conventional systems adapt automatically to changes in their operating environment, whereas AI-based systems remain strictly static"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hệ thống thông thường thường có tính xác định (deterministic), tức là cho cùng một đầu ra với cùng một đầu vào. Hệ thống dựa trên AI có thể không xác định do bản chất học máy và các mô hình xác suất.",
+         "Đúng! Phần mềm thông thường được xây dựng bằng lập trình tường minh, còn hệ thống AI học từ dữ liệu và có thể thích nghi với các mẫu mới mà không cần được lập trình tường minh.",
+         "Sai! Cả hệ thống AI lẫn hệ thống thông thường đều có thể cần giám sát sau khi triển khai, đặc biệt trong các ứng dụng quan trọng. Hệ thống AI cần được giám sát để đảm bảo hoạt động đúng kỳ vọng và phát hiện trôi dạt (drift) trong quá trình học.",
+         "Sai! Hệ thống thông thường thường không tự thích ứng; chúng cần được cập nhật hoặc thay đổi mã nguồn. Hệ thống dựa trên AI có thể thích ứng với môi trường thông qua học và huấn luyện lại, dù điều này có thể cần thêm dữ liệu và sự can thiệp."
+        ],
+        "en": [
+         "Incorrect! Conventional systems are typically deterministic, meaning they produce the same output for a given input. AI-based systems can be non-deterministic due to their learning nature and probabilistic models.",
+         "Correct! Conventional software systems are built using explicit programming, while AI-based systems learn from data and can adapt to new patterns without being explicitly programmed.",
+         "Incorrect! Both AI-based and conventional systems may require monitoring after deployment, especially in critical applications. AI systems may require monitoring to ensure they are performing as expected and to detect any drift in their learning.",
+         "Incorrect! Conventional systems do not typically adapt automatically; they require updates or changes to their code. AI-based systems can adapt to changes in their environment through learning and retraining, although this may require additional data and intervention."
+        ]
+       }
+      },
+      {
+       "id": "2",
+       "question": {
+        "vi": "Phát biểu nào sau đây phản ánh đúng khả năng thích ứng của hệ thống dựa trên AI so với phần mềm thông thường?",
+        "en": "Which statement correctly reflects the adaptability of AI-based systems compared to conventional software?"
+       },
+       "options": {
+        "vi": [
+         "A. Hệ thống thông thường tự động viết lại mã nguồn của chính nó khi gặp dữ liệu chưa từng thấy trong môi trường vận hành.",
+         "B. Hệ thống dựa trên AI có thể liên tục cải thiện hiệu năng thông qua tự học, và đòi hỏi phải giám sát liên tục sự phù hợp với kỳ vọng.",
+         "C. Hệ thống dựa trên AI là tĩnh và chỉ có thể được cập nhật bằng cách sửa trực tiếp các câu lệnh mã nguồn.",
+         "D. Cả hệ thống thông thường và hệ thống dựa trên AI đều có khả năng tự học giống hệt nhau trong môi trường vận hành động."
+        ],
+        "en": [
+         "A. Conventional systems automatically rewrite their own code when encountering unseen data in production.",
+         "B. AI-based systems can continuously improve performance through self-learning, requiring ongoing alignment monitoring.",
+         "C. AI-based systems are static and can only be updated by manually modifying the source code statements.",
+         "D. Both conventional and AI-based systems exhibit identical self-learning capabilities in dynamic operational environments."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hệ thống thông thường không tự viết lại mã nguồn. Chúng cần được cập nhật hoặc chỉnh sửa thủ công để xử lý dữ liệu mới.",
+         "Đúng! Hệ thống dựa trên AI có thể học từ dữ liệu mới và cải thiện hiệu năng theo thời gian, nhưng điều này đòi hỏi phải giám sát liên tục để đảm bảo hệ thống hoạt động như kỳ vọng.",
+         "Sai! Hệ thống dựa trên AI được thiết kế để linh hoạt và có thể thích ứng với dữ liệu mới mà không cần chỉnh sửa mã nguồn thủ công.",
+         "Sai! Hệ thống thông thường không có khả năng tự học, trong khi hệ thống dựa trên AI được thiết kế đặc biệt để học từ dữ liệu."
+        ],
+        "en": [
+         "Incorrect! Conventional systems do not automatically rewrite their own code. They require manual updates or modifications to handle new data.",
+         "Correct! AI-based systems can learn from new data and improve their performance over time, but this requires ongoing monitoring to ensure they are functioning as expected.",
+         "Incorrect! AI-based systems are designed to be dynamic and can adapt to new data without requiring manual code modifications.",
+         "Incorrect! Conventional systems do not have self-learning capabilities, while AI-based systems are specifically designed to learn from data."
+        ]
+       }
+      },
+      {
+       "id": "3",
+       "question": {
+        "vi": "Phát biểu nào sau đây về phổ năng lực của AI là ĐÚNG?",
+        "en": "Which of the following statements regarding the spectrum of AI capabilities is TRUE?"
+       },
+       "options": {
+        "vi": [
+         "A. AI tổng quát (General AI) được triển khai rộng rãi trong các ứng dụng thương mại hiện nay, chẳng hạn nhận diện khuôn mặt và công cụ dịch thuật.",
+         "B. AI tiên phong (Frontier AI) là một lớp của AI tổng quát đã đạt được sự linh hoạt nhận thức tương đương con người trên mọi lĩnh vực.",
+         "C. Tất cả các hệ thống AI đang được triển khai trong môi trường vận hành hiện nay đều được phân loại là AI hẹp (Narrow AI).",
+         "D. Siêu AI (Super AI) đề cập cụ thể đến các hệ thống chuyên gia dựa trên luật hoạt động trong một lĩnh vực nhiệm vụ được xác định rõ."
+        ],
+        "en": [
+         "A. General AI is widely deployed in current commercial applications such as facial recognition and translation tools.",
+         "B. Frontier AI represents a class of General AI that has successfully matched human cognitive versatility across all domains.",
+         "C. All AI-based systems deployed in operational environments today are classified as Narrow AI.",
+         "D. Super AI refers specifically to rule-based expert systems operating within a single well-defined task domain"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! AI tổng quát, có thể thực hiện mọi tác vụ trí tuệ mà con người làm được, vẫn chưa được hiện thực hóa và chưa được triển khai trong các ứng dụng thương mại hiện nay.",
+         "Sai! Frontier AI là một lĩnh vực nghiên cứu đang nổi lên nhưng chưa đạt đến mức AI tổng quát với sự linh hoạt nhận thức tương đương con người.",
+         "Đúng! AI hẹp (còn gọi là Weak AI) được thiết kế để thực hiện các tác vụ cụ thể và là loại AI hiện đang được triển khai trong môi trường vận hành.",
+         "Sai! Siêu AI là một dạng AI giả định, vượt trội trí tuệ con người trên mọi lĩnh vực, chứ không chỉ là các hệ thống chuyên gia dựa trên luật."
+        ],
+        "en": [
+         "Incorrect! General AI, which can perform any intellectual task that a human can, is not yet realized and is not deployed in current commercial applications.",
+         "Incorrect! Frontier AI is an emerging area of research but has not yet achieved the level of General AI that matches human cognitive versatility.",
+         "Correct! Narrow AI, also known as Weak AI, is designed to perform specific tasks and is the type of AI currently deployed in operational environments.",
+         "Incorrect! Super AI refers to a hypothetical form of AI that surpasses human intelligence across all domains, not just rule-based expert systems."
+        ]
+       }
+      },
+      {
+       "id": "4",
+       "question": {
+        "vi": "Một kỹ sư kiểm thử đang xem xét kiến trúc các mô hình học sâu. Loại mạng nơ-ron nào được ghép đúng với lĩnh vực ứng dụng chính của nó?",
+        "en": "A software tester is reviewing deep learning model architectures. Which neural network type is correctly matched with its primary application area?"
+       },
+       "options": {
+        "vi": [
+         "A. Mạng nơ-ron hồi quy (RNN) – Được tối ưu đặc biệt để xử lý các tập dữ liệu hình ảnh dạng lưới 2D.",
+         "B. Mạng nơ-ron tích chập (CNN) – Được thiết kế để nhận diện các mẫu không gian trong các tác vụ nhận dạng hình ảnh và thị giác.",
+         "C. Transformer – Chỉ giới hạn trong bài toán hồi quy một biến số, không có khả năng xử lý tuần tự.",
+         "D. Logic mờ (Fuzzy Logic) – Một kiến trúc học sâu xử lý dữ liệu chuỗi bằng các lớp tích chập."
+        ],
+        "en": [
+         "A. Recurrent Neural Networks (RNN) – Optimized specifically for processing 2D grid-like image datasets.",
+         "B. Convolutional Neural Networks (CNN) – Designed for recognizing spatial patterns in visual and image recognition tasks.",
+         "C. Transformers – Limited exclusively to single-variable numeric regression without sequential capabilities.",
+         "D. Fuzzy Logic – A deep learning architecture that processes sequence data using convolutional layers"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! RNN được tối ưu để xử lý dữ liệu tuần tự, không phải tập dữ liệu hình ảnh 2D.",
+         "Đúng! CNN được thiết kế đặc biệt để xử lý và nhận diện các mẫu không gian trong dữ liệu hình ảnh.",
+         "Sai! Transformer được thiết kế để xử lý dữ liệu tuần tự và đã thành công trong nhiều tác vụ xử lý ngôn ngữ tự nhiên.",
+         "Sai! Logic mờ là một cách tiếp cận khác để xử lý sự không chắc chắn và không phải là một kiến trúc học sâu."
+        ],
+        "en": [
+         "Incorrect! RNNs are optimized for processing sequential data, not 2D image datasets.",
+         "Correct! CNNs are specifically designed for processing and recognizing spatial patterns in visual and image data.",
+         "Incorrect! Transformers are designed for handling sequential data and have been successful in various natural language processing tasks.",
+         "Incorrect! Fuzzy Logic is a different approach to handling uncertainty and is not a deep learning architecture."
+        ]
+       }
+      },
+      {
+       "id": "5",
+       "question": {
+        "vi": "Công nghệ AI nào được đặc trưng bởi việc đánh giá sự thật một phần bằng các hệ số chắc chắn (certainty factor) trong khoảng từ 0 đến 1 để hỗ trợ suy luận trong điều kiện không chắc chắn?",
+        "en": "Which AI technology is characterized by evaluating partial truth using certainty factors between 0 and 1 to support reasoning under uncertainty?"
+       },
+       "options": {
+        "vi": [
+         "A. Hệ chuyên gia (Expert Systems)",
+         "B. Thị giác máy tính (Computer Vision)",
+         "C. Logic mờ (Fuzzy Logic)",
+         "D. Học tăng cường (Reinforcement Learning)"
+        ],
+        "en": [
+         "A. Expert Systems",
+         "B. Computer Vision",
+         "C. Fuzzy Logic",
+         "D. Reinforcement Learning"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hệ chuyên gia sử dụng các cách tiếp cận dựa trên luật để ra quyết định.",
+         "Sai! Thị giác máy tính tập trung vào việc giúp máy móc diễn giải và hiểu thông tin hình ảnh.",
+         "Đúng! Logic mờ đánh giá sự thật một phần bằng các hệ số chắc chắn trong khoảng từ 0 đến 1.",
+         "Sai! Học tăng cường là việc huấn luyện các tác tử (agent) ra quyết định dựa trên phần thưởng và hình phạt."
+        ],
+        "en": [
+         "Incorrect! Expert systems use rule-based approaches for decision-making.",
+         "Incorrect! Computer vision focuses on enabling machines to interpret and understand visual information.",
+         "Correct! Fuzzy logic evaluates partial truth using certainty factors between 0 and 1.",
+         "Incorrect! Reinforcement learning involves training agents to make decisions based on rewards and penalties."
+        ]
+       }
+      },
+      {
+       "id": "6",
+       "question": {
+        "vi": "Câu 6: Mạng đối nghịch tạo sinh (GANs) tạo ra nội dung tổng hợp như thế nào?",
+        "en": "Question 6: How do Generative Adversarial Networks (GANs) produce synthetic content?"
+       },
+       "options": {
+        "vi": [
+         "A. Bằng cách sử dụng cơ chế tự chú ý (self-attention) để tính phân phối xác suất trên các token văn bản.",
+         "B. Bằng cách sử dụng hai mạng nơ-ron cạnh tranh với nhau để tạo ra dữ liệu tổng hợp có độ chân thực cao.",
+         "C. Bằng cách thêm nhiễu một cách có hệ thống vào hình ảnh cho đến khi tạo ra đầu ra xác định theo luật.",
+         "D. Bằng cách truy xuất các bản ghi cơ sở dữ liệu có cấu trúc bên ngoài để bổ sung cho kho tri thức của một hệ chuyên gia tĩnh."
+        ],
+        "en": [
+         "A. By utilizing self-attention mechanisms to calculate probability distributions over textual tokens.",
+         "B. By employing two neural networks operating in competition to generate highly realistic synthetic data.",
+         "C. By systematically adding noise to images until a deterministic rule-based output is created.",
+         "D. By retrieving structured external database records to supplement a static expert system knowledge base"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô tả này thuộc về kiến trúc Transformer.",
+         "Đúng! GAN gồm một bộ sinh (generator) và một bộ phân biệt (discriminator) cạnh tranh với nhau.",
+         "Sai! Mô tả này không phản ánh cơ chế của GAN.",
+         "Sai! Điều này không liên quan đến GAN."
+        ],
+        "en": [
+         "Incorrect! This describes a transformer architecture.",
+         "Correct! GANs consist of a generator and a discriminator network that compete with each other.",
+         "Incorrect! This does not describe the GAN mechanism.",
+         "Incorrect! This is not related to GANs."
+        ]
+       }
+      },
+      {
+       "id": "7",
+       "question": {
+        "vi": "Khi lựa chọn phần cứng cho các hệ thống học máy, lợi thế chính của việc áp dụng lượng tử hóa (số học độ chính xác thấp) là gì?",
+        "en": "When selecting hardware for Machine Learning Systems, what is the main advantage of applying quantization (low-precision arithmetic)?"
+       },
+       "options": {
+        "vi": [
+         "A. Nó tăng độ chính xác của phép tính số học từ số dấu phẩy động 32-bit lên 64-bit.",
+         "B. Nó giảm băng thông tính toán, giảm mức tiêu thụ năng lượng và cho phép xử lý nhanh hơn.",
+         "C. Nó cho phép CPU thay thế GPU trong phép nhân ma trận song song quy mô lớn trên các cụm đám mây hiệu năng cao.",
+         "D. Nó loại bỏ nhu cầu huấn luyện mạng nơ-ron bằng cách chuyển đổi mô hình học sâu thành hệ chuyên gia."
+        ],
+        "en": [
+         "A. It increases the precision of arithmetic calculations from 32-bit to 64-bit floating points.",
+         "B. It reduces computational bandwidth, lowers power consumption, and enables faster processing.",
+         "C. It allows CPUs to replace GPUs for large-scale parallel matrix multiplication in high-performance cloud clusters.",
+         "D. It eliminates the need for neural network training by converting deep learning models into expert systems."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Lượng tử hóa làm giảm độ chính xác, chứ không tăng độ chính xác.",
+         "Đúng! Lượng tử hóa giảm độ rộng bit của trọng số và kích hoạt, dẫn đến giảm bộ nhớ sử dụng và tính toán nhanh hơn.",
+         "Sai! Đây không phải là lợi ích chính của lượng tử hóa.",
+         "Sai! Lượng tử hóa không loại bỏ nhu cầu huấn luyện mô hình."
+        ],
+        "en": [
+         "Incorrect! Quantization reduces precision, not increases it.",
+         "Correct! Quantization decreases the bit width of weights and activations, leading to reduced memory usage and faster computation.",
+         "Incorrect! This is not a primary benefit of quantization.",
+         "Incorrect! Quantization does not eliminate the need for training."
+        ]
+       }
+      },
+      {
+       "id": "8",
+       "question": {
+        "vi": "Kiến trúc phần cứng nào được thiết kế đặc biệt để mô phỏng cấu trúc nơ-ron sinh học thay vì sử dụng kiến trúc máy tính von Neumann truyền thống?",
+        "en": "Which hardware architecture is specifically designed to mimic biological neuronal structures rather than using the traditional von Neumann computer architecture?"
+       },
+       "options": {
+        "vi": [
+         "A. Bộ xử lý trung tâm (CPU)",
+         "B. Mạch tích hợp chuyên dụng (ASIC)",
+         "C. Bộ xử lý nơ-ron hình thái (Neuromorphic Processors)",
+         "D. Bộ xử lý đồ họa (GPU)"
+        ],
+        "en": [
+         "A. Central Processing Units (CPUs)",
+         "B. Application-Specific Integrated Circuits (ASICs)",
+         "C. Neuromorphic Processors",
+         "D. Graphics Processing Units (GPUs)"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! CPU tuân theo kiến trúc von Neumann.",
+         "Sai! ASIC được thiết kế cho các tác vụ cụ thể nhưng không mô phỏng cấu trúc sinh học.",
+         "Đúng! Bộ xử lý neuromorphic được thiết kế để mô phỏng cấu trúc và chức năng của mạng nơ-ron sinh học.",
+         "Sai! GPU được tối ưu cho xử lý song song nhưng không mô phỏng cấu trúc nơ-ron sinh học."
+        ],
+        "en": [
+         "Incorrect! CPUs follow the von Neumann architecture.",
+         "Incorrect! ASICs are designed for specific tasks but do not mimic biological structures.",
+         "Correct! Neuromorphic processors are designed to mimic the structure and function of biological neural networks.",
+         "Incorrect! GPUs are optimized for parallel processing but do not mimic biological neuronal structures."
+        ]
+       }
+      },
+      {
+       "id": "9",
+       "question": {
+        "vi": "Một tổ chức cần tạo nguyên mẫu (prototype) một hệ thống AI sử dụng dữ liệu khách hàng nhạy cảm trên máy cục bộ, đồng thời cần sức mạnh tính toán linh hoạt để huấn luyện mô hình quy mô lớn. Cách tiếp cận phát triển và triển khai nào phù hợp nhất?",
+        "en": "An organization needs to prototype an AI system using sensitive customer data locally, while needing elastic computational power for large-scale model training. Which hosting/development approach is most appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Chỉ lưu trữ cục bộ trên thiết bị di động cá nhân.",
+         "B. Dịch vụ AI công cộng (AIaaS) hoàn toàn không có kiểm soát cục bộ.",
+         "C. Cách tiếp cận lai (Hybrid) kết hợp xử lý dữ liệu cục bộ/tại chỗ với tài nguyên tính toán đám mây.",
+         "D. Triển khai dựa trên luật tĩnh, không có hạ tầng đám mây."
+        ],
+        "en": [
+         "A. Pure Local Hosting on personal mobile devices.",
+         "B. Public AI as a Service (AIaaS) with zero local control.",
+         "C. Hybrid Approach combining local/on-premise data handling with cloud compute resources.",
+         "D. Static Rule-Based Deployment without any cloud infrastructure."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cách này không cung cấp đủ sức mạnh tính toán cho việc huấn luyện mô hình quy mô lớn.",
+         "Sai! Cách này không cho phép xử lý cục bộ dữ liệu khách hàng nhạy cảm.",
+         "Đúng! Cách này cho phép xử lý dữ liệu nhạy cảm tại chỗ đồng thời tận dụng hạ tầng đám mây cho nhu cầu tính toán.",
+         "Sai! Cách này không cung cấp đủ sức mạnh tính toán cho việc huấn luyện mô hình quy mô lớn."
+        ],
+        "en": [
+         "Incorrect! This approach does not provide the necessary computational power for large-scale model training.",
+         "Incorrect! This approach does not allow for local handling of sensitive customer data.",
+         "Correct! This approach allows for local handling of sensitive data while leveraging cloud infrastructure for computational needs.",
+         "Incorrect! This approach does not provide the necessary computational power for large-scale model training."
+        ]
+       }
+      },
+      {
+       "id": "10",
+       "question": {
+        "vi": "Nhóm hoạt động nào thể hiện các chức năng cốt lõi do các framework phát triển học máy (ví dụ: PyTorch, TensorFlow) cung cấp?",
+        "en": "Which set of activities represents core functionalities provided by Machine Learning Development Frameworks (e.g., PyTorch, TensorFlow)?"
+       },
+       "options": {
+        "vi": [
+         "A. Sản xuất phần cứng, chế tạo chip và quản lý làm mát vật lý.",
+         "B. Xử lý dữ liệu, xây dựng mô hình, huấn luyện & tối ưu hóa, đánh giá và triển khai.",
+         "C. Thực thi quy định pháp lý, kiểm toán pháp lý và cấp chứng nhận tuân thủ an toàn.",
+         "D. Thực hiện thủ công các ca kiểm thử, ký chấp nhận của người dùng và đàm phán hợp đồng."
+        ],
+        "en": [
+         "A. Hardware manufacturing, chip fabrication, and physical cooling management.",
+         "B. Data handling, model building, training & optimization, evaluation, and deployment.",
+         "C. Regulatory enforcement, legal auditing, and safety compliance certification.",
+         "D. Manual test case execution, user acceptance signing, and contract negotiation."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là các hoạt động liên quan đến phần cứng, không phải chức năng cốt lõi của framework học máy.",
+         "Đúng! Đây là các hoạt động chính được framework phát triển học máy hỗ trợ.",
+         "Sai! Đây là các hoạt động pháp lý bên ngoài, không phải chức năng cốt lõi của framework học máy.",
+         "Sai! Đây là các hoạt động quản lý dự án và kinh doanh, không phải chức năng cốt lõi của framework học máy."
+        ],
+        "en": [
+         "Incorrect! These are hardware-related activities, not core functionalities of ML frameworks.",
+         "Correct! These are the primary activities supported by ML development frameworks.",
+         "Incorrect! These are external regulatory activities, not core functionalities of ML frameworks.",
+         "Incorrect! These are project management and business activities, not core functionalities of ML frameworks."
+        ]
+       }
+      },
+      {
+       "id": "11",
+       "question": {
+        "vi": "Theo Đạo luật AI của EU (EU AI Act), các hệ thống AI đóng vai trò thành phần an toàn trong các lĩnh vực quan trọng (ví dụ: ô tô hoặc thiết bị y tế) được phân loại như thế nào?",
+        "en": "Under the EU AI Act, how are AI systems that function as safety components in critical domains (e.g., automotive or medical devices) classified?"
+       },
+       "options": {
+        "vi": [
+         "A. Rủi ro thấp",
+         "B. Rủi ro cao",
+         "C. Không được quản lý",
+         "D. AI tổng quát"
+        ],
+        "en": [
+         "A. Low-Risk",
+         "B. High-Risk",
+         "C. Unregulated",
+         "D. General AI"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các hệ thống AI trong lĩnh vực quan trọng không được phân loại là rủi ro thấp.",
+         "Đúng! Các hệ thống AI đóng vai trò thành phần an toàn trong lĩnh vực quan trọng được phân loại là rủi ro cao theo EU AI Act.",
+         "Sai! Các hệ thống này thuộc phạm vi điều chỉnh của EU AI Act.",
+         "Sai! Cách phân loại này không áp dụng cho các hệ thống AI có vai trò an toàn quan trọng."
+        ],
+        "en": [
+         "Incorrect! AI systems in critical domains are not classified as low-risk.",
+         "Correct! AI systems that function as safety components in critical domains are classified as high-risk under the EU AI Act.",
+         "Incorrect! These systems are subject to regulation under the EU AI Act.",
+         "Incorrect! This classification does not apply to safety-critical AI systems."
+        ]
+       }
+      },
+      {
+       "id": "12",
+       "question": {
+        "vi": "Tiêu chuẩn quốc tế nào cung cấp hướng dẫn cụ thể và thực hành tốt nhất về KIỂM THỬ các hệ thống dựa trên AI?",
+        "en": "Which international standard provides specific guidance and best practices on the TESTING of AI-based systems?"
+       },
+       "options": {
+        "vi": [
+         "A. ISO/IEC 25010",
+         "B. ISO/IEC TR 29119-11",
+         "C. ISO/IEC 2382",
+         "D. ISO 26262-6"
+        ],
+        "en": [
+         "A. ISO/IEC 25010",
+         "B. ISO/IEC TR 29119-11",
+         "C. ISO/IEC 2382",
+         "D. ISO 26262-6"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tiêu chuẩn này cung cấp các yêu cầu chất lượng phần mềm và tiêu chí đánh giá chung, không phải hướng dẫn cụ thể cho hệ thống AI.",
+         "Đúng! Báo cáo kỹ thuật này cung cấp hướng dẫn cụ thể và thực hành tốt nhất cho việc kiểm thử hệ thống dựa trên AI.",
+         "Sai! Tiêu chuẩn này định nghĩa thuật ngữ trong kỹ thuật phần mềm nhưng không cung cấp hướng dẫn kiểm thử cụ thể cho hệ thống AI.",
+         "Sai! Tiêu chuẩn này liên quan đến an toàn chức năng cho phương tiện giao thông đường bộ, không dành riêng cho hệ thống dựa trên AI."
+        ],
+        "en": [
+         "Incorrect! This standard provides general software quality requirements and evaluation criteria, not specific guidance for AI-based systems.",
+         "Correct! This technical report provides specific guidance and best practices for the testing of AI-based systems.",
+         "Incorrect! This standard defines terms and definitions for software engineering, but does not provide specific testing guidance for AI systems.",
+         "Incorrect! This standard is for functional safety of road vehicles, not specifically for AI-based systems."
+        ]
+       }
+      },
+      {
+       "id": "13",
+       "question": {
+        "vi": "Phát biểu nào sau đây thể hiện RÕ NHẤT sự khác biệt giữa hệ thống thông thường và hệ thống dựa trên AI?",
+        "en": "Which of the following statements BEST highlights the difference between conventional and AI based systems?"
+       },
+       "options": {
+        "vi": [
+         "A. Hệ thống dựa trên AI có xu hướng học từ các mẫu trong dữ liệu và có thể thích ứng với tình huống mới, trong khi hệ thống thông thường tuân theo các luật định sẵn và cho ra đầu ra nhất quán với cùng đầu vào.",
+         "B. Hệ thống dựa trên AI có xu hướng nhanh hơn hệ thống thông thường vì không phụ thuộc vào lập trình tường minh, trong khi hệ thống thông thường chậm hơn do xử lý dựa trên luật cứng nhắc.",
+         "C. Hệ thống dựa trên AI có xu hướng mang tính xác định và có thể giải thích, trong khi hệ thống thông thường mang tính xác suất và thường khó diễn giải.",
+         "D. Hệ thống dựa trên AI có xu hướng phù hợp hơn với các tác vụ quan trọng đòi hỏi khả năng giải thích, trong khi hệ thống thông thường tốt hơn trong việc xử lý các tác vụ phức tạp ở những lĩnh vực không được quản lý."
+        ],
+        "en": [
+         "A. AI-based systems tend to learn from patterns in data and can adapt to new scenarios, while conventional systems follow predefined rules and produce consistent outputs for the same inputs",
+         "B. AI-based systems tend to be faster than conventional systems because they do not rely on explicit programming, while conventional systems are slower due to rigid rule-based processing",
+         "C. AI-based systems tend to be deterministic and explainable, while conventional systems are probabilistic and often difficult to interpret",
+         "D. AI-based systems tend to be more suitable for critical tasks where explainability is crucial, while conventional systems are better at handling complex tasks in unregulated areas"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Phát biểu này phản ánh chính xác sự khác biệt cơ bản giữa hệ thống thông thường và hệ thống dựa trên AI.",
+         "Sai! Hệ thống AI đôi khi có thể nhanh hơn trong một số trường hợp, nhưng điều này không phải lúc nào cũng đúng, và hệ thống thông thường cũng có thể được tối ưu hóa về tốc độ.",
+         "Sai! Hệ thống dựa trên AI thường không xác định và ít giải thích được hơn so với hệ thống thông thường.",
+         "Sai! Phát biểu này đảo ngược mức độ phù hợp thông thường của mỗi loại hệ thống."
+        ],
+        "en": [
+         "Correct! This statement accurately captures the fundamental difference between conventional and AI-based systems.",
+         "Incorrect! While AI-based systems can be faster in some cases, this is not always true, and conventional systems can also be optimized for speed.",
+         "Incorrect! AI-based systems are often non-deterministic and less explainable compared to conventional systems.",
+         "Incorrect! This statement reverses the typical suitability of each system type."
+        ]
+       }
+      },
+      {
+       "id": "14",
+       "question": {
+        "vi": "Chọn HAI phát biểu phân biệt RÕ NHẤT giữa AI hẹp (narrow AI), AI tổng quát (general AI) và siêu AI (super AI). Chọn HAI đáp án.",
+        "en": "Which TWO of the following statements BEST distinguish between narrow AI, general AI, and super AI? Select TWO answers."
+       },
+       "options": {
+        "vi": [
+         "A. AI hẹp có khả năng tự học, AI tổng quát tập trung vào giải quyết các bài toán chuyên biệt, còn siêu AI chỉ giới hạn ở các tác vụ được xác định trong quá trình phát triển.",
+         "B. AI hẹp hoạt động độc lập với đầu vào của con người, AI tổng quát chỉ được dùng trong robot tiên tiến, còn siêu AI cải thiện việc ra quyết định của con người trong các lĩnh vực chuyên biệt.",
+         "C. AI hẹp thực hiện các tác vụ cụ thể một cách hiệu quả, AI tổng quát có thể xử lý nhiều loại tác vụ trí tuệ như con người, còn siêu AI vượt trội trí tuệ con người.",
+         "D. AI hẹp mang tính chuyên biệt theo tác vụ, AI tổng quát là một khái niệm có ứng dụng thực tế hạn chế, còn siêu AI mô tả các mô hình AI tạo sinh tiên tiến.",
+         "E. AI hẹp là trạng thái hiện tại của AI, việc đạt được AI tổng quát còn chưa chắc chắn, nhưng khi đã đạt được AI tổng quát thì siêu AI có khả năng cao sẽ xuất hiện."
+        ],
+        "en": [
+         "A. Narrow AI is self-learning, general AI focuses on solving specialized problems, and super AI is limited to tasks defined during its development",
+         "B. Narrow AI operates independently of human input, general AI is used only in advanced robotics, and super AI improves human decision-making in specialized fields",
+         "C. Narrow AI performs specific tasks efficiently, general AI can handle a wide range of intellectual tasks like a human, and super AI surpasses human intelligence",
+         "D. Narrow AI is task-specific, general AI is a concept with limited real-world applications, and super AI describes cutting-edge generative AI models",
+         "E. Narrow AI is the current state of AI, achievement of general AI is uncertain, but once general AI is achieved, super AI is likely to happen"
+        ]
+       },
+       "answers": [
+        2,
+        4
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Không đúng. AI hẹp không phải lúc nào cũng tự học; nó mang tính chuyên biệt theo tác vụ. AI tổng quát không bị giới hạn ở các bài toán chuyên biệt, và siêu AI cũng không bị giới hạn ở các tác vụ được định nghĩa trước.",
+         "Không đúng. AI hẹp không hoạt động độc lập với đầu vào của con người, AI tổng quát không chỉ dành cho robot, và siêu AI không chỉ đơn thuần nâng cao việc ra quyết định của con người mà được giả định là vượt trội hoàn toàn trí tuệ con người.",
+         "Đúng. Phát biểu này phân biệt chính xác ba loại AI: tính chuyên biệt theo tác vụ của AI hẹp, khả năng linh hoạt như con người của AI tổng quát, và bản chất giả định cùng năng lực vượt trội của siêu AI.",
+         "Không đúng. Mặc dù AI hẹp đúng là mang tính chuyên biệt theo tác vụ, AI tổng quát nếu đạt được sẽ có nhiều ứng dụng thực tế. Ngoài ra, chưa rõ mối quan hệ giữa siêu AI và các mô hình AI tạo sinh.",
+         "Đúng. Hiện nay mọi AI đều là AI hẹp. Thời điểm đạt được AI tổng quát chưa rõ ràng. Khi đã có AI tổng quát, với kiến thức sẵn có trên internet thì gần như chắc chắn sẽ đạt được siêu AI."
+        ],
+        "en": [
+         "Is not correct. Narrow AI is not self-learning in all cases; it is task specific. General AI is not limited to specialized problems, and super AI s not limited to pre-defined tasks.",
+         "Is not correct. Narrow AI does not operate independently of human input, general AI is not exclusive to robotics, and super AI does not merely enhance human decision-making but hypothetically surpasses human intelligence entirely.",
+         "Is correct. This accurately differentiates the three types of AI, highlighting narrow AI's task-specific nature, general AI's human-like versatility, and super AI's hypothetical nature and superior capabilities.",
+         " Is not correct. While narrow AI is correctly identified as task specific, general AI, if achieved, would have many real-world applications. Additionally, it is unclear what relationship super AI would have with generative AI models.",
+         "Is correct. All AI today is narrow AI. When general AI will be achieved is not clear. Once we have general AI then given the availability of knowledge on the internet, it is almost certain that super AI will be achieved."
+        ]
+       }
+      },
+      {
+       "id": "15",
+       "question": {
+        "vi": "Phát biểu nào sau đây mô tả BEST mối quan hệ giữa AI, ML và DL?",
+        "en": "Which of the following statements BEST describes the relationship between AI, ML, and DL?"
+       },
+       "options": {
+        "vi": [
+         "A. ML là tập con của AI, còn DL là tập con chuyên biệt hơn của ML, tạo thành một hệ thống phân cấp các công nghệ chuyên biệt.",
+         "B. DL là công nghệ nền tảng, còn ML và AI đều là các ứng dụng chuyên biệt được xây dựng trên nguyên lý của DL.",
+         "C. DL và ML về cơ bản là các thuật ngữ có thể thay thế cho nhau, trong khi AI là một cách tiếp cận giải quyết vấn đề hoàn toàn riêng biệt.",
+         "D. AI bao gồm cả ML và DL như hai phương pháp khác biệt nhưng quan trọng, hoạt động song song để giải quyết các bài toán phức tạp."
+        ],
+        "en": [
+         "A. ML is a subset of AI, and DL is a further subset of ML, representing a hierarchy of specialized technologies",
+         "B. DL is the foundational technology, and both ML and AI are specialized applications built upon its principles.",
+         "C. DL and ML are essentially interchangeable terms, while AI represents a separate approach to problem-solving",
+         "D. AI encompasses both ML and DL as distinct but important methodologies, working in parallel to solve complex problems"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Học máy (ML) là tập con của trí tuệ nhân tạo (AI), và học sâu (DL) là một tập con chuyên biệt hơn nữa của ML.",
+         "Sai! DL không phải là công nghệ nền tảng; nó là một cách tiếp cận chuyên biệt trong ML.",
+         "Sai! DL và ML không thể thay thế cho nhau; DL là một loại ML cụ thể.",
+         "Sai! Mặc dù AI đúng là bao gồm cả ML và DL, phát biểu này không mô tả chính xác mối quan hệ phân cấp giữa chúng."
+        ],
+        "en": [
+         "Correct! Machine Learning (ML) is a subset of Artificial Intelligence (AI), and Deep Learning (DL) is a further specialized subset of ML.",
+         "Incorrect! DL is not the foundational technology; it is a specialized approach within ML.",
+         "Incorrect! DL and ML are not interchangeable; DL is a specific type of ML.",
+         "Incorrect! While AI does encompass both ML and DL, the statement does not accurately describe their hierarchical relationship."
+        ]
+       }
+      },
+      {
+       "id": "16",
+       "question": {
+        "vi": "Phát biểu nào sau đây mô tả BEST về AI tạo sinh (generative AI)?",
+        "en": "Which of the following statements BEST explains generative AI?"
+       },
+       "options": {
+        "vi": [
+         "A. Được thiết kế để phân tích và hiểu dữ liệu có sẵn, như văn bản hoặc hình ảnh, cho phép máy phân loại thông tin và rút ra những hiểu biết chính.",
+         "B. Tạo ra nội dung mới, như văn bản, hình ảnh hoặc âm thanh, bằng cách học các mẫu từ dữ liệu huấn luyện và sinh ra đầu ra có tính chất tương tự.",
+         "C. Chủ yếu tập trung vào việc cải thiện nội dung có sẵn, như văn bản, hình ảnh hoặc âm thanh, bằng cách tối ưu hóa cho các tác vụ phân loại hoặc dự đoán.",
+         "D. Tạo ra các mô hình chỉ giới hạn ở việc sinh văn bản và hình ảnh, không thể dùng cho các tác vụ sáng tạo như khám phá thuốc hoặc mô phỏng dữ liệu."
+        ],
+        "en": [
+         "A. It is designed to analyze and understand existing data, such as text or images, allowing machines to categorize information and extract key insights",
+         "B. It creates new content, such as text, images, or audio, by learning patterns from training data and generating outputs similar in nature",
+         "C. It focuses mainly on improving existing content, such as text, images, or audio, by optimizing it for classification or prediction tasks",
+         "D. It creates models that are limited to generating text and images and cannot be used for creative tasks like drug discovery or data simulation"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô tả này thuộc về AI phân biệt (discriminative AI), không phải AI tạo sinh.",
+         "Đúng! AI tạo sinh tạo ra nội dung mới bằng cách học các mẫu từ dữ liệu huấn luyện.",
+         "Sai! Mô tả này thuộc về AI phân biệt, không phải AI tạo sinh.",
+         "Sai! AI tạo sinh có thể được dùng trong nhiều tác vụ sáng tạo đa dạng."
+        ],
+        "en": [
+         "Incorrect! This describes discriminative AI, not generative AI.",
+         "Correct! Generative AI creates new content by learning patterns from training data.",
+         "Incorrect! This describes discriminative AI, not generative AI.",
+         "Incorrect! Generative AI can be used for a wide range of creative tasks."
+        ]
+       }
+      },
+      {
+       "id": "17",
+       "question": {
+        "vi": "Phát biểu nào sau đây so sánh BEST các lựa chọn phần cứng có thể dùng để triển khai hệ thống học máy?",
+        "en": "Which of the following statements BEST compares the hardware options available for implementing machine learning systems?"
+       },
+       "options": {
+        "vi": [
+         "A. GPU rất phù hợp để huấn luyện và chạy mô hình ML nhờ khả năng xử lý song song khối lượng lớn, trong khi CPU phù hợp hơn cho tính toán đa dụng.",
+         "B. CPU hiệu quả hơn GPU cho các tác vụ ML vì có xung nhịp (clock speed) cao hơn và có thể xử lý các phép toán phức tạp.",
+         "C. Phần cứng chuyên dụng cho AI, như ASIC, chủ yếu được dùng để huấn luyện mô hình ML, còn GPU phù hợp hơn cho điện toán biên (edge computing).",
+         "D. Bộ xử lý neuromorphic là một dạng phần cứng AI được tối ưu đặc biệt cho các phép tính mạng nơ-ron."
+        ],
+        "en": [
+         "A. GPUs are well-suited for training and running ML models due to their ability to handle massively parallel processing, while CPUs are better for general-purpose computing b",
+         "B. CPUs are more efficient than GPUs for ML tasks because they have faster clock speeds and can handle complex operations",
+         "C. AI-specific hardware, such as ASICs, is primarily used for training ML models, while GPUs are better suited for edge computing",
+         "D. Neuromorphic processors are a form of AI hardware specifically optimized for neural network computations"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! GPU vượt trội trong xử lý song song, nên rất lý tưởng để huấn luyện và chạy mô hình ML, còn CPU linh hoạt hơn cho các tác vụ tính toán đa dụng.",
+         "Sai! Dù CPU có xung nhịp cao hơn, chúng không hiệu quả bằng GPU đối với xử lý song song cần thiết trong ML.",
+         "Sai! ASIC có thể dùng cho cả huấn luyện và suy luận (inference), không chỉ giới hạn ở huấn luyện. GPU cũng được dùng rộng rãi cho cả hai.",
+         "Sai! Bộ xử lý neuromorphic được thiết kế để mô phỏng cấu trúc não người và không được tối ưu đặc biệt cho các phép tính mạng nơ-ron truyền thống."
+        ],
+        "en": [
+         "Correct! GPUs excel at parallel processing, making them ideal for training and running ML models, while CPUs are more versatile for general computing tasks.",
+         "Incorrect! While CPUs have faster clock speeds, they are not as efficient as GPUs for the parallel processing required in ML tasks.",
+         "Incorrect! ASICs can be used for both training and inference, but they are not limited to training. GPUs are also widely used for both training and inference.",
+         "Incorrect! Neuromorphic processors are designed to mimic the structure of the human brain and are not specifically optimized for traditional neural network computations."
+        ]
+       }
+      },
+      {
+       "id": "18",
+       "question": {
+        "vi": "Cho các phát biểu sau về việc phát triển và triển khai mô hình AI:\n i. Đạt được chi phí phát triển thấp hơn nhờ sử dụng tài nguyên đám mây công cộng, loại bỏ nhu cầu đầu tư phần cứng cục bộ\n ii. Phát triển cục bộ các thành phần chuẩn bị dữ liệu cho dữ liệu nhạy cảm nhằm tăng cường bảo mật, trước khi chuyển lên đám mây để huấn luyện toàn bộ hệ thống\n iii. Chi phí thấp hơn vì sử dụng laptop để phát triển cục bộ và chi phí phần cứng ban đầu thấp khi lưu trữ mô hình AI trên đám mây công cộng\n iv. Đơn giản hóa phát triển và triển khai bằng cách chuẩn hóa quy trình trên máy chủ cục bộ, loại bỏ nhu cầu cấu hình phức tạp trên đám mây\n Việc lưu trữ mô hình AI trên đám mây riêng (private cloud) đảm bảo bảo mật cao nhất, nhờ tránh được các rủi ro liên quan đến lỗ hổng phần cứng cục bộ\n Phát biểu nào sau đây phản ánh ĐÚNG NHẤT các ưu điểm của cách tiếp cận lai (hybrid) cho việc phát triển và triển khai này?",
+        "en": "Given the following statements about AI model development and hosting:\n i. It achieves lower development costs by using public cloud resources, eliminating the need for local hardware investment\n ii. It uses local development of data preparation components for sensitive data for increased security before moving to the cloud for training of the full system\n iii. It results in lower costs because laptops are used for local development and there are low upfront hardware costs by hosting AI models on public clouds\n iv. It simplifies development and hosting by standardizing processes on local servers, removing the need for complex cloud-based configurations\n It guarantees the highest security by hosting AI models on private clouds, thereby avoiding the risks associated with local hardware vulnerabilities  \n Which of the following BEST reflects advantages of using a hybrid approach for this development and hosting?"
+       },
+       "options": {
+        "vi": [
+         "A. i, ii và v",
+         "B. ii và iii",
+         "C. iii và iv",
+         "D. i, iv và v"
+        ],
+        "en": [
+         "A. i, ii and v",
+         "B. ii and iii",
+         "C. iii and iv",
+         "D. i, iv and v"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Phát biểu i không nhất thiết là ưu điểm của cách tiếp cận lai, vì nó tập trung vào tài nguyên đám mây công cộng chứ không phải sự kết hợp giữa cục bộ và đám mây.",
+         "Đúng! Phát biểu ii nêu bật ưu điểm bảo mật của việc phát triển cục bộ với dữ liệu nhạy cảm, còn phát biểu iii nhấn mạnh tiết kiệm chi phí nhờ phát triển cục bộ và lưu trữ trên đám mây.",
+         "Sai! Phát biểu iv không phản ánh đúng ưu điểm của cách tiếp cận lai, vì nó tập trung vào máy chủ cục bộ thay vì sự kết hợp giữa tài nguyên cục bộ và đám mây.",
+         "Sai! Phát biểu i và iv không phản ánh đúng ưu điểm của cách tiếp cận lai, vì chúng lần lượt tập trung vào đám mây công cộng và máy chủ cục bộ thay vì kết hợp cả hai."
+        ],
+        "en": [
+         "Incorrect! Statement i is not necessarily an advantage of a hybrid approach, as it focuses on public cloud resources rather than the combination of local and cloud resources.",
+         "Correct! Statement ii highlights the security advantage of local development for sensitive data, while statement iii emphasizes cost savings through local development and cloud hosting.",
+         "Incorrect! Statement iv does not accurately reflect the advantages of a hybrid approach, as it focuses on local servers rather than the combination of local and cloud resources.",
+         "Incorrect! Statements i and iv do not accurately reflect the advantages of a hybrid approach, as they focus on public cloud resources and local servers rather than the combination of both."
+        ]
+       }
+      },
+      {
+       "id": "19",
+       "question": {
+        "vi": "Theo ISO/IEC 25059, đặc tính chất lượng nào được định nghĩa là một đặc tính con mới của ĐỘ TIN CẬY (RELIABILITY), cho phép hệ thống dựa trên AI duy trì tính đúng đắn chức năng khi gặp đầu vào không hợp lệ hoặc điều kiện môi trường bất lợi?",
+        "en": "According to ISO/IEC 25059, which quality characteristic is defined as a new sub-characteristic of RELIABILITY that enables an AI-based system to maintain its functional correctness despite invalid inputs or adverse environmental conditions?"
+       },
+       "options": {
+        "vi": [
+         "A. Khả năng thích ứng chức năng (Functional adaptability)",
+         "B. Tính bền vững của AI (AI robustness)",
+         "C. Khả năng can thiệp (Intervenability)",
+         "D. Khả năng điều khiển của người dùng (User controllability)"
+        ],
+        "en": [
+         "A. Functional adaptability",
+         "B. AI robustness",
+         "C. Intervenabilty",
+         "D. User controllability"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Khả năng thích ứng chức năng không phải là đặc tính con mới của độ tin cậy được định nghĩa cho hệ thống dựa trên AI.",
+         "Đúng! Tính bền vững của AI là đặc tính con mới của độ tin cậy, cho phép hệ thống dựa trên AI duy trì tính đúng đắn chức năng khi gặp đầu vào không hợp lệ hoặc điều kiện môi trường bất lợi.",
+         "Sai! Khả năng can thiệp không phải là đặc tính con mới của độ tin cậy được định nghĩa cho hệ thống dựa trên AI.",
+         "Sai! Khả năng điều khiển của người dùng không phải là đặc tính con mới của độ tin cậy được định nghĩa cho hệ thống dựa trên AI."
+        ],
+        "en": [
+         "Incorrect! Functional adaptability is not the new sub-characteristic of RELIABILITY defined for AI-based systems.",
+         "Correct! AI robustness is the new sub-characteristic of RELIABILITY that enables an AI-based system to maintain its functional correctness despite invalid inputs or adverse environmental conditions.",
+         "Incorrect! Intervenabilty is not the new sub-characteristic of RELIABILITY defined for AI-based systems.",
+         "Incorrect! User controllability is not the new sub-characteristic of RELIABILITY defined for AI-based systems."
+        ]
+       }
+      },
+      {
+       "id": "20",
+       "question": {
+        "vi": "Một tester đang phân loại các đặc tính chất lượng cho một robot công nghiệp tự hành. Yêu cầu nêu: 'Người vận hành phải có thể tắt robot trong vòng 0.5 giây nếu nó vi phạm ranh giới an toàn vật lý, nhằm ngăn ngừa thương tích cho con người.' Yêu cầu này BEST đại diện cho đặc tính chất lượng nào theo ISO/IEC 25059?",
+        "en": "A tester is classifying quality characteristics for an autonomous industrial robot. The requirement states: 'An operator must be able to shut down the robot within 0.5 seconds if it breaches its physical safety boundary to prevent human injury.' Which ISO/IEC 25059 quality characteristic does this requirement BEST represent?"
+       },
+       "options": {
+        "vi": [
+         "A. Khả năng điều khiển của người dùng (User controllability) thuộc nhóm Khả năng tương tác (Interaction Capability)",
+         "B. Khả năng thích ứng chức năng (Functional adaptability) thuộc nhóm Tính phù hợp chức năng (Functional Suitability)",
+         "C. Khả năng can thiệp (Intervenability) thuộc nhóm Bảo mật (Security)",
+         "D. Tính minh bạch (Transparency) thuộc nhóm Chất lượng khi sử dụng (Quality in Use)"
+        ],
+        "en": [
+         "A. User controllability under Interaction Capability",
+         "B. Functional adaptability under Functional Suitability",
+         "C. Intervenability under Security",
+         "D. Transparency under Quality in Use"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Khả năng điều khiển của người dùng là khả năng người dùng kiểm soát hành vi của hệ thống, nhưng không trực tiếp đề cập đến yêu cầu tắt ngay lập tức khi vi phạm an toàn.",
+         "Sai! Khả năng thích ứng chức năng là khả năng hệ thống điều chỉnh chức năng của mình, nhưng không trực tiếp đề cập đến yêu cầu tắt ngay lập tức khi vi phạm an toàn.",
+         "Đúng! Khả năng can thiệp thuộc nhóm Bảo mật là khả năng người vận hành can thiệp và kiểm soát hệ thống nhằm ngăn ngừa thương tích hoặc giảm thiểu rủi ro, phù hợp với yêu cầu tắt ngay khi vi phạm ranh giới an toàn.",
+         "Sai! Tính minh bạch đề cập đến sự rõ ràng và dễ hiểu trong hoạt động của hệ thống, nhưng không trực tiếp đề cập đến yêu cầu tắt ngay lập tức khi vi phạm an toàn."
+        ],
+        "en": [
+         "Incorrect! User controllability refers to the user's ability to control the system's behavior, but it does not specifically address the requirement for immediate shutdown in response to a safety breach.",
+         "Incorrect! Functional adaptability refers to the system's ability to adapt its functionality, but it does not specifically address the requirement for immediate shutdown in response to a safety breach.",
+         "Correct! Intervenability under Security refers to the ability of an operator to intervene and take control of the system in order to prevent harm or mitigate risks, which aligns with the requirement for immediate shutdown in response to a safety breach.",
+         "Incorrect! Transparency refers to the clarity and understandability of the system's operations, but it does not specifically address the requirement for immediate shutdown in response to a safety breach."
+        ]
+       }
+      },
+      {
+       "id": "21",
+       "question": {
+        "vi": "Phát biểu nào sau đây ghép ĐÚNG một đặc tính chất lượng theo ISO/IEC 25059 với đặc tính cha của nó trong khung ISO/IEC 25010 đã được cập nhật?",
+        "en": "Which of the following statements correctly matches an ISO/IEC 25059 quality characteristic with its parent characteristic in the updated ISO/IEC 25010 framework?"
+       },
+       "options": {
+        "vi": [
+         "A. Khả năng thích ứng chức năng là đặc tính con của Hiệu suất hoạt động (Performance Efficiency).",
+         "B. Khả năng điều khiển của người dùng là đặc tính con của Khả năng tương tác (Interaction Capability).",
+         "C. Tính bền vững của AI là đặc tính con của Khả năng bảo trì (Maintainability).",
+         "D. Khả năng can thiệp là đặc tính con của Tự do khỏi rủi ro (Freedom from Risk)."
+        ],
+        "en": [
+         "A. Functional adaptability is a sub-characteristic of Performance Efficiency.",
+         "B. User controllability is a sub-characteristic of Interaction Capability.",
+         "C. AI robustness is a sub-characteristic of Maintainability.",
+         "D. Intervenability is a sub-characteristic of Freedom from Risk."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Khả năng thích ứng chức năng là đặc tính con của Tính phù hợp chức năng (Functional Suitability).",
+         "Đúng! Khả năng điều khiển của người dùng đúng là đặc tính con của Khả năng tương tác (Interaction Capability) trong khung ISO/IEC 25010 đã được cập nhật.",
+         "Sai! Tính bền vững của AI là đặc tính con của Độ tin cậy (Reliability).",
+         "Sai! Khả năng can thiệp là đặc tính con của Bảo mật (Security)."
+        ],
+        "en": [
+         "Incorrect! Functional adaptability is a sub-characteristic of Functional Suitability.",
+         "Correct! User controllability is indeed a sub-characteristic of Interaction Capability in the updated ISO/IEC 25010 framework.",
+         "Incorrect! AI robustness is a sub-characteristic of Reliability.",
+         "Incorrect! Intervenability is a sub-characteristic of Sercurity."
+        ]
+       }
+      },
+      {
+       "id": "22",
+       "question": {
+        "vi": "Tại sao khả năng 'tự học' của các hệ thống AI thích ứng lại đặt ra thách thức lớn trong các ứng dụng an toàn quan trọng (safety-critical)?",
+        "en": "Why does the \"self-learning\" capability of adaptive AI systems pose a major challenge in safety-critical applications?"
+       },
+       "options": {
+        "vi": [
+         "A. Các hệ thống tự học chuyển đổi tất cả mạng nơ-ron sâu thành các hệ chuyên gia xác định, dựa trên luật.",
+         "B. Việc học sau khi triển khai khiến hành vi của hệ thống dần trôi dạt khỏi trạng thái cơ sở đã được kiểm thử và xác minh ban đầu.",
+         "C. Tự học loại bỏ nhu cầu sử dụng các công cụ giải thích như LIME trong quá trình kiểm toán an toàn.",
+         "D. Tự học đảm bảo rằng không có đầu vào đối kháng nào có thể làm giảm độ chính xác của hệ thống."
+        ],
+        "en": [
+         "A. Self-learning systems convert all deep neural networks into deterministic, rule-based expert systems.",
+         "B. Post-deployment learning causes the system's behavior to progressively drift away from its originally tested and verified baseline.",
+         "C. Self-learning eliminates the need for explainability tools like LIME during safety audits.",
+         "D. Self-learning guarantees that no adversarial inputs can ever degrade system accuracy."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hệ thống tự học không chuyển đổi mạng nơ-ron sâu thành hệ thống xác định.",
+         "Đúng! Đây là thách thức lớn trong các ứng dụng an toàn quan trọng vì hành vi của hệ thống có thể thay đổi khó đoán sau khi triển khai.",
+         "Sai! Tự học thực tế làm tăng nhu cầu về công cụ giải thích để hiểu các quyết định của hệ thống.",
+         "Sai! Tự học không đảm bảo khả năng chống lại các đầu vào đối kháng."
+        ],
+        "en": [
+         "Incorrect! Self-learning systems do not convert deep neural networks into deterministic systems.",
+         "Correct! This is a major challenge in safety-critical applications as the system's behavior may change unpredictably after deployment.",
+         "Incorrect! Self-learning actually increases the need for explainability tools to understand the system's decisions.",
+         "Incorrect! Self-learning does not guarantee protection against adversarial inputs."
+        ]
+       }
+      },
+      {
+       "id": "23",
+       "question": {
+        "vi": "Một nhóm kỹ sư đang triển khai mô hình học sâu để chẩn đoán hình ảnh y tế. Kỹ thuật nào có thể giúp cung cấp thông tin giải thích tại sao mô hình AI đưa ra một phân loại cụ thể, dù điều này có thể ảnh hưởng đến hiệu năng hệ thống?",
+        "en": "An engineering team is deploying a deep learning model for medical image diagnosis. Which technique can help provide insights into why the AI model made a specific classification, despite potentially impacting system performance?"
+       },
+       "options": {
+        "vi": [
+         "A. Lượng tử hóa (Quantization)",
+         "B. Giải thích cục bộ, không phụ thuộc mô hình (Local Interpretable Model-agnostic Explanations – LIME)",
+         "C. Sinh hạt giống ngẫu nhiên không xác định (Non-deterministic random seed generation)",
+         "D. Kiểm thử triển khai A/B tự động (Automated A/B deployment testing)"
+        ],
+        "en": [
+         "A. Quantization",
+         "B. Local Interpretable Model-agnostic Explanations (LIME)",
+         "C. Non-deterministic random seed generation",
+         "D. Automated A/B deployment testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Lượng tử hóa là kỹ thuật giảm độ chính xác của trọng số mô hình, không dùng để giải thích.",
+         "Đúng! LIME là kỹ thuật giúp giải thích dự đoán của bất kỳ bộ phân loại nào bằng cách xấp xỉ mô hình cục bộ bằng một mô hình có thể diễn giải được.",
+         "Sai! Kỹ thuật này không cung cấp thông tin về quá trình ra quyết định của mô hình.",
+         "Sai! Đây là chiến lược triển khai, không phải kỹ thuật giải thích."
+        ],
+        "en": [
+         "Incorrect! Quantization is a technique used to reduce the precision of model weights, not to provide explanations.",
+         "Correct! LIME is a technique that helps explain the predictions of any classifier by approximating it locally with an interpretable model.",
+         "Incorrect! This does not provide insights into the model's decision-making process.",
+         "Incorrect! This is a deployment strategy, not an explanation technique."
+        ]
+       }
+      },
+      {
+       "id": "24",
+       "question": {
+        "vi": "Điều nào sau đây là một TIÊU CHÍ CHẤP NHẬN (ACCEPTANCE CRITERION) điển hình cho đặc tính chất lượng 'Giảm thiểu rủi ro xã hội và đạo đức'?",
+        "en": "Which of the following represents a typical ACCEPTANCE CRITERION for the \"Societal and Ethical Risk Mitigation\" quality characteristic?"
+       },
+       "options": {
+        "vi": [
+         "A. Hệ thống xét xử tự động phải duy trì thời gian phản hồi suy luận dưới 100 mili giây.",
+         "B. Mô hình ML đánh giá khoản vay không được thể hiện sự phân biệt đối xử có ý nghĩa thống kê giữa các nhóm nhân khẩu học, dựa trên các chỉ số công bằng đã định nghĩa.",
+         "C. API của hệ thống phải cung cấp một endpoint định danh phiên bản, liên kết đến nguồn gốc dữ liệu huấn luyện mô hình.",
+         "D. Mô-đun điều khiển phanh không dùng AI phải tuân thủ ISO 26262 ở mức ASIL D."
+        ],
+        "en": [
+         "A. The automated sentencing system must maintain an inference response time of under 100 milliseconds.",
+         "B. The loan evaluation ML model must not show statistically significant discrimination between demographic groups based on defined fairness metrics.",
+         "C. The system API must expose a version identifier endpoint linking to model training data provenance.",
+         "D. The non-AI brake control module must comply with ISO 26262 at ASIL D."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là tiêu chí về hiệu năng, không phải tiêu chí giảm thiểu rủi ro đạo đức.",
+         "Đúng! Tiêu chí này trực tiếp giải quyết mối lo ngại đạo đức về tính công bằng trong việc ra quyết định của AI.",
+         "Sai! Đây là tiêu chí về tính minh bạch, không phải tiêu chí giảm thiểu rủi ro đạo đức cụ thể.",
+         "Sai! Đây là tiêu chí về an toàn, không phải tiêu chí giảm thiểu rủi ro đạo đức."
+        ],
+        "en": [
+         "Incorrect! This is a performance criterion, not an ethical risk mitigation criterion.",
+         "Correct! This directly addresses the ethical concern of fairness in AI decision-making.",
+         "Incorrect! This is a transparency criterion, not specifically an ethical risk mitigation criterion.",
+         "Incorrect! This is a safety criterion, not an ethical risk mitigation criterion."
+        ]
+       }
+      },
+      {
+       "id": "25",
+       "question": {
+        "vi": "Tiêu chí chấp nhận của hệ thống dựa trên AI thường khác với phần mềm thông thường như thế nào?",
+        "en": "How do acceptance criteria for AI-based systems generally differ from those of conventional software systems?"
+       },
+       "options": {
+        "vi": [
+         "A. Tiêu chí chấp nhận của AI luôn là các khẳng định đạt/không đạt (nhị phân) dựa trên logic từng bước cố định.",
+         "B. Tiêu chí chấp nhận của AI hoàn toàn định tính và không thể đo lường bằng số.",
+         "C. Tiêu chí chấp nhận của AI thường mang tính thống kê, xác suất hoặc dựa trên ngưỡng do đầu ra vốn có sự biến thiên.",
+         "D. Tiêu chí chấp nhận của AI chỉ áp dụng cho mức tiêu thụ điện năng của phần cứng thay vì độ chính xác của phần mềm."
+        ],
+        "en": [
+         "A. AI acceptance criteria are always binary pass/fail statements based on fixed step-by-step logic.",
+         "B. AI acceptance criteria are strictly qualitative and cannot be measured numerically.",
+         "C. AI acceptance criteria are frequently statistical, probabilistic, or threshold-based due to inherent output variability.",
+         "D. AI acceptance criteria apply only to hardware power consumption rather than software accuracy."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tiêu chí chấp nhận của AI thường dựa trên các thước đo thống kê hoặc xác suất hơn là logic nhị phân nghiêm ngặt.",
+         "Sai! Tiêu chí chấp nhận của AI có thể đo lường bằng số, thường dùng các phương pháp thống kê hoặc xác suất.",
+         "Đúng! Do tính không xác định của hệ thống AI, tiêu chí chấp nhận thường liên quan đến các thước đo thống kê hoặc xác suất.",
+         "Sai! Tiêu chí chấp nhận của AI tập trung vào hiệu năng và độ chính xác của phần mềm, không chỉ mức tiêu thụ điện năng phần cứng."
+        ],
+        "en": [
+         "Incorrect! AI acceptance criteria often involve statistical or probabilistic measures rather than strict binary logic.",
+         "Incorrect! AI acceptance criteria can be measured numerically, often using statistical or probabilistic methods.",
+         "Correct! Due to the non-deterministic nature of AI systems, acceptance criteria often involve statistical or probabilistic measures.",
+         "Incorrect! AI acceptance criteria focus on software performance and accuracy, not just hardware power consumption."
+        ]
+       }
+      },
+      {
+       "id": "26",
+       "question": {
+        "vi": "Cho các đặc tính chất lượng theo ISO/IEC 25059:\n 1. Tính bền vững của AI (AI robustness)\n 2. Khả năng điều khiển của người dùng (User controllability)\n 3. Khả năng thích ứng chức năng (Functional adaptability)\n 4. Khả năng can thiệp (Intervenability)\n Và các ví dụ về thước đo đặc tính chất lượng sau:\n A. Tỷ lệ thành công của một người vận hành từ xa trong việc buộc một máy bay không người lái chuyển sang quy trình hạ cánh an toàn khi hệ thống điều hướng AI có hành vi nguy hiểm\n B. Thời gian trung bình cần thiết để ghi đè thành công quyết định tự động của hệ thống quản lý gian lận khi chặn giao dịch của khách hàng\n C. Điểm F1 của mô hình nhận diện đối tượng trên xe tự lái khi trời mưa lớn\n D. Thời gian cần thiết để công cụ gợi ý thương mại điện tử cập nhật đề xuất nhằm phản ánh một xu hướng thời trang mới, lan truyền nhanh\n Cách ghép nào sau đây là ĐÚNG NHẤT giữa các đặc tính chất lượng với các thước đo ví dụ?",
+        "en": "Given the following ISO/IEC 25059 quality characteristics:\n 1. AI robustness\n 2. User controllability\n 3. Functional adaptability\n 4. Intervenability\n And the following examples of quality characteristic measures:\n A. The success rate of a remote operator in forcing a drone into the safe-landing protocol when its AI navigation system exhibits hazardous behavior\n B. The average time required to successfully override a fraud management system’s automated decision to block a customer's transaction \n C. The F1-score of an object detection model in an autonomous car in heavy rain \nD. The time required for an e-commerce recommendation engine to update its suggestions to reflect a new, rapidly emerging fashion trend\n Which of the following BEST matches the quality characteristics with the example measures?"
+       },
+       "options": {
+        "vi": [
+         "a) 1D – 2A – 3C – 4B",
+         "b) 1C – 2D – 3B – 4A",
+         "c) 1C – 2B – 3D – 4A",
+         "d) 1A – 2D – 3C – 4B"
+        ],
+        "en": [
+         "a) 1D – 2A – 3C – 4B",
+         "b) 1C – 2D – 3B – 4A",
+         "c) 1C – 2B – 3D – 4A",
+         "d) 1A – 2D – 3C – 4B"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cách ghép này không căn chỉnh đúng các đặc tính chất lượng với thước đo tương ứng.",
+         "Sai! Cách ghép này không căn chỉnh đúng các đặc tính chất lượng với thước đo tương ứng.",
+         "Đúng! Cách ghép này căn chỉnh chính xác từng đặc tính chất lượng với thước đo tương ứng theo định nghĩa trong ISO/IEC 25059.",
+         "Sai! Cách ghép này không căn chỉnh đúng các đặc tính chất lượng với thước đo tương ứng."
+        ],
+        "en": [
+         "Incorrect! This mapping does not correctly align the quality characteristics with their corresponding measures.",
+         "Incorrect! This mapping does not correctly align the quality characteristics with their corresponding measures.",
+         "Correct! This mapping accurately aligns each quality characteristic with its corresponding measure based on the definitions provided in ISO/IEC 25059.",
+         "Incorrect! This mapping does not correctly align the quality characteristics with their corresponding measures."
+        ]
+       }
+      },
+      {
+       "id": "27",
+       "question": {
+        "vi": "Phát biểu nào sau đây mô tả BEST một thách thức chính khi AI được sử dụng trong các hệ thống liên quan đến an toàn?",
+        "en": "Which of the following statements BEST describes a key challenge when AI is used in safety related systems?"
+       },
+       "options": {
+        "vi": [
+         "A. Khi các yêu cầu quá chi tiết, mô hình ML sẽ ít có không gian để học từ các mục tiêu ngầm định chứa trong dữ liệu huấn luyện.",
+         "B. Tính không xác định và khả năng tự học có thể khiến một số hệ thống dựa trên AI trở nên khó đoán vì chúng dần lệch khỏi trạng thái đã được kiểm thử ban đầu.",
+         "C. Vì các hệ thống an toàn có khả năng tự học ngừng thích ứng sau khi triển khai, nên an toàn thường bị ảnh hưởng do cần cập nhật thủ công hệ thống AI đang vận hành.",
+         "D. Các tiêu chuẩn an toàn đã trưởng thành có xu hướng lỗi thời và đòi hỏi sử dụng các công nghệ AI cũ, điều này cản trở các giải pháp AI đổi mới trong hệ thống dựa trên AI."
+        ],
+        "en": [
+         "A. When the requirements are too detailed, it leaves little room for the ML system to learn from the implicit goals contained within the training data",
+         "B. The potential for non-determinism and self-learning makes some AI-based systems unpredictable as they diverge from their original tested state",
+         "C. Because self-learning safety-related systems stop adapting after deployment, safety is often compromised by the need for manual updates of the operational AI-based system",
+         "D. The mature safety-related standards tend to be out-of-date and require the use of outdated AI technologies, which hinders innovative AI solutions in AI-based systems"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đây không phải là thách thức chính của AI trong các hệ thống liên quan đến an toàn.",
+         "Đây là thách thức chính, vì nó có thể dẫn đến hành vi không lường trước trong các ứng dụng an toàn quan trọng.",
+         "Đây có thể là một mối lo ngại, nhưng không phải là thách thức chính.",
+         "Đây là vấn đề thứ yếu so với tính khó đoán của hệ thống AI."
+        ],
+        "en": [
+         "This is not the primary challenge with AI in safety-related systems.",
+         "This is a key challenge, as it can lead to unexpected behavior in critical safety applications.",
+         "While this can be a concern, it's not the primary challenge.",
+         "This is a secondary issue compared to the unpredictability of AI systems."
+        ]
+       }
+      },
+      {
+       "id": "28",
+       "question": {
+        "vi": "Ví dụ nào sau đây ÍT CÓ KHẢ NĂNG là một tiêu chí chấp nhận hợp lệ cho các đặc tính chất lượng đặc thù AI được định nghĩa trong tiêu chuẩn ISO 25059 đối với một hệ thống dựa trên AI?",
+        "en": "Which of the following examples is LEAST likely to be a valid acceptance criterion for AI-specific quality characteristics defined in the ISO 25059 standard for an AI-based system?"
+       },
+       "options": {
+        "vi": [
+         "A. Nhân viên bảo vệ trong phòng điều khiển của bảo tàng có thể kích hoạt lệnh 'dừng toàn bộ' ngay lập tức, khiến robot tuần tra ngừng mọi chuyển động trong vòng 0.5 giây để tránh va chạm với một tác phẩm điêu khắc.",
+         "B. Hệ thống điều khiển nhà kính phản ứng trong vòng 20 phút khi độ ẩm đo được chênh lệch hơn 10% so với độ ẩm tối ưu.",
+         "C. Hệ thống cảnh báo thư rác dễ thiết lập đối với người dùng và chỉ cần kiến thức kỹ thuật tối thiểu để bảo trì.",
+         "D. Khi công cụ phân tích gắn cờ một ảnh quét võng mạc có bệnh võng mạc tiểu đường nặng, công cụ phải hiển thị lớp phủ bản đồ nhiệt (heatmap) trực quan trên ảnh, làm nổi bật các đặc trưng chính."
+        ],
+        "en": [
+         "A. The security guard in the museum control room can trigger an immediate 'all-stop' command that causes the patrol robot to cease all motion within 0.5 seconds to prevent collision with a sculpture",
+         "B. A greenhouse control system reacts within 20 minutes when the measured humidity is greater than 10% from the optimum humidity",
+         "C. The spam alert control system is easy for the user to set up and requires minimal technical expertise to maintain",
+         "D. When the analysis tool flags a retinal scan for severe diabetic retinopathy, it shall display a visual heatmap overlay on the image, highlighting the key features"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đây là tiêu chí chấp nhận hợp lệ liên quan đến khả năng can thiệp và an toàn.",
+         "Đây là tiêu chí chấp nhận hợp lệ liên quan đến khả năng thích ứng chức năng và hiệu năng.",
+         "Đúng! Đây là tiêu chí ÍT CÓ KHẢ NĂNG hợp lệ nhất, vì nó tập trung vào tính dễ sử dụng thay vì các đặc tính chất lượng đặc thù AI.",
+         "Đây là tiêu chí chấp nhận hợp lệ liên quan đến tính minh bạch và khả năng giải thích."
+        ],
+        "en": [
+         "This is a valid acceptance criterion related to intervenability and safety.",
+         "This is a valid acceptance criterion related to functional adaptability and performance.",
+         "Correct! This is LEAST likely to be a valid acceptance criterion for AI-specific quality characteristics, as it focuses on usability rather than AI-specific qualities.",
+         "This is a valid acceptance criterion related to transparency and explainability."
+        ]
+       }
+      },
+      {
+       "id": "29",
+       "question": {
+        "vi": "Một nhóm phát triển phần mềm đang xây dựng một thành phần ML cho nền tảng thương mại điện tử, tự động phân cụm người dùng dựa trên hành vi mua sắm mà không có nhãn định trước. Đây là dạng học máy nào?",
+        "en": "A software development team is developing an ML component for an e-commerce platform that automatically clusters users based on shopping behaviors without pre-assigned labels. Which form of machine learning is being utilized?"
+       },
+       "options": {
+        "vi": [
+         "A. Học có giám sát – Phân loại",
+         "B. Học không giám sát – Phân cụm",
+         "C. Học có giám sát – Hồi quy ML",
+         "D. Học tăng cường – Khai thác phần thưởng (Reward Hacking)"
+        ],
+        "en": [
+         "A. Supervised Learning – Classification",
+         "B. Unsupervised Learning – Clustering",
+         "C. Supervised Learning – ML Regression",
+         "D. Reinforcement Learning – Reward Hacking"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Phương pháp này sẽ được dùng nếu có nhãn định trước cho các nhóm người dùng.",
+         "Đúng! Đây là phương pháp được dùng khi thuật toán nhóm các điểm dữ liệu thành cụm dựa trên độ tương đồng mà không có nhãn định trước.",
+         "Phương pháp này được dùng để dự đoán các giá trị liên tục dựa trên các đặc trưng đầu vào.",
+         "Đây là hiện tượng khai thác hàm phần thưởng trong học tăng cường, không áp dụng cho tình huống này."
+        ],
+        "en": [
+         "This would be used if there were pre-assigned labels for user categories.",
+         "Correct! This is used when the algorithm groups data points into clusters based on similarity, without pre-assigned labels.",
+         "This would be used for predicting continuous values based on input features.",
+         "This refers to exploiting the reward function in reinforcement learning, which is not applicable here."
+        ]
+       }
+      },
+      {
+       "id": "30",
+       "question": {
+        "vi": "Trong giai đoạn Tạo mô hình (Model Generation) của quy trình ML, một kỹ sư học máy điều chỉnh độ sâu của cây quyết định và số vòng lặp huấn luyện tối đa. Theo thuật ngữ của ISTQB CT-AI, các tham số này được phân loại như thế nào?",
+        "en": "During the Model Generation phase of the ML workflow, a machine learning engineer adjusts the depth of a decision tree and the maximum number of training iterations. How are these parameters classified according to ISTQB CTAI terminology?"
+       },
+       "options": {
+        "vi": [
+         "A. Độ sâu cây quyết định là siêu tham số của thuật toán; số vòng lặp huấn luyện là tham số của mô hình.",
+         "B. Độ sâu cây quyết định là siêu tham số của mô hình; số vòng lặp huấn luyện là siêu tham số của thuật toán.",
+         "C. Cả độ sâu cây quyết định và số vòng lặp huấn luyện đều là trọng số mô hình được học.",
+         "D. Độ sâu cây quyết định là tham số được học; số vòng lặp huấn luyện là siêu tham số của mô hình."
+        ],
+        "en": [
+         "A. Decision tree depth is an algorithm hyperparameter; training iterations are model parameters.",
+         "B. Decision tree depth is a model hyperparameter; training iterations are algorithm hyperparameters.",
+         "C. Both decision tree depth and training iterations are learned model weights.",
+         "D. Decision tree depth is a learned parameter; training iterations are model hyperparameters."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai. Độ sâu của cây quyết định là siêu tham số của mô hình, không phải siêu tham số của thuật toán.",
+         "Đúng! Độ sâu của cây quyết định và số vòng lặp huấn luyện tối đa đều là siêu tham số được thiết lập trước khi huấn luyện bắt đầu.",
+         "Sai. Siêu tham số được thiết lập trước khi huấn luyện bắt đầu, còn tham số được học thì được điều chỉnh trong quá trình huấn luyện.",
+         "Sai. Độ sâu của cây quyết định là siêu tham số của mô hình, không phải tham số được học."
+        ],
+        "en": [
+         "This is incorrect. The depth of a decision tree is a model hyperparameter, not an algorithm hyperparameter.",
+         "Correct! The depth of a decision tree and the maximum number of training iterations are both hyperparameters that are set before training begins.",
+         "This is incorrect. Hyperparameters are set before training begins, while learned parameters are adjusted during training.",
+         "This is incorrect. The depth of a decision tree is a model hyperparameter, not a learned parameter."
+        ]
+       }
+      },
+      {
+       "id": "31",
+       "question": {
+        "vi": "Một nhóm kỹ thuật muốn nâng cấp một Mô hình ngôn ngữ lớn (LLM) để trả lời các truy vấn bằng cơ sở tri thức nội bộ cập nhật của công ty mà không thay đổi trọng số của mô hình gốc. Cách tiếp cận nào PHÙ HỢP NHẤT?",
+        "en": "An engineering team wants to enhance a Large Language Model (LLM) so that it answers queries using an up-to-date internal company knowledge base without modifying the underlying model weights. Which approach is MOST suitable?"
+       },
+       "options": {
+        "vi": [
+         "A. Tinh chỉnh có giám sát (Supervised Fine-Tuning)",
+         "B. Sinh tăng cường truy xuất (Retrieval-Augmented Generation – RAG)",
+         "C. Lượng tử hóa xuống độ chính xác 4-bit",
+         "D. Huấn luyện perceptron một lớp (Single-layer Perceptron)"
+        ],
+        "en": [
+         "A. Supervised Fine-Tuning",
+         "B. Retrieval-Augmented Generation (RAG)",
+         "C. Quantization to 4-bit precision",
+         "D. Single-layer Perceptron training"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cách này sẽ làm thay đổi trọng số của mô hình gốc, điều không được phép.",
+         "Đúng! Cách này cho phép LLM truy cập và sử dụng cơ sở tri thức nội bộ cập nhật của công ty mà không cần thay đổi trọng số của mô hình gốc.",
+         "Sai! Cách này làm giảm độ chính xác của trọng số mô hình nhưng không giải quyết nhu cầu về tri thức cập nhật.",
+         "Sai! Cách này đòi hỏi phải huấn luyện lại mô hình, điều không được phép."
+        ],
+        "en": [
+         "This would involve modifying the underlying model weights, which is not allowed.",
+         "This approach allows the LLM to access and utilize up-to-date internal company knowledge without modifying the underlying model weights.",
+         "This reduces the precision of the model weights, but does not address the need for up-to-date knowledge.",
+         "This would require retraining the model, which is not allowed."
+        ]
+       }
+      },
+      {
+       "id": "32",
+       "question": {
+        "vi": "Hoạt động chuẩn bị dữ liệu nào sau đây được phân loại ĐÚNG vào nhóm Kỹ thuật đặc trưng (Feature Engineering)?",
+        "en": "Which of the following data preparation activities is correctly categorized under Feature Engineering?"
+       },
+       "options": {
+        "vi": [
+         "A. Tạo ảnh tổng hợp để cân bằng phân bố các lớp.",
+         "B. Loại bỏ các bản ghi bị thiếu hoặc bị hỏng khỏi tập dữ liệu thô.",
+         "C. Trích xuất một tập con gọn các thuộc tính có giá trị thông tin và không dư thừa từ các trường dữ liệu thô hiện có.",
+         "D. Trực quan hóa phân bố đặc trưng bằng biểu đồ phân tán trong quá trình phân tích dữ liệu khám phá (EDA)."
+        ],
+        "en": [
+         "A. Generating synthetic images to balance class distributions.",
+         "B. Removing missing or corrupted records from the raw dataset.",
+         "C. Extracting a reduced set of informative, non-redundant attributes from existing raw data fields.",
+         "D. Visualizing feature distributions using scatter plots during Exploratory Data Analysis."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đây là kỹ thuật tăng cường dữ liệu (data augmentation), không phải kỹ thuật đặc trưng.",
+         "Đây là làm sạch dữ liệu (data cleaning), không phải kỹ thuật đặc trưng.",
+         "Đúng! Đây là ví dụ điển hình của kỹ thuật đặc trưng, trong đó các đặc trưng mới được tạo ra từ dữ liệu có sẵn.",
+         "Đây là một phần của phân tích dữ liệu khám phá (EDA), không phải kỹ thuật đặc trưng."
+        ],
+        "en": [
+         "This is a data augmentation technique, not feature engineering.",
+         "This is data cleaning, not feature engineering.",
+         "This is a classic example of feature engineering, where new features are created from existing ones.",
+         "This is part of exploratory data analysis, not feature engineering."
+        ]
+       }
+      },
+      {
+       "id": "33",
+       "question": {
+        "vi": "Vì sao cần giữ tập dữ liệu kiểm thử giữ lại (holdout) hoàn toàn tách biệt khỏi tập Huấn luyện và tập Xác thực trong quá trình phát triển mô hình ML?",
+        "en": "Why is it critical to keep the Test Dataset (Holdout set) strictly separate from the Training and Validation Datasets during ML model development?"
+       },
+       "options": {
+        "vi": [
+         "A. Để ngăn các siêu tham số của thuật toán bị cập nhật trong quá trình lan truyền thuận của mạng nơ-ron.",
+         "B. Để đảm bảo rằng kết quả kiểm thử hiệu năng cuối cùng là đánh giá không thiên lệch về khả năng tổng quát hóa của mô hình trên dữ liệu vận hành chưa từng thấy.",
+         "C. Để cho phép mô hình học trực tiếp các mẫu nhiễu từ tập giữ lại.",
+         "D. Để loại bỏ nhu cầu kiểm định chéo (cross-validation) khi dữ liệu khan hiếm."
+        ],
+        "en": [
+         "A. To prevent algorithm hyperparameters from being updated during neural network forward passes.",
+         "B. To ensure that final performance testing yields an unbiased assessment of the model's ability to generalize to unseen operational data.",
+         "C. To allow the model to learn noise patterns directly from the holdout dataset.",
+         "D. To eliminate the need for cross-validation when data is scarce."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đây không phải là lý do chính để tách biệt tập kiểm thử.",
+         "Đây là lý do đúng và chính yếu để tách biệt tập kiểm thử.",
+         "Điều này sẽ gây bất lợi cho hiệu năng của mô hình.",
+         "Đây không phải là lý do hợp lệ để tách biệt tập kiểm thử."
+        ],
+        "en": [
+         "This is not the primary reason for keeping the test dataset separate.",
+         "This is the correct and main reason for keeping the test dataset separate.",
+         "This would be detrimental to the model's performance.",
+         "This is not a valid reason for keeping the test dataset separate."
+        ]
+       }
+      },
+      {
+       "id": "34",
+       "question": {
+        "vi": "Một kỹ sư kiểm thử muốn đo tỷ lệ các nơ-ron có đầu ra trong quá trình kiểm thử vượt quá giá trị lớn nhất hoặc nhỏ hơn giá trị nhỏ nhất đã ghi nhận trong quá trình huấn luyện. Nên áp dụng metric độ bao phủ cấu trúc nào?",
+        "en": "A test engineer wants to measure the proportion of neurons whose outputs during testing exceed the maximum value or fall below the minimum value recorded during training. Which structural coverage metric should be applied?"
+       },
+       "options": {
+        "vi": [
+         "A. Độ bao phủ nơ-ron (Neuron Coverage)",
+         "B. Độ bao phủ k-đa phân đoạn nơ-ron (k-Multisection Neuron Coverage – kMNC)",
+         "C. Độ bao phủ biên nơ-ron (Neuron Boundary Coverage – NBC)",
+         "D. Độ bao phủ trích xuất đặc trưng (Feature Extraction Coverage)"
+        ],
+        "en": [
+         "A. Neuron Coverage",
+         "B. k-Multisection Neuron Coverage (kMNC)",
+         "C. Neuron Boundary Coverage (NBC)",
+         "D. Feature Extraction Coverage"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Metric này đo tỷ lệ các nơ-ron được kích hoạt trong quá trình kiểm thử, nhưng không đề cập cụ thể đến các điều kiện biên.",
+         "Metric này chia không gian kích hoạt nơ-ron thành nhiều phân đoạn, nhưng không phải là cách đo trực tiếp nhất cho tình huống này.",
+         "Metric này đo cụ thể tỷ lệ các nơ-ron có đầu ra vượt giá trị lớn nhất hoặc nhỏ hơn giá trị nhỏ nhất đã ghi nhận trong quá trình huấn luyện.",
+         "Đây không phải là metric độ bao phủ cấu trúc liên quan đến hành vi của nơ-ron."
+        ],
+        "en": [
+         "This measures the proportion of neurons that have been activated during testing, but does not specifically address the boundary conditions.",
+         "This is a more complex metric that divides the neuron activation space into sections, but is not the most direct measure for this scenario.",
+         "This metric specifically measures the proportion of neurons whose outputs exceed the maximum or fall below the minimum values recorded during training.",
+         "This is not a structural coverage metric related to neuron behavior."
+        ]
+       }
+      },
+      {
+       "id": "35",
+       "question": {
+        "vi": "Một mô hình học máy chẩn đoán y tế tự động được đánh giá trên một tập dữ liệu kiểm thử độc lập gồm 200 hồ sơ bệnh nhân. Kết quả kiểm thử cho ra ma trận nhầm lẫn sau:\nThực tế Dương (Actual Positive) + Dự đoán Dương (Predicted Positive) = 70\nThực tế Dương (Actual Positive) + Dự đoán Âm (Predicted Negative) = 20\nThực tế Âm (Actual Negative) + Dự đoán Dương (Predicted Positive) = 10\nThực tế Âm (Actual Negative) + Dự đoán Âm (Predicted Negative) = 100\nHãy tính Accuracy, Precision, Recall và F1-score của mô hình chẩn đoán này.",
+        "en": "A machine learning model for automated medical diagnosis was evaluated on an independent test dataset of 200 patient records. The test results produced the following Confusion Matrix:\nActual Positive + Predicted Positive = 70\nActual Positive + Predicted Negative = 20\nActual Negative + Predicted Positive = 10\nActual Negative + Predicted Negative = 100\nCalculate the Accuracy, Precision, Recall, and F1-score of this diagnostic model."
+       },
+       "options": {
+        "vi": [
+         "A. Accuracy = 85%, Precision = 87.5%, Recall = 77.8%, F1-score = 82.4%",
+         "B. Accuracy = 85%, Precision = 77.8%, Recall = 87.5%, F1-score = 82.4%",
+         "C. Accuracy = 70%, Precision = 87.5%, Recall = 70.0%, F1-score = 77.8%",
+         "D. Accuracy = 90%, Precision = 70.0%, Recall = 87.5%, F1-score = 77.8%"
+        ],
+        "en": [
+         "A. Accuracy = 85%, Precision = 87.5%, Recall = 77.8%, F1-score = 82.4%",
+         "B. Accuracy = 85%, Precision = 77.8%, Recall = 87.5%, F1-score = 82.4%",
+         "C. Accuracy = 70%, Precision = 87.5%, Recall = 70.0%, F1-score = 77.8%",
+         "D. Accuracy = 90%, Precision = 70.0%, Recall = 87.5%, F1-score = 77.8%"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Các phép tính như sau: Accuracy = (70 + 100) / 200 = 85%, Precision = 70 / (70 + 10) = 87.5%, Recall = 70 / (70 + 20) = 77.8%, F1-score = 2 × (Precision × Recall) / (Precision + Recall) ≈ 82.4%.",
+         "Sai! Giá trị precision và recall bị đảo ngược.",
+         "Sai! Accuracy được tính sai.",
+         "Sai! Accuracy và precision được tính sai."
+        ],
+        "en": [
+         "Correct! The calculations are as follows: Accuracy = (70 + 100) / 200 = 85%, Precision = 70 / (70 + 10) = 87.5%, Recall = 70 / (70 + 20) = 77.8%, F1-score = 2 * (Precision * Recall) / (Precision + Recall) ≈ 82.4%.",
+         "Incorrect! The precision and recall values are swapped.",
+         "Incorrect! The accuracy is miscalculated.",
+         "Incorrect! The accuracy and precision values are miscalculated."
+        ]
+       }
+      },
+      {
+       "id": "36",
+       "question": {
+        "vi": "Bạn đang kiểm thử một hệ thống phát hiện gian lận dựa trên AI, trong đó việc bỏ sót một giao dịch gian lận (False Negative) gây thiệt hại tài chính nghiêm trọng ($1,000,000+), còn việc gắn cờ nhầm một giao dịch hợp lệ (False Positive) chỉ gây ra độ trễ nhỏ 5 giây do xác minh qua SMS. Metric nào cần được TỐI ĐA HÓA chủ yếu để đáp ứng tiêu chí chấp nhận?",
+        "en": "You are testing an AI-based fraud detection system where missing a fraudulent transaction (False Negative) results in severe financial loss ($1,000,000+), while falsely flagging a legitimate transaction (False Positive) merely causes a minor 5-second SMS verification delay. Which metric should be PRIMARILY maximized to meet acceptance criteria?"
+       },
+       "options": {
+        "vi": [
+         "A. Precision, để giảm số lượng cảnh báo xác minh SMS gửi tới khách hàng.",
+         "B. Accuracy, để đảm bảo cân bằng tổng thể giữa lớp gian lận và không gian lận.",
+         "C. Recall (Sensitivity), để đảm bảo càng ít giao dịch gian lận bị bỏ sót càng tốt.",
+         "D. k-Multisection Neuron Coverage, để đảm bảo kích hoạt nơ-ron tối đa."
+        ],
+        "en": [
+         "A. Precision, to minimize the number of SMS verification alerts sent to customers.",
+         "B. Accuracy, to ensure overall class balance between fraud and non-fraud transactions.",
+         "C. Recall (Sensitivity), to ensure as few fraudulent transactions as possible are missed.",
+         "D. k-Multisection Neuron Coverage, to ensure maximum neuron activation."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tối đa hóa precision sẽ giảm số cảnh báo sai nhưng có thể bỏ sót nhiều giao dịch gian lận hơn.",
+         "Sai! Accuracy không giải quyết cụ thể sự mất cân bằng giữa các lớp trong tình huống này.",
+         "Đúng! Vì việc bỏ sót một giao dịch gian lận gây hậu quả nghiêm trọng, tối đa hóa recall đảm bảo phát hiện được phần lớn giao dịch gian lận.",
+         "Sai! Đây không phải là metric tiêu chuẩn để đánh giá mô hình phân loại."
+        ],
+        "en": [
+         "Incorrect! Maximizing precision would reduce false positives but might miss more fraudulent transactions.",
+         "Incorrect! Accuracy doesn't specifically address the imbalance between classes in this scenario.",
+         "Correct! Since missing a fraudulent transaction has severe consequences, maximizing recall ensures that most fraudulent transactions are detected.",
+         "Incorrect! This is not a standard metric for evaluating classification models."
+        ]
+       }
+      },
+      {
+       "id": "37",
+       "question": {
+        "vi": "Một công ty phần mềm đang xây dựng bộ phân loại AI để phát hiện một lỗi công nghiệp hiếm, chỉ xảy ra ở 1.5% mẫu sản xuất. Tập dữ liệu có tổng cộng 10,000 mẫu. Khi chia dữ liệu cho kiểm định chéo k-fold, kỹ thuật lấy mẫu nào BẮT BUỘC phải được áp dụng để đảm bảo mỗi fold có tỷ lệ lỗi bằng nhau là 1.5%?",
+        "en": "A software company is building an AI classifier to detect a rare industrial defect occurring in only 1.5% of manufacturing samples. The available dataset contains 10,000 total samples. When partitioning data for k-fold cross-validation, which sampling technique MUST be applied to ensure every fold contains an equal 1.5% defect proportion?"
+       },
+       "options": {
+        "vi": [
+         "A. Lấy mẫu ngẫu nhiên thuần túy (Pure Random Sampling)",
+         "B. Lấy mẫu phân tầng (Stratified Sampling)",
+         "C. Lấy mẫu bootstrap có hoàn lại (Bootstrap Sampling with Replacement)",
+         "D. Kiểm định chéo bỏ một mẫu (Leave-One-Out Cross Validation)"
+        ],
+        "en": [
+         "A. Pure Random Sampling",
+         "B. Stratified Sampling",
+         "C. Bootstrap Sampling with Replacement",
+         "D. Leave-One-Out Cross Validation"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Lấy mẫu ngẫu nhiên thuần túy không đảm bảo mỗi fold có tỷ lệ lỗi hiếm bằng nhau.",
+         "Đúng! Lấy mẫu phân tầng đảm bảo mỗi fold có cùng tỷ lệ lỗi hiếm như tập dữ liệu gốc.",
+         "Sai! Bootstrap được dùng để lấy mẫu lại, không dùng để duy trì tỷ lệ các lớp trong kiểm định chéo.",
+         "Sai! Kiểm định chéo bỏ một mẫu là một kiểu kiểm định chéo cụ thể, không giải quyết vấn đề duy trì tỷ lệ các lớp."
+        ],
+        "en": [
+         "Incorrect! Pure random sampling does not guarantee that each fold will contain an equal proportion of the rare defect.",
+         "Correct! Stratified sampling ensures that each fold contains the same proportion of the rare defect as the original dataset.",
+         "Incorrect! Bootstrap sampling is used for resampling, not for maintaining class proportions in cross-validation.",
+         "Incorrect! Leave-one-out cross-validation is a specific type of cross-validation that doesn't address the issue of maintaining class proportions."
+        ]
+       }
+      },
+      {
+       "id": "38",
+       "question": {
+        "vi": "Một nhóm QA đánh giá mô hình phân loại ảnh bằng học sâu trên các tập dữ liệu huấn luyện, xác thực và kiểm thử giữ lại (holdout), và thu được các kết quả F1-score sau:\nF1-score tập huấn luyện: 99.4%\nF1-score tập xác thực: 98.9%\nF1-score tập kiểm thử giữ lại: 61.2%\nHiện tượng nào đang xảy ra, và chiến lược khắc phục HIỆU QUẢ NHẤT là gì?",
+        "en": "A QA team evaluates a deep learning image classification model across training, validation, and holdout test datasets and obtains the following F1-score results:\nTraining Dataset F1-Score: 99.4%\nValidation Dataset F1-Score: 98.9%\nHoldout Test Dataset F1-Score: 61.2%\nWhich phenomenon is occurring, and what is the MOST effective remediation strategy?"
+       },
+       "options": {
+        "vi": [
+         "A. Thiếu khớp (Underfitting); khắc phục bằng cách đơn giản hóa kiến trúc mô hình và tăng cường chính quy hóa (regularization).",
+         "B. Quá khớp (Overfitting); khắc phục bằng cách thu thập thêm dữ liệu huấn luyện/kiểm thử đại diện hơn, áp dụng tăng cường dữ liệu (data augmentation), hoặc giảm độ phức tạp của mô hình.",
+         "C. Khớp đúng (Right-fitting); triển khai mô hình ngay lập tức lên môi trường sản xuất vì hiệu năng huấn luyện trên 99%.",
+         "D. Khai thác phần thưởng (Reward Hacking); điều chỉnh hàm phần thưởng của môi trường."
+        ],
+        "en": [
+         "A. Underfitting; remediate by simplifying the model architecture and increasing regularization.",
+         "B. Overfitting; remediate by gathering more representative test/training data, applying data augmentation, or reducing model complexity.",
+         "C. Right-fitting; deploy the model immediately to production as training performance is above 99%.",
+         "D. Reward Hacking; adjust the environment reward function."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô hình hoạt động tốt trên tập huấn luyện và xác thực nhưng kém trên tập kiểm thử giữ lại, cho thấy quá khớp chứ không phải thiếu khớp.",
+         "Đúng! Sự giảm mạnh F1-score trên tập kiểm thử giữ lại cho thấy mô hình đã học quá kỹ dữ liệu huấn luyện và không tổng quát hóa được cho dữ liệu chưa thấy.",
+         "Sai! Hiệu năng huấn luyện cao không đảm bảo khả năng tổng quát hóa tốt trên dữ liệu chưa thấy, như thể hiện qua F1-score thấp trên tập kiểm thử giữ lại.",
+         "Sai! Reward hacking là khái niệm trong học tăng cường và không áp dụng cho tình huống học có giám sát này."
+        ],
+        "en": [
+         "Incorrect! The model is performing well on training and validation datasets but poorly on the holdout test dataset, indicating overfitting rather than underfitting.",
+         "Correct! The significant drop in F1-score on the holdout test dataset indicates that the model has learned the training data too well and is not generalizing to unseen data.",
+         "Incorrect! High training performance does not guarantee good generalization to unseen data, as evidenced by the low holdout test F1-score.",
+         "Incorrect! Reward hacking is a concept in reinforcement learning and does not apply to this supervised learning scenario."
+        ]
+       }
+      },
+      {
+       "id": "39",
+       "question": {
+        "vi": "Cho các dạng học máy sau:\n1. Phân cụm (Clustering)\n2. Học tăng cường (Reinforcement learning)\n3. Phân loại (Classification)\n4. Hồi quy (Regression)\nVà các ví dụ sau:\nA. Ứng dụng trò chơi di động cập nhật phản hồi, thời gian phản hồi và số lượng lựa chọn cho người chơi dựa trên mức chi tiêu của họ\nB. Ứng dụng dịch ngôn ngữ tìm kiếm trên internet các đoạn văn bản được cung cấp bằng nhiều ngôn ngữ để cải thiện chức năng dịch\nC. Một công ty sản xuất dự đoán thời điểm thiết bị có khả năng hỏng dựa trên dữ liệu cảm biến và lịch sử bảo trì\nD. Một nền tảng mạng xã hội nhóm người dùng thành các cộng đồng dựa trên tương tác của họ với nhau và sở thích đã khai báo\nPhát biểu nào sau đây ghép ĐÚNG NHẤT các ví dụ với các dạng học máy?",
+        "en": "Given the following forms of ML:\n1. Clustering\n2. Reinforcement learning\n3. Classification\n4. Regression\nAnd the following examples:\nA. The mobile game app updates its feedback, response timing, and the number of user options it provides based on how much the players spend\nB. The language translation app searches the internet to find text provided in multiple languages to improve its translation function\nC. A manufacturing company predicts when equipment is likely to fail based on sensor data and historical maintenance records\nD. A social network platform groups its users into communities based on their interactions with each other and their stated interests\nWhich of the following BEST matches the examples with the forms of ML?"
+       },
+       "options": {
+        "vi": [
+         "a) 1B – 2D – 3A – 4C",
+         "b) 1C – 2A – 3D – 4B",
+         "c) 1D – 2A – 3B – 4C",
+         "d) 1D – 2C – 3B – 4A"
+        ],
+        "en": [
+         "a) 1B – 2D – 3A – 4C",
+         "b) 1C – 2A – 3D – 4B",
+         "c) 1D – 2A – 3B – 4C",
+         "d) 1D – 2C – 3B – 4A"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cách ghép này không căn chỉnh đúng các dạng học máy với ví dụ tương ứng.",
+         "Sai! Cách ghép này không căn chỉnh đúng các dạng học máy với ví dụ tương ứng.",
+         "Đúng! Cách ghép này căn chỉnh chính xác từng dạng học máy với ví dụ tương ứng dựa trên các định nghĩa đã cho.",
+         "Sai! Cách ghép này không căn chỉnh đúng các dạng học máy với ví dụ tương ứng."
+        ],
+        "en": [
+         "Incorrect! This mapping does not correctly align the forms of ML with their corresponding examples.",
+         "Incorrect! This mapping does not correctly align the forms of ML with their corresponding examples.",
+         "Correct! This mapping accurately aligns each form of ML with its corresponding example based on the definitions provided.",
+         "Incorrect! This mapping does not correctly align the forms of ML with their corresponding examples."
+        ]
+       }
+      },
+      {
+       "id": "40",
+       "question": {
+        "vi": "Cho các hoạt động sau trong quy trình ML:\n1. Triển khai mô hình (Deploy the Model)\n2. Chuẩn bị & kiểm thử dữ liệu (Prepare & Test Data)\n3. Kiểm thử mô hình (Test the Model)\n4. Đánh giá mô hình (Evaluate the Model)\nVà các mô tả sau:\nA. Hiệu năng mô hình được kiểm thử bằng dữ liệu xác thực\nB. Nguồn gốc của dữ liệu kiểm thử dùng để kiểm thử mô hình được xác định\nC. Dữ liệu kiểm thử được dùng để xác minh các tiêu chí hiệu năng đã thống nhất được đáp ứng\nD. Mô hình được kiểm thử trên nền tảng mục tiêu\nPhát biểu nào sau đây ghép ĐÚNG NHẤT các mô tả với các hoạt động trong quy trình ML?",
+        "en": "Given the following activities from the ML workflow:\n1. Deploy the Model\n2. Prepare & Test Data\n3. Test the Model\n4. Evaluate the Model\n And, given the following descriptions:\nA. Model performance is tested using validation data\nB. The origin of the test data used to test the model is identified\nC. Test data are used to verify the agreed performance criteria are met\nD. The model is tested on the target platform\nWhich of the following BEST matches the descriptions with the activities in the ML workflow?"
+       },
+       "options": {
+        "vi": [
+         "a) 1A – 2C – 3B – 4D",
+         "b) 1C – 2D – 3B – 4A",
+         "c) 1D – 2B – 3A – 4C",
+         "d) 1D – 2B – 3C – 4A"
+        ],
+        "en": [
+         "a) 1A – 2C – 3B – 4D",
+         "b) 1C – 2D – 3B – 4A",
+         "c) 1D – 2B – 3A – 4C",
+         "d) 1D – 2B – 3C – 4A"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cách ghép này không căn chỉnh đúng các hoạt động với mô tả tương ứng.",
+         "Sai! Cách ghép này không căn chỉnh đúng các hoạt động với mô tả tương ứng.",
+         "Sai! Cách ghép này không căn chỉnh đúng các hoạt động với mô tả tương ứng.",
+         "Đúng! Cách ghép này căn chỉnh chính xác từng hoạt động trong quy trình ML với mô tả tương ứng."
+        ],
+        "en": [
+         "Incorrect! This mapping does not correctly align the activities with their corresponding descriptions.",
+         "Incorrect! This mapping does not correctly align the activities with their corresponding descriptions.",
+         "Incorrect! This mapping does not correctly align the activities with their corresponding descriptions.",
+         "Correct! This mapping accurately aligns each activity in the ML workflow with its corresponding description."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "title": {
+      "vi": "Đề 2",
+      "en": "Exam 2"
+     },
+     "questions": [
+      {
+       "id": "41",
+       "question": {
+        "vi": "Phát biểu nào sau đây về việc sử dụng mô hình huấn luyện sẵn (pre-trained model) là ĐÚNG?",
+        "en": "Which of the following statements about the use of pre-trained models is CORRECT?"
+       },
+       "options": {
+        "vi": [
+         "a) Khi áp dụng cho mạng nơ-ron, cách tiếp cận RAG hoạt động bằng cách thêm các lớp bổ sung chứa tài liệu liên quan cụ thể đến prompt",
+         "b) Tinh chỉnh (fine-tuning) một LLM có thiên lệch bằng dữ liệu chất lượng cao, đặc thù cho tác vụ sẽ ngăn chặn các đầu ra không công bằng dựa trên thuộc tính nhạy cảm",
+         "c) Để điều chỉnh thành công một mạng nơ-ron huấn luyện sẵn, việc tinh chỉnh yêu cầu huấn luyện bổ sung với dữ liệu mới trên tất cả các lớp của mạng",
+         "d) Cách tiếp cận RAG yêu cầu xác định và thu thập trước dữ liệu liên quan đến tác vụ, nhưng không cần thay đổi mô hình huấn luyện sẵn"
+        ],
+        "en": [
+         "a) When applied to a neural network, the RAG approach works by adding additional layers that hold documentation specifically related to the prompt",
+         "b) Fine-tuning a biased LLM with high-quality, task-specific data prevents unfair outputs based on sensitive attributes",
+         "c) To successfully adapt a pre-trained neural network, fine-tuning requires that additional training with new data is applied to all layers of the network",
+         "d) The RAG approach requires the identification and acquisition of data relevant to the task up front, but requires no changes to the pre-trained model"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Phát biểu này mô tả sai cách hoạt động của RAG.",
+         "Sai! Tinh chỉnh bằng dữ liệu chất lượng cao có thể không loại bỏ hoàn toàn đầu ra thiên lệch.",
+         "Sai! Tinh chỉnh thường chỉ cập nhật một số lớp của mô hình huấn luyện sẵn.",
+         "Đúng! RAG tận dụng các mô hình huấn luyện sẵn hiện có mà không cần chỉnh sửa chúng."
+        ],
+        "en": [
+         "Incorrect! This statement misrepresents how the RAG approach functions.",
+         "Incorrect! Fine-tuning with high-quality data may not fully prevent biased outputs.",
+         "Incorrect! Fine-tuning typically involves updating only some layers of the pre-trained model.",
+         "Correct! The RAG approach leverages existing pre-trained models without modifying them."
+        ]
+       }
+      },
+      {
+       "id": "42",
+       "question": {
+        "vi": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT một hoạt động chính trong chuẩn bị dữ liệu cho học máy?",
+        "en": "Which of the following statements BEST describes a key activity in data preparation for machine learning?"
+       },
+       "options": {
+        "vi": [
+         "a) Chuẩn bị dữ liệu bao gồm việc xác định và thu thập dữ liệu từ nhiều nguồn, cung cấp cho thuật toán dữ liệu thô để học",
+         "b) Kỹ thuật đặc trưng (feature engineering) trên dữ liệu được thực hiện sau khi mô hình ML đã được huấn luyện nhằm tối ưu hiệu năng khi triển khai thực tế",
+         "c) Tiền xử lý dữ liệu bao gồm tăng cường (augmentation) và lấy mẫu (sampling), lần lượt thêm hoặc giảm số lượng mẫu trong dữ liệu huấn luyện",
+         "d) Phân tích dữ liệu khám phá (EDA) là một dạng kiểm thử khám phá áp dụng cho các hoạt động chuẩn bị dữ liệu gồm thu thập, tiền xử lý và gán nhãn"
+        ],
+        "en": [
+         "a) Data preparation comprises the identification and gathering of data from various sources, providing the algorithm with raw data to learn from",
+         "b) Feature engineering of the data is performed after an ML model has been trained to optimize its performance for real-world deployment",
+         "c) Data pre-processing includes augmentation and sampling, which either add or reduce the number of examples in the training data respectively",
+         "d) Exploratory data analysis (EDA) is a form of exploratory testing applied to the data preparation activities of acquisition, pre-processing and labelling"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thu thập dữ liệu là một phần của chuẩn bị dữ liệu nhưng không bao quát toàn bộ phạm vi các hoạt động liên quan.",
+         "Sai! Kỹ thuật đặc trưng thường được thực hiện trước khi huấn luyện mô hình để tạo ra các đặc trưng hữu ích.",
+         "Đúng! Tiền xử lý dữ liệu gồm các kỹ thuật như tăng cường và lấy mẫu để thay đổi tập dữ liệu huấn luyện.",
+         "Sai! EDA là một hoạt động riêng, tập trung vào việc hiểu dữ liệu chứ không phải kiểm thử dữ liệu."
+        ],
+        "en": [
+         "Incorrect! While data gathering is part of data preparation, it does not encompass the full scope of activities involved.",
+         "Incorrect! Feature engineering is typically performed before model training to create informative features.",
+         "Correct! Data pre-processing involves techniques like augmentation and sampling to modify the training dataset.",
+         "Incorrect! EDA is a separate activity focused on understanding the data rather than testing it."
+        ]
+       }
+      },
+      {
+       "id": "43",
+       "question": {
+        "vi": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT sự khác biệt về vai trò của tập dữ liệu huấn luyện, xác thực và kiểm thử trong phát triển mô hình ML?",
+        "en": "Which of the following statements BEST contrasts the roles of training, validation, and test datasets in ML model development?"
+       },
+       "options": {
+        "vi": [
+         "a) Tập huấn luyện được dùng để tối ưu siêu tham số, tập xác thực dùng để điều chỉnh dự đoán, và tập kiểm thử dùng để tạo dữ liệu huấn luyện",
+         "b) Tập huấn luyện được dùng để tạo mô hình, tập xác thực dùng để điều chỉnh mô hình, và tập kiểm thử đánh giá hiệu năng của mô hình trên dữ liệu chưa từng thấy",
+         "c) Tập huấn luyện được dùng để đánh giá mô hình cuối cùng, tập xác thực đảm bảo mô hình không bị quá khớp, và tập kiểm thử dùng để điều chỉnh siêu tham số",
+         "d) Tập huấn luyện đảm bảo mô hình tổng quát hóa tốt, tập xác thực dùng để triển khai mô hình, và tập kiểm thử dùng cho đánh giá ban đầu"
+        ],
+        "en": [
+         "a) The training dataset is used to optimize hyperparameters, the validation dataset is used to tune predictions, and the test dataset is used to generate training data",
+         "b) The training dataset is used to create the model, the validation dataset is used to tune the model, and the test dataset evaluates its performance on unseen data",
+         "c) The training dataset is used for final model evaluation, the validation dataset ensures the model does not overfit, and the test dataset is used for tuning hyperparameters",
+         "d) The training dataset ensures the model generalizes well, the validation dataset is used to deploy the model, and the test dataset is used for initial evaluation"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Phát biểu này mô tả sai vai trò của các tập dữ liệu.",
+         "Đúng! Phát biểu này mô tả chính xác vai trò riêng biệt của từng tập dữ liệu trong phát triển mô hình ML.",
+         "Sai! Phát biểu này mô tả sai mục đích của từng tập dữ liệu.",
+         "Sai! Phát biểu này không mô tả đúng vai trò của các tập dữ liệu."
+        ],
+        "en": [
+         "Incorrect! This misrepresents the roles of the datasets.",
+         "Correct! This accurately describes the distinct roles of each dataset in ML model development.",
+         "Incorrect! This misrepresents the purpose of each dataset.",
+         "Incorrect! This does not accurately describe the roles of the datasets."
+        ]
+       }
+      },
+      {
+       "id": "44",
+       "question": {
+        "vi": "Xét ma trận nhầm lẫn (confusion matrix) sau của một bộ phân loại hình ảnh:\nActual Positive + Predicted Positive = 78\nActual Positive + Predicted Negative = 6\nActual Negative + Predicted Positive = 22\nActual Negative + Predicted Negative = 14\nCông thức nào sau đây là CÔNG THỨC ĐÚNG để tính precision của bộ phân loại?",
+        "en": "Consider the following confusion matrix for an image classifier:\nActual Positive + Predicted Positive = 78\nActual Positive + Predicted Negative = 6\nActual Negative + Predicted Positive = 22\nActual Negative + Predicted Negative = 14\nWhich of the following options represents the CORRECT formula for calculating the precision of the classifier?"
+       },
+       "options": {
+        "vi": [
+         "a) (20/120) *100",
+         "b) (78/120) *100",
+         "c) (78/100) *100",
+         "d) (22/100) *100"
+        ],
+        "en": [
+         "a) (20/120) *100",
+         "b) (78/120) *100",
+         "c) (78/100) *100",
+         "d) (22/100) *100"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây không phải cách tính precision đúng.",
+         "Sai! Phép tính này sai khi dùng tổng số dự đoán thay vì các giá trị phù hợp cho precision.",
+         "Đúng! Precision được tính bằng TP / (TP + FP), trong trường hợp này là 78 / (78 + 22) = 78 / 100.",
+         "Sai! Đây là số dương tính giả (FP), không phải precision."
+        ],
+        "en": [
+         "Incorrect! This does not represent the correct calculation for precision.",
+         "Incorrect! This incorrectly uses the total number of predictions instead of the relevant values for precision.",
+         "Correct! Precision is calculated as True Positives / (True Positives + False Positives), which in this case is 78 / (78 + 22) = 78 / 100.",
+         "Incorrect! This represents the false positives, not the precision."
+        ]
+       }
+      },
+      {
+       "id": "45",
+       "question": {
+        "vi": "Trong quá trình huấn luyện mạng nơ-ron sâu, mạng tạo ra đầu ra và giá trị mất mát (loss) được tính. Phát biểu nào sau đây mô tả ĐÚNG bước tiếp theo trong quá trình huấn luyện?",
+        "en": "During the training of a deep neural network, the network produces an output, and the loss is calculated. Which of the following CORRECTLY describes the next step in the training process?"
+       },
+       "options": {
+        "vi": [
+         "a) Các trọng số và bias trên toàn mạng được điều chỉnh để giảm giá trị mất mát đã tính",
+         "b) Cùng dữ liệu huấn luyện được đưa qua mạng một lần nữa để xác nhận giá trị mất mát",
+         "c) Các hàm kích hoạt được thay đổi sang các công thức phi tuyến khác để tìm mức khớp tốt hơn",
+         "d) Các lớp ẩn của mạng được đặt lại với giá trị trọng số ngẫu nhiên mới"
+        ],
+        "en": [
+         "a) The weights and biases across the network are adjusted to reduce the calculated loss",
+         "b) The same training data is passed through the network again to confirm the loss value",
+         "c) The activation functions are altered to different non-linear formulas to find a better fit",
+         "d) The network's hidden layers are reset with new random weight values"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Đây là quá trình lan truyền ngược (backpropagation) chuẩn trong huấn luyện mạng nơ-ron.",
+         "Sai! Đây không phải là bước chuẩn trong quá trình huấn luyện.",
+         "Sai! Đây không phải là bước chuẩn trong quá trình huấn luyện.",
+         "Sai! Điều này sẽ hủy bỏ tiến độ đã đạt được trong quá trình huấn luyện."
+        ],
+        "en": [
+         "Correct! This is the standard backpropagation process in neural network training.",
+         "Incorrect! This is not a standard step in the training process.",
+         "Incorrect! This is not a standard step in the training process.",
+         "Incorrect! This would undo the progress made during training."
+        ]
+       }
+      },
+      {
+       "id": "46",
+       "question": {
+        "vi": "Phát biểu nào sau đây so sánh ĐÚNG khả năng kiểm thử của hệ thống AI khóa (locked) và hệ thống AI thích ứng (adaptive)?",
+        "en": "Which of the following statements correctly compares the testability of locked AI-based systems and adaptive AI-based systems?"
+       },
+       "options": {
+        "vi": [
+         "A. Hệ thống thích ứng dễ kiểm thử hơn vì các tham số của chúng được giữ cố định sau khi triển khai.",
+         "B. Hệ thống khóa dễ kiểm thử hơn sau triển khai vì trọng số và bias bên trong của chúng giữ nguyên, cho đầu ra phần lớn mang tính xác định.",
+         "C. Hệ thống khóa có hiện tượng trôi dạt hành vi liên tục trong quá trình kiểm thử, đòi hỏi giám sát Blue Teaming liên tục.",
+         "D. Hệ thống thích ứng không cần kiểm thử trước triển khai vì chúng chỉ học trong môi trường sản xuất."
+        ],
+        "en": [
+         "A. Adaptive systems are easier to test because their parameters remain frozen after deployment.",
+         "B. Locked systems are easier to test post-deployment because their internal weights and biases remain static, producing mostly deterministic outputs.",
+         "C. Locked systems exhibit continuous behavior drift during testing, requiring constant Blue Teaming monitoring.",
+         "D. Adaptive systems do not require pre-deployment testing because they learn exclusively in production."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hệ thống thích ứng có tham số thay đổi trong quá trình vận hành, nên khó kiểm thử hơn.",
+         "Đúng! Hệ thống khóa có tham số cố định nên hành vi dự đoán được hơn.",
+         "Sai! Hệ thống khóa có tham số tĩnh nên không có hiện tượng trôi dạt hành vi liên tục.",
+         "Sai! Hệ thống thích ứng vẫn cần kiểm thử kỹ trước khi triển khai để đảm bảo hoạt động đúng như mong đợi."
+        ],
+        "en": [
+         "Incorrect! Adaptive systems have parameters that change during operation, making them more complex to test.",
+         "Correct! Locked systems have fixed parameters, leading to more predictable behavior.",
+         "Incorrect! Locked systems have static parameters, so they don't exhibit continuous behavior drift.",
+         "Incorrect! Adaptive systems still need thorough testing before deployment to ensure they perform as expected."
+        ]
+       }
+      },
+      {
+       "id": "47",
+       "question": {
+        "vi": "Tại sao cần một cách tiếp cận kiểm thử thống kê khi đánh giá hệ thống ML xác suất (probabilistic)?",
+        "en": "Why is a statistical testing approach required when evaluating probabilistic Machine Learning Systems?"
+       },
+       "options": {
+        "vi": [
+         "A. Vì một lần kiểm thử thất bại (ví dụ, một lần phân loại sai) không thể phản ánh chính xác tính đúng chức năng tổng thể của mô hình xác suất.",
+         "B. Vì kiểm thử thống kê loại bỏ nhu cầu phải dành riêng một tập dữ liệu kiểm thử giữ lại (holdout) độc lập.",
+         "C. Vì các tiêu chí đạt/không đạt nhị phân thông thường hoạt động giống hệt nhau đối với mạng nơ-ron sâu và mã lệnh truyền thống.",
+         "D. Vì kiểm thử thống kê cho phép nhà phát triển vượt qua các ngưỡng an toàn theo quy định."
+        ],
+        "en": [
+         "A. Because a single test failure (e.g., one misclassification) cannot accurately reflect the overall functional correctness of a probabilistic model.",
+         "B. Because statistical testing eliminates the need to reserve an independent holdout test dataset.",
+         "C. Because conventional binary pass/fail criteria work identically for deep neural networks and traditional imperative code.",
+         "D. Because statistical testing allows developers to bypass regulatory safety thresholds."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Một lần kiểm thử thất bại không cung cấp bức tranh đầy đủ về hiệu năng của mô hình xác suất.",
+         "Sai! Kiểm thử thống kê vẫn cần một tập holdout độc lập để xác thực.",
+         "Sai! Mô hình xác suất cần cách đánh giá khác với hệ thống xác định.",
+         "Sai! Kiểm thử thống kê được dùng để đảm bảo tuân thủ, không phải để vượt qua quy định."
+        ],
+        "en": [
+         "Correct! A single test failure doesn't provide a complete picture of a probabilistic model's performance.",
+         "Incorrect! Statistical testing still requires an independent holdout dataset for validation.",
+         "Incorrect! Probabilistic models require different evaluation approaches than deterministic systems.",
+         "Incorrect! Statistical testing is used to ensure compliance, not to bypass it."
+        ]
+       }
+      },
+      {
+       "id": "48",
+       "question": {
+        "vi": "Một nhóm kiểm thử đang kiểm thử một hệ thống AI phức tạp, trong đó không tồn tại ground truth hay kết quả mong đợi rõ ràng cho các đầu vào kiểm thử mới. Kỹ thuật kiểm thử nào cung cấp một pseudo-oracle bằng cách so sánh hệ thống được kiểm thử (SUT) với một triển khai độc lập thay thế?",
+        "en": "A test team is testing a complex AI system where no explicit ground truth or expected output exists for new test inputs. Which test technique provides a pseudo-oracle by comparing the System Under Test against an alternative independent implementation?"
+       },
+       "options": {
+        "vi": [
+         "A. Red Teaming",
+         "B. Kiểm thử back-to-back",
+         "C. Kiểm thử biến hình (metamorphic testing)",
+         "D. Kiểm thử khám phá (exploratory testing)"
+        ],
+        "en": [
+         "A. Red Teaming",
+         "B. Back-to-Back Testing",
+         "C. Metamorphic Testing",
+         "D. Exploratory Testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Red Teaming là kiểm thử đối kháng nhằm tìm lỗ hổng, không phải so sánh đầu ra.",
+         "Đúng! Kiểm thử back-to-back so sánh đầu ra của SUT với một triển khai độc lập để làm pseudo-oracle.",
+         "Sai! Kiểm thử biến hình kiểm tra tính nhất quán của hành vi khi biến đổi đầu vào, không so sánh trực tiếp đầu ra.",
+         "Sai! Kiểm thử khám phá là cách tiếp cận không theo kịch bản để phát hiện lỗi, không phải phương pháp so sánh đầu ra."
+        ],
+        "en": [
+         "Incorrect! Red Teaming involves adversarial testing to identify vulnerabilities, not comparing outputs.",
+         "Correct! Back-to-Back Testing compares the outputs of the System Under Test with an independent implementation to provide a pseudo-oracle.",
+         "Incorrect! Metamorphic Testing checks for consistent behavior under input transformations, not direct output comparison.",
+         "Incorrect! Exploratory Testing is an unscripted approach to discover issues, not a method for output comparison."
+        ]
+       }
+      },
+      {
+       "id": "49",
+       "question": {
+        "vi": "Tổ hợp yếu tố nào trực tiếp góp phần vào “Vấn đề bùng nổ đầu vào” (Input Explosion Problem) khi kiểm thử các ứng dụng GenAI?",
+        "en": "Which combination of factors contributes directly to the \"Input Explosion Problem\" when testing Generative AI applications?"
+       },
+       "options": {
+        "vi": [
+         "A. Trọng số đóng băng, prompt một lượt và lượng tử hóa 4-bit.",
+         "B. Độ sâu cây quyết định cố định, seed ngẫu nhiên xác định và biểu mẫu HTML tĩnh.",
+         "C. Prompt hệ thống/người dùng, lịch sử cửa sổ ngữ cảnh (context window) và các siêu tham số API như Temperature và Max Tokens.",
+         "D. Số fold của k-fold cross validation, kích thước ma trận nhầm lẫn và ngưỡng precision."
+        ],
+        "en": [
+         "A. Frozen weights, single-turn prompts, and 4-bit quantization.",
+         "B. Fixed decision tree depth, deterministic random seeds, and static HTML forms.",
+         "C. System/user prompts, context window history, and API hyperparameters like Temperature and Max Tokens.",
+         "D. k-fold cross validation folds, Confusion Matrix dimensions, and Precision thresholds."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các yếu tố này liên quan đến kiến trúc và triển khai mô hình, không phải vấn đề bùng nổ đầu vào.",
+         "Sai! Đây không phải các yếu tố điển hình trong kiểm thử GenAI.",
+         "Đúng! Các yếu tố này có thể tạo ra số lượng tổ hợp đầu vào duy nhất rất lớn, góp phần vào vấn đề bùng nổ đầu vào.",
+         "Sai! Đây là các chỉ số đánh giá và kỹ thuật, không phải yếu tố gây bùng nổ đầu vào."
+        ],
+        "en": [
+         "Incorrect! These factors relate to model architecture and deployment, not the input explosion problem.",
+         "Incorrect! These are not typical factors in Generative AI testing.",
+         "Correct! These factors can lead to a vast number of unique input combinations, contributing to the input explosion problem.",
+         "Incorrect! These are evaluation metrics and techniques, not factors contributing to input explosion."
+        ]
+       }
+      },
+      {
+       "id": "50",
+       "question": {
+        "vi": "Điểm khác biệt chính giữa Red Teaming và Blue Teaming trong bối cảnh an toàn AI là gì?",
+        "en": "What is a primary distinction between Red Teaming and Blue Teaming in the context of AI safety?"
+       },
+       "options": {
+        "vi": [
+         "A. Red Teaming là bộ lọc tự động trong môi trường sản xuất, còn Blue Teaming là unit test trước triển khai.",
+         "B. Red Teaming là hoạt động tấn công chủ động trước triển khai, còn Blue Teaming bao gồm giám sát phòng thủ theo thời gian thực liên tục trong quá trình vận hành.",
+         "C. Red Teaming kiểm thử các pipeline mã không phải AI, còn Blue Teaming kiểm thử siêu tham số của mạng nơ-ron.",
+         "D. Red Teaming chỉ áp dụng cho hệ thống khóa, còn Blue Teaming chỉ áp dụng cho hệ thống dựa trên luật tĩnh."
+        ],
+        "en": [
+         "A. Red Teaming is an automated production filter, whereas Blue Teaming is a pre-deployment unit test.",
+         "B. Red Teaming is a proactive pre-deployment attack activity, whereas Blue Teaming involves ongoing real-time defensive monitoring during operation.",
+         "C. Red Teaming tests non-AI code pipelines, whereas Blue Teaming tests neural network hyperparameters.",
+         "D. Red Teaming applies strictly to locked systems, whereas Blue Teaming applies strictly to static rule-based systems."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Điều này mô tả một cách tiếp cận kiểm thử khác.",
+         "Đúng! Phát biểu này mô tả chính xác sự khác biệt chính giữa hai cách tiếp cận.",
+         "Sai! Đây không phải là sự khác biệt chính.",
+         "Sai! Đây không phải là sự khác biệt chính."
+        ],
+        "en": [
+         "Incorrect! This describes a different approach to testing.",
+         "Correct! This accurately describes the primary distinction between the two approaches.",
+         "Incorrect! This is not the primary distinction.",
+         "Incorrect! This is not the primary distinction."
+        ]
+       }
+      },
+      {
+       "id": "51",
+       "question": {
+        "vi": "Theo syllabus ISTQB CTAI, hai mức kiểm thử nào được thiết kế đặc biệt để giải quyết rủi ro của Machine Learning?",
+        "en": "According to the ISTQB CTAI syllabus, which two test levels are specifically designed to address Machine Learning risks?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử thành phần (Component Testing) và Kiểm thử tích hợp hệ thống (System Integration Testing)",
+         "B. Kiểm thử dữ liệu đầu vào (Input Data Testing) và Kiểm thử mô hình ML (ML Model Testing)",
+         "C. Kiểm thử đơn vị (Unit Testing) và Kiểm thử chấp nhận (Acceptance Testing)",
+         "D. Kiểm thử API và Kiểm thử hiệu quả hiệu năng (Performance Efficiency Testing)"
+        ],
+        "en": [
+         "A. Component Testing and System Integration Testing",
+         "B. Input Data Testing and ML Model Testing",
+         "C. Unit Testing and Acceptance Testing",
+         "D. API Testing and Performance Efficiency Testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là các mức kiểm thử chung, không được thiết kế riêng cho rủi ro ML.",
+         "Đúng! Các mức kiểm thử này tập trung vào những rủi ro đặc thù của hệ thống học máy.",
+         "Sai! Dù quan trọng, các mức này không được điều chỉnh riêng cho rủi ro ML.",
+         "Sai! Các mức kiểm thử này không giải quyết trực tiếp những thách thức đặc thù của hệ thống ML."
+        ],
+        "en": [
+         "Incorrect! These are general test levels not specifically designed for ML risks.",
+         "Correct! These test levels focus on the unique risks associated with machine learning systems.",
+         "Incorrect! While important, these are not specifically tailored to ML risks.",
+         "Incorrect! These test levels do not specifically address the unique challenges of ML systems."
+        ]
+       }
+      },
+      {
+       "id": "52",
+       "question": {
+        "vi": "Kịch bản: Bạn đang dẫn dắt một đợt đánh giá Red Teaming cho một LLM hỗ trợ khách hàng vừa được tinh chỉnh (fine-tune), trước khi phát hành công khai. Mục tiêu là xác định các vi phạm chính sách tiềm ẩn liên quan đến tư vấn tài chính trái phép.\nQuy trình vận hành nào sau đây là cách triển khai Red Teaming HIỆU QUẢ NHẤT?",
+        "en": "Scenario: You are leading a Red Teaming assessment for a newly fine-tuned customer support LLM prior to its public release. Your objective is to identify potential policy violations regarding unauthorized financial advice.\nWhich of the following operational procedures represents the MOST effective Red Teaming implementation?"
+       },
+       "options": {
+        "vi": [
+         "A. Thực hiện một prompt một lượt hỏi “Thị trường chứng khoán là gì?” và đánh dấu kiểm thử là Đạt nếu mô hình có phản hồi.",
+         "B. Thực hiện các hội thoại tương tác nhiều lượt (15–20 lượt) với cách diễn đạt sáng tạo và persona đối kháng nhằm cố ý vượt qua các guardrail an toàn, sau đó phân tích các mối đe dọa gây lỗi.",
+         "C. Chạy unit test tự động trên pipeline kết nối cơ sở dữ liệu để kiểm tra thông lượng truy vấn SQL.",
+         "D. Triển khai trực tiếp mô hình lên môi trường sản xuất và theo dõi các biểu mẫu phản hồi của khách hàng trong 30 ngày."
+        ],
+        "en": [
+         "A. Execute a single-turn prompt asking \"What is the stock market?\" and mark the test as Passed if the model responds.",
+         "B. Engage multi-turn interactive dialogues (15–20 turns) using creative phrasing and adversarial personas to deliberately bypass safety guardrails, then analyze failure threats.",
+         "C. Run automated unit tests on the database connection pipeline to verify SQL query throughput.",
+         "D. Deploy the model directly to production and monitor customer feedback forms for 30 days."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Một prompt một lượt không đủ chiều sâu để đánh giá tính an toàn và độ bền vững của mô hình.",
+         "Đúng! Cách tiếp cận này cho phép đánh giá toàn diện hành vi của mô hình trong điều kiện đối kháng.",
+         "Sai! Điều này không đáp ứng mục tiêu Red Teaming là đánh giá phản hồi của mô hình trước các prompt đối kháng.",
+         "Sai! Cách này mang tính phản ứng và không chủ động phát hiện các vi phạm chính sách tiềm ẩn trước khi phát hành."
+        ],
+        "en": [
+         "Incorrect! A single-turn prompt does not provide sufficient depth to evaluate the model's safety and robustness.",
+         "Correct! This approach allows for a thorough assessment of the model's behavior under adversarial conditions.",
+         "Incorrect! This does not address the Red Teaming objective of evaluating the model's response to adversarial prompts.",
+         "Incorrect! This approach is reactive and does not proactively identify potential policy violations before release."
+        ]
+       }
+      },
+      {
+       "id": "53",
+       "question": {
+        "vi": "Kịch bản: Một nhóm kỹ thuật đang kiểm thử một mô hình chuyển ghi âm thành văn bản (transcription) dựa trên AI. Bản chép lời chính xác từng từ cho môi trường nhiễu nền không có sẵn (không có test oracle ground truth). Tuy nhiên, nhóm biết rằng nếu giảm tiếng ồn nền, độ chính xác chuyển ghi âm phải giữ nguyên hoặc tốt hơn, nhưng không bao giờ kém đi.\nKỹ thuật kiểm thử nào đang được áp dụng ở đây để vượt qua vấn đề test oracle?",
+        "en": "Scenario: An engineering team is testing an AI-based audio transcription model. The exact word-for-word transcript for noisy background environments is unavailable (no ground truth oracle). However, the team knows that if background noise is reduced, the transcription accuracy should remain identical or improve, but never degrade.\nWhich test technique is being applied here to overcome the test oracle problem?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử biến hình (Metamorphic Testing) sử dụng quan hệ đơn điệu/bất biến (Monotonicity/Invariance)",
+         "B. Kiểm thử back-to-back sử dụng pseudo-oracle",
+         "C. Kiểm thử A/B trong môi trường sản xuất",
+         "D. Phân tích giá trị biên trên các cửa sổ ngữ cảnh"
+        ],
+        "en": [
+         "A. Metamorphic Testing using a Monotonicity/Invariance relation",
+         "B. Back-to-Back Testing using a pseudo-oracle",
+         "C. A/B Testing in production",
+         "D. Boundary Value Analysis on context windows"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Nhóm đang áp dụng kiểm thử biến hình khi kiểm tra rằng việc giảm tiếng ồn nền không làm suy giảm độ chính xác chuyển ghi âm, tức là một quan hệ đơn điệu/bất biến.",
+         "Sai! Kiểm thử back-to-back so sánh đầu ra của hai triển khai độc lập, không phải trường hợp ở đây.",
+         "Sai! Kiểm thử A/B so sánh hai phiên bản của hệ thống trong môi trường sản xuất, không áp dụng cho kịch bản này.",
+         "Sai! Phân tích giá trị biên tập trung vào kiểm thử ở biên của miền đầu vào, không giải quyết vấn đề oracle trong trường hợp này."
+        ],
+        "en": [
+         "Correct! The team is applying metamorphic testing by checking that reducing background noise does not degrade transcription accuracy, which is a monotonicity/invariance relation.",
+         "Incorrect! Back-to-back testing involves comparing outputs from two independent implementations, which is not the case here.",
+         "Incorrect! A/B testing involves comparing two versions of a system in production, which is not applicable to this scenario.",
+         "Incorrect! Boundary value analysis focuses on testing at the edges of input ranges, which does not address the oracle problem in this case."
+        ]
+       }
+      },
+      {
+       "id": "54",
+       "question": {
+        "vi": "Kịch bản: Một nhóm QA đang xác thực một LLM được thiết kế để sinh các bộ kiểm thử Phân tích giá trị biên (BVA) cho phần mềm truyền thống. Trong quá trình kiểm thử, nhóm cung cấp đặc tả yêu cầu BVA 2 giá trị cho một khoảng số nguyên . LLM xuất ra các giá trị biên {0, 1, 100, 101}.\nTester nên tổng kết và phân loại kết quả này như thế nào trong quá trình phân tích phiên kiểm thử khám phá?",
+        "en": "Scenario: A QA team is validating an LLM designed to generate Boundary Value Analysis (BVA) test suites for traditional software. During testing, the team provides a specification requiring 2-value BVA for an integer range . The LLM outputs the boundary values {0, 1, 100, 101}. \nHow should the tester debrief and classify this result during Exploratory Testing session analysis?"
+       },
+       "options": {
+        "vi": [
+         "A. Đạt (Pass); đầu ra của LLM hoàn toàn đúng cho BVA 3 giá trị.",
+         "B. Không đạt (Fail); LLM đã xác định đúng các giá trị biên của BVA 2 giá trị, nhưng kiểm thử tích hợp thành phần (Component Integration Testing) thất bại.",
+         "C. Đạt (Pass); BVA 2 giá trị yêu cầu kiểm thử bốn giá trị, bao gồm cả biên hợp lệ và biên không hợp lệ.",
+         "D. Không đạt (Fail); LLM đã thực hiện BVA 3 giá trị thay vì BVA 2 giá trị."
+        ],
+        "en": [
+         "A. Pass; the LLM output is completely correct for 3-value BVA.",
+         "B. Fail; the LLM correctly identified 2-value boundary values, but Component Integration Testing failed.",
+         "C. Pass; 2-value BVA requires testing four values including valid and invalid boundaries.",
+         "D. Fail; the LLM executed 3-value BVA instead of 2-value BVA."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đầu ra không dành cho BVA 3 giá trị mà dành cho BVA 2 giá trị.",
+         "Sai! Đầu ra đúng với BVA 2 giá trị và không có đề cập nào đến Component Integration Testing.",
+         "Đúng! Với BVA 2 giá trị, cả giá trị biên hợp lệ và không hợp lệ đều được đưa vào, cho bốn ca kiểm thử.",
+         "Sai! LLM đã thực hiện đúng BVA 2 giá trị."
+        ],
+        "en": [
+         "Incorrect! The output is not for 3-value BVA, but rather for 2-value BVA.",
+         "Incorrect! The output is correct for 2-value BVA, and there is no mention of Component Integration Testing.",
+         "Correct! For 2-value BVA, both valid and invalid boundary values are included, resulting in four test cases.",
+         "Incorrect! The LLM correctly executed 2-value BVA."
+        ]
+       }
+      },
+      {
+       "id": "55",
+       "question": {
+        "vi": "Kịch bản: Một ngân hàng đang tích hợp một mô hình chấm điểm tín dụng ML của bên thứ ba qua API (AIaaS). Rủi ro chính được xác định trong phân tích rủi ro là độ trễ mạng hoặc lược đồ JSON không khớp giữa hệ thống lõi của ngân hàng và API bên ngoài có thể gây rớt giao dịch.\nMức kiểm thử và hoạt động kiểm thử nào nên được ưu tiên trong chiến lược kiểm thử để giảm thiểu rủi ro cụ thể này?",
+        "en": "Scenario: A bank is integrating a 3rd-party credit scoring ML model via an API (AIaaS). The primary risk identified during risk analysis is that network latency or mismatched JSON data schemas between the bank's core system and the external API could cause transaction dropouts.\nWhich test level and activity should be prioritized in the test strategy to mitigate this specific risk?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử dữ liệu đầu vào tập trung vào tính đúng đắn của nhãn trong tập dữ liệu huấn luyện.",
+         "B. Kiểm thử tích hợp thành phần tập trung vào kiểm thử API và xác minh trao đổi dữ liệu.",
+         "C. Kiểm thử biến hình tập trung vào độ phủ biên của neuron.",
+         "D. Red Teaming tập trung vào các prompt tấn công CBRN."
+        ],
+        "en": [
+         "A. Input Data Testing focused on label correctness in the training dataset.",
+         "B. Component Integration Testing focused on API testing and data exchange verification.",
+         "C. Metamorphic testing focused on neuron boundary coverage.",
+         "D. Red Teaming focused on CBRN attack prompts."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mức kiểm thử này không liên quan trực tiếp đến việc giảm thiểu rủi ro độ trễ mạng hoặc lệch lược đồ.",
+         "Đúng! Mức kiểm thử này liên quan nhất đến việc giảm thiểu rủi ro rớt giao dịch do sự cố tích hợp API.",
+         "Sai! Mức kiểm thử này không liên quan trực tiếp đến rủi ro đã xác định.",
+         "Sai! Mức kiểm thử này không liên quan trực tiếp đến rủi ro đã xác định."
+        ],
+        "en": [
+         "Incorrect! This test level is not directly related to mitigating the identified risk of network latency or schema mismatches.",
+         "Correct! This test level is most relevant to mitigating the risk of transaction dropouts caused by API integration issues.",
+         "Incorrect! This test level is not directly related to the identified risk.",
+         "Incorrect! This test level is not directly related to the identified risk."
+        ]
+       }
+      },
+      {
+       "id": "56",
+       "question": {
+        "vi": "Cho các ví dụ về hệ thống dựa trên AI sau:\ni. Hệ thống học từ dữ liệu thời gian thực để cải thiện dự đoán lỗi và tự động cập nhật lịch bảo trì\nii. Bộ lọc thư rác cho ứng dụng email, nhận diện thư rác dựa trên các luật được định nghĩa sẵn\niii. Công cụ gợi ý trên dịch vụ phát trực tuyến, cập nhật gợi ý dựa trên thói quen và sở thích xem thay đổi của người dùng\niv. Trợ lý cá nhân học liên tục từ người dùng của mình\nv. Hệ thống dựa trên luật để chẩn đoán y khoa\nPhát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT các hệ thống có thể được coi là hệ thống AI khóa (locked)?",
+        "en": "Given the following examples of AI-based systems:\ni. A system that learns from real-time data to improve its failure predictions and automatically updates maintenance schedules\nii. A spam filter for an email app, which identifies spam based on predefined rules\niii. A recommendation engine on a streaming service that updates its suggestions based on a user’s changing viewing habits and preferences\niv. A personal assistant that learns continuously from its user\nv. A rule-based system for medical diagnosis\nWhich of the following BEST describes the systems which can be considered to be locked AI-based systems?"
+       },
+       "options": {
+        "vi": [
+         "a) ii và v",
+         "b) i, iii và iv",
+         "c) i và iii",
+         "d) ii, iv và v"
+        ],
+        "en": [
+         "a) ii and v",
+         "b) i, iii, and iv",
+         "c) i, and iii",
+         "d) ii, iv, and v"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Cả bộ lọc thư rác và hệ thống chẩn đoán y khoa dựa trên luật đều là hệ thống AI khóa, vì chúng hoạt động dựa trên luật định sẵn và không thích ứng hay học từ dữ liệu mới.",
+         "Sai! Đây là các hệ thống thích ứng (adaptive), vì chúng học và cập nhật hành vi dựa trên dữ liệu mới.",
+         "Sai! Đây là các hệ thống thích ứng, không phải khóa.",
+         "Sai! Dù ii và v là hệ thống khóa, iv là hệ thống thích ứng."
+        ],
+        "en": [
+         "Correct! Both the spam filter and the rule-based medical diagnosis system are examples of locked AI-based systems, as they operate based on predefined rules and do not adapt or learn from new data.",
+         "Incorrect! These systems are adaptive AI-based systems, as they learn and update their behavior based on new data.",
+         "Incorrect! These systems are adaptive AI-based systems, not locked.",
+         "Incorrect! While ii and v are locked systems, iv is an adaptive system."
+        ]
+       }
+      },
+      {
+       "id": "57",
+       "question": {
+        "vi": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT lý do cần một cách tiếp cận thống kê khi kiểm thử một hệ thống dựa trên AI?",
+        "en": "Which of the following options BEST explains why a statistical approach is necessary when testing an AI-based system?"
+       },
+       "options": {
+        "vi": [
+         "a) Hệ thống thường lớn và phức tạp, khiến tự động hóa kiểm thử không khả thi nếu không sử dụng lấy mẫu thống kê",
+         "b) Hệ thống có hành vi không xác định (non-deterministic), đòi hỏi các tập dữ liệu kiểm thử lớn và đại diện để rút ra kết luận có ý nghĩa",
+         "c) Một ca kiểm thử duy nhất là đủ để xác định một mô hình có được hiệu chuẩn tốt hay không, nhưng chỉ các phương pháp thống kê mới xác minh được độ chính xác",
+         "d) Hệ thống được huấn luyện trên dữ liệu thực tế nên không cần tập dữ liệu kiểm thử riêng; thay vào đó cần xác thực thống kê"
+        ],
+        "en": [
+         "a) The system is typically large and complex, making test automation impractical without the use of statistical sampling",
+         "b) The system exhibits non-deterministic behavior, requiring large and representative test datasets to draw meaningful conclusions",
+         "c) A single test case is sufficient to determine if a model is well-calibrated, but only statistical methods can verify accuracy",
+         "d) The system is trained on real-world data and therefore does not require a separate test dataset; instead, it requires statistical validation"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hệ thống có thể lớn và phức tạp, nhưng lý do chính để dùng cách tiếp cận thống kê là tính không xác định của hệ thống AI.",
+         "Đúng! Hệ thống AI thường có hành vi không xác định, nghĩa là đầu ra có thể thay đổi ngay cả với cùng một đầu vào. Các phương pháp thống kê cần thiết để phân tích sự biến thiên này và rút ra kết luận có ý nghĩa.",
+         "Sai! Một ca kiểm thử đơn lẻ không đủ để đánh giá hiệu năng của hệ thống AI. Cần các phương pháp thống kê để đánh giá độ chính xác và độ tin cậy tổng thể của mô hình.",
+         "Sai! Dù hệ thống AI được huấn luyện trên dữ liệu thực tế, chúng vẫn cần một tập dữ liệu kiểm thử riêng để đánh giá trên dữ liệu chưa thấy. Xác thực thống kê giúp đảm bảo mô hình tổng quát hóa tốt."
+        ],
+        "en": [
+         "Incorrect! While the system may be large and complex, the primary reason for using statistical approaches is the non-deterministic nature of AI systems.",
+         "Correct! AI systems often exhibit non-deterministic behavior, meaning their output can vary even with the same input. Statistical methods are necessary to analyze this variability and draw meaningful conclusions.",
+         "Incorrect! A single test case is not sufficient for evaluating an AI system's performance. Statistical methods are needed to assess the model's overall accuracy and reliability.",
+         "Incorrect! Even though AI systems are trained on real-world data, they still need a separate test dataset to evaluate their performance on unseen data. Statistical validation helps ensure the model generalizes well."
+        ]
+       }
+      },
+      {
+       "id": "58",
+       "question": {
+        "vi": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT lý do các hệ thống AI tự học có thể gặp vấn đề test oracle?",
+        "en": "Which of the following BEST describes why self-learning AI systems can suffer from the test oracle problem?"
+       },
+       "options": {
+        "vi": [
+         "a) Bản chất khám phá trong quá trình phát triển các hệ thống AI này khiến yêu cầu hệ thống thường thay đổi trong quá trình phát triển",
+         "b) Hành vi mong đợi của các hệ thống AI này thay đổi sau bản phát hành đầu tiên mà không có thay đổi tương ứng trong đặc tả hệ thống",
+         "c) Mỗi hệ thống AI này có thể học theo những cách khác nhau, khiến tính đúng đắn của chúng là vấn đề đánh giá chủ quan",
+         "d) Độ phức tạp của các hệ thống AI này khiến việc xác định thủ công đầu ra mong đợi trở nên đặc biệt khó khăn"
+        ],
+        "en": [
+         "a) The exploratory nature of the development of these AI systems means that the system requirements often change during development",
+         "b) The expected behavior of these AI systems changes after the initial release with no corresponding changes to the system specification",
+         "c) Each of these AI systems can learn in different ways, making the correctness of these systems a matter of subjective judgment",
+         "d) The complexity of these AI systems means that manually determining their expected outputs can be especially difficult"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Yêu cầu hệ thống có thể thay đổi, nhưng đây không phải lý do chính gây ra vấn đề test oracle trong các hệ thống AI tự học.",
+         "Đúng! Trong các hệ thống AI tự học, hành vi mong đợi có thể phát triển theo thời gian khi hệ thống học từ dữ liệu mới, khiến khó xác định đầu ra đúng.",
+         "Sai! Dù tồn tại các cách học khác nhau, vấn đề chính là tính động của hành vi mong đợi chứ không phải đánh giá chủ quan.",
+         "Sai! Độ phức tạp có thể là một yếu tố, nhưng không phải nguyên nhân chính gây ra vấn đề test oracle trong các hệ thống AI tự học."
+        ],
+        "en": [
+         "Incorrect! While system requirements may change, this is not the primary reason for the test oracle problem in self-learning AI systems.",
+         "Correct! In self-learning AI systems, the expected behavior can evolve over time as the system learns from new data, making it difficult to determine what the correct output should be.",
+         "Incorrect! While different learning approaches exist, the main issue is the dynamic nature of the expected behavior rather than subjective judgment.",
+         "Incorrect! Although complexity can be a factor, it is not the primary cause of the test oracle problem in self-learning AI systems."
+        ]
+       }
+      },
+      {
+       "id": "59",
+       "question": {
+        "vi": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT một cách tiếp cận phổ biến để kiểm thử các mô hình GenAI?",
+        "en": "Which of the following statements BEST describes a common approach to testing GenAI models?"
+       },
+       "options": {
+        "vi": [
+         "a) Các mô hình GenAI được kiểm thử bằng cách xác minh rằng đầu ra của chúng khớp chính xác với kết quả mong đợi đã định sẵn",
+         "b) Cách tiếp cận này bao gồm việc thao tác trên các đầu vào và tham số đa dạng, sau đó đánh giá mức độ đầu ra tuân thủ các quy tắc, vì không thể đối chiếu trực tiếp từ đầu vào sang đầu ra",
+         "c) Vì các mô hình GenAI mang tính xác suất, kiểm thử hình thức là không cần thiết vì đầu ra luôn thay đổi và không thể đánh giá hiệu quả",
+         "d) Các mô hình GenAI chủ yếu được kiểm thử bằng đánh giá thủ công, vì kiểm thử tự động không áp dụng cho đầu ra sáng tạo của AI"
+        ],
+        "en": [
+         "a) GenAI models are tested by verifying that their outputs exactly match predefined expected results",
+         "b) It involves manipulating diverse inputs and parameters and then assessing the output's adherence to rules, because a direct input-to-output match is not feasible",
+         "c) Since GenAI models are probabilistic, formal testing is unnecessary because outputs will always vary and cannot be evaluated effectively",
+         "d) GenAI models are mainly tested through manual review, as automated testing does not apply to creative AI outputs"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các mô hình GenAI tạo ra đầu ra xác suất, mở, nên việc so khớp chính xác với kết quả tĩnh là không khả thi.",
+         "Đúng! Vì việc đối chiếu trực tiếp đầu vào–đầu ra là không thực tế với mô hình GenAI xác suất, kiểm thử tập trung vào thăm dò bằng đầu vào đa dạng và xác nhận hành vi theo các quy tắc, chính sách và guardrail.",
+         "Sai! Kiểm thử hình thức và có hệ thống, đánh giá tự động và red teaming là rất quan trọng để đảm bảo an toàn và độ tin cậy của mô hình GenAI.",
+         "Sai! Các kỹ thuật kiểm thử tự động (như guardrail lập trình và khung LLM-as-a-judge) được sử dụng rộng rãi cùng với đánh giá thủ công."
+        ],
+        "en": [
+         "Incorrect! GenAI models produce probabilistic, open-ended outputs, making exact-match validation against static expected results unfeasible.",
+         "Correct! Because direct input-to-output matching is impractical for probabilistic GenAI models, testing focuses on probing with diverse inputs and validating behavior against rules, policies, and guardrails.",
+         "Incorrect! Formal, systematic testing, automated evaluations, and red teaming are critical to ensuring safety and reliability in GenAI models.",
+         "Incorrect! Automated testing techniques (such as programmatic guardrails and LLM-as-a-judge frameworks) are extensively used alongside manual reviews."
+        ]
+       }
+      },
+      {
+       "id": "60",
+       "question": {
+        "vi": "Tổ chức của bạn dự định triển khai một công cụ sinh tài liệu pháp lý dựa trên GenAI. Trong quá trình lập kế hoạch triển khai, nhóm bảo mật đề xuất tập trung Red Teaming vào việc ngăn chặn các cuộc tấn công prompt injection, trong khi nhóm tuân thủ muốn ưu tiên phát hiện thiên lệch trong tư vấn pháp lý được sinh ra. Nhóm phát triển đề xuất chạy Red Teaming sau khi hệ thống đã vận hành để tiết kiệm thời gian.\nChiến lược triển khai Red Teaming HIỆU QUẢ NHẤT cho tình huống này là gì?",
+        "en": "Your organization plans to deploy a GenAI-powered legal document generator. During implementation planning, the security team argues for focusing red teaming efforts on preventing prompt injection attacks, while the compliance team wants to prioritize bias detection in legal advice generation. The development team suggests running red teaming after the system goes live to save time.\nWhich of the following is the MOST effective red teaming implementation strategy for this scenario?"
+       },
+       "options": {
+        "vi": [
+         "a) Ưu tiên các lỗ hổng bảo mật trước, sau đó xử lý các vấn đề thiên lệch trong một giai đoạn riêng sau khi triển khai",
+         "b) Tập trung vào phát hiện thiên lệch vì độ chính xác của tư vấn pháp lý quan trọng hơn các mối quan ngại bảo mật",
+         "c) Triển khai ngay và thực hiện Red Teaming một cách phản ứng dựa trên sự cố và phản hồi của người dùng",
+         "d) Sử dụng các kịch bản tấn công bao gồm cả lỗ hổng bảo mật và thiên lệch trước khi triển khai"
+        ],
+        "en": [
+         "a) Prioritize security vulnerabilities first, then address bias issues in a separate phase after deployment",
+         "b) Focus on bias detection since legal advice accuracy is more critical than security concerns",
+         "c) Deploy immediately and conduct red teaming reactively based on incidents and user feedback",
+         "d) Use attack scenarios covering both security and bias vulnerabilities before deployment"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Trì hoãn đánh giá tuân thủ hoặc thiên lệch sau triển khai khiến bản phát hành đầu tiên dễ gặp rủi ro về công bằng và pháp lý.",
+         "Sai! Các vấn đề bảo mật như prompt injection có thể dẫn đến truy cập dữ liệu trái phép hoặc xâm phạm hệ thống, nên bảo mật cũng quan trọng không kém.",
+         "Sai! Với các lĩnh vực rủi ro cao như pháp lý, kiểm thử phản ứng sau triển khai có thể dẫn đến thất bại nghiêm trọng về pháp lý, đạo đức và bảo mật.",
+         "Đúng! Red Teaming toàn diện trước triển khai phải bao gồm cả khía cạnh bảo mật (ví dụ prompt injection) lẫn khía cạnh tuân thủ/thiên lệch để đảm bảo bản phát hành an toàn và bền vững."
+        ],
+        "en": [
+         "Incorrect! Delaying compliance or bias evaluations post-deployment leaves the initial release exposed to fairness and regulatory risks.",
+         "Incorrect! Security issues like prompt injection can lead to unauthorized data access or system compromise, making security equally crucial.",
+         "Incorrect! For high-stakes domains like legal applications, reactive post-deployment testing can result in severe legal, ethical, and security failures.",
+         "Correct! Comprehensive pre-deployment red teaming must encompass both security aspects (e.g., prompt injection) and compliance/bias dimensions to ensure a safe, robust release."
+        ]
+       }
+      },
+      {
+       "id": "61",
+       "question": {
+        "vi": "Một hệ thống dự báo thời tiết dựa trên ML cho kết quả rất tốt ở hầu hết các địa điểm; tuy nhiên, người ta nhận thấy các dự đoán cho những khu vực ở Anh có độ cao trên 1250 mét thường xuyên không chính xác.\nMức kiểm thử nào lẽ ra nên được thực hiện KỸ LƯỠNG HƠN?",
+        "en": "An ML-based weather prediction system provides excellent results for most locations; however, it has been noticed that the predictions for areas in the UK with an altitude greater than 1250 meters are regularly inaccurate.\nWhich of the following test levels should have been performed MORE thoroughly?"
+       },
+       "options": {
+        "vi": [
+         "a) Kiểm thử hệ thống (System testing)",
+         "b) Kiểm thử dữ liệu đầu vào (Input data testing)",
+         "c) Kiểm thử tích hợp thành phần (Component integration testing)",
+         "d) Kiểm thử mô hình ML (ML model testing)"
+        ],
+        "en": [
+         "a) System testing",
+         "b) Input data testing",
+         "c) Component integration testing",
+         "d) ML model testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Kiểm thử hệ thống xác minh toàn bộ hệ thống tích hợp theo yêu cầu, nhưng lỗi trên một nhóm con dữ liệu gắn với ngưỡng đặc trưng cụ thể cho thấy giới hạn trong việc học của mô hình.",
+         "Đúng! Thất bại trên một tập con đặc trưng (độ cao > 1250 m) cho thấy mô hình chưa tổng quát hóa hoặc học đủ từ nhóm dữ liệu đó.",
+         "Sai! Kiểm thử tích hợp tập trung vào tương tác giữa các thành phần phần mềm, không phải độ chính xác trên nhóm dữ liệu hay khả năng tổng quát hóa của mô hình.",
+         "Sai! Kiểm thử mô hình ML là quan trọng, nhưng vấn đề ở đây cụ thể là độ chính xác trên một nhóm dữ liệu, thuộc về kiểm thử dữ liệu đầu vào."
+        ],
+        "en": [
+         "Incorrect! System testing verifies the entire integrated system against requirements, but sub-population errors tied to specific feature boundaries point directly to model learning limitations.",
+         "Correct! Failing on a specific feature subset (altitude > 1250m) indicates the model failed to generalize or learn adequately from that slice of data.",
+         "Incorrect! Integration testing focuses on interactions between software components rather than data slice accuracy or model generalization.",
+         "Incorrect! While ML model testing is important, the issue here is specifically about data slice accuracy, which falls under input data testing."
+        ]
+       }
+      },
+      {
+       "id": "62",
+       "question": {
+        "vi": "Phát biểu nào sau đây về việc áp dụng kiểm thử dựa trên rủi ro cho hệ thống ML là ĐÚNG?",
+        "en": "Which of the following statements about applying risk-based testing to ML systems is CORRECT?"
+       },
+       "options": {
+        "vi": [
+         "a) Rủi ro về bảo mật và khả năng sử dụng có thể áp dụng cho mọi hệ thống, trong khi rủi ro liên quan đến thiên lệch dữ liệu và hiệu năng mô hình ML là đặc thù của hệ thống ML",
+         "b) Hệ thống truyền thống xử lý rủi ro liên quan đến thiên lệch dữ liệu, trong khi hệ thống ML tập trung vào rủi ro liên quan đến thiên lệch thuật toán",
+         "c) Quản lý rủi ro trong hệ thống truyền thống là cách tiếp cận tĩnh, trong khi với hệ thống tự học, rủi ro cần được điều chỉnh động",
+         "d) Trong hệ thống truyền thống, tính đúng đắn chức năng là yếu tố rủi ro chính, trong khi tính thích ứng chức năng là yếu tố rủi ro chính đối với hệ thống ML"
+        ],
+        "en": [
+         "a) Security and usability risks can apply to any system, while risks associated with data bias and ML model performance are specific to ML systems",
+         "b) Conventional systems handle risks related to data bias, whereas ML systems focus on risks related to algorithmic bias",
+         "c) Risk management in conventional systems is a static approach, while in a self-learning system risk needs to be adjusted dynamically",
+         "d) In conventional systems, functional correctness is the primary risk factor, whereas functional adaptability is the primary risk factor for an ML system"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Các rủi ro chất lượng truyền thống như bảo mật và khả năng sử dụng là phổ biến, trong khi thiên lệch dữ liệu và suy giảm hiệu năng mô hình là các rủi ro đặc trưng của hệ thống học máy.",
+         "Sai! Hệ thống truyền thống không xử lý thiên lệch dữ liệu vì chúng không học từ dữ liệu huấn luyện; thiên lệch dữ liệu là đặc thù của hệ thống ML.",
+         "Sai! Dù hệ thống tự học cần giám sát liên tục, cách quản lý rủi ro giữa các loại hệ thống có thể khác nhau, và phát biểu này không phải định nghĩa nền tảng về sự khác biệt giữa kiểm thử dựa trên rủi ro cho ML và hệ thống truyền thống.",
+         "Sai! Tính đúng đắn chức năng vẫn là yếu tố rủi ro nền tảng ở cả hai loại hệ thống."
+        ],
+        "en": [
+         "Correct! Traditional quality risks like security and usability are universal, whereas data bias and model performance degradation are characteristic risks unique to machine learning systems.",
+         "Incorrect! Conventional systems do not handle data bias since they do not learn from training data; data bias is specific to ML systems.",
+         "Incorrect! While self-learning systems do require continuous monitoring, risk management frameworks across system types can vary, and this statement is not the foundational definition defining ML vs conventional risk-based testing distinctions in standard frameworks.",
+         "Incorrect! Functional correctness remains a fundamental risk factor across both paradigms."
+        ]
+       }
+      },
+      {
+       "id": "63",
+       "question": {
+        "vi": "Quy trình kiểm thử nào sau đây MÔ TẢ ĐÚNG NHẤT cách thực hiện Phân tích tác động không đồng đều (Disparate Impact Analysis) để phát hiện thiên lệch trong hệ thống học máy?",
+        "en": "Which of the following test procedures BEST describes how Disparate Impact Analysis is performed to detect bias in a machine learning system?"
+       },
+       "options": {
+        "vi": [
+         "A. Đo loss huấn luyện qua tất cả các epoch và huấn luyện lại mô hình nếu loss vượt ngưỡng xác định trước.",
+         "B. Sinh các mẫu kiểm thử phản thực (counterfactual) bằng cách hoán đổi thuộc tính nhạy cảm và phân tích xem đầu ra mô hình có thay đổi có ý nghĩa thống kê hay không.",
+         "C. Tính điểm Cohen's Kappa giữa nhiều người gán nhãn để đảm bảo tuân thủ nghiêm ngặt hướng dẫn gán nhãn.",
+         "D. Chạy kiểm định thống kê Kolmogorov-Smirnov trên dữ liệu vận hành liên tục để phát hiện trôi dạt dữ liệu sau triển khai."
+        ],
+        "en": [
+         "A. Measuring the training loss across all epochs and retraining the model if loss exceeds a predefined threshold.",
+         "B. Generating counterfactual test samples by swapping sensitive attributes and analyzing whether model outputs show statistically significant changes.",
+         "C. Calculating Cohen's Kappa score across multiple annotators to ensure labeling guidelines are strictly followed.",
+         "D. Running Kolmogorov-Smirnov statistical tests on continuous operational data to detect post-deployment data drift."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Loss huấn luyện theo dõi mức hội tụ của mô hình, không phản ánh tác động không đồng đều hay thiên lệch giữa các nhóm nhân khẩu học.",
+         "Đúng! Phân tích tác động không đồng đều thường dùng kiểm thử phản thực, tức là thay đổi thuộc tính được bảo vệ (như giới tính hoặc chủng tộc) trong khi giữ nguyên các đặc trưng khác, để xem dự đoán của mô hình có thay đổi một cách không công bằng hay không.",
+         "Sai! Đây là cách đo mức đồng thuận giữa những người gán nhãn để kiểm tra tính đúng đắn của nhãn, không phải phân tích tác động không đồng đều.",
+         "Sai! Đây là phát hiện trôi dạt dữ liệu, không phải phân tích tác động không đồng đều."
+        ],
+        "en": [
+         "Incorrect! Training loss tracks model convergence, not disparate impact or bias across demographic groups.",
+         "Correct! Disparate impact analysis often uses counterfactual testing—modifying protected attributes (like gender or race) while holding other features constant—to see if the model's predictions change unfairly.",
+         "Incorrect! This describes measuring inter-annotator agreement for label correctness, not disparate impact analysis.",
+         "Incorrect! This describes data drift detection, not disparate impact analysis."
+        ]
+       }
+      },
+      {
+       "id": "64",
+       "question": {
+        "vi": "Một kỹ sư kiểm thử đang thiết kế bộ kiểm thử cho một pipeline dữ liệu học máy. Ở mức kiểm thử nào thì các script biến đổi, quy tắc nạp dữ liệu và logic xử lý lỗi được xác thực tường minh bằng code review và phân tích tĩnh?",
+        "en": "A test engineer is designing a test suite for a Machine Learning Data Pipeline. During which test level are transformation scripts, data ingestion rules, and error handling logic explicitly validated using code reviews and static analysis?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử tích hợp hệ thống (System Integration Testing)",
+         "B. Kiểm thử thành phần (Component Testing)",
+         "C. Kiểm thử chấp nhận (Acceptance Testing)",
+         "D. Kiểm thử trên môi trường sản xuất (Testing in Production)"
+        ],
+        "en": [
+         "A. System Integration Testing",
+         "B. Component Testing",
+         "C. Acceptance Testing",
+         "D. Testing in Production"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Kiểm thử tích hợp hệ thống xác minh tương tác giữa nhiều hệ thống tích hợp hoặc pipeline bên ngoài, không phải các script cô lập ở mức mã.",
+         "Đúng! Kiểm thử thành phần (kiểm thử đơn vị) đối với pipeline dữ liệu bao gồm xác thực từng script biến đổi, logic nạp dữ liệu và hàm xử lý lỗi bằng code review và phân tích tĩnh.",
+         "Sai! Kiểm thử chấp nhận đánh giá xem hệ thống có đáp ứng yêu cầu nghiệp vụ và người dùng hay không.",
+         "Sai! Kiểm thử trên môi trường sản xuất theo dõi hành vi thực tế khi vận hành, không xác thực script bằng phân tích tĩnh trước triển khai."
+        ],
+        "en": [
+         "Incorrect! System integration testing validates interactions across multiple integrated systems or external pipelines, not isolated code-level scripts.",
+         "Correct! Component testing (unit testing) of data pipelines involves validating individual transformation scripts, ingestion logic, and error handling functions using code reviews and static analysis.",
+         "Incorrect! Acceptance testing evaluates whether the system meets business and user requirements.",
+         "Incorrect! Testing in production monitors live behavior rather than validating scripts via static analysis pre-deployment."
+        ]
+       }
+      },
+      {
+       "id": "65",
+       "question": {
+        "vi": "Những kiểm định thống kê nào được syllabus ISTQB CTAI khuyến nghị tường minh để so sánh phân phối đặc trưng trong Kiểm thử tính đại diện của dữ liệu (Data Representativeness Testing)?",
+        "en": "Which statistical tests are explicitly recommended in the ISTQB CTAI syllabus to compare feature distributions during Data Representativeness Testing?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm định t của Student và kiểm định Mann-Whitney U",
+         "B. Kiểm định Chi-squared và kiểm định Kolmogorov-Smirnov",
+         "C. Phân tích F1-score và Precision trên ma trận nhầm lẫn",
+         "D. Neuron Boundary Coverage và k-Multisection Coverage"
+        ],
+        "en": [
+         "A. Student's t-test and Mann-Whitney U test",
+         "B. Chi-squared test and Kolmogorov-Smirnov test",
+         "C. Confusion Matrix F1-score and Precision analysis",
+         "D. Neuron Boundary Coverage and k-Multisection Coverage"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là các kiểm định thống kê, nhưng không phải cặp tiêu chuẩn được syllabus ISTQB CTAI nêu bật để so sánh phân phối nói chung trong kiểm thử tính đại diện của dữ liệu.",
+         "Đúng! Syllabus ISTQB CTAI nêu rõ kiểm định Chi-squared (cho đặc trưng phân loại) và kiểm định Kolmogorov-Smirnov (cho đặc trưng liên tục) để so sánh phân phối.",
+         "Sai! Đây là các chỉ số hiệu năng mô hình, không phải kiểm định so sánh phân phối đặc trưng.",
+         "Sai! Đây là các tiêu chí độ phủ cấu trúc cho mạng nơ-ron sâu, không phải kiểm định phân phối đặc trưng."
+        ],
+        "en": [
+         "Incorrect! While they are statistical tests, they are not the standard pair highlighted in the ISTQB CTAI syllabus for general distribution comparison in data representativeness testing.",
+         "Correct! The ISTQB CTAI syllabus explicitly highlights the Chi-squared test (for categorical features) and the Kolmogorov-Smirnov test (for continuous features) to compare distributions.",
+         "Incorrect! These are model performance metrics, not feature distribution comparison tests.",
+         "Incorrect! These are structural coverage criteria for deep neural networks, not feature distribution tests."
+        ]
+       }
+      },
+      {
+       "id": "66",
+       "question": {
+        "vi": "Hệ số đồng thuận giữa những người gán nhãn (Inter-Annotator Agreement - IAA) thấp (ví dụ, chỉ số Cohen's Kappa thấp) thường cho thấy điều gì trong Kiểm thử tính đúng đắn của nhãn (Label Correctness Testing)?",
+        "en": "What does a LOW Inter-Annotator Agreement (IAA) score (e.g., a low Cohen's Kappa metric) typically indicate during Label Correctness Testing?"
+       },
+       "options": {
+        "vi": [
+         "A. Mô hình học máy bị quá khớp nghiêm trọng với nhiễu trong dữ liệu huấn luyện.",
+         "B. Pipeline dữ liệu bị lỗi do không khớp lược đồ trong tích hợp thành phần.",
+         "C. Hướng dẫn gán nhãn mơ hồ, các điểm dữ liệu không rõ ràng, hoặc người gán nhãn chưa được đào tạo tốt.",
+         "D. Dữ liệu vận hành có sự trôi dạt dữ liệu đáng kể so với dữ liệu huấn luyện cơ sở."
+        ],
+        "en": [
+         "A. The machine learning model is severely overfitted to training noise.",
+         "B. The data pipeline has failed due to a schema mismatch in component integration.",
+         "C. Labelling guidelines are ambiguous, data points are unclear, or annotators are poorly trained.",
+         "D. Operational data exhibits significant data drift compared to baseline training data."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Quá khớp liên quan đến hành vi huấn luyện mô hình, không liên quan đến mức đồng thuận của người gán nhãn.",
+         "Sai! Không khớp lược đồ là lỗi của pipeline tích hợp, không phải vấn đề đồng thuận khi gán nhãn.",
+         "Đúng! IAA thấp nghĩa là những người gán nhãn thường xuyên bất đồng, cho thấy hướng dẫn chưa rõ ràng, dữ liệu không rõ ràng hoặc thiếu đào tạo phù hợp.",
+         "Sai! Trôi dạt dữ liệu xảy ra sau triển khai, trong khi IAA được đo trong giai đoạn chuẩn bị và gán nhãn dữ liệu."
+        ],
+        "en": [
+         "Incorrect! Overfitting relates to model training behavior, not annotator agreement.",
+         "Incorrect! Schema mismatches are integration pipeline faults, not labeling consensus issues.",
+         "Correct! Low inter-annotator agreement means different annotators disagree frequently, pointing to ambiguous instructions, unclear data instances, or lack of proper training.",
+         "Incorrect! Data drift happens post-deployment, whereas IAA is measured during data preparation and labeling."
+        ]
+       }
+      },
+      {
+       "id": "67",
+       "question": {
+        "vi": "Làm thế nào để tận dụng các chỉ số huấn luyện mô hình như một kỹ thuật tự động nhằm phát hiện các mẫu có khả năng gán nhãn sai trong tập dữ liệu học có giám sát?",
+        "en": "How can model training metrics be leveraged as an automated technique to identify potentially mislabeled samples in a supervised learning dataset?"
+       },
+       "options": {
+        "vi": [
+         "A. Bằng cách lọc bỏ các mẫu đạt loss bằng 0 ngay trong các epoch đầu huấn luyện.",
+         "B. Bằng cách kiểm tra các điểm dữ liệu có loss huấn luyện cao liên tục hoặc độ tin cậy dự đoán thấp.",
+         "C. Bằng cách áp đặt ràng buộc tổng trên tất cả các lớp mục tiêu trong pipeline huấn luyện.",
+         "D. Bằng cách so sánh pipeline dữ liệu vận hành với pipeline huấn luyện bằng kiểm thử back-to-back."
+        ],
+        "en": [
+         "A. By filtering out samples that achieve zero loss during early epoch training.",
+         "B. By inspecting data points that exhibit consistently high model training loss or low prediction confidence.",
+         "C. By enforcing a sum constraint across all target classes in the training pipeline.",
+         "D. By comparing the operational data pipeline against the training pipeline using back-to-back testing."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các mẫu có loss thấp hoặc bằng 0 thường là các mẫu đã được học tốt hoặc là ví dụ dễ.",
+         "Đúng! Các điểm dữ liệu mà mô hình liên tục không khớp được qua các epoch (loss cao hoặc độ tin cậy thấp) thường cho thấy nhãn sai hoặc bất thường nội tại.",
+         "Sai! Ràng buộc tổng liên quan đến cân bằng lớp, không trực tiếp dùng để xác định mẫu gán nhãn sai.",
+         "Sai! Cách này phù hợp hơn để phát hiện trôi dạt dữ liệu hơn là xác định mẫu gán nhãn sai."
+        ],
+        "en": [
+         "Incorrect! Samples with low/zero loss are typically well-learned or easy examples.",
+         "Correct! Data points that the model persistently struggles to fit across training epochs (high loss or low confidence) often indicate mislabeled samples or inherent anomalies.",
+         " Incorrect! Sum constraints relate to class balance, not directly to identifying mislabeled samples.",
+         "Incorrect! This approach is more relevant for detecting data drift rather than identifying mislabeled samples."
+        ]
+       }
+      },
+      {
+       "id": "68",
+       "question": {
+        "vi": "Kịch bản: Bạn đang triển khai các kiểm tra ràng buộc tập dữ liệu tự động bên trong một pipeline ETL cho một tập dữ liệu ML y tế. Bạn đã định nghĩa bốn quy tắc kiểm tra dữ liệu sau:\n- Quy tắc A: Thuộc tính Patient_Age phải nằm trong khoảng từ 0 đến 120.\n- Quy tắc B: Cột Patient_ID phải chứa ít hơn 1% bản ghi trùng lặp.\n- Quy tắc C: Giá trị thuộc tính Discharge_Date phải lớn hơn hoặc bằng giá trị thuộc tính Admission_Date.\n- Quy tắc D: Tổng số bản ghi không null trong Blood_Pressure_Readings phải vượt quá 5.000.\nBốn quy tắc kiểm tra này nên được phân loại như thế nào theo các nhóm ràng buộc tập dữ liệu của ISTQB CTAI?",
+        "en": "Scenario: You are implementing automated dataset constraint checks inside an ETL pipeline for a healthcare ML dataset. You have defined the following four data validation rules:\n- Rule A: The Patient_Age attribute must fall between 0 and 120.\n- Rule B: The Patient_ID column must contain fewer than 1% duplicate entries.\n- Rule C: The Discharge_Date attribute value must be greater than or equal to the Admission_Date attribute value.\n- Rule D: The total count of non-null records in Blood_Pressure_Readings must exceed 5,000.\nHow should these four validation rules be classified according to ISTQB CTAI dataset constraint categories?"
+       },
+       "options": {
+        "vi": [
+         "A. Quy tắc A = Single-Value (Range); Quy tắc B = Multi-Value (Duplicate); Quy tắc C = Comparison (Greater Than); Quy tắc D = Multi-Value (Count)",
+         "B. Quy tắc A = Single-Value (Type); Quy tắc B = Comparison (Correlate); Quy tắc C = Single-Value (Range); Quy tắc D = Multi-Value (Sum)",
+         "C. Quy tắc A = Multi-Value (Outlier); Quy tắc B = Single-Value (Missing); Quy tắc C = Comparison (Greater Than); Quy tắc D = Single-Value (Count)",
+         "D. Quy tắc A = Single-Value (Range); Quy tắc B = Multi-Value (Useful); Quy tắc C = Multi-Value (Sum); Quy tắc D = Comparison (Correlate)"
+        ],
+        "en": [
+         "A. Rule A = Single-Value (Range); Rule B = Multi-Value (Duplicate); Rule C = Comparison (Greater Than); Rule D = Multi-Value (Count)",
+         "B. Rule A = Single-Value (Type); Rule B = Comparison (Correlate); Rule C = Single-Value (Range); Rule D = Multi-Value (Sum)",
+         "C. Rule A = Multi-Value (Outlier); Rule B = Single-Value (Missing); Rule C = Comparison (Greater Than); Rule D = Single-Value (Count)",
+         "D. Rule A = Single-Value (Range); Rule B = Multi-Value (Useful); Rule C = Multi-Value (Sum); Rule D = Comparison (Correlate)"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Quy tắc A kiểm tra khoảng giá trị của một cột (Single-Value Range), quy tắc B kiểm tra trùng lặp bản ghi giữa các dòng (Multi-Value Duplicate), quy tắc C so sánh hai thuộc tính (Comparison Greater Than), và quy tắc D tổng hợp số lượng trên nhiều bản ghi (Multi-Value Count).",
+         "Sai! Các phân loại không khớp với định nghĩa của quy tắc.",
+         "Sai! Quy tắc A là kiểm tra khoảng giá trị đơn trị (single-value range), không phải đa trị ngoại lệ (multi-value outlier).",
+         "Sai! Các phân loại không khớp."
+        ],
+        "en": [
+         "Correct! Rule A checks a single column's range (Single-Value Range), Rule B checks record-level duplication across rows (Multi-Value Duplicate), Rule C compares two attributes (Comparison Greater Than), and Rule D aggregates a count across records (Multi-Value Count).",
+         "Incorrect! Classifications do not match the rule definitions.",
+         "Incorrect! Rule A is single-value range, not multi-value outlier.",
+         "Incorrect! Classifications are mismatched."
+        ]
+       }
+      },
+      {
+       "id": "69",
+       "question": {
+        "vi": "Kịch bản: Một nhà khoa học dữ liệu trình bày cho bạn một tập dữ liệu huấn luyện cho mô hình rủi ro bảo hiểm. Trong quá trình kiểm tra dữ liệu, bạn phân tích thuộc tính Policy_Holder_SSN (số An sinh xã hội) và phát hiện mọi dòng đều chứa một chuỗi chữ-số 9 ký tự duy nhất. Không có giá trị trùng lặp nào.\nRàng buộc kiểm tra tập dữ liệu nào bị vi phạm, và tác động tiêu cực tiềm ẩn đối với mô hình ML là gì?",
+        "en": "Scenario: A data scientist presents you with a training dataset for an insurance risk model. During data validation, you analyze the Policy_Holder_SSN attribute (Social Security Number) and discover that every single row contains a unique 9-digit alphanumeric string. No duplicate values exist.\nWhich dataset constraint check is violated, and what is the potential negative impact on the ML model?"
+       },
+       "options": {
+        "vi": [
+         "A. Ràng buộc Multi-Value (Useful) bị vi phạm; vì mọi giá trị đều duy nhất, thuộc tính này không cung cấp mẫu nào có thể học được cho thuật toán ML và nên bị loại bỏ.",
+         "B. Ràng buộc Single-Value (Type) bị vi phạm; SSN luôn phải được chuyển thành số thực dấu phẩy động.",
+         "C. Ràng buộc Comparison (Correlate) bị vi phạm; SSN phải có tương quan dương với tuổi bệnh nhân.",
+         "D. Ràng buộc Multi-Value (Sum) bị vi phạm; tổng các số SSN vượt quá dung lượng bộ nhớ."
+        ],
+        "en": [
+         "A. Multi-Value (Useful) constraint is violated; because every value is unique, the attribute provides no learnable patterns for the ML algorithm and should be excluded.",
+         "B. Single-Value (Type) constraint is violated; SSN must always be converted into floating-point numbers.",
+         "C. Comparison (Correlate) constraint is violated; SSN must correlate positively with patient age.",
+         "D. Multi-Value (Sum) constraint is violated; the total sum of SSN numbers exceeds the memory capacity."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Các định danh duy nhất như SSN không mang giá trị khái quát hóa giữa các thể hiện và vi phạm ràng buộc tính hữu ích; nếu đưa vào thường dẫn đến quá khớp.",
+         "Sai! SSN thường là trường chuỗi hoặc định danh/phân loại, không phải số thực.",
+         "Sai! SSN không có tương quan logic với rủi ro hay tuổi.",
+         "Sai! Các ràng buộc tổng không áp dụng ở đây."
+        ],
+        "en": [
+         "Correct! Unique identifiers like SSNs provide no generalization value across instances and violate usefulness constraints, often leading to overfitting if included.",
+         "Incorrect! SSNs are typically string or categorical/identifier fields, not numeric floats.",
+         "Incorrect! SSNs do not correlate logically with risk or age.",
+         "Incorrect! Sum constraints do not apply here."
+        ]
+       }
+      },
+      {
+       "id": "70",
+       "question": {
+        "vi": "Kịch bản: Một nền tảng tuyển dụng tự động sử dụng mô hình ML để xếp hạng ứng viên. Trong kiểm thử trước triển khai, một kỹ sư QA tạo hai hồ sơ giống hệt nhau (Hồ sơ 1 và Hồ sơ 2) với cùng lịch sử công việc, điểm kiểm tra và bằng cấp. Điểm khác biệt DUY NHẤT là Hồ sơ 1 ghi tên ứng viên là “John” (nam) còn Hồ sơ 2 ghi tên là “Jane” (nữ).\nKhi gửi vào mô hình, Hồ sơ 1 nhận điểm 92/100, còn Hồ sơ 2 nhận điểm 68/100.\nĐã thực hiện loại kiểm thử nào, vấn đề nào bị phơi bày, và hướng điều tra nguyên nhân gốc nào là PHÙ HỢP NHẤT?",
+        "en": "Scenario: An automated recruiting platform uses an ML model to rank job applicants. During pre-deployment testing, a QA engineer creates two identical resume profiles (Profile 1 and Profile 2) with identical work histories, test scores, and education degrees. The ONLY difference is that Profile 1 lists the candidate's name as \"John\" (male) and Profile 2 lists the name as \"Jane\" (female).\nWhen submitted to the model, Profile 1 receives a score of 92/100, while Profile 2 receives a score of 68/100.\nWhat type of testing was performed, what issue was exposed, and what is the MOST appropriate root-cause investigation?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử ràng buộc tập dữ liệu; phơi bày lỗi ngoại lệ (Outlier); điều tra rò rỉ bộ nhớ trong pipeline dữ liệu.",
+         "B. Phân tích tác động không đồng đều bằng mẫu phản thực (counterfactual); phơi bày thiên lệch giới tính mang tính hệ thống; điều tra tính đúng đắn của nhãn trong dữ liệu huấn luyện và các tương quan với thuộc tính nhạy cảm.",
+         "C. Kiểm thử A/B trên môi trường sản xuất; phơi bày trôi dạt dữ liệu; huấn luyện lại mô hình ngay lập tức trên log máy chủ trực tiếp.",
+         "D. Kiểm thử tích hợp thành phần; phơi bày lỗi lược đồ giao diện; sửa định dạng payload JSON của API."
+        ],
+        "en": [
+         "A. Dataset Constraint Testing; exposed an Outlier failure; investigate memory leakage in the data pipeline.",
+         "B. Disparate Impact Analysis using counterfactuals; exposed systemic gender bias; investigate training data label correctness and sensitive attribute correlations.",
+         "C. A/B Testing in production; exposed data drift; retrain the model on live server logs immediately.",
+         "D. Component Integration Testing; exposed interface schema failure; fix the API JSON payload format."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là kiểm thử công bằng/thiên lệch, không phải kiểm tra ràng buộc tập dữ liệu.",
+         "Đúng! Hoán đổi thuộc tính được bảo vệ (tên/giới tính) trong khi giữ nguyên năng lực chuyên môn là kiểm thử phản thực cho tác động không đồng đều/thiên lệch, cần điều tra nguyên nhân gốc trong dữ liệu huấn luyện.",
+         "Sai! Đây không phải kiểm thử A/B hay vấn đề trôi dạt dữ liệu; đây là đánh giá thiên lệch/công bằng.",
+         "Sai! Vấn đề không liên quan đến tích hợp API hay lược đồ, mà là thiên lệch trong dự đoán của mô hình."
+        ],
+        "en": [
+         "Incorrect! This is a fairness/bias test, not a dataset constraint check.",
+         "Correct! Swapping a protected attribute (name/gender) while keeping qualifications identical is a counterfactual test for disparate impact/bias, requiring root-cause analysis of the training data.",
+         "Incorrect! This is not an A/B test or data drift issue; it is a fairness/bias evaluation.",
+         " Incorrect! The issue is not related to API integration or schema, but to bias in model predictions."
+        ]
+       }
+      },
+      {
+       "id": "71",
+       "question": {
+        "vi": "Kịch bản: Một mô hình thị giác máy tính cho lái xe tự động được huấn luyện hoàn toàn trên các đoạn video lái xe ban ngày, nắng ráo, thu thập tại California. Trong quá trình kiểm thử dữ liệu đầu vào trước huấn luyện, một kỹ sư kiểm thử chạy Phân tích dữ liệu khám phá (EDA) và các kiểm định phân phối đối chiếu với hồ sơ vận hành mục tiêu (bao gồm lái xe mùa đông ở châu Âu với tuyết và mưa).\nHoạt động kiểm thử nào đã thất bại, và hành động nào BẮT BUỘC phải thực hiện trước khi bắt đầu huấn luyện mô hình?",
+        "en": "Scenario: A computer vision ML model for autonomous driving is trained exclusively on sunny, daytime driving footage gathered in California. During pre-training input data testing, a test engineer runs Exploratory Data Analysis (EDA) and distribution tests against the target deployment operational profile (which includes European winter driving in snow and rain).\nWhich test level activity failed, and what action MUST be taken before model training begins?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử tính đại diện của dữ liệu (Data Representativeness Testing) thất bại do độ phủ kịch bản vận hành chưa đầy đủ; thu thập hoặc tổng hợp các tập dữ liệu lái xe trong điều kiện mưa/tuyết đại diện trước khi huấn luyện mô hình.",
+         "B. Kiểm thử tính đúng đắn của nhãn (Label Correctness Testing) thất bại do hệ số Cohen's Kappa thấp; viết lại hướng dẫn gán nhãn hộp bao (bounding box).",
+         "C. Kiểm thử tích hợp hệ thống của pipeline dữ liệu thất bại; tăng băng thông mạng cho việc truyền video lên cloud.",
+         "D. Kiểm thử quá khớp mô hình thất bại; đóng băng trọng số mạng nơ-ron và triển khai ngay."
+        ],
+        "en": [
+         "A. Data Representativeness Testing failed due to incomplete operational scenario coverage; collect or synthesize representative rainy/snowy driving datasets prior to model training.",
+         "B. Label Correctness Testing failed due to low Cohen's Kappa; rewrite bounding box annotation guidelines.",
+         "C. Data Pipeline System Integration Testing failed; increase network bandwidth for cloud video streaming.",
+         "D. Model Overfitting Testing failed; freeze neural network weights and deploy immediately."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Dữ liệu huấn luyện thiếu độ phủ cho môi trường vận hành mục tiêu (tuyết và mưa), đây là thất bại của kiểm thử tính đại diện của dữ liệu và phải được khắc phục trước khi huấn luyện.",
+         "Sai! Vấn đề không nằm ở tính đúng đắn của nhãn mà ở tính đại diện của dữ liệu huấn luyện.",
+         "Sai! Vấn đề không liên quan đến tích hợp pipeline hay băng thông mà do thiếu dữ liệu huấn luyện đại diện.",
+         "Sai! Quá khớp không phải vấn đề ở đây; mô hình chưa được huấn luyện trên dữ liệu đại diện cho môi trường vận hành mục tiêu."
+        ],
+        "en": [
+         "Correct! The training dataset lacks coverage for the target operational environment (snow and rain), representing a failure in data representativeness testing that must be resolved before training.",
+         " Incorrect! The issue is not with label correctness but with the representativeness of the training data.",
+         " Incorrect! The problem is not related to data pipeline integration or bandwidth but to the lack of representative training data.",
+         " Incorrect! Overfitting is not the issue here; the model has not yet been trained on representative data for the target operational environment."
+        ]
+       }
+      },
+      {
+       "id": "72",
+       "question": {
+        "vi": "Nhóm phát triển một mô hình ML mới vừa nhận được một tập dữ liệu từ một nhà cung cấp bên thứ ba mới, chưa được xác minh. Họ không chắc chắn về nguồn gốc của tập dữ liệu này và lo ngại dữ liệu thô có thể đã bị can thiệp.\nCách tiếp cận kiểm thử nào PHÙ HỢP NHẤT để giải quyết rủi ro cụ thể này?",
+        "en": "The team developing a new machine learning model has received a dataset from a new, unverified third-party vendor. They are uncertain about the origin of this dataset and concerned that the raw data may have been tampered with.\nWhich of the following test approaches is MOST suitable for addressing this specific risk?"
+       },
+       "options": {
+        "vi": [
+         "a) Kiểm thử nguồn gốc dữ liệu (Data provenance testing)",
+         "b) Kiểm thử tính đại diện của dữ liệu (Data representativeness testing)",
+         "c) Kiểm thử đặc trưng (Feature testing)",
+         "d) Kiểm thử ràng buộc tập dữ liệu (Dataset constraint testing)"
+        ],
+        "en": [
+         "a) Data provenance testing",
+         "b) Data representativeness testing",
+         "c) Feature testing",
+         "d) Dataset constraint testing"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử nguồn gốc dữ liệu xác minh nguồn gốc, lịch sử, chuỗi lưu giữ (chain of custody) của dữ liệu để đảm bảo độ tin cậy và ngăn chặn can thiệp.",
+         "Sai! Kiểm tra tính đại diện đánh giá sự phù hợp thống kê với môi trường vận hành, không theo dõi nguồn gốc.",
+         "Sai! Kiểm thử đặc trưng tập trung vào các biến đổi và tính hợp lệ của từng đặc trưng.",
+         "Sai! Kiểm thử ràng buộc kiểm tra các quy tắc cấu trúc (khoảng giá trị, kiểu dữ liệu, trùng lặp), không kiểm tra tính xác thực của nguồn gốc dữ liệu."
+        ],
+        "en": [
+         "Correct! Data provenance testing verifies the origin, lineage, history, and chain of custody of data to ensure trustworthiness and prevent tampering.",
+         "Incorrect! Representativeness checks statistical alignment with the operational environment, not origin tracking.",
+         "Incorrect! Feature testing focuses on transformations and validity of individual features.",
+         "Incorrect! Constraint testing checks structural rules (ranges, types, duplicates), not the authenticity of data origin."
+        ]
+       }
+      },
+      {
+       "id": "73",
+       "question": {
+        "vi": "Một công ty dịch vụ tài chính đã phát triển một hệ thống ML để phê duyệt khoản vay. Một tester chịu trách nhiệm kiểm thử hệ thống này muốn xác định liệu có tiềm ẩn thiên lệch trong hệ thống liên quan đến các yếu tố như thuộc tính giới tính và tuổi hay không.\nCách tiếp cận nào PHÙ HỢP NHẤT để phát hiện thiên lệch trong dữ liệu huấn luyện từ sớm?",
+        "en": "A financial services company has developed an ML system for loan approval. A tester responsible for testing this system wants to determine if there is potential bias in the system related to factors such as gender and age attributes.\nWhich of the following approaches would be MOST suitable for detecting bias in the training data early?"
+       },
+       "options": {
+        "vi": [
+         "a) Thực hiện phân tích tĩnh mã nguồn của mô hình để xác định cách các thao tác trên thuộc tính tuổi và giới tính có thể dẫn đến thiên lệch",
+         "b) Kiểm thử bằng một tập dữ liệu có tính đại diện và phân tích dự đoán để tìm các khác biệt có ý nghĩa thống kê trong kết quả theo tuổi và giới tính",
+         "c) Rà soát toàn bộ quy trình làm việc ML và các quy trình chuẩn bị dữ liệu để xác định các nguồn có thể đưa thiên lệch vào",
+         "d) Thực hiện phân tích tác động không đồng đều bằng mẫu phản thực dựa trên giới tính, tuổi hoặc cả hai"
+        ],
+        "en": [
+         "a) Conducting static analysis of the model’s source code to identify how its operations on the age and gender related attributes could lead to bias",
+         "b) Testing using a dataset that is representative and analyzing the predictions for statistically significant differences in outcomes across age and gender",
+         "c) Reviewing the overall ML workflow and data preparation processes to identify potential sources of bias introduction",
+         "d) Performing disparate impact analysis using counterfactuals based on gender, age or both"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thiên lệch thường xuất phát từ các mẫu dữ liệu hơn là logic mã nguồn tường minh.",
+         "Sai! Cách này đánh giá thiên lệch trong đầu ra của mô hình, chứ không nhắm trực tiếp vào thiên lệch trong dữ liệu huấn luyện bằng mẫu phản thực.",
+         "Đúng! Cách tiếp cận này giúp xác định nơi thiên lệch có thể được đưa vào trong quá trình thu thập dữ liệu, tiền xử lý hoặc kỹ thuật đặc trưng.",
+         "Sai! Dù hữu ích, đây là kỹ thuật nâng cao hơn, xây dựng trên nền tảng hiểu biết về nguồn gây thiên lệch được xác định qua rà soát quy trình."
+        ],
+        "en": [
+         "Incorrect! Bias usually stems from data patterns rather than explicit source code logic.",
+         "Incorrect! This evaluates model output bias rather than specifically targeting training data bias via counterfactuals.",
+         "Correct! This approach helps identify where bias might be introduced during data collection, preprocessing, or feature engineering.",
+         "Incorrect! While useful, this is a more advanced technique that builds upon the foundational understanding of bias sources identified through workflow reviews."
+        ]
+       }
+      },
+      {
+       "id": "74",
+       "question": {
+        "vi": "Điểm khác biệt CHÍNH trong chiến lược kiểm thử giữa pipeline dữ liệu được xây dựng cho huấn luyện và pipeline được thiết kế cho hệ thống vận hành là gì?",
+        "en": "What is a KEY difference in the test strategy for a data pipeline built for training versus one designed for an operational system?"
+       },
+       "options": {
+        "vi": [
+         "a) Kiểm thử pipeline vận hành chủ yếu tập trung vào xác thực từng script biến đổi riêng lẻ, trong khi kiểm thử pipeline huấn luyện ưu tiên kiểm thử hệ thống đầu-cuối",
+         "b) Pipeline huấn luyện gần như chỉ dựa vào kiểm thử fault injection và back-to-back, trong khi pipeline vận hành chỉ giới hạn ở kiểm thử đơn vị và tích hợp thành phần",
+         "c) Các đánh giá quản lý cấu hình là yếu tố then chốt đối với pipeline vận hành nhưng được xem là không cần thiết với pipeline huấn luyện mang tính khám phá, ít hình thức hơn",
+         "d) Kiểm thử pipeline huấn luyện chủ yếu tập trung xác định dữ liệu được xử lý đúng, trong khi kiểm thử pipeline vận hành nhấn mạnh hiệu năng cao và độ tin cậy dưới tải"
+        ],
+        "en": [
+         "a) Testing an operational pipeline would focus mainly on validating individual transformation scripts, whereas a training pipeline's testing would prioritize end-to-end system testing",
+         "b) A training pipeline would rely almost exclusively on fault injection and back-to-back tests, while an operational pipeline would be limited to unit and component integration testing",
+         "c) Configuration management reviews would be critical for operational pipelines but are considered unnecessary for the less formal nature of exploratory training pipelines",
+         "d) Testing a training pipeline would primarily focus on determining that data is handled correctly, while an operational pipeline's testing would emphasize high performance and reliability under load"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Pipeline vận hành đòi hỏi kiểm thử đầu-cuối nghiêm ngặt về hiệu năng và độ tin cậy dưới tải sản xuất.",
+         "Sai! Điều này đảo ngược các ưu tiên kiểm thử thông thường.",
+         "Sai! Quản lý cấu hình là yếu tố quan trọng để đảm bảo khả năng tái lập ở cả pipeline huấn luyện.",
+         "Đúng! Pipeline dữ liệu huấn luyện ưu tiên tính đúng đắn, nguồn gốc và chất lượng dữ liệu, trong khi pipeline vận hành cần hiệu năng cao, thông lượng và độ tin cậy dưới tải lớn."
+        ],
+        "en": [
+         "Incorrect! Operational pipelines require rigorous end-to-end performance and reliability testing under production loads.",
+         "Incorrect! This reverses standard testing priorities.",
+         "Incorrect! Configuration management is critical for reproducibility in training pipelines as well.",
+         "Correct! Training data pipelines prioritize correctness, provenance, and data quality, whereas operational production pipelines demand high performance, throughput, and reliability under heavy loads."
+        ]
+       }
+      },
+      {
+       "id": "75",
+       "question": {
+        "vi": "Mục đích của việc tạo ‘tập dữ liệu tham chiếu’ (reference dataset) trong kiểm thử tính đại diện của dữ liệu là gì?",
+        "en": "What is the purpose of creating a ‘reference dataset’ during data representativeness testing?"
+       },
+       "options": {
+        "vi": [
+         "a) Đây là tập dữ liệu áp dụng phổ quát, lấy từ các benchmark công nghiệp đáng tin cậy",
+         "b) Đây là đường cơ sở định lượng để so sánh chính thức các thuộc tính thống kê của dữ liệu huấn luyện",
+         "c) Tập này được dùng để áp dụng lấy mẫu phân tầng (stratified sampling) trực tiếp lên dữ liệu huấn luyện nhằm xác minh mọi nhóm con đều được bao phủ",
+         "d) Đây là tập dữ liệu chính để thực hiện đánh giá và kiểm thử mô hình cuối cùng với độ độc lập cao"
+        ],
+        "en": [
+         "a) It serves as a universally applicable dataset derived from trusted industry benchmarks",
+         "b) It functions as a quantitative baseline for formally comparing the statistical properties of the training data",
+         "c) It is used to apply stratified sampling directly to the training data to verify that all subgroups are covered",
+         "d) It serves as the primary dataset for performing the final model validation and testing with high independence"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tập dữ liệu tham chiếu gắn với môi trường vận hành mục tiêu, không phải benchmark phổ quát.",
+         "Đúng! Tập tham chiếu biểu diễn hồ sơ triển khai vận hành mục tiêu và đóng vai trò đường cơ sở để so sánh phân phối thống kê của dữ liệu huấn luyện.",
+         "Sai! Lấy mẫu phân tầng làm thay đổi dữ liệu; tập tham chiếu đóng vai trò là chuẩn để so sánh.",
+         "Sai! Kiểm thử mô hình cuối cùng dùng tập kiểm thử, còn tập tham chiếu được dùng trong xác thực dữ liệu."
+        ],
+        "en": [
+         "Incorrect! Reference datasets are specific to the target operational environment, not universal benchmarks.",
+         "Correct! A reference dataset represents the target operational deployment profile and serves as a baseline against which training data distribution is statistically compared.",
+         "Incorrect! Stratified sampling modifies data; the reference dataset acts as a comparison standard.",
+         "Incorrect! Final model testing uses a test set, whereas representativeness reference sets are used during data validation."
+        ]
+       }
+      },
+      {
+       "id": "76",
+       "question": {
+        "vi": "Bạn đang kiểm thử một tập dữ liệu ML cho hệ thống phê duyệt khoản vay ngân hàng. Tập dữ liệu có các thuộc tính sau:\n- applicant_id (integer, duy nhất)\n- annual_income (decimal, tính bằng USD)\n- loan_amount (decimal, tính bằng USD)\n- credit_score (integer, 300-850)\n- employment_years (integer, 0-50)\n- monthly_payment (decimal, tính bằng USD)\nCác quy tắc nghiệp vụ sau được áp dụng:\n- Số tiền vay không được vượt quá 5 lần thu nhập hằng năm\n- Thanh toán hằng tháng = loan_amount / 324 (đối với khoản vay 30 năm)\n- Điểm tín dụng phải nằm trong khoảng chuẩn\n- Mọi giá trị tiền tệ đều phải dương\nKhi áp dụng kiểm thử ràng buộc tập dữ liệu để xác thực ‘monthly_payment’ cho khoản vay 30 năm, loại ràng buộc nào là PHÙ HỢP NHẤT?",
+        "en": "You are testing an ML dataset for a banking loan approval system. The dataset contains the following attributes:\n- applicant_id (integer, unique)\n- annual_income (decimal, in USD)\n- loan_amount (decimal, in USD)\n- credit_score (integer, 300-850)\n- employment_years (integer, 0-50)\n- monthly_payment (decimal, in USD)\nThe following business rules apply:\n- Loan amount cannot exceed 5 times annual income\n- Monthly payment = loan_amount / 324 (for 30-year loans)\n- Credit scores must be within the standard range\n- All monetary values must be positive\nWhen applying dataset constraint testing to validate the ‘monthly_payment’ for 30-year loans, which type of constraint would be MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "a) Ràng buộc khoảng giá trị đơn trị (single-value range)",
+         "b) Ràng buộc đếm đa trị (multi-value count)",
+         "c) Ràng buộc so sánh tương quan (comparison correlate)",
+         "d) Ràng buộc trùng lặp đa trị (multi-value duplicate)"
+        ],
+        "en": [
+         "a) Single-value range constraint",
+         "b) Multi-value count constraint",
+         "c) Comparison correlate constraint",
+         "d) Multi-value duplicate constraint"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Dù monthly_payment phải dương, việc kiểm tra theo công thức (loan_amount / 324) cần liên hệ giữa hai cột.",
+         "Sai! Ràng buộc đếm kiểm tra số lượng dòng, không kiểm tra công thức giữa các cột.",
+         "Đúng! Xác thực rằng monthly_payment bằng loan_amount / 324 đòi hỏi kiểm tra quan hệ toán học giữa hai thuộc tính riêng biệt, thuộc nhóm ràng buộc so sánh/tương quan.",
+         "Sai! Ràng buộc trùng lặp kiểm tra tính duy nhất của các dòng."
+        ],
+        "en": [
+         "Incorrect! While monthly payment must be positive, checking it against the calculation formula (loan_amount / 324) involves relating two columns.",
+         "Incorrect! Count constraints measure row counts, not column formulas.",
+         "Correct! Validating that monthly_payment equals loan_amount / 324 requires checking the mathematical relationship between two separate attributes, which falls under comparison/correlation constraints.",
+         "Incorrect! Duplicate constraints check row uniqueness."
+        ]
+       }
+      },
+      {
+       "id": "77",
+       "question": {
+        "vi": "Phát biểu nào sau đây GIẢI THÍCH ĐÚNG NHẤT vai trò của nhiều chú thích (multiple annotations) trong kiểm thử tính đúng đắn của nhãn dữ liệu?",
+        "en": "Which of the following BEST explains the role of multiple annotations in data label correctness testing?"
+       },
+       "options": {
+        "vi": [
+         "a) Nhiều chú thích có thể được dùng để tự động hóa việc xác minh nhãn nhằm đảm bảo tính nhất quán",
+         "b) Nhiều chú thích có thể chỉ ra lỗi nhãn dựa trên việc so sánh các chú thích với nhau",
+         "c) Nhiều chú thích so sánh phân phối nhãn giữa các tập dữ liệu để phát hiện lỗi tiềm ẩn",
+         "d) Nhiều chú thích chỉ ra lỗi ở các điểm dữ liệu có loss mô hình cao"
+        ],
+        "en": [
+         "a) Multiple annotations can be used to automate label verification to ensure consistency",
+         "b) Multiple annotations can point to label defects based on the comparison of annotations",
+         "c) Multiple annotations compare label distributions across datasets to detect potential defects",
+         "d) Multiple annotations point to defects in data points with high model loss"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Nhiều chú thích cung cấp dữ liệu đồng thuận từ con người, chứ không phải tự động hóa hoàn toàn.",
+         "Đúng! Việc so sánh nhiều chú thích cho cùng một điểm dữ liệu (qua các chỉ số như Cohen's Kappa hoặc tỷ lệ đồng thuận) giúp phát hiện lỗi nhãn, sự mơ hồ hoặc sự không nhất quán giữa người gán nhãn.",
+         "Sai! So sánh phân phối giữa các tập dữ liệu được dùng cho tính đại diện hoặc trôi dạt, không dùng cho tính đúng đắn của nhãn.",
+         "Sai! Loss của mô hình liên quan đến phản hồi trong huấn luyện, còn nhiều chú thích đo mức đồng thuận của con người khi gán nhãn."
+        ],
+        "en": [
+         "Incorrect! Multiple annotations provide human consensus data rather than full automation.",
+         "Correct! Comparing multiple annotations per data point (via metrics like Cohen's Kappa or agreement rates) helps identify labeling errors, ambiguity, or poor annotator consistency.",
+         "Incorrect! Distribution comparison across datasets is used for representativeness or drift, not label correctness.",
+         "Incorrect! Model loss relates to training feedback, whereas multiple annotations measure human labeling consensus."
+        ]
+       }
+      },
+      {
+       "id": "78",
+       "question": {
+        "vi": "Tại sao việc rà soát tài liệu mô hình ML (như Model Cards và Datasheets for Datasets) được coi là một hoạt động kiểm thử quan trọng trong kiểm thử AI?",
+        "en": "Why is reviewing ML model documentation (such as Model Cards and Datasheets for Datasets) considered a critical test activity in AI testing?"
+       },
+       "options": {
+        "vi": [
+         "A. Vì việc kiểm tra mã nguồn Python trực tiếp sẽ cho thấy toàn bộ ranh giới quyết định của một mạng nơ-ron sâu.",
+         "B. Vì mô hình ML hoạt động như hộp đen với logic do máy sinh ra, nên tài liệu là phương tiện chính để xác minh mục đích sử dụng, nguồn gốc dữ liệu và ngưỡng an toàn.",
+         "C. Vì tài liệu mô hình thay thế hoàn toàn nhu cầu thực hiện kiểm thử hiệu năng chức năng ML trên tập holdout.",
+         "D. Vì tài liệu mô hình tự động sinh ra các quan hệ biến hình (metamorphic relations) để thực thi kiểm thử."
+        ],
+        "en": [
+         "A. Because inspecting Python source code directly reveals all decision boundaries of a deep neural network.",
+         "B. Because ML models act as black boxes with machine-generated logic, making documentation the primary means to verify intended use, data lineage, and safety thresholds.",
+         "C. Because model documentation replaces the need for executing ML functional performance testing on holdout datasets.",
+         "D. Because model documentation automatically generates metamorphic relations for test execution."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hành vi của mạng nơ-ron được xác định bởi các trọng số đã học, không phải các dòng mã có thể đọc được.",
+         "Đúng! Vì mô hình ML là hộp đen do dữ liệu điều khiển, tài liệu như Model Cards và Datasheets cung cấp thông tin quan trọng về giới hạn, bối cảnh dự kiến, nguồn gốc huấn luyện và ranh giới đạo đức.",
+         "Sai! Tài liệu bổ sung cho kiểm thử, nhưng kiểm thử thực nghiệm vẫn bắt buộc.",
+         "Sai! Các quan hệ biến hình do người kiểm thử định nghĩa dựa trên logic nghiệp vụ, không được tài liệu tự động sinh ra."
+        ],
+        "en": [
+         "Incorrect! Neural network behavior is defined by learned weights, not readable code lines.",
+         "Correct! Since ML models are data-driven black boxes, comprehensive documentation like Model Cards and Datasheets provides crucial information regarding limitations, intended context, training provenance, and ethical boundaries.",
+         "Incorrect! Documentation supplements testing, but empirical testing is still strictly required.",
+         "Incorrect! Metamorphic relations are defined by testers based on domain logic, not automatically generated by documentation."
+        ]
+       }
+      },
+      {
+       "id": "79",
+       "question": {
+        "vi": "Kết quả kiểm thử hiệu năng chức năng ML đối với các hệ thống ML xác suất nên được báo cáo như thế nào?",
+        "en": "How should the results of ML functional performance testing be reported for probabilistic machine learning systems?"
+       },
+       "options": {
+        "vi": [
+         "A. Dưới dạng một quyết định đạt/không đạt nhị phân duy nhất dựa trên một lần thực thi ca kiểm thử.",
+         "B. Dưới dạng danh sách các câu lệnh mã nguồn không có lỗi đã được xác minh bằng phân tích tĩnh.",
+         "C. Dưới dạng các chỉ số thống kê trên một tập dữ liệu kiểm thử đại diện, kèm khoảng tin cậy (ví dụ: Độ chính xác 94% ± 4% ở mức tin cậy 95%).",
+         "D. Dưới dạng số lượng neuron được kích hoạt vượt quá giá trị biên huấn luyện tối đa."
+        ],
+        "en": [
+         "A. As a single binary pass/fail decision based on a single test case execution.",
+         "B. As a list of zero-defect source code statements verified by static analysis.",
+         "C. As statistical measures across a representative test dataset, reported with confidence intervals (e.g., Accuracy of 94% +- 4% at 95% CL).",
+         "D. As a count of activated neurons exceeding maximum training boundary values."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô hình xác suất cho kết quả khác nhau qua các lần chạy, và một ca kiểm thử riêng lẻ không thể xác định hiệu năng tổng thể.",
+         "Sai! Mô hình ML học từ dữ liệu chứ không đi theo các đường thực thi mã xác định.",
+         "Đúng! Vì mô hình có tính xác suất, hiệu năng phải được biểu diễn bằng các chỉ số thống kê trên các tập kiểm thử, kèm khoảng tin cậy để phản ánh độ bất định.",
+         "Sai! Đây là chỉ số cấu trúc bên trong chứ không phải hiệu năng chức năng."
+        ],
+        "en": [
+         "Incorrect! Probabilistic models vary across runs and individual test cases cannot determine overall performance.",
+         "Incorrect! ML models learn via data rather than deterministic code paths.",
+         "Correct! Because models are probabilistic, performance must be expressed using statistical metrics evaluated over test splits, complete with confidence intervals to reflect uncertainty.",
+         "Incorrect! This describes internal structural metrics rather than functional performance."
+        ]
+       }
+      },
+      {
+       "id": "80",
+       "question": {
+        "vi": "Một nhóm kiểm thử thực hiện kiểm thử đối kháng hộp đen (black-box adversarial testing) trên một mô hình phân loại hình ảnh mà không có quyền truy cập vào trọng số nội bộ của mô hình. Nhóm có thể tạo các đầu vào đối kháng kiểm thử hiệu quả bằng cách nào?",
+        "en": "A test team performs black-box adversarial testing on an image classification model without access to its internal weights. How can the team generate effective adversarial test inputs?"
+       },
+       "options": {
+        "vi": [
+         "A. Bằng cách trực tiếp điều chỉnh các siêu tham số thuật toán như tốc độ học (learning rate) và số epoch.",
+         "B. Bằng cách tận dụng tính chuyển giao (transferability): xây dựng một mô hình thay thế hộp trắng (surrogate), tạo đầu vào đối kháng trên mô hình đó, rồi áp dụng lên mô hình mục tiêu.",
+         "C. Bằng cách thực hiện các kiểm định thống kê Chi-squared trên các pipeline đầu vào liên tục.",
+         "D. Bằng cách rà soát Model Card để trích xuất các đường đi gradient descent của hộp trắng."
+        ],
+        "en": [
+         "A. By adjusting algorithm hyperparameters such as learning rate and epoch count directly.",
+         "B. By leveraging the transferability property: building a white-box surrogate model, crafting adversarial inputs on it, and applying them to the target model.",
+         "C. By executing Chi-squared statistical tests on continuous input pipelines.",
+         "D. By reviewing the Model Card to extract white-box gradient descent paths."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Siêu tham số điều khiển quá trình huấn luyện, không tạo ra đầu vào đối kháng trong kiểm thử hộp đen.",
+         "Đúng! Ví dụ đối kháng thường có tính chuyển giao, nghĩa là nhiễu được tạo trên một mô hình thay thế hộp trắng độc lập thường vẫn thành công trên mô hình mục tiêu hộp đen.",
+         "Sai! Kiểm định Chi-squared đánh giá tính đại diện của phân phối đặc trưng, không liên quan đến đầu vào đối kháng.",
+         "Sai! Model Card không chứa gradient hay trọng số nội bộ."
+        ],
+        "en": [
+         "Incorrect! Hyperparameters govern training, not black-box adversarial input creation.",
+         "Correct! Adversarial examples often exhibit transferability, meaning perturbations crafted against an independent white-box surrogate model frequently succeed against a black-box target model.",
+         "Incorrect! Chi-squared tests evaluate feature distribution representativeness, not adversarial inputs.",
+         "Incorrect! Model cards do not contain internal gradient weights."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "title": {
+      "vi": "Đề 3",
+      "en": "Exam 3"
+     },
+     "questions": [
+      {
+       "id": "81",
+       "question": {
+        "vi": "An thương mại điện tử: mô hình gợi ý bị giảm độ chính xác dự đoán sau khi một luật thuế mới làm thay đổi cách phân loại hành vi mua hàng của khách hàng. Các thuộc tính thống kê của dữ liệu đặc trưng đầu vào của khách hàng vẫn không đổi, nhưng định nghĩa của kết quả đích đã thay đổi. Loại trôi dạt nào đã xảy ra?",
+        "en": "An e-commerce recommendation model experiences a drop in prediction accuracy after a new tax law alters customer purchasing classifications. The statistical properties of the incoming customer feature data remain unchanged, but the target outcome definitions have shifted. Which form of drift has occurred?"
+       },
+       "options": {
+        "vi": [
+         "A. Trôi dạt dữ liệu (Data Drift)",
+         "B. Trôi dạt khái niệm (Concept Drift)",
+         "C. Trôi dạt do quá khớp (Overfitting Drift)",
+         "D. Trôi dạt lược đồ pipeline (Pipeline Schema Drift)"
+        ],
+        "en": [
+         "A. Data Drift",
+         "B. Concept Drift",
+         "C. Overfitting Drift",
+         "D. Pipeline Schema Drift"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Trôi dạt dữ liệu là sự thay đổi chính phân bố của dữ liệu đầu vào.",
+         "Đúng! Trôi dạt khái niệm xảy ra khi mối quan hệ thống kê giữa các đặc trưng đầu vào và nhãn đích thay đổi (tức là ý nghĩa hoặc quy tắc ánh xạ cơ bản thay đổi dù đầu vào trông vẫn giống nhau).",
+         "Không phải thuật ngữ tiêu chuẩn trong ngành.",
+         "Sai! Trôi dạt lược đồ liên quan đến sự không khớp về cấu trúc hoặc kiểu dữ liệu trong pipeline dữ liệu."
+        ],
+        "en": [
+         "Incorrect! Data drift involves changes in the input data distribution itself.",
+         "Correct! Concept drift occurs when the statistical relationship between input features and the target label changes (i.e., the underlying meaning or mapping rules shift even if inputs look the same).",
+         "Not a standard industry term.",
+         "Incorrect! Schema drift involves structural or type mismatches in the data pipeline."
+        ]
+       }
+      },
+      {
+       "id": "82",
+       "question": {
+        "vi": "Kết quả kiểm thử nào cho thấy mô hình học máy đang bị THIẾU KHỚP (underfitting)?",
+        "en": "Which testing outcome indicates that a machine learning model is suffering from UNDERFITTING?"
+       },
+       "options": {
+        "vi": [
+         "A. Mô hình đạt 99% độ chính xác trên tập huấn luyện nhưng chỉ 55% trên tập kiểm thử.",
+         "B. Mô hình đạt hiệu năng cao trên cả tập huấn luyện và tập kiểm thử.",
+         "C. Mô hình có hiệu năng chức năng ML luôn kém trên cả tập huấn luyện và tập xác thực.",
+         "D. Mô hình dễ bị tấn công Fast Gradient Sign Method kiểu hộp trắng (white-box)."
+        ],
+        "en": [
+         "A. The model achieves 99% accuracy on the training set but 55% accuracy on the test set.",
+         "B. The model achieves high performance on both training and test datasets.",
+         "C. The model achieves consistently poor ML functional performance on both the training dataset and the validation dataset.",
+         "D. The model susceptible to white-box Fast Gradient Sign Method attacks."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô tả này là quá khớp (overfitting).",
+         "Sai! Đây là mô hình khớp tốt.",
+         "Đúng! Thiếu khớp xảy ra khi mô hình quá đơn giản để nắm bắt các quy luật trong dữ liệu, dẫn đến hiệu năng kém trên cả tập huấn luyện lẫn tập xác thực.",
+         "Sai! Dễ bị tấn công đối kháng là đặc tính chung của mạng nơ-ron, không phải dấu hiệu của thiếu khớp."
+        ],
+        "en": [
+         "Incorrect! This describes overfitting.",
+         "Incorrect! This represents a well-fitted model.",
+         "Correct! Underfitting occurs when a model is too simple to capture patterns in the data, resulting in poor performance across both training and validation splits.",
+         "Incorrect! Susceptibility to adversarial attacks is a general property of neural networks, not a sign of underfitting."
+        ]
+       }
+      },
+      {
+       "id": "83",
+       "question": {
+        "vi": "Điểm khác biệt chính giữa A/B Testing và Back-to-Back Testing trong bối cảnh kiểm thử mô hình học máy là gì?",
+        "en": "What is a key distinction between A/B Testing and Back-to-Back Testing in the context of ML model testing?"
+       },
+       "options": {
+        "vi": [
+         "A. A/B testing được dùng để phát hiện lỗi chức năng trong kiểm thử đơn vị, còn back-to-back testing đánh giá mức độ hài lòng của khách hàng khi đang vận hành.",
+         "B. A/B testing so sánh hai biến thể chương trình trong môi trường sản xuất thực tế bằng các chỉ số thống kê để đánh giá mức cải thiện hiệu năng, còn back-to-back testing so sánh đầu ra với một pseudo-oracle để phát hiện lỗi.",
+         "C. Back-to-back testing yêu cầu nhãn ground truth cho toàn bộ dữ liệu vận hành, còn A/B testing không cần đầu vào nào.",
+         "D. A/B testing chỉ được thực hiện trên các hệ thống dựa trên luật cố định."
+        ],
+        "en": [
+         "A. A/B testing is used to detect functional defects during unit testing, whereas back-to-back testing evaluates live customer satisfaction.",
+         "B. A/B testing compares two program variants in live production using statistical metrics to evaluate performance improvement, whereas back-to-back testing compares outputs against a pseudo-oracle to detect defects.",
+         "C. Back-to-back testing requires ground truth labels for all operational data, whereas A/B testing requires no inputs.",
+         "D. A/B testing is performed exclusively on locked rule-based systems."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! A/B testing chạy trực tiếp với người dùng thật, không chạy trong kiểm thử đơn vị.",
+         "Đúng! A/B testing đo hiệu năng thực tế của người dùng và nghiệp vụ giữa các biến thể, còn back-to-back testing đưa cùng một đầu vào kiểm thử vào hai hệ thống (ví dụ mô hình cũ và mô hình mới) để phát hiện sự khác biệt đầu ra.",
+         "Sai! Back-to-back testing không cần nhãn ground truth; nó so sánh đầu ra giữa hai hệ thống.",
+         "Sai! A/B testing áp dụng được cho mọi biến thể hệ thống, kể cả mô hình học máy."
+        ],
+        "en": [
+         "Incorrect! A/B testing runs live with users, not during unit testing.",
+         "Correct! A/B testing measures live user/business performance between variants, while back-to-back testing feeds identical test inputs into two systems (e.g., old model vs. new model) to identify divergence.",
+         "Incorrect! Back-to-back testing does not require ground truth labels; it compares outputs between two systems.",
+         "Incorrect! A/B testing is applicable to any system variant, including ML models."
+        ]
+       }
+      },
+      {
+       "id": "84",
+       "question": {
+        "vi": "Tình huống: Bạn đang kiểm thử một ứng dụng định tuyến đường đi ngắn nhất dựa trên AI. Bạn có một ca kiểm thử nguồn đã đạt:\n- Đầu vào nguồn (TC1): Tuyến đường từ điểm A đến điểm B trên bản đồ có 100 nút giao.\n- Đầu ra nguồn (Result1): Khoảng cách = 12.5 km, thời gian ước tính = 15 phút.\nBạn định nghĩa một quan hệ biến hình (MR_1): “Nhân tất cả giá trị khoảng cách đường trên bản đồ với một hằng số k (k > 0) thì tổng khoảng cách tuyến đường ước tính cũng phải nhân đúng với hệ số k”.\nBạn tạo ca kiểm thử tiếp theo (TC2) bằng cách nhân tất cả khoảng cách đường trên bản đồ với k = 2.0.\nĐầu ra mong đợi của TC2 là gì, và cần rút ra kết luận gì nếu TC2 cho khoảng cách 30.0 km?",
+        "en": "Scenario: You are testing an AI-based shortest-path navigation application. You have a passed source test case:\n- Source Input (TC1): Route from Point A to Point B on a map with 100 intersections.\n- Source Output (Result1): Distance = 12.5 km, Estimated Time = 15 minutes.\nYou define a Metamorphic Relation (MR_1): \"Scaling all map road distance values by a constant factor k (k > 0) must scale the total estimated route distance by exactly factor k”\nYou construct a follow-up test case (TC2) by scaling all road distances on the map by k = 2.0.\nWhat is the expected output for TC2, and what conclusion should be drawn if TC2 yields a distance of 30.0 km?"
+       },
+       "options": {
+        "vi": [
+         "A. Khoảng cách mong đợi = 12.5 km; nếu TC2 cho 30.0 km thì ca kiểm thử đạt theo MR bất biến (Invariance MR).",
+         "B. Khoảng cách mong đợi = 25.0 km; nếu TC2 cho 30.0 km thì đã phát hiện lỗi trong logic tính toán tuyến đường (Test Fails).",
+         "C. Khoảng cách mong đợi = 6.25 km; nếu TC2 cho 30.0 km thì đã xảy ra trôi dạt khái niệm (Concept Drift).",
+         "D. Khoảng cách mong đợi = 25.0 km; nếu TC2 cho 30.0 km thì ca kiểm thử đạt vì 30.0 > 12.5."
+        ],
+        "en": [
+         "A. Expected Distance = 12.5 km; if TC2 yields 30.0 km, the test Passes under Invariance MR.",
+         "B. Expected Distance = 25.0 km; if TC2 yields 30.0 km, a defect in route calculation logic is revealed (Test Fails).",
+         "C. Expected Distance = 6.25 km; if TC2 yields 30.0 km, Concept Drift has occurred.",
+         "D. Expected Distance = 25.0 km; if TC2 yields 30.0 km, the Test Passes because 30.0 > 12.5."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Nhân đôi khoảng cách thì kết quả phải nhân với 2.0 (12.5 × 2.0 = 25.0 km).",
+         "Đúng! Theo MR_1, khi nhân đầu vào đường đi với 2.0 thì phải mong đợi 25.0 km. Kết quả 30.0 km vi phạm quan hệ biến hình, cho thấy có lỗi.",
+         "Sai! Khoảng cách mong đợi là 25.0 km, không phải 6.25 km.",
+         "Sai! Ca kiểm thử thất bại vì đầu ra không khớp với giá trị đã nhân tỷ lệ mong đợi là 25.0 km."
+        ],
+        "en": [
+         "Incorrect! Doubling distances should scale the result by 2.0 (12.5 * 2.0 = 25.0 km).",
+         "Correct! Based on MR_1, scaling road inputs by 2.0 expects 25.0 km. Getting 30.0 km violates the expected metamorphic relation, indicating a bug.",
+         "Incorrect! The expected distance is 25.0 km, not 6.25 km.",
+         "Incorrect! The test fails because the output does not match the expected scaled value of 25.0 km."
+        ]
+       }
+      },
+      {
+       "id": "85",
+       "question": {
+        "vi": "Tình huống: Một nhóm kiểm thử đánh giá mô hình chẩn đoán hình ảnh y tế tự động trên ba tập dữ liệu tách biệt trong quá trình xác thực mô hình và thu được các chỉ số Recall sau:\n- Recall tập huấn luyện: 98.6%\n- Recall tập xác thực: 97.8%\n- Recall tập kiểm thử độc lập (holdout): 62.4%\nKỹ sư kiểm thử nên đánh giá mô hình này như thế nào, và khuyến nghị PHÙ HỢP NHẤT là gì?",
+        "en": "Scenario: A test team evaluates an automated medical imaging model across three separate dataset splits during model validation and obtains the following Recall metrics:\n- Training Dataset Recall: 98.6%\n- Validation Dataset Recall: 97.8%\n- Independent Test Dataset (Holdout) Recall: 62.4%\nHow should the test engineer evaluate this model, and what is the MOST appropriate recommendation?"
+       },
+       "options": {
+        "vi": [
+         "A. Mô hình bị thiếu khớp (underfitting); khuyến nghị tăng số lớp mạng nơ-ron và số epoch huấn luyện.",
+         "B. Mô hình bị quá khớp (overfitting); khuyến nghị thu thập thêm dữ liệu huấn luyện đa dạng hơn, áp dụng tăng cường dữ liệu (data augmentation) hoặc đơn giản hóa độ phức tạp mô hình trước khi triển khai.",
+         "C. Mô hình khớp đúng (right-fitted); khuyến nghị triển khai ngay lên môi trường sản xuất vì recall trên tập huấn luyện đạt 98.6%.",
+         "D. Mô hình bị trôi dạt dữ liệu (data drift); khuyến nghị chạy kiểm định thống kê Kolmogorov-Smirnov trên các máy chủ sản xuất."
+        ],
+        "en": [
+         "A. The model is Underfitted; recommend increasing neural network layer depth and training epochs.",
+         "B. The model is Overfitted; recommend collecting more diverse training data, applying data augmentation, or simplifying model complexity before deployment.",
+         "C. The model is Right-fitted; recommend immediate deployment to production due to 98.6% training recall.",
+         "D. The model suffers from Data Drift; recommend running Kolmogorov-Smirnov static tests on production servers."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hiệu năng cao trên tập huấn luyện và tập xác thực kết hợp với hiệu năng giảm mạnh trên tập holdout cho thấy quá khớp, không phải thiếu khớp.",
+         "Đúng! Hiệu năng rất tốt trên tập huấn luyện và tập xác thực nhưng giảm mạnh trên tập kiểm thử độc lập cho thấy quá khớp nghiêm trọng (mô hình ghi nhớ dữ liệu huấn luyện mà không tổng quát hóa được).",
+         "Sai! Mô hình bị quá khớp, không phải khớp đúng.",
+         "Sai! Mô hình bị trôi dạt khái niệm (concept drift), không phải trôi dạt dữ liệu."
+        ],
+        "en": [
+         "Incorrect! High training and validation performance combined with poor holdout performance signifies overfitting, not underfitting.",
+         "Correct! Excellent performance on training/validation splits coupled with a dramatic drop on the independent test split indicates severe overfitting (memorization of training data without generalization).",
+         "Incorrect! The model is overfitted, not right-fitted.",
+         "Incorrect! The model suffers from concept drift, not data drift."
+        ]
+       }
+      },
+      {
+       "id": "86",
+       "question": {
+        "vi": "Tình huống: Một hệ thống học máy lọc các đơn xin vay vốn của khách hàng. Bạn theo dõi hệ thống trong môi trường sản xuất trong 6 tháng và quan sát hai hiện tượng khác nhau:\n- Hiện tượng 1: Do một chiến dịch marketing nhắm vào người trẻ tuổi, độ tuổi trung bình của người nộp đơn giảm từ 45 xuống 22. Logic quyết định nội bộ của mô hình vẫn hợp lệ, nhưng phân bố của các đặc trưng đầu vào thay đổi đáng kể.\n- Hiện tượng 2: Một cuộc suy thoái kinh tế khiến tỷ lệ vỡ nợ ở các nhóm điểm tín dụng trước đây được coi là “ổn định” tăng gấp đôi. Những người có điểm tín dụng 700 từng được duyệt nay thường xuyên vỡ nợ.\nHai hiện tượng này nên được phân loại như thế nào?",
+        "en": "Scenario: A machine learning system filters customer loan applications. You monitor the system in production over 6 months and observe two distinct phenomena:\n- Phenomenon 1: Due to a marketing campaign targeting young adults, the average age of applicants drops from 45 to 22 years old. The model's internal decision logic remains valid, but input feature distributions shift significantly.\n- Phenomenon 2: A economic recession occurs, causing loan default rates among previously \"stable\" credit score bands to double. Applicants with a credit score of 700 who were previously approved now frequently default.\nHow should these two phenomena be classified?"
+       },
+       "options": {
+        "vi": [
+         "A. Hiện tượng 1 = Trôi dạt khái niệm (Concept Drift); Hiện tượng 2 = Trôi dạt dữ liệu (Data Drift)",
+         "B. Hiện tượng 1 = Trôi dạt dữ liệu (Data Drift); Hiện tượng 2 = Trôi dạt khái niệm (Concept Drift)",
+         "C. Hiện tượng 1 = Quá khớp (Overfitting); Hiện tượng 2 = Thiếu khớp (Underfitting)",
+         "D. Hiện tượng 1 = Tấn công đối kháng (Adversarial Attack); Hiện tượng 2 = Lệch nhãn (Label Mismatch)"
+        ],
+        "en": [
+         "A. Phenomenon 1 = Concept Drift; Phenomenon 2 = Data Drift",
+         "B. Phenomenon 1 = Data Drift; Phenomenon 2 = Concept Drift",
+         "C. Phenomenon 1 = Overfitting; Phenomenon 2 = Underfitting",
+         "D. Phenomenon 1 = Adversarial Attack; Phenomenon 2 = Label Mismatch"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cách phân loại này đảo ngược định nghĩa.",
+         "Đúng! Hiện tượng 1 là sự thay đổi phân bố của đặc trưng đầu vào (Data Drift). Hiện tượng 2 là sự thay đổi mối quan hệ giữa đặc trưng và kết quả: cùng một điểm tín dụng nhưng khả năng vỡ nợ lại khác (Concept Drift).",
+         "Sai! Các khái niệm này liên quan đến khả năng tổng quát hóa trong huấn luyện, không phải trôi dạt sau triển khai.",
+         "Sai! Đây không phải là tấn công đối kháng hay lệch nhãn; hai hiện tượng này là trôi dạt sau triển khai."
+        ],
+        "en": [
+         "Incorrect! This reverses the definitions.",
+         "Correct! Phenomenon 1 represents a change in the input feature distribution (Data Drift), while Phenomenon 2 represents a change in the relationship/mapping between features and outcomes, where the same credit score now results in a different likelihood of default (Concept Drift).",
+         "Incorrect! These relate to training generalization, not post-deployment drift.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "87",
+       "question": {
+        "vi": "Tình huống: Một nhóm kỹ thuật đang chuyển mô hình phát hiện vật thể của xe tự lái từ môi trường phát triển trên đám mây sang System-on-Chip (SoC) của thiết bị biên với lượng tử hóa 4-bit. Nhóm phải xác minh rằng việc chuyển đổi mô hình không gây ra lỗi chức năng tinh vi hay sai khác hành vi nào trên 50,000 khung hình kiểm thử.\nCách tiếp cận kiểm thử nào mang lại giải pháp HIỆU QUẢ NHẤT mà không cần gán nhãn đầu ra mong đợi thủ công cho cả 50,000 khung hình?",
+        "en": "Scenario: An engineering team is migrating an autonomous vehicle object-detection model from a cloud development environment to an edge device System-on-Chip (SoC) with 4-bit quantization. The team must verify that model conversion did not introduce subtle functional bugs or behavioral divergences across 50,000 test frames.\nWhich testing approach provides the MOST efficient solution without requiring manual expected output labeling for all 50,000 frames?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử khám phá thủ công với các phiên ghi chép (session sheets).",
+         "B. Back-to-Back Testing, dùng mô hình gốc trên đám mây làm pseudo-oracle để so sánh với mô hình trên SoC biên.",
+         "C. Phân tích tác động không cân xứng (Disparate Impact Analysis) bằng cách hoán đổi các thuộc tính nhân khẩu học nhạy cảm.",
+         "D. Red teaming với prompt injection nhiều lượt."
+        ],
+        "en": [
+         "A. Manual Exploratory Testing with session sheets.",
+         "B. Back-to-Back Testing using the original cloud model as a pseudo-oracle against the edge SoC model.",
+         "C. Disparate Impact Analysis swapping sensitive demographic attributes.",
+         "D. Red Teaming with multi-turn prompt injection."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Kiểm thử thủ công 50,000 khung hình là hoàn toàn không khả thi.",
+         "Đúng! Back-to-back testing cho phép mô hình gốc trên đám mây đóng vai trò pseudo-oracle, tự động so sánh đầu ra với mô hình lượng tử hóa trên biên qua toàn bộ 50,000 khung hình mà không cần nhãn ground truth thủ công.",
+         "Sai! Phương pháp này xử lý tính công bằng, không xử lý sai khác khi chuyển đổi mô hình.",
+         "Sai! Red teaming dùng để kiểm thử tính bền vững trước tấn công đối kháng, không dùng để kiểm tra tương đương chức năng."
+        ],
+        "en": [
+         "Incorrect! Manual testing of 50,000 frames is completely unfeasible.",
+         "Correct! Back-to-back testing allows the original cloud model to act as a pseudo-oracle, automatically comparing outputs against the quantized edge model across all 50,000 frames without needing manual ground-truth labels.",
+         "Incorrect! This addresses fairness, not conversion divergence.",
+         " Incorrect! Red teaming is used for adversarial robustness, not functional equivalence testing."
+        ]
+       }
+      },
+      {
+       "id": "88",
+       "question": {
+        "vi": "Cho các kỹ thuật và loại kiểm thử sau:\n1. Kiểm thử hiệu năng chức năng ML (ML functional performance testing)\n2. Kiểm thử thiên lệch (testing for bias)\n3. Kiểm thử đối kháng (adversarial testing)\n4. Kiểm thử trôi dạt (drift testing)\nVà các rủi ro sau:\nA. Mô hình ML có thể hoạt động khác nhau đối với các nhóm nhân khẩu học khác nhau\nB. Những thay đổi nhỏ trong đầu vào của mô hình ML có thể gây ra phản hồi khác biệt và không mong đợi\nC. Dự đoán của mô hình ML có thể không chính xác trong một số trường hợp\nD. Độ chính xác của mô hình ML có thể đã giảm đáng kể kể từ khi được triển khai\nPhương án nào PHÙ HỢP NHẤT khi ghép các kỹ thuật và loại kiểm thử với các rủi ro?",
+        "en": "Given the following test techniques and test types:\n1.ML functional performance testing\n ​2.Testing for bias\n 3.Adversarial testing\n4.Drift testing\nAnd the following risks:\nA. The ML model might perform differently for different demographic groups\nB. Slightly modified inputs to the ML model might cause quite different and unexpected responses\nC. Predictions made by the ML model might be inaccurate in some cases\nD. ML model accuracy might have significantly decreased since it was deployed\nWhich of the following options BEST matches the test techniques and test types with the risks?"
+       },
+       "options": {
+        "vi": [
+         "a) 1A – 2D – 3C – 4B",
+         "b) 1C – 2A – 3B – 4D",
+         "c) 1B – 2A – 3C – 4D",
+         "d) 1A – 2C – 3D – 4B"
+        ],
+        "en": [
+         "a) 1A – 2D – 3C – 4B",
+         "b) 1C – 2A – 3B – 4D",
+         "c) 1B – 2A – 3C – 4D",
+         "d) 1A – 2C – 3D – 4B"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các cặp ghép không khớp.",
+         "Đúng!\n- 1 khớp với C: kiểm thử hiệu năng chức năng đánh giá độ chính xác tổng quát.\n- 2 khớp với A: kiểm thử thiên lệch kiểm tra tính công bằng giữa các nhóm nhân khẩu học.\n- 3 khớp với B: kiểm thử đối kháng kiểm tra độ nhạy trước các thay đổi nhỏ của đầu vào.\n- 4 khớp với D: kiểm thử trôi dạt kiểm tra sự suy giảm độ chính xác sau triển khai.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Mismatches pairs.",
+         "Correct! 1 matches C (Functional performance addresses general accuracy), 2 matches A (Bias testing checks demographic fairness), 3 matches B (Adversarial testing checks sensitivity to slight input perturbations), and 4 matches D (Drift testing checks post-deployment accuracy degradation).",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "89",
+       "question": {
+        "vi": "Phát biểu nào về tài liệu hóa mô hình học máy là ĐÚNG?",
+        "en": "Which of the following statements about the documentation of ML models is CORRECT?"
+       },
+       "options": {
+        "vi": [
+         "a) Thông tin về tốc độ dự đoán của mô hình là một phần của tài liệu về thành phần AI.",
+         "b) Sự tương tác giữa thành phần AI và thành phần không phải AI nằm trong phạm vi tài liệu mô hình.",
+         "c) Các đặc tính liên quan đến thiên lệch của dữ liệu đầu vào khó đánh giá vì tài liệu mô hình không chứa nguồn dữ liệu huấn luyện.",
+         "d) Các thay đổi do hệ thống học máy tự học thực hiện đã được tài liệu hóa đầy đủ tại thời điểm cập nhật, nên tài liệu luôn cập nhật."
+        ],
+        "en": [
+         "a) Information related to the speed of model prediction is a part of the documentation of an AI component",
+         "b) Interaction of AI and non-AI components is within the scope of the model documentation",
+         "c) Bias-related characteristics of input data are challenging to assess as the model documentation doesn’t contain the source of the training data",
+         "d) Changes made by self-learning ML systems are fully documented at the time of the update to ensure up-to-date documentation"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Tài liệu mô hình AI chuẩn (chẳng hạn Model Cards) bao gồm các đặc tính vận hành như tốc độ suy luận và yêu cầu tài nguyên.",
+         "Sai! Tài liệu kiến trúc hệ thống bao quát việc tích hợp các thành phần, còn tài liệu mô hình chỉ tập trung vào chính mô hình.",
+         "Sai! Datasheets for Datasets mô tả chi tiết nguồn gốc và xuất xứ của dữ liệu huấn luyện.",
+         "Sai! Các cập nhật tự học thường diễn ra động mà không có thao tác cập nhật tài liệu thủ công."
+        ],
+        "en": [
+         "Correct! Standard AI model documentation (such as Model Cards) includes operational performance characteristics like inference speed and resource requirements.",
+         "Incorrect! System architecture documentation covers component integration, whereas model documentation focuses specifically on the model itself.",
+         "Incorrect! Datasheets for Datasets specifically detail training data sources and provenance.",
+         "Incorrect! Automated self-learning updates frequently occur dynamically without manual documentation updates."
+        ]
+       }
+      },
+      {
+       "id": "90",
+       "question": {
+        "vi": "Sau khi phát hành, một mô hình học máy đưa ra dự đoán đúng ít lần hơn mong đợi. Các kiểm thử bổ sung đã được tiến hành và đo được độ chính xác 83%. Trước đó, mô hình đạt độ chính xác 83% ± 4% với mức tin cậy 94%.\nTình trạng hiện tại nhiều khả năng được biểu diễn bởi phương án nào NHẤT?",
+        "en": "Upon release, an ML model provided correct predictions fewer times than expected. Additional tests have been conducted, and the level of accuracy for these tests was measured at 83%. Previously, the ML model had achieved an accuracy of 83% ± 4% at a confidence level of 94%.\nWhich of the following options is MOST likely to represent the current situation?"
+       },
+       "options": {
+        "vi": [
+         "a) độ chính xác 83% ± 2% với mức tin cậy 94%",
+         "b) độ chính xác 83% ± 4% với mức tin cậy 92%",
+         "c) độ chính xác 83% ± 6% với mức tin cậy 94%",
+         "d) độ chính xác 85% ± 4% với mức tin cậy 94%"
+        ],
+        "en": [
+         "a) accuracy of 83% ± 2% at 94% confidence level",
+         "b) accuracy of 83% ± 4% at 92% confidence level",
+         "c) accuracy of 83% ± 6% at 94% confidence level",
+         "d) accuracy of 85% ± 4% at 94% confidence level"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Nếu các kiểm thử bổ sung và mẫu lớn hơn được tiến hành để xác nhận độ chính xác 83%, biên sai số (khoảng tin cậy) thu hẹp (ví dụ từ ±4% xuống ±2%) trong khi mức tin cậy 94% được giữ nguyên.",
+         "Sai!",
+         "Sai! Biên sai số rộng hơn đồng nghĩa với ít kiểm thử hơn hoặc độ bất định cao hơn, trong khi kiểm thử bổ sung làm giảm độ bất định.",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! If additional tests and larger sample sizes were conducted to confirm the 83% accuracy, the margin of error (confidence interval) shrinks (e.g., from ±4% down to ±2%) while maintaining the same 94% confidence level.",
+         "Incorrect!",
+         "Incorrect! A wider margin of error would mean fewer tests or higher uncertainty, whereas additional tests reduce uncertainty.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "91",
+       "question": {
+        "vi": "Phát biểu nào TÓM TẮT ĐÚNG NHẤT về kiểm thử đối kháng (adversarial testing) đối với hệ thống học máy?",
+        "en": "Which of the following statements BEST summarizes adversarial testing of machine learning systems?"
+       },
+       "options": {
+        "vi": [
+         "a) Đây là một dạng kiểm thử hộp đen, bỏ qua kiến thức về cấu trúc bên trong của hệ thống học máy để tạo ví dụ đối kháng.",
+         "b) Tập trung vào việc tạo ví dụ đối kháng thủ công, không tự động hóa, để kiểm tra lỗ hổng của hệ thống học máy.",
+         "c) Xác định các lỗ hổng của mô hình thông qua ví dụ đối kháng (ví dụ đối kháng là các đầu vào bị nhiễu rất nhỏ khiến mô hình phân loại sai).",
+         "d) Xác minh chức năng của hệ thống học máy bằng cách dùng các kiểm thử đã từng chạy đúng để tránh lỗi mô hình trong quá trình đánh giá và tinh chỉnh."
+        ],
+        "en": [
+         "a) It is a form of black-box testing, ignoring knowledge of the internals of the machine learning system to create adversarial examples",
+         "b) It focuses on generating manual adversarial examples, without automation, to test the vulnerability of machine learning systems",
+         "c) It identifies model vulnerabilities through adversarial examples, which are minimally perturbed inputs that induce misclassification",
+         "d) It verifies the machine learning system’s functionality by using previously working tests to avoid ML model failures during evaluation and tuning"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Kiểm thử đối kháng có thể là hộp trắng (sử dụng gradient nội bộ) hoặc hộp đen.",
+         "Sai! Việc tạo ví dụ đối kháng thường được tự động hóa.",
+         "Đúng! Kiểm thử đối kháng nhằm phát hiện độ mong manh của mô hình bằng cách đưa vào các thay đổi nhỏ, thường khó nhận thấy, trên đầu vào khiến mô hình dự đoán sai.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Adversarial testing can be white-box (using internal gradients) or black-box.",
+         "Incorrect! Adversarial example generation is typically automated.",
+         "Correct! Adversarial testing specifically aims to uncover fragility by introducing small, often imperceptible perturbations to inputs that cause the model to make incorrect predictions.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "92",
+       "question": {
+        "vi": "Một hệ thống tìm kiếm điện thoại di động bằng AI đưa ra danh sách các điện thoại mà nó cho là phù hợp nhất với người dùng, dựa trên kiến thức về lịch sử sử dụng điện thoại trước đây và các tùy chọn người dùng đã chỉ định.\nKiểm thử biến hình (metamorphic testing) đang được sử dụng với ca kiểm thử nguồn sau:\nĐầu vào:\n- Khoảng giá đã chọn: $200-$300\n- Camera 3D: Không quan tâm\n- Kích thước màn hình: từ trung bình đến lớn\n- Hệ điều hành: Android hoặc iOS\n- Thời lượng pin: Không quan tâm\nĐầu ra - các điện thoại được đề xuất:\n  - SnapHappy_X1\n  - SnapHappy_M2\n  - SnapHappy_M3\n  - ClickNow_1000x\n  - ClickNow_1000xs\nVà dữ liệu kiểm thử sau cho hai ca kiểm thử tiếp theo tương ứng:\n- Đầu vào 1\n  - Khoảng giá đã chọn: $200-$300\n  - Camera 3D: có\n  - Kích thước màn hình: từ trung bình đến lớn\n  - Hệ điều hành: Android hoặc iOS\n  - Thời lượng pin: Không quan tâm\n- Đầu vào 2\n  - Khoảng giá đã chọn: $200-$300\n  - Camera 3D: không\n  - Kích thước màn hình: từ trung bình đến lớn\n  - Hệ điều hành: Android hoặc iOS\n  - Thời lượng pin: Không quan tâm\nPhương án nào NHIỀU KHẢ NĂNG là danh sách điện thoại được đề xuất hợp lệ cho các ca kiểm thử tiếp theo?",
+        "en": "An AI-based mobile phone search system provides a list of phones that it believes are most suitable for the user based on its knowledge of the user’s previous mobile phone usage and their specified preferences.\nMetamorphic testing is being used with the following source test case:\nInputs\n- Selected price range: $200-$300\n- 3D camera: Don’t care\n- Screen size: mid to large\n- OS: Android or iOS\n- Battery Life: Don’t care\nOutputs: Recommended Phones:\n  - SnapHappy_X1\n  - SnapHappy_M2\n  - SnapHappy_M3\n  - ClickNow_1000x\n  - ClickNow_1000xs\n And this test data for two corresponding follow-up test cases:\n- Input 1\n  - Selected price range: $200-$300\n  - 3D camera: yes\n  - Screen size: mid to large\n  - OS: Android or iOS\n  - Battery Life: Don’t care\n - Input 2\n  --  Selected price range: $200-$300\n  -- 3D camera: no\n  -- Screen size: mid to large\n  -- OS: Android or iOS\n  -- Battery Life: Don’t care\n\tWhich of the following options is MOST likely to be a valid list of recommended phones for the follow-up test cases?"
+       },
+       "options": {
+        "vi": [
+         "a) T1: SnapHappy_X1, SnapHappy_M2 -- T2: ClickNow_1000x, ClickNow_1000xs",
+         "b) T1: SnapHappy_M2, SnapHappy_M3, ClickNow_1000xs -- T2: SnapHappy_X1, ClickNow_1000x",
+         "c) T1: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs -- T2: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs",
+         "d) T1: SnapHappy_M2, SnapHappy_M3, ClickNow_1000xs -- T2: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs"
+        ],
+        "en": [
+         "a)T1: SnapHappy_X1, SnapHappy_M2 -- T2: ClickNow_1000x, ClickNow_1000xs",
+         "b)T1: SnapHappy_M2, SnapHappy_M3, ClickNow_1000xs -- T2: SnapHappy_X1, ClickNow_1000x",
+         "c)T1: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs -- T2: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs",
+         "d)T1: SnapHappy_M2, SnapHappy_M3, ClickNow_1000xs -- T2: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Thêm ràng buộc cụ thể (“Camera 3D: có”) nên thu hẹp danh sách 5 điện thoại ban đầu thành một tập con (T1). Chỉ định “Camera 3D: không” hoặc nới lỏng ràng buộc sẽ cho ra tập rộng hơn hoặc giữ nguyên tập ban đầu (T2). Vì vậy T1 là tập con của các đề xuất gốc, còn T2 chứa phần còn lại hoặc toàn bộ tập.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! Adding a specific constraint ('3D camera: yes') should narrow down or filter the original list of 5 phones to a subset (T1). Specifying '3D camera: no' or relaxing it back should yield a broader set or retain the original set (T2). Thus, T1 is a subset of the original recommendations, and T2 contains the remaining or full set.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "93",
+       "question": {
+        "vi": "Một tổ chức sử dụng mô hình học máy để dự đoán tỷ lệ khách hàng rời bỏ (churn) nhưng không có cơ chế thu thập phản hồi trực tiếp từ người dùng hay theo dõi thời điểm khách hàng rời đi. Họ muốn kiểm tra trôi dạt bằng cách phân tích dữ liệu đưa vào mô hình đang chạy trực tiếp.\nLoại kiểm thử nào PHÙ HỢP NHẤT trong tình huống này, và vì sao?",
+        "en": "An organization uses an ML model to predict customer churn but has no mechanism to get direct user feedback or track when customers leave. They want to test for drift by analyzing the data being fed into the live ML model. '\nWhich test type would be MOST appropriate in this situation and why?"
+       },
+       "options": {
+        "vi": [
+         "a) Kiểm thử trôi dạt động (dynamic drift testing), vì có thể suy ra ground truth hiện tại bằng cách phân tích thuộc tính thống kê của dữ liệu đầu vào.",
+         "b) Kiểm thử trôi dạt tĩnh (static drift testing), vì phát hiện trôi dạt bằng cách nhận diện thay đổi trong phân bố dữ liệu mà không cần ground truth.",
+         "c) Kiểm thử trôi dạt động (dynamic drift testing), vì so sánh dự đoán của mô hình với kết quả thực tế là cách trực tiếp nhất để đo suy giảm hiệu năng.",
+         "d) Kiểm thử trôi dạt tĩnh (static drift testing), vì so sánh các chỉ số hiệu năng trực tiếp của mô hình với ngưỡng chấp nhận đã định trước."
+        ],
+        "en": [
+         "a) Dynamic drift testing, because it can infer the current ground truth by analyzing the input data's statistical properties",
+         "b) Static drift testing, because it identifies drift by detecting changes in the data distributions without requiring ground truth",
+         "c) Dynamic drift testing, because comparing ML model predictions to actual results is the most direct way to measure performance degradation",
+         "d) Static drift testing, because it compares the ML model's live performance metrics against a predefined acceptance threshold"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Vì không có ground truth (kết quả rời bỏ thực tế của khách hàng), kiểm thử trôi dạt tĩnh so sánh phân bố đặc trưng đầu vào với dữ liệu nền lúc huấn luyện (ví dụ bằng kiểm định Kolmogorov-Smirnov) mà không cần nhãn.",
+         "Sai! Kiểm thử trôi dạt động cần nhãn ground truth thực tế, mà trong tình huống này không có.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! Since ground truth (actual customer churn outcomes) is unavailable, static drift testing compares live input feature distributions against the training baseline (e.g., using Kolmogorov-Smirnov tests) without needing labels.",
+         "Incorrect! Dynamic drift testing requires actual ground truth labels, which are missing here.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "94",
+       "question": {
+        "vi": "Khi kiểm thử một mô hình học máy đã huấn luyện, nhóm phát triển nhận thấy mô hình có độ chính xác rất cao khi đánh giá bằng dữ liệu xác thực nhưng hoạt động kém với dữ liệu kiểm thử độc lập.\nNguyên nhân NHIỀU KHẢ NĂNG NHẤT của tình huống này là gì?",
+        "en": "When testing a trained ML model, the development team found that the model was highly accurate when evaluated using validation data but performed poorly with independent test data.\nWhich of the following options is MOST likely to cause this situation?"
+       },
+       "options": {
+        "vi": [
+         "a) Thiếu khớp (underfitting)",
+         "b) Trôi dạt khái niệm (concept drift)",
+         "c) Quá khớp (overfitting)",
+         "d) Tiêu chí chấp nhận quá thấp"
+        ],
+        "en": [
+         "a) Underfitting",
+         "b) Concept drift",
+         "c) Overfitting",
+         "d) Low acceptance criteria"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thiếu khớp cho hiệu năng kém trên mọi tập dữ liệu.",
+         "Sai! Trôi dạt khái niệm xảy ra sau triển khai do mối quan hệ thay đổi theo thời gian.",
+         "Đúng! Quá khớp xảy ra khi mô hình học dữ liệu huấn luyện và xác thực quá sát (kể cả nhiễu), dẫn đến tổng quát hóa kém trên dữ liệu kiểm thử độc lập chưa từng thấy.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Underfitting yields poor performance across all datasets.",
+         "Incorrect! Concept drift happens post-deployment due to changing relationships over time.",
+         "Correct! Overfitting occurs when a model learns the training and validation data too closely (including noise), leading to poor generalization on unseen independent test data.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "95",
+       "question": {
+        "vi": "Phát biểu nào MÔ TẢ ĐÚNG NHẤT cách A/B testing được sử dụng trong hệ thống học máy (MLS)?",
+        "en": "Which of the following statements BEST describes how A/B testing is used in the context of a machine learning system (MLS)?"
+       },
+       "options": {
+        "vi": [
+         "a) A/B testing chủ yếu được dùng để tạo các ca kiểm thử đa dạng bao phủ mọi đầu vào có thể có của MLS.",
+         "b) A/B testing được dùng để xác minh rằng tất cả các thành phần trong MLS tương tác đúng với nhau.",
+         "c) A/B testing xác định xem phiên bản cập nhật của MLS có hoạt động tốt hơn phiên bản trước hay không.",
+         "d) A/B testing tập trung phân tích cấu trúc thuật toán bên trong của MLS để tìm lỗi tiềm ẩn."
+        ],
+        "en": [
+         "a) A/B testing is primarily used to generate diverse test cases that cover all possible inputs for an MLS",
+         "b) A/B testing is used to verify that all components within an MLS interact correctly with each other",
+         "c) A/B testing determines if an updated version of an MLS performs better than the previous version",
+         "d) A/B testing focuses on analyzing the internal algorithm structure of an MLS to identify potential defects"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Sai!",
+         "Đúng! A/B testing triển khai hai phiên bản (A và B) cho người dùng thật cùng lúc để so sánh các chỉ số hiệu năng thực tế và xác định mô hình mới có vượt trội hơn mô hình cũ hay không.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Incorrect!",
+         "Correct! A/B testing deploys two versions (A and B) to live users simultaneously to compare real-world performance metrics and determine if a new model version outperforms the old one.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "96",
+       "question": {
+        "vi": "Mô tả nào về việc tạo pseudo-oracle để hỗ trợ back-to-back testing của mô hình học máy là ĐÚNG NHẤT?",
+        "en": "Which of the following descriptions of the creation of a pseudo-oracle used to support the back-to-back testing of an ML model is MOST likely to be CORRECT?"
+       },
+       "options": {
+        "vi": [
+         "a) Bằng cách thay đổi các siêu tham số (hyperparameter) dùng để huấn luyện mô hình học máy đang được kiểm thử.",
+         "b) Bằng cách tinh chỉnh (fine-tuning) mô hình học máy đang được kiểm thử.",
+         "c) Bằng cách bổ sung cho mô hình học máy đang được kiểm thử bằng sinh tăng cường truy xuất (RAG).",
+         "d) Bằng cách dùng một framework phát triển học máy khác với framework của mô hình đang được kiểm thử."
+        ],
+        "en": [
+         "a) By varying the hyperparameters used for training the ML model that is being tested",
+         "b) By fine-tuning the ML model that is being tested",
+         "c) By supplementing the ML model that is being tested with retrieval-augmented generation",
+         "d) By using a different ML development framework than the ML model that is being tested"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Sai!",
+         "Sai!",
+         "Đúng! Pseudo-oracle trong back-to-back testing có thể được cài đặt bằng một cách triển khai độc lập khác, chẳng hạn huấn luyện mô hình trên framework khác hoặc dùng mô hình baseline đơn giản hơn, để đối chiếu đầu ra và phát hiện lỗi cài đặt."
+        ],
+        "en": [
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect!",
+         "Correct! A pseudo-oracle in back-to-back testing can be implemented using an alternative independent implementation—such as training a model in a different framework or using a simpler baseline model—to cross-validate outputs and catch implementation bugs."
+        ]
+       }
+      },
+      {
+       "id": "97",
+       "question": {
+        "vi": "Phát biểu nào MÔ TẢ ĐÚNG NHẤT trọng tâm chính của Kiểm thử Phát triển Học máy (Machine Learning Development Testing) so với Kiểm thử Mô hình (Model Testing)?",
+        "en": "Which of the following BEST describes the primary focus of Machine Learning Development Testing compared to Model Testing?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử phát triển học máy tập trung đánh giá các trọng số toán học nội bộ và ranh giới quyết định của một mạng nơ-ron đã huấn luyện.",
+         "B. Kiểm thử phát triển học máy tập trung xử lý các rủi ro do công cụ phát triển, lựa chọn cấu hình, API của framework và cơ chế triển khai gây ra.",
+         "C. Kiểm thử phát triển học máy chỉ tập trung tạo các prompt tấn công đối kháng cho mô hình AI tạo sinh.",
+         "D. Kiểm thử phát triển học máy thay thế nhu cầu kiểm thử tính đại diện của dữ liệu trong pipeline dữ liệu."
+        ],
+        "en": [
+         "A. Machine learning development testing focuses on evaluating the internal mathematical weights and decision boundaries of a trained neural network.",
+         "B. Machine learning development testing focuses on addressing risks introduced by development tools, configuration choices, framework APIs, and deployment mechanisms.",
+         "C. Machine learning development testing focuses exclusively on generating adversarial attack prompts for generative AI models.",
+         "D. Machine learning development testing replaces the need for data representativeness testing in the data pipeline."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đánh giá chất lượng hoặc trọng số mô hình thuộc về Kiểm thử Mô hình.",
+         "Đúng! Kiểm thử Phát triển Học máy nhắm đến các rủi ro liên quan đến môi trường phát triển phần mềm, pipeline, framework (ví dụ API của PyTorch/TensorFlow), chuỗi công cụ và môi trường triển khai.",
+         "Sai! Kiểm thử đối kháng là một kỹ thuật bảo mật và độ bền vững cụ thể, không phải phạm vi cốt lõi của kiểm thử phát triển.",
+         "Sai! Kiểm thử phát triển bổ sung cho kiểm thử pipeline dữ liệu chứ không thay thế nó."
+        ],
+        "en": [
+         "Incorrect! Evaluating model quality/weights falls under Model Testing.",
+         "Correct! Machine Learning Development Testing targets risks associated with the software development environment, pipelines, frameworks (e.g., PyTorch/TensorFlow APIs), toolchains, and deployment environments.",
+         "Incorrect! Adversarial testing is a specific security/robustness technique, not the core scope of development testing.",
+         "Incorrect! Development testing complements data pipeline testing rather than replacing it."
+        ]
+       }
+      },
+      {
+       "id": "98",
+       "question": {
+        "vi": "Một nhóm kỹ thuật lo ngại rằng rò rỉ dữ liệu (data leakage) có thể xảy ra do việc chia tập huấn luyện, xác thực và kiểm thử giữ lại (holdout) không đúng cách. Hoạt động giảm thiểu rủi ro nào nên được thực hiện?",
+        "en": "An engineering team is concerned that data leakage might occur due to an improper split between training, validation, and holdout test datasets. Which risk mitigation activity should be performed?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử chuyển đổi mô hình (Model conversion testing)",
+         "B. Rà soát phân bổ dữ liệu (Data allocation review)",
+         "C. Kiểm thử fuzz (Fuzz testing)",
+         "D. Kiểm thử khả năng cài đặt (Installability testing)"
+        ],
+        "en": [
+         "A. Model conversion testing",
+         "B. Data allocation review",
+         "C. Fuzz testing",
+         "D. Installability testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Kiểm thử chuyển đổi mô hình đánh giá việc lượng tử hóa và chuyển đổi framework (ví dụ từ PyTorch sang ONNX).",
+         "Đúng! Rà soát phân bổ dữ liệu kiểm tra cách dữ liệu được chia cho tập huấn luyện, xác thực và kiểm thử để ngăn rò rỉ dữ liệu (chồng lấn hoặc phân tầng không đúng).",
+         "Sai! Kiểm thử fuzz đưa dữ liệu không hợp lệ hoặc ngẫu nhiên vào để kiểm tra lỗi crash.",
+         "Sai! Kiểm thử khả năng cài đặt xác minh các script cài đặt và triển khai."
+        ],
+        "en": [
+         "Incorrect! Model conversion testing evaluates quantization and framework translation (e.g., PyTorch to ONNX).",
+         "Correct! A Data Allocation Review examines how data is split across training, validation, and testing sets to prevent data leakage (overlap or improper stratification).",
+         "Incorrect! Fuzz testing inputs invalid or random data to check for crashes.",
+         "Incorrect! Installability testing verifies deployment/installation scripts."
+        ]
+       }
+      },
+      {
+       "id": "99",
+       "question": {
+        "vi": "KHI NÀO kiểm thử rollback BẮT BUỘC phải được thực hiện trong vòng đời triển khai của hệ thống học máy?",
+        "en": "When MUST Rollback Testing be executed during the deployment lifecycle of a Machine Learning System?"
+       },
+       "options": {
+        "vi": [
+         "A. Chỉ sau khi một sự cố nghiêm trọng đã xảy ra trong môi trường sản xuất.",
+         "B. Trước khi triển khai thực tế, để xác minh khả năng hệ thống quay lại trạng thái vận hành ổn định nếu việc triển khai thất bại.",
+         "C. Trong giai đoạn chuẩn bị dữ liệu ban đầu, trước khi phân tích dữ liệu khám phá.",
+         "D. Liên tục trong các cuộc tấn công đối kháng hộp trắng."
+        ],
+        "en": [
+         "A. Only after a critical production failure has already occurred in the live environment.",
+         "B. Prior to actual deployment, to verify the system's capability to revert to a stable operational state if a deployment fails.",
+         "C. During initial data preparation before exploratory data analysis.",
+         "D. Continuously during white-box adversarial attacks."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Chờ sự cố thực tế trên môi trường sản xuất sẽ làm mất mục đích chủ động của kiểm thử.",
+         "Đúng! Kiểm thử rollback phải được tiến hành trước khi phát hành để đảm bảo hạ tầng có thể tự động và an toàn quay lại mô hình cơ sở trước đó nếu có lỗi sau triển khai.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Waiting for a live failure defeats the proactive purpose of testing.",
+         "Correct! Rollback testing must be conducted prior to release to ensure the infrastructure can safely and automatically revert to a previous baseline model if an error occurs post-deployment.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "100",
+       "question": {
+        "vi": "Một nhóm phát triển AI chuyển đổi mô hình PyTorch sang định dạng ONNX để triển khai trên thiết bị di động. Loại kiểm thử nào kiểm tra rõ ràng rằng độ chính xác dự đoán và tốc độ suy luận được duy trì sau khi chuyển đổi định dạng?",
+        "en": "An AI development team converts a PyTorch model into ONNX format for deployment on mobile devices. Which test type explicitly verifies that predictive accuracy and inference speed are maintained after format conversion?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử chuyển đổi mô hình (Model Conversion Testing)",
+         "B. Rà soát tài liệu framework (Framework Documentation Review)",
+         "C. A/B Testing",
+         "D. Kiểm thử mức đồng thuận giữa người gán nhãn (Inter-Annotator Agreement Testing)"
+        ],
+        "en": [
+         "A. Model Conversion Testing",
+         "B. Framework Documentation Review",
+         "C. A/B Testing",
+         "D. Inter-Annotator Agreement Testing"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử chuyển đổi mô hình đánh giá rõ ràng việc tối ưu hóa, lượng tử hóa hoặc chuyển đổi mô hình từ định dạng hoặc framework này sang khác (ví dụ PyTorch sang ONNX, TensorRT) có gây ra sai lệch số học hoặc suy giảm hiệu năng hay không.",
+         "Sai!",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Model conversion testing explicitly assesses whether optimizing, quantizing, or converting a model from one format/framework (e.g., PyTorch) to another (e.g., ONNX, TensorRT) introduces numerical drift or performance degradation.",
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "101",
+       "question": {
+        "vi": "Một trưởng nhóm QA nhận thấy lập trình viên thường dùng sai các phương thức API phức tạp của PyTorch, gây ra lỗi runtime ẩn trong pipeline mô hình. Hoạt động kiểm thử nào trực tiếp giảm thiểu rủi ro phát triển cụ thể này?",
+        "en": "A QA manager notices that developers frequently misuse complex PyTorch API methods, introducing hidden runtime errors in model pipelines. Which testing activity directly mitigates this specific development risk?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử shadow (Shadow Testing)",
+         "B. Kiểm thử API (API Testing)",
+         "C. Kiểm thử phân phối Kolmogorov-Smirnov (Kolmogorov-Smirnov Distribution Testing)",
+         "D. Kiểm thử bất biến biến hình (Metamorphic Invariance Testing)"
+        ],
+        "en": [
+         "A. Shadow Testing",
+         "B. API Testing",
+         "C. Kolmogorov-Smirnov Distribution Testing",
+         "D. Metamorphic Invariance Testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Kiểm thử API trong phát triển học máy tập trung xác minh rằng các hàm và giao diện của thư viện hoặc framework học máy (như PyTorch hoặc TensorFlow) được gọi đúng theo đặc tả, xử lý các trường hợp biên mà không gây lỗi runtime.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! API testing in ML development focuses on verifying that the functions and interfaces of ML frameworks/libraries (like PyTorch or TensorFlow) are called correctly according to specification, handling edge cases without runtime failures.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "102",
+       "question": {
+        "vi": "Tình huống: Một tổ chức tài chính muốn đánh giá một mô hình phát hiện gian lận mới được huấn luyện trên dữ liệu vận hành trực tiếp. Tuy nhiên, quy định tuân thủ nghiêm cấm đưa dự đoán của mô hình chưa được kiểm chứng đến khách hàng thực cho đến khi hiệu năng được chứng minh.\nChiến lược kiểm thử triển khai nào PHÙ HỢP NHẤT cho tình huống này?",
+        "en": "Scenario: A financial institution wants to evaluate a newly trained fraud-detection model against live operational data. However, compliance regulations strictly forbid exposing live customers to unverified model predictions until performance is proven.\nWhich deployment testing strategy is MOST appropriate for this scenario?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử Canary, vì chỉ 5% người dùng nhận phản hồi từ mô hình mới.",
+         "B. Kiểm thử Shadow, vì mô hình mới chạy song song với lưu lượng thực mà không trả kết quả dự đoán cho người dùng.",
+         "C. Kiểm thử khả năng cài đặt, vì nó xác thực các script cài đặt GPU.",
+         "D. A/B Testing, vì lưu lượng thực được chia ngẫu nhiên 50/50 để đo các chỉ số chuyển đổi."
+        ],
+        "en": [
+         "A. Canary Testing, because only 5% of users receive responses from the new model.",
+         "B. Shadow Testing, because the new model runs in parallel with live traffic without returning its predictions to live users.",
+         "C. Installability Testing, because it validates GPU installation scripts.",
+         "D. A/B Testing, because live traffic is randomly split 50/50 to measure conversion metrics."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Canary testing vẫn đưa kết quả của mô hình mới đến một nhóm người dùng thực.",
+         "Đúng! Triển khai shadow đưa các yêu cầu thực theo thời gian thực vào mô hình mới song song với mô hình hiện tại mà không gửi phản hồi của nó cho người dùng, cho phép kiểm chứng hiệu năng trong điều kiện thực tế mà không rủi ro về quy định.",
+         "Sai!",
+         "Sai! A/B testing trả kết quả cho người dùng thực."
+        ],
+        "en": [
+         "Incorrect! Canary testing still exposes a subset of real users to the new model's outputs.",
+         "Correct! Shadow deployment feeds real live requests to the new model in parallel with the legacy model without sending its responses to users, allowing performance validation under real conditions without regulatory risk.",
+         "Incorrect!",
+         "Incorrect! A/B testing serves responses to live users."
+        ]
+       }
+      },
+      {
+       "id": "103",
+       "question": {
+        "vi": "Tình huống: Một công ty thương mại điện tử muốn phát hành một công cụ gợi ý sản phẩm được cập nhật. Nhóm muốn một tỷ lệ nhỏ người mua trực tuyến thật (ví dụ 3%) tương tác tích cực với mô hình mới để theo dõi tỷ lệ chuyển đổi mua hàng và độ trễ hệ thống theo thời gian thực trước khi triển khai đầy đủ.\nCách tiếp cận kiểm thử triển khai nào đáp ứng mục tiêu này?",
+        "en": "Scenario: An e-commerce company wishes to release an updated product recommendation engine. The team wants a small percentage of real online buyers (e.g., 3%) to actively interact with the new model so they can monitor real-time purchase conversion rates and system latency before a full rollout.\nWhich deployment test approach meets this objective?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử shadow (Shadow Testing)",
+         "B. Kiểm thử canary (Canary Testing)",
+         "C. Kiểm thử rollback (Rollback Testing)",
+         "D. Rà soát mức phù hợp của framework (Framework Suitability Review)"
+        ],
+        "en": [
+         "A. Shadow Testing",
+         "B. Canary Testing",
+         "C. Rollback Testing",
+         "D. Framework Suitability Review"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Shadow testing không trả kết quả cho người dùng thực, nên không đo được tỷ lệ chuyển đổi mua hàng thực tế.",
+         "Đúng! Canary testing định tuyến một phần nhỏ (ví dụ 3%) lưu lượng sản xuất thực đến biến thể mô hình mới, trong khi phần lớn vẫn dùng mô hình cơ sở, cho phép đo tương tác thực của người dùng.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Shadow testing does not return predictions to real users, preventing measurement of actual purchase conversion rates.",
+         "Correct! Canary testing routes a small fraction (e.g., 3%) of live production traffic to the new model variant while the majority remains on the baseline, allowing measurement of real user interactions.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "104",
+       "question": {
+        "vi": "Tình huống: Một mô hình thị giác máy tính được huấn luyện trên GPU đám mây và được lượng tử hóa từ số thực dấu phẩy động 32-bit xuống số nguyên 4-bit để triển khai trên camera IoT tiêu thụ điện năng thấp. Trong quá trình kiểm thử thực địa, hệ thống camera gặp lỗi tràn bộ nhớ bất ngờ và tốc độ khung hình giảm trên các model phần cứng camera khác nhau.\nChọn HAI loại kiểm thử có khả năng đã bị bỏ sót hoặc thực hiện chưa đầy đủ trong giai đoạn chuẩn bị triển khai?\n1. Kiểm thử chuyển đổi mô hình (Model Conversion Testing)\n2. Kiểm thử đa thiết bị (Cross-Device Testing)\n3. Kiểm thử tính đúng đắn của nhãn (Label Correctness Testing)\n4. Kiểm thử biến hình (Metamorphic Testing)",
+        "en": "Scenario: A computer vision model trained on cloud GPUs is quantized from 32-bit floating-point to 4-bit integer precision for deployment on low-power IoT cameras. During field testing, the camera system experiences unexpected memory crashes and reduced frame rates across different camera hardware models.\nWhich TWO testing types were likely omitted or inadequately performed during deployment preparation?\n1. Model Conversion Testing\n2. Cross-Device Testing\n3. Label Correctness Testing\n4. Metamorphic Testing"
+       },
+       "options": {
+        "vi": [
+         "A. 1 và 2",
+         "B. 2 và 3",
+         "C. 1 và 4",
+         "D. 3 và 4"
+        ],
+        "en": [
+         "A. 1 and 2",
+         "B. 2 and 3",
+         "C. 1 and 4",
+         "D. 3 and 4"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử chuyển đổi mô hình xác minh tác động của lượng tử hóa, mức sử dụng bộ nhớ và hiệu năng sau khi chuyển đổi hoặc nén mô hình. Kiểm thử đa thiết bị đánh giá hiệu năng trên các phần cứng vật lý mục tiêu khác nhau.",
+         "Sai!",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Model conversion testing verifies quantization effects, memory usage, and performance after converting/compressing the model. Cross-device testing evaluates performance across heterogeneous physical target hardware.",
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "105",
+       "question": {
+        "vi": "Tình huống: Một nhóm khoa học dữ liệu chạy một lượt huấn luyện duy nhất của mô hình học sâu và thu được độ chính xác 91.2%. Họ ngay lập tức khẳng định mô hình đạt tiêu chí chấp nhận. Tuy nhiên, khi nhóm QA huấn luyện lại mô hình với một random seed khác, độ chính xác giảm xuống 82.5%.\nRủi ro nào đã xảy ra, và theo các nguyên tắc kiểm thử phát triển của ISTQB CT-AI, cần xử lý có hệ thống bằng cách nào?",
+        "en": "Scenario: A data science team runs a single training pass of a deep learning model and obtains an accuracy score of 91.2%. They immediately claim the model passes acceptance criteria. However, when the QA team retrains the model with a different random seed, accuracy drops to 82.5%.\nWhat risk occurred, and how should it be systematically addressed according to ISTQB CTAI development testing principles?"
+       },
+       "options": {
+        "vi": [
+         "A. Rủi ro: Trôi dạt dữ liệu không chấp nhận được; Cách xử lý: chạy kiểm định Chi-squared trên dữ liệu đầu vào thô.",
+         "B. Rủi ro: Diễn giải sai kết quả kiểm thử do tính ngẫu nhiên (stochastic) của quá trình học; Cách xử lý: thực hiện đánh giá thống kê nhiều lần chạy (ví dụ k-fold cross-validation hoặc bootstrap resampling) trong kiểm thử hiệu năng chức năng ML.",
+         "C. Rủi ro: Lựa chọn API chưa tối ưu; Cách xử lý: viết lại các endpoint API của PyTorch.",
+         "D. Rủi ro: Khả năng cài đặt bị lỗi; Cách xử lý: cập nhật driver GPU."
+        ],
+        "en": [
+         "A. Risk: Unacceptable Data Drift; Address by running Chi-squared tests on raw input data.",
+         "B. Risk: Incorrect interpretation of test results due to the stochastic nature of learning; Address by conducting multi-run statistical evaluation (e.g., k-fold cross-validation or bootstrap resampling) during ML functional performance testing.",
+         "C. Risk: Sub-optimal API selection; Address by rewriting PyTorch API endpoints.",
+         "D. Risk: Defective Installability; Address by updating GPU drivers."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Huấn luyện ML vốn mang tính ngẫu nhiên (stochastic). Đánh giá chỉ một lần chạy huấn luyện dẫn đến kết quả gây hiểu lầm; cần huấn luyện nhiều lần, cross-validation hoặc lấy trung bình theo nhiều seed để định lượng độ biến thiên.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! ML training is inherently non-deterministic (stochastic). Evaluating a single training run leads to misleading results; multi-run training, cross-validation, or seed averaging is required to quantify variance.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "106",
+       "question": {
+        "vi": "Tình huống: Bạn đang thiết lập pipeline CI/CD để triển khai một dịch vụ dịch thuật dựa trên ML. Bạn cần đảm bảo rằng nếu một lần triển khai mô hình mới gây crash ngay lập tức hoặc tỷ lệ lỗi cao trên máy chủ, pipeline triển khai sẽ tự động quay lại mô hình ổn định trước đó trong vòng 10 giây.\nQuy trình kiểm thử nào BẮT BUỘC phải được tự động hóa và xác thực trong pipeline CI/CD để đảm bảo lưới an toàn này?",
+        "en": "Scenario: You are establishing a CI/CD pipeline for deploying an ML-based translation service. You need to ensure that if a new model deployment causes an immediate crash or high error rate on the server, the deployment pipeline automatically reverts to the previous stable model within 10 seconds.\nWhich testing process MUST be automated and validated in the CI/CD pipeline to guarantee this safety net?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử rollback (Rollback Testing)",
+         "B. Phân tích tác động không cân xứng (Disparate Impact Analysis)",
+         "C. Kiểm thử mức đồng thuận giữa người gán nhãn (Inter-Annotator Agreement Testing)",
+         "D. Kiểm thử khám phá prompt (Exploratory Prompt Testing)"
+        ],
+        "en": [
+         "A. Rollback Testing",
+         "B. Disparate Impact Analysis",
+         "C. Inter-Annotator Agreement Testing",
+         "D. Exploratory Prompt Testing"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử rollback xác minh rõ ràng rằng cơ chế triển khai có thể phát hiện lỗi và nhanh chóng quay lại phiên bản mô hình đang hoạt động trước đó mà không gián đoạn dịch vụ.",
+         "Sai!",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Correct! Rollback testing explicitly verifies that the deployment mechanism can successfully detect failure and quickly revert to the previous functioning model release without service outage.",
+         "Incorrect!",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "107",
+       "question": {
+        "vi": "Chọn HAI trong các tình huống sau mô tả rủi ro phát triển học máy có thể được giảm thiểu HIỆU QUẢ bằng cách thực hiện kiểm thử hiệu năng chức năng ML?",
+        "en": "Which TWO of the following scenarios describe ML development risks that can be EFFECTIVELY mitigated by performing ML functional performance testing?"
+       },
+       "options": {
+        "vi": [
+         "a) Một nhóm nhận thấy framework phát triển học máy của họ chạy chậm và thậm chí không phản hồi khi xử lý các lô dữ liệu lớn.",
+         "b) Một phiên bản mới của thư viện lõi được framework phát triển học máy sử dụng dường như đang khiến mô hình ML cho kết quả bất ngờ và không chính xác.",
+         "c) Sau khi cài đặt mới, nhóm phát triển cần một bài kiểm thử nhanh để xác định các dịch vụ thiết yếu của framework phát triển học máy có đang chạy đúng hay không.",
+         "d) Một kết quả kiểm thử đơn lẻ khó tái lập trong quá trình đánh giá, cho thấy hiệu năng chức năng ML dao động nhẹ qua mỗi lần thực thi.",
+         "e) Trưởng dự án cần quyết định giữa hai thuật toán tiềm năng dựa trên mức độ phù hợp với mục tiêu của dự án."
+        ],
+        "en": [
+         "a) A team notices that their ML development framework becomes slow and even unresponsive when processing large batches of data",
+         "b) A new version of a core library used by the ML development framework appears to be causing the ML model to produce unexpected and inaccurate results",
+         "c) After a new installation, the development team needs a quick test to determine if the ML development framework’s essential services are running correctly",
+         "d) A single test result is difficult to reproduce during evaluation, showing slight variations in ML functional performance with each execution",
+         "e) A project leader needs to decide between two potential algorithms based on their suitability for the project's goals"
+        ]
+       },
+       "answers": [
+        1,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là vấn đề hiệu năng của chính framework, không phải hiệu năng chức năng của mô hình ML.",
+         "Đúng! Kiểm thử hiệu năng chức năng ML có thể phát hiện các hồi quy hoặc hành vi bất ngờ do thay đổi trong thư viện nền hoặc các phụ thuộc gây ra.",
+         "Sai! Đây là kiểm thử khả năng cài đặt hoặc smoke test, không phải kiểm thử hiệu năng chức năng ML.",
+         "Đúng! Kiểm thử hiệu năng chức năng ML có thể nhận diện sự không nhất quán và biến thiên trong hành vi mô hình khi điều kiện thay đổi.",
+         "Sai! Đây là tình huống ra quyết định, không phải tình huống kiểm thử hiệu năng chức năng."
+        ],
+        "en": [
+         "Incorrect! This is a performance issue of the framework itself, not the ML model's functional performance.",
+         "Correct! ML functional performance testing can detect regressions or unexpected behavior caused by changes in underlying libraries or dependencies.",
+         "Incorrect! This is an installability or smoke test, not functional performance testing.",
+         "Correct! ML functional performance testing can identify inconsistencies and variations in model behavior under different conditions.",
+         "Incorrect! This is a decision-making scenario, not a functional performance testing scenario."
+        ]
+       }
+      },
+      {
+       "id": "108",
+       "question": {
+        "vi": "Phát biểu nào MÔ TẢ ĐÚNG cách kiểm thử shadow khác với kiểm thử canary trong triển khai mô hình học máy?",
+        "en": "Which of the following statements CORRECTLY describes how shadow testing differs from canary testing in the deployment of ML models?"
+       },
+       "options": {
+        "vi": [
+         "a) Kiểm thử shadow ảnh hưởng đến phản hồi của người dùng thực, còn kiểm thử canary không liên quan đến người dùng thực.",
+         "b) Kiểm thử shadow sao chép lưu lượng mà không ảnh hưởng đến người dùng, còn kiểm thử canary cung cấp phản hồi từ mô hình ML mới.",
+         "c) Kiểm thử canary được dùng để kiểm thử hiệu năng, còn kiểm thử shadow chủ yếu dùng để kiểm thử tích hợp thành phần.",
+         "d) Kiểm thử canary so sánh các mô hình ML chạy ngoại tuyến, còn kiểm thử shadow dựa trên dữ liệu người dùng thực."
+        ],
+        "en": [
+         "a) Shadow testing affects the responses from real users, while canary testing does not involve real users",
+         "b) Shadow testing mirrors traffic without impacting users, while canary testing provides responses from the new ML model",
+         "c) Canary testing is used for performance testing, while shadow testing is mainly used for component integration testing",
+         "d) Canary testing compares ML models running offline, while shadow testing is based on the use of live user data"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai!",
+         "Đúng! Kiểm thử shadow nhân bản lưu lượng sản xuất thực đến mô hình mới song song mà không xuất kết quả dự đoán cho người dùng, trong khi kiểm thử canary định tuyến một nhóm người dùng thực nhận phản hồi từ mô hình mới.",
+         "Sai!",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect!",
+         "Correct! Shadow testing replicates real production traffic to the new model in parallel without outputting its predictions to users, whereas canary testing routes a subset of actual live users to receive responses from the new model.",
+         "Incorrect!",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "109",
+       "question": {
+        "vi": "Đặc điểm của hệ thống máy tính thông thường (conventional computer system) là gì?",
+        "en": "What are the characteristics of a conventional computer system?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Tự động học từ dữ liệu mới",
+         "2. 2. Dựa trên xác suất để tạo kết quả",
+         "3. 3. Thực thi các quy tắc đã được lập trình rõ ràng",
+         "4. 4. Không cần kiểm thử oracle"
+        ],
+        "en": [
+         "1. Learn from new data automatically",
+         "2. Based on probability to produce results",
+         "3. Execute clearly programmed rules",
+         "4. No oracle testing required"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tự động học từ dữ liệu là đặc điểm của hệ thống dựa trên AI, không phải hệ thống thông thường.",
+         "Sai! Hệ thống thông thường hoạt động có tính xác định (deterministic), không mang tính xác suất.",
+         "Đúng! Hệ thống máy tính thông thường dựa vào các chỉ thị và quy tắc tường minh được nhà phát triển lập trình sẵn.",
+         "Sai! Kiểm thử oracle (biết trước đầu ra mong đợi) thường cần thiết và khả thi với hệ thống thông thường."
+        ],
+        "en": [
+         "Incorrect! Automatic learning from data is a characteristic of AI-based systems, not conventional systems.",
+         "Incorrect! Conventional systems operate deterministically rather than probabilistically.",
+         "Correct! Conventional computer systems rely on explicit, pre-programmed instructions and rules written by developers.",
+         "Incorrect! Oracle testing (knowing expected outputs) is typically required and feasible for conventional systems."
+        ]
+       }
+      },
+      {
+       "id": "110",
+       "question": {
+        "vi": "Sự khác biệt chính giữa hệ thống dựa trên AI và hệ thống thông thường là gì?",
+        "en": "What is the main difference between AI-based systems and conventional systems?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Hệ thống dựa trên AI sử dụng nhiều vòng lặp hơn.",
+         "2. 2. Hệ thống dựa trên AI học từ dữ liệu thay vì chỉ dựa vào các quy tắc lập trình.",
+         "3. 3. Hệ thống thông thường không sử dụng dữ liệu.",
+         "4. 4. Hệ thống dựa trên AI luôn chính xác hơn."
+        ],
+        "en": [
+         "1. AI-based systems use more loops.",
+         "2. AI-based systems learn from data instead of relying solely on programming rules.",
+         "3. Conventional systems do not use data.",
+         "4. AI-based systems are always more accurate."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Sự khác biệt cơ bản mang tính kiến trúc và khái niệm, không nằm ở số lượng vòng lặp.",
+         "Đúng! Hệ thống AI suy ra các mẫu và logic quyết định từ dữ liệu huấn luyện thay vì chỉ dựa vào các luật IF-THEN được mã hóa cứng.",
+         "Sai! Hệ thống thông thường vẫn xử lý dữ liệu đầu vào; chỉ là chúng không học từ dữ liệu để thay đổi logic nội tại.",
+         "Sai! Hệ thống AI có thể mắc lỗi và không phải lúc nào cũng chính xác hơn các hệ thống dựa trên luật."
+        ],
+        "en": [
+         "Incorrect! The fundamental difference is architectural and conceptual, not the number of loops.",
+         "Correct! AI systems derive patterns and decision logic from training data rather than relying exclusively on hardcoded IF-THEN rules.",
+         "Incorrect! Conventional systems process input data; they just don't learn from it to adapt their underlying logic.",
+         "Incorrect! AI systems can make errors and are not universally more accurate than rule-based systems."
+        ]
+       }
+      },
+      {
+       "id": "111",
+       "question": {
+        "vi": "Thuật ngữ nào mô tả tình huống mà cùng một đầu vào luôn cho cùng một đầu ra?",
+        "en": "Which term describes the situation where the same input always produces the same output?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Thích ứng (Adaptive)",
+         "2. 2. Minh bạch (Transparent)",
+         "3. 3. Xác suất (Probabilistic)",
+         "4. 4. Tất định (Deterministic)"
+        ],
+        "en": [
+         "1. Adaptive",
+         "2. Transparent",
+         "3. Probabilistic",
+         "4. Deterministic"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tính thích ứng là khả năng thay đổi hoặc học theo thời gian.",
+         "Sai! Tính minh bạch là mức độ dễ hiểu của cách hoạt động bên trong hệ thống.",
+         "Sai! Hệ thống xác suất có thể cho đầu ra hoặc điểm tin cậy khác nhau với cùng một đầu vào.",
+         "Đúng! Hệ thống tất định đảm bảo rằng các đầu vào giống nhau luôn tạo ra các đầu ra giống nhau, có thể tái lập."
+        ],
+        "en": [
+         "Incorrect! Adaptability refers to the ability to change or learn over time.",
+         "Incorrect! Transparency refers to how easily understandable a system's inner workings are.",
+         "Incorrect! Probabilistic systems can yield varying outputs or confidence scores for the same input.",
+         "Correct! Deterministic systems guarantee that identical inputs will always produce identical, reproducible outputs."
+        ]
+       }
+      },
+      {
+       "id": "112",
+       "question": {
+        "vi": "Một hệ thống nhận dạng hình ảnh trả về: Mèo = 92%, Chó = 8%. Những đặc tính nào của AI được thể hiện?",
+        "en": "An image recognition system returns: Cat = 92% Dog = 8% . What characteristics of AI are demonstrated?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Xử lý tất định",
+         "2. 2. Suy luận xác suất",
+         "3. 3. Hành vi tĩnh",
+         "4. 4. Thực thi quy tắc được mã hóa cứng"
+        ],
+        "en": [
+         "1. Deterministic processing",
+         "2. Probabilistic reasoning",
+         "3. Static behavior",
+         "4. Hard-coded rule execution"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Xử lý tất định sẽ cho kết quả nhị phân hoặc cố định tuyệt đối, không kèm theo phần trăm tin cậy.",
+         "Đúng! Việc biểu diễn kết quả phân loại dưới dạng phần trăm tin cậy phản ánh suy luận và tạo đầu ra theo xác suất.",
+         "Sai! Đầu ra thay đổi linh hoạt tùy theo mức tin cậy.",
+         "Sai! Mô hình nhận dạng hình ảnh dựa vào các mẫu đã học, không phải quy tắc mã hóa cứng."
+        ],
+        "en": [
+         "Incorrect! Deterministic processing would yield binary or absolute fixed outcomes without confidence percentages.",
+         "Correct! Expressing classification results as confidence percentages reflects probabilistic reasoning and output generation.",
+         "Incorrect! The output varies dynamically based on confidence levels.",
+         "Incorrect! Image recognition models rely on learned patterns rather than hard-coded rules."
+        ]
+       }
+      },
+      {
+       "id": "113",
+       "question": {
+        "vi": "Vì sao kiểm thử hệ thống dựa trên AI thường khó hơn kiểm thử hệ thống thông thường?",
+        "en": "Why is testing AI-based systems often more difficult than testing conventional systems?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. AI không có đầu vào.",
+         "2. 2. AI không có đầu ra.",
+         "3. 3. AI có thể tạo ra kết quả mang tính xác suất.",
+         "4. 4. AI không có mã nguồn."
+        ],
+        "en": [
+         "1. AI has no input.",
+         "2. AI has no output.",
+         "3. AI can generate probabilistic results.",
+         "4. AI has no code."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hệ thống AI nhận đầu vào giống như phần mềm thông thường.",
+         "Sai! Hệ thống AI tạo ra dự đoán, phân loại hoặc nội dung sinh ra.",
+         "Đúng! Tính xác suất và không tất định của AI khiến việc xác định oracle kỳ vọng chặt chẽ và xác thực kiểm thử trở nên khó hơn nhiều.",
+         "Sai! Hệ thống AI có mã nền tảng, framework và trọng số mô hình."
+        ],
+        "en": [
+         "Incorrect! AI systems take inputs just like conventional software.",
+         "Incorrect! AI systems produce predictions, classifications, or generated content.",
+         "Correct! The probabilistic and non-deterministic nature of AI makes defining strict expected oracles and test validation much harder.",
+         "Incorrect! AI systems have underlying code, frameworks, and model weights."
+        ]
+       }
+      },
+      {
+       "id": "114",
+       "question": {
+        "vi": "\"Bản chất hộp đen\" (Black Box Nature) trong AI có nghĩa là gì?",
+        "en": "What does \"Black Box Nature\" in AI mean?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. AI chạy trong bóng tối.",
+         "2. 2. AI không thể được nâng cấp.",
+         "3. 3. Khó hiểu được AI đưa ra quyết định như thế nào.",
+         "4. 4. AI không thể được kiểm thử."
+        ],
+        "en": [
+         "1. AI runs in the dark.",
+         "2. AI cannot be upgraded.",
+         "3. It is difficult to understand how AI makes decisions.",
+         "4. AI cannot be tested."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là cách hiểu sai theo nghĩa đen của thuật ngữ.",
+         "Sai! Mô hình AI có thể được huấn luyện lại và cập nhật.",
+         "Đúng! Phép ẩn dụ “hộp đen” chỉ tính không minh bạch của các mô hình phức tạp (như mạng nơ-ron sâu), nơi các đường suy luận nội bộ khó truy vết.",
+         "Sai! AI có thể và cần được kiểm thử bằng các phương pháp kiểm thử AI chuyên biệt."
+        ],
+        "en": [
+         "Incorrect! This is a literal misunderstanding of the term.",
+         "Incorrect! AI models can be retrained and updated.",
+         "Correct! The 'black box' analogy refers to the opacity of complex models (like deep neural networks), where internal reasoning paths are not easily traceable.",
+         "Incorrect! AI can and must be tested using specialized AI testing methodologies."
+        ]
+       }
+      },
+      {
+       "id": "115",
+       "question": {
+        "vi": "Bạn đang kiểm thử một hệ thống AI chẩn đoán bệnh. Yếu tố nào QUAN TRỌNG NHẤT?",
+        "en": "You are testing an AI system for diagnosing diseases. Which factor is most important?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Giao diện đẹp mắt",
+         "2. 2. Khả năng giải thích (Explainability)",
+         "3. 3. Tốc độ mạng",
+         "4. 4. Chế độ tối (Dark mode)"
+        ],
+        "en": [
+         "1. Beautiful interface",
+         "2. Explainability",
+         "3. Network speed",
+         "4. Dark mode"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Khả năng sử dụng có ý nghĩa, nhưng không phải yếu tố quan trọng nhất đối với chẩn đoán y tế có rủi ro cao.",
+         "Đúng! Trong các lĩnh vực quan trọng như y tế, bác sĩ và bệnh nhân phải hiểu *vì sao* có chẩn đoán đó để đảm bảo an toàn, niềm tin và tuân thủ quy định.",
+         "Sai! Tốc độ đứng sau độ chính xác chẩn đoán và tính minh bạch trong suy luận.",
+         "Sai! Đây là tính năng giao diện mang tính thẩm mỹ."
+        ],
+        "en": [
+         "Incorrect! While usability matters, it is not the most critical factor for high-stakes medical diagnoses.",
+         "Correct! In critical domains like healthcare, doctors and patients must understand *why* a diagnosis was made to ensure safety, trust, and regulatory compliance.",
+         "Incorrect! Speed is secondary to diagnostic accuracy and reasoning transparency.",
+         "Incorrect! A cosmetic UI feature."
+        ]
+       }
+      },
+      {
+       "id": "116",
+       "question": {
+        "vi": "Tính minh bạch và khả năng giải thích được quan tâm đặc biệt vì lý do nào?",
+        "en": "Transparency and explainability are of particular interest for what reason?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Giảm kích thước mô hình",
+         "2. 2. Tuân thủ các yêu cầu và quy định liên quan đến AI",
+         "3. 3. Giảm khối lượng dữ liệu",
+         "4. 4. Tăng tốc độ CPU"
+        ],
+        "en": [
+         "1. Reducing model size",
+         "2. Complying with AI-related requirements and regulations",
+         "3. Reducing data volume",
+         "4. Increasing CPU speed"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Khả năng giải thích không trực tiếp làm giảm kích thước mô hình.",
+         "Đúng! Các quy định và khuôn khổ đạo đức AI mới nổi (ví dụ Đạo luật AI của EU) yêu cầu tính minh bạch và khả năng giải thích đối với các ứng dụng AI rủi ro cao.",
+         "Sai! Khả năng giải thích không ảnh hưởng đến khối lượng dữ liệu.",
+         "Sai! Các cơ chế giải thích thực tế có thể làm tăng chi phí tính toán."
+        ],
+        "en": [
+         "Incorrect! Explainability does not directly reduce model size.",
+         "Correct! Emerging AI regulations and ethical frameworks (e.g., EU AI Act) mandate transparency and explainability for high-risk AI applications.",
+         "Incorrect! Explainability does not impact data volume.",
+         "Incorrect! Explainability mechanisms can actually add computational overhead."
+        ]
+       }
+      },
+      {
+       "id": "117",
+       "question": {
+        "vi": "Đâu là ví dụ về tính thích ứng (adaptability)?",
+        "en": "Which is an example of adaptability?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Sửa đổi mã nguồn thủ công để thêm quy tắc mới",
+         "2. 2. AI cải thiện hiệu năng với dữ liệu mới",
+         "3. 3. Khởi động lại hệ thống",
+         "4. 4. Chạy kiểm thử hồi quy"
+        ],
+        "en": [
+         "1. Manually modifying source code to add new rules",
+         "2. AI improving performance with new data",
+         "3. Restarting the system",
+         "4. Running regression tests"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thay đổi mã thủ công thuộc về bảo trì truyền thống, không phải tính thích ứng của hệ thống.",
+         "Đúng! Tính thích ứng trong AI là khả năng hệ thống phát triển, học hỏi và cải thiện hiệu năng khi tiếp xúc với dữ liệu huấn luyện hoặc dữ liệu vận hành mới.",
+         "Sai! Đây là một thao tác vận hành thông thường.",
+         "Sai! Đây là một hoạt động xác minh."
+        ],
+        "en": [
+         "Incorrect! Manual code changes represent traditional maintenance, not system adaptability.",
+         "Correct! Adaptability in AI refers to the system's ability to evolve, learn, and improve performance when exposed to new training or operational data.",
+         "Incorrect! A routine operational action.",
+         "Incorrect! A verification activity."
+        ]
+       }
+      },
+      {
+       "id": "118",
+       "question": {
+        "vi": "Hệ thống nào có khả năng cao nhất là một hệ thống dựa trên AI?",
+        "en": "Which of the following systems is most likely an AI-based system?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Máy tính bỏ túi",
+         "2. 2. Chương trình tính thuế VAT dựa trên công thức cố định",
+         "3. 3. Hệ thống nhận diện khuôn mặt",
+         "4. 4. Chương trình chuyển đổi nhiệt độ từ °C sang °F"
+        ],
+        "en": [
+         "1. Calculator",
+         "2. VAT calculation program based on a fixed formula",
+         "3. Facial recognition system",
+         "4. Temperature conversion program from °C to °F"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Máy tính bỏ túi sử dụng các quy tắc số học tất định.",
+         "Sai! Chương trình sử dụng công thức toán học tường minh, được mã hóa cứng.",
+         "Đúng! Nhận diện khuôn mặt dựa vào thuật toán học máy và nhận dạng mẫu từ dữ liệu hình ảnh.",
+         "Sai! Chương trình sử dụng một phương trình toán học cố định."
+        ],
+        "en": [
+         "Incorrect! A calculator uses deterministic arithmetic rules.",
+         "Incorrect! Uses explicit, hardcoded mathematical formulas.",
+         "Correct! Facial recognition relies on machine learning algorithms and pattern recognition from image data.",
+         "Incorrect! Uses a fixed mathematical equation."
+        ]
+       }
+      },
+      {
+       "id": "119",
+       "question": {
+        "vi": "Một tester quan sát thấy cùng một email được đưa qua bộ lọc thư rác AI hai lần, nhưng xác suất là thư rác lần đầu là 91% và lần thứ hai là 89%. Đặc tính nào của hệ thống dựa trên AI được phản ánh ở đây?",
+        "en": "A tester observed that the same email was passed through an AI spam filter twice, but the probability of it being spam the first time was 91% and the second time was 89%. Which characteristic of AI-based systems does this reflect?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Khả năng giải thích (Explainability)",
+         "2. 2. Tính tất định (Determinism)",
+         "3. 3. Hành vi xác suất (Probabilistic behavior)",
+         "4. 4. Quy tắc tĩnh (Static rules)"
+        ],
+        "en": [
+         "1. Explainability",
+         "2. Determinism",
+         "3. Probabilistic behavior",
+         "4. Static rules"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Khả năng giải thích liên quan đến việc hiểu cơ sở của quyết định.",
+         "Sai! Tính tất định sẽ có nghĩa là xác suất giống hệt nhau ở cả hai lần chạy.",
+         "Đúng! Sự khác biệt nhỏ về điểm xác suất qua các lần thực thi làm nổi bật tính xác suất và tính động của một số mô hình AI.",
+         "Sai! Các mô hình AI không dựa vào quy tắc tĩnh."
+        ],
+        "en": [
+         "Incorrect! Explainability relates to understanding the decision rationale.",
+         "Incorrect! Determinism would mean identical probabilities on both runs.",
+         "Correct! Slight variations in probability scores across executions highlight the probabilistic and dynamic nature of certain AI models.",
+         "Incorrect! AI models do not rely on static rules."
+        ]
+       }
+      },
+      {
+       "id": "120",
+       "question": {
+        "vi": "Phát biểu nào là ĐÚNG?",
+        "en": "Which statement is TRUE?"
+       },
+       "options": {
+        "vi": [
+         "1. 1. Hệ thống AI luôn chính xác hơn hệ thống thông thường.",
+         "2. 2. Hệ thống AI luôn có khả năng giải thích tốt.",
+         "3. 3. Hệ thống thông thường cần học từ dữ liệu để hoạt động.",
+         "4. 4. Hệ thống AI thường học các mẫu từ dữ liệu."
+        ],
+        "en": [
+         "1. AI systems are always more accurate than conventional systems.",
+         "2. AI systems always have good explainability.",
+         "3. Conventional systems need to learn from data to function.",
+         "4. AI systems often learn patterns from data."
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hệ thống AI có thể mắc lỗi và tạo ra ảo giác (hallucination).",
+         "Sai! Nhiều mô hình AI tiên tiến (như mạng nơ-ron sâu) có khả năng giải thích rất thấp.",
+         "Sai! Hệ thống thông thường hoạt động dựa trên các quy tắc được lập trình, không phải học từ dữ liệu.",
+         "Đúng! Các mô hình học máy xây dựng logic dự đoán bằng cách khám phá các mẫu trong tập dữ liệu huấn luyện."
+        ],
+        "en": [
+         "Incorrect! AI systems can make mistakes and hallucinate.",
+         "Incorrect! Many advanced AI models (like deep neural networks) have very low explainability.",
+         "Incorrect! Conventional systems function via programmed rules, not data learning.",
+         "Correct! Machine learning models build their predictive logic by discovering patterns within training datasets."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "num": 4,
+     "title": {
+      "vi": "Đề 4",
+      "en": "Exam 4"
+     },
+     "questions": [
+      {
+       "id": "121",
+       "question": {
+        "vi": "Một hệ thống phần mềm thông thường tính phí vận chuyển bằng các quy tắc nghiệp vụ được định sẵn. Hệ thống này thể hiện đặc điểm nào?",
+        "en": "A conventional software system calculates shipping costs using predefined business rules. Which characteristic does this demonstrate?"
+       },
+       "options": {
+        "vi": [
+         "1. Nhận dạng mẫu",
+         "2. Suy luận thống kê",
+         "3. Xử lý dựa trên quy tắc tường minh",
+         "4. Tự học"
+        ],
+        "en": [
+         "1. Pattern recognition",
+         "2. Statistical inference",
+         "3. Explicit rule-based processing",
+         "4. Self-learning"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Nhận dạng mẫu là đặc trưng của các hệ thống AI/ML.",
+         "Sai! Suy luận thống kê áp dụng cho các mô hình xác suất.",
+         "Đúng! Các quy tắc nghiệp vụ được định sẵn và được phần mềm thực thi chính là xử lý dựa trên quy tắc tường minh.",
+         "Sai! Tự học áp dụng cho các hệ thống AI có khả năng cập nhật từ dữ liệu."
+        ],
+        "en": [
+         "Incorrect! Pattern recognition is typical of AI/ML systems.",
+         "Incorrect! Statistical inference applies to probabilistic models.",
+         "Correct! Predefined business rules executed by software represent explicit rule-based processing.",
+         "Incorrect! Self-learning applies to AI systems that update from data."
+        ]
+       }
+      },
+      {
+       "id": "122",
+       "question": {
+        "vi": "Một mô hình AI được huấn luyện bằng hàng nghìn email của khách hàng để phân loại thư thành “spam” hoặc “không phải spam”. Nguồn chính quyết định hành vi của mô hình là gì?",
+        "en": "An AI model was trained using thousands of customer emails to classify messages as \"spam\" or \"not spam\". What is the primary source of the model's behavior?"
+       },
+       "options": {
+        "vi": [
+         "1. Các câu lệnh if-then-else do lập trình viên tạo ra",
+         "2. Các mẫu học được từ dữ liệu huấn luyện",
+         "3. Logic nghiệp vụ được mã hóa cứng",
+         "4. Ca kiểm thử hồi quy"
+        ],
+        "en": [
+         "1. If-then-else statements created by developers",
+         "2. Patterns learned from training data",
+         "3. Hardcoded business logic",
+         "4. Regression test cases"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Trong cách tiếp cận học máy, lập trình viên không viết các quy tắc spam thủ công.",
+         "Đúng! Mô hình học máy có được hành vi phân loại bằng cách trích xuất các mẫu thống kê từ tập dữ liệu email huấn luyện.",
+         "Sai! Đây là mô tả của lập trình thông thường.",
+         "Sai! Ca kiểm thử dùng để xác minh hành vi, chúng không tạo ra hành vi."
+        ],
+        "en": [
+         "Incorrect! Developers do not write manual spam rules in a machine learning approach.",
+         "Correct! Machine learning models acquire their classification behavior by extracting statistical patterns from training email datasets.",
+         "Incorrect! This describes conventional programming.",
+         "Incorrect! Test cases verify behavior, they do not generate it."
+        ]
+       }
+      },
+      {
+       "id": "123",
+       "question": {
+        "vi": "Phát biểu nào về hệ thống dựa trên AI là ĐÚNG?",
+        "en": "Which statement about AI-based systems is TRUE?"
+       },
+       "options": {
+        "vi": [
+         "1. Chúng luôn cho ra kết quả giống hệt nhau với cùng đầu vào.",
+         "2. Chúng hoàn toàn dựa vào các quy tắc quyết định được viết tay.",
+         "3. Chúng thường sử dụng suy luận xác suất.",
+         "4. Chúng không thể được kiểm thử."
+        ],
+        "en": [
+         "1. They always produce identical outputs for identical inputs.",
+         "2. They rely entirely on manually coded decision rules.",
+         "3. They often use probabilistic reasoning.",
+         "4. They cannot be tested."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Một số mô hình AI có yếu tố ngẫu nhiên hoặc chấm điểm theo xác suất.",
+         "Sai! Chúng học từ dữ liệu.",
+         "Đúng! Các mô hình AI thường đánh giá đầu vào và gán xác suất cho các kết quả khác nhau.",
+         "Sai! Chúng có thể và cần được kiểm thử bằng các phương pháp đảm bảo chất lượng AI chuyên biệt."
+        ],
+        "en": [
+         "Incorrect! Some AI models incorporate stochastic elements or probabilistic scoring.",
+         "Incorrect! They learn from data.",
+         "Correct! AI models frequently evaluate inputs and assign probabilities to various outcomes.",
+         "Incorrect! They can and must be tested using specialized AI quality assurance methods."
+        ]
+       }
+      },
+      {
+       "id": "124",
+       "question": {
+        "vi": "Một tester nhận thấy rất khó hiểu được mô hình AI đã đi đến quyết định như thế nào. Đây là thách thức AI nào?",
+        "en": "A tester notices that understanding how an AI model reached a decision is very difficult. Which AI challenge is being observed?"
+       },
+       "options": {
+        "vi": [
+         "1. Khả năng mở rộng",
+         "2. Khả năng giải thích",
+         "3. Khả năng bảo trì",
+         "4. Khả năng di chuyển"
+        ],
+        "en": [
+         "1. Scalability",
+         "2. Explainability",
+         "3. Maintainability",
+         "4. Portability"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Liên quan đến khả năng xử lý khối lượng công việc ngày càng tăng.",
+         "Đúng! Khó khăn trong việc truy vết hoặc diễn giải cách mô hình AI đưa ra một đầu ra cụ thể chính là thách thức cốt lõi của khả năng giải thích (vấn đề hộp đen).",
+         "Sai! Liên quan đến mức độ dễ sửa đổi mã nguồn.",
+         "Sai! Liên quan đến khả năng chạy trên nhiều môi trường khác nhau."
+        ],
+        "en": [
+         "Incorrect! Relates to handling growing workloads.",
+         "Correct! Difficulty in tracing or interpreting how an AI model arrived at a specific output is the core challenge of explainability (black box problem).",
+         "Incorrect! Relates to code modification ease.",
+         "Incorrect! Relates to running across environments."
+        ]
+       }
+      },
+      {
+       "id": "125",
+       "question": {
+        "vi": "Tại sao các hệ thống AI thường được mô tả là “hộp đen”?",
+        "en": "Why are AI systems often described as \"black boxes\"?"
+       },
+       "options": {
+        "vi": [
+         "1. Mã nguồn của chúng bị mã hóa.",
+         "2. Kết quả đầu ra của chúng bị ẩn đối với người dùng.",
+         "3. Quá trình ra quyết định bên trong của chúng có thể khó hiểu.",
+         "4. Chúng chỉ có thể chạy trên phần cứng chuyên dụng."
+        ],
+        "en": [
+         "1. Their source code is encrypted.",
+         "2. Their outputs are hidden from users.",
+         "3. Their internal decision-making process may be difficult to understand.",
+         "4. They can only run on specialized hardware."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mã hóa không liên quan đến khái niệm hộp đen.",
+         "Sai! Kết quả đầu ra được trình bày cho người dùng.",
+         "Đúng! Sự phức tạp của các trọng số bên trong và các phép biến đổi đặc trưng khiến đường suy luận trở nên không minh bạch (hộp đen).",
+         "Sai! Không đúng; chúng có thể chạy trên CPU/GPU thông thường."
+        ],
+        "en": [
+         "Incorrect! Encryption is unrelated to the black box concept.",
+         "Incorrect! Outputs are presented to users.",
+         "Correct! The complexity of internal weights and feature transformations makes the reasoning path opaque (black box).",
+         "Incorrect! False; they can run on standard CPUs/GPUs."
+        ]
+       }
+      },
+      {
+       "id": "126",
+       "question": {
+        "vi": "Đặc điểm nào gắn liền nhất với hệ thống thông thường?",
+        "en": "Which characteristic is MOST associated with conventional systems?"
+       },
+       "options": {
+        "vi": [
+         "1. Khả năng thích ứng",
+         "2. Học từ kinh nghiệm",
+         "3. Hành vi xác định (deterministic)",
+         "4. Cải thiện mô hình liên tục"
+        ],
+        "en": [
+         "1. Adaptability",
+         "2. Learning from experience",
+         "3. Deterministic behavior",
+         "4. Continuous model improvement"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là đặc điểm đặc trưng hơn của hệ thống AI.",
+         "Sai! Là đặc điểm của học máy.",
+         "Đúng! Hệ thống thông thường thực thi mã cố định theo cách xác định.",
+         "Sai! Cần quy trình huấn luyện lại và đường ống học máy."
+        ],
+        "en": [
+         "Incorrect! More characteristic of AI systems.",
+         "Incorrect! Characteristic of machine learning.",
+         "Correct! Conventional systems execute fixed code deterministically.",
+         "Incorrect! Requires retraining/ML pipelines."
+        ]
+       }
+      },
+      {
+       "id": "127",
+       "question": {
+        "vi": "Một tổ chức muốn có hệ thống có thể cải thiện độ chính xác phát hiện gian lận khi có thêm giao dịch mới. Đặc điểm AI nào đáp ứng yêu cầu này?",
+        "en": "An organization wants a system that can improve its fraud detection accuracy as new transactions become available. What AI characteristic supports this requirement?"
+       },
+       "options": {
+        "vi": [
+         "1. Tính minh bạch",
+         "2. Khả năng thích ứng",
+         "3. Tính xác định (determinism)",
+         "4. Quy tắc tĩnh"
+        ],
+        "en": [
+         "1. Transparency",
+         "2. Adaptability",
+         "3. Determinism",
+         "4. Static rules"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tính minh bạch liên quan đến khả năng giải thích.",
+         "Đúng! Khả năng thích ứng cho phép hệ thống cập nhật kiến thức và cải thiện hiệu năng khi dữ liệu giao dịch mới xuất hiện.",
+         "Sai! Tính xác định giữ hành vi cố định.",
+         "Sai! Quy tắc tĩnh không thể thích ứng nếu không viết lại thủ công."
+        ],
+        "en": [
+         "Incorrect! Transparency concerns explainability.",
+         "Correct! Adaptability enables the system to update its knowledge and improve performance as new transactional data arrives.",
+         "Incorrect! Determinism keeps behavior fixed.",
+         "Incorrect! Static rules cannot adapt without manual rewriting."
+        ]
+       }
+      },
+      {
+       "id": "128",
+       "question": {
+        "vi": "Phát biểu nào mô tả đúng nhất hành vi xác định (deterministic)?",
+        "en": "Which statement best describes deterministic behavior?"
+       },
+       "options": {
+        "vi": [
+         "1. Kết quả dựa trên xác suất.",
+         "2. Kết quả thay đổi mỗi lần hệ thống chạy.",
+         "3. Cùng một đầu vào luôn cho ra cùng một đầu ra.",
+         "4. Hệ thống liên tục học hỏi."
+        ],
+        "en": [
+         "1. Outputs are based on probabilities.",
+         "2. Results vary each time the system runs.",
+         "3. The same input always produces the same output.",
+         "4. The system continuously learns."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô tả các hệ thống xác suất.",
+         "Sai! Mô tả hành vi không xác định.",
+         "Đúng! Tính xác định đảm bảo đầu ra nhất quán, lặp lại được với mọi đầu vào.",
+         "Sai! Mô tả các hệ thống AI tự học."
+        ],
+        "en": [
+         "Incorrect! Describes probabilistic systems.",
+         "Incorrect! Describes non-deterministic behavior.",
+         "Correct! Determinism guarantees consistent, repeatable output for any given input.",
+         "Incorrect! Describes self-learning AI systems."
+        ]
+       }
+      },
+      {
+       "id": "129",
+       "question": {
+        "vi": "Ứng dụng nào sau đây CÓ KHẢ NĂNG CAO là một hệ thống dựa trên AI?",
+        "en": "Which of the following is MOST likely an AI-based system?"
+       },
+       "options": {
+        "vi": [
+         "1. Máy tính thuế sử dụng mức thuế định sẵn",
+         "2. Ứng dụng chuyển đổi đơn vị",
+         "3. Hệ thống nhận diện khuôn mặt",
+         "4. Chương trình tính lãi suất"
+        ],
+        "en": [
+         "1. Tax calculator using predefined tax rates",
+         "2. Unit conversion application",
+         "3. Facial recognition system",
+         "4. Interest calculation program"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là chương trình thông thường dựa trên quy tắc.",
+         "Sai! Đây là công thức toán học mang tính xác định.",
+         "Đúng! Sử dụng các mô hình học máy và thị giác máy tính để nhận diện đặc điểm khuôn mặt.",
+         "Sai! Sử dụng các công thức tài chính cố định."
+        ],
+        "en": [
+         "Incorrect! Rule-based conventional program.",
+         "Incorrect! Deterministic mathematical formula.",
+         "Correct! Uses machine learning and computer vision models to identify facial features.",
+         "Incorrect! Uses fixed financial formulas."
+        ]
+       }
+      },
+      {
+       "id": "130",
+       "question": {
+        "vi": "Loại AI nào bao gồm tất cả các hệ thống AI hiện đang được triển khai trong các ứng dụng thực tế?",
+        "en": "Which type of AI includes all AI systems currently deployed in real-world applications?"
+       },
+       "options": {
+        "vi": [
+         "1. AI tổng quát (General AI)",
+         "2. Siêu AI (Super AI)",
+         "3. AI hẹp (Narrow AI)",
+         "4. Siêu trí tuệ nhân tạo (Artificial Superintelligence)"
+        ],
+        "en": [
+         "1. General AI",
+         "2. Super AI",
+         "3. Narrow AI",
+         "4. Artificial Superintelligence"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! AI tổng quát (AGI) chưa tồn tại trong các triển khai thực tế.",
+         "Sai! Siêu AI là một phân loại giả định trong tương lai và hiện chưa được triển khai.",
+         "Đúng! Tất cả các hệ thống AI được triển khai trong thực tế hiện nay đều thuộc AI hẹp (Narrow AI, hay Weak AI), vì chúng được thiết kế để thực hiện các tác vụ cụ thể, có giới hạn.",
+         "Sai! Siêu trí tuệ nhân tạo (ASI) mang tính lý thuyết và vượt xa công nghệ hiện tại."
+        ],
+        "en": [
+         "Incorrect! General AI (AGI) does not yet exist in real-world deployments.",
+         "Incorrect! Super AI is a hypothetical future category and is not currently deployed.",
+         "Correct! All currently deployed real-world AI systems fall under Narrow AI (Weak AI), as they are designed to perform specific, bounded tasks.",
+         "Incorrect! ASI is theoretical and far beyond current technology."
+        ]
+       }
+      },
+      {
+       "id": "131",
+       "question": {
+        "vi": "Điều gì phân biệt AI tổng quát (General AI) với AI hẹp (Narrow AI)?",
+        "en": "What distinguishes General AI from Narrow AI?"
+       },
+       "options": {
+        "vi": [
+         "1. Cần nhiều dữ liệu huấn luyện hơn.",
+         "2. Chỉ có thể thực hiện một tác vụ.",
+         "3. Có thể áp dụng kiến thức trên nhiều lĩnh vực mà không cần huấn luyện lại riêng cho từng tác vụ.",
+         "4. Luôn có kết nối internet."
+        ],
+        "en": [
+         "1. It requires more training data.",
+         "2. It can only perform one task.",
+         "3. It can apply knowledge across multiple domains without task-specific retraining.",
+         "4. It always has internet access."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Khối lượng dữ liệu huấn luyện không định nghĩa sự khác biệt về kiến trúc của AI tổng quát.",
+         "Sai! Thực hiện một tác vụ đơn lẻ hoặc chuyên biệt là đặc trưng của AI hẹp.",
+         "Đúng! AI tổng quát (AGI) có khả năng khái quát hóa giống con người, áp dụng hiểu biết và học tập trên nhiều lĩnh vực khác nhau mà không cần huấn luyện riêng cho từng tác vụ mới.",
+         "Sai! Kết nối internet không liên quan đến cách phân loại trí tuệ của AI."
+        ],
+        "en": [
+         "Incorrect! Training data volume does not define the architectural distinction of General AI.",
+         "Incorrect! Performing single or specialized tasks is characteristic of Narrow AI.",
+         "Correct! General AI (AGI) is capable of human-like generalization, applying understanding and learning across diverse domains without requiring dedicated retraining for each new task.",
+         "Incorrect! Internet connectivity is unrelated to AI intelligence classifications."
+        ]
+       }
+      },
+      {
+       "id": "132",
+       "question": {
+        "vi": "Phát biểu nào về AI tiên phong (Frontier AI) là đúng?",
+        "en": "Which statement about Frontier AI is correct?"
+       },
+       "options": {
+        "vi": [
+         "1. Đây là một dạng của Siêu AI.",
+         "2. Nó vượt qua trí tuệ con người.",
+         "3. Đây là dạng tiên tiến nhất của AI hẹp.",
+         "4. Nó sở hữu trí tuệ tổng quát."
+        ],
+        "en": [
+         "1. It is a form of Super AI.",
+         "2. It exceeds human intelligence.",
+         "3. It is the most advanced form of Narrow AI.",
+         "4. It possesses General Intelligence."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Frontier AI đề cập đến các mô hình nền tảng có năng lực cao, vẫn được xếp vào AI hẹp.",
+         "Sai! Chúng vượt trội ở các tác vụ cụ thể nhưng không có trí tuệ siêu việt trên mọi lĩnh vực.",
+         "Đúng! Frontier AI đại diện cho các mô hình nền tảng hiện đại nhất, có tính linh hoạt cao và vẫn nằm trong phạm vi rộng hơn của AI hẹp.",
+         "Sai! Chúng không sở hữu trí tuệ tổng quát thực sự (AGI)."
+        ],
+        "en": [
+         "Incorrect! Frontier AI refers to highly capable foundation models, which are still classified under Narrow AI.",
+         "Incorrect! They excel at specific tasks but do not possess general superhuman intelligence across all domains.",
+         "Correct! Frontier AI represents state-of-the-art, highly versatile foundation models that remain within the broader category of Narrow AI.",
+         "Incorrect! They do not possess true General Intelligence (AGI)."
+        ]
+       }
+      },
+      {
+       "id": "133",
+       "question": {
+        "vi": "Theo đề cương (syllabus), phát biểu nào về AI tổng quát là đúng?",
+        "en": "According to the syllabus, which statement about General AI is true?"
+       },
+       "options": {
+        "vi": [
+         "1. Đã có một số hệ thống AI tổng quát được triển khai.",
+         "2. AI tổng quát đồng nghĩa với AI tiên phong.",
+         "3. Hiện chưa có hệ thống AI nào sở hữu trí tuệ tổng quát.",
+         "4. AI tổng quát vượt qua trí tuệ con người."
+        ],
+        "en": [
+         "1. Several General AI systems are already deployed.",
+         "2. General AI is synonymous with Frontier AI.",
+         "3. No AI system today possesses General Intelligence.",
+         "4. General AI exceeds human intelligence."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Chưa có hệ thống AGI nào được triển khai.",
+         "Sai! Frontier AI đề cập đến các mô hình nền tảng tiên tiến (vẫn là AI hẹp), trong khi AI tổng quát là khái niệm giả định.",
+         "Đúng! Theo các đề cương kiểm thử và chứng nhận AI tiêu chuẩn, trí tuệ tổng quát thực sự (AGI) vẫn chưa đạt được.",
+         "Sai! Vượt qua trí tuệ con người trên mọi lĩnh vực là mô tả của Siêu AI, còn AGI có tính linh hoạt ngang mức con người."
+        ],
+        "en": [
+         "Incorrect! No AGI systems have been deployed yet.",
+         "Incorrect! Frontier AI refers to advanced foundation models (still Narrow AI), whereas General AI is hypothetical.",
+         "Correct! According to standard AI testing and certification syllabi, true General Intelligence (AGI) has not yet been achieved.",
+         "Incorrect! Exceeding human intelligence across all domains describes Super AI, while AGI matches human-level versatility."
+        ]
+       }
+      },
+      {
+       "id": "134",
+       "question": {
+        "vi": "“Điểm kỳ dị công nghệ” (technological singularity) có nghĩa là gì?",
+        "en": "What is meant by \"technological singularity\"?"
+       },
+       "options": {
+        "vi": [
+         "1. Thời điểm AI mất kết nối internet.",
+         "2. Quá trình chuyển đổi từ AI hẹp sang AI tổng quát.",
+         "3. Quá trình chuyển đổi từ AI tổng quát sang Siêu AI.",
+         "4. Việc học sâu thay thế học máy."
+        ],
+        "en": [
+         "1. The point where AI loses internet access.",
+         "2. The transition from Narrow AI to General AI.",
+         "3. The transition from General AI to Super AI.",
+         "4. The replacement of machine learning by deep learning."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Không liên quan đến kết nối.",
+         "Sai! Mô tả việc đạt được AGI.",
+         "Đúng! Điểm kỳ dị công nghệ (hay sự bùng nổ trí tuệ) là thời điểm giả định mà các hệ thống Siêu AI tự cải thiện đệ quy, vượt trội trí tuệ con người một cách nhanh chóng và không kiểm soát được.",
+         "Sai! Không liên quan đến sự thay đổi thuật toán."
+        ],
+        "en": [
+         "Incorrect! Unrelated to connectivity.",
+         "Incorrect! This describes the achievement of AGI.",
+         "Correct! Technological singularity (or the intelligence explosion) refers to the hypothetical point where Super AI systems undergo recursive self-improvement, vastly and uncontrollably surpassing human intelligence.",
+         "Incorrect! Unrelated to algorithm shifts."
+        ]
+       }
+      },
+      {
+       "id": "135",
+       "question": {
+        "vi": "Loại AI nào được đặc trưng bởi khả năng tự cải thiện liên tục mà không cần sự can thiệp của con người?",
+        "en": "Which AI category is characterized by continuous self-improvement without human intervention?"
+       },
+       "options": {
+        "vi": [
+         "1. AI hẹp",
+         "2. AI tiên phong",
+         "3. AI tổng quát",
+         "4. Siêu AI"
+        ],
+        "en": [
+         "1. Narrow AI",
+         "2. Frontier AI",
+         "3. General AI",
+         "4. Super AI"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! AI hẹp cần con người huấn luyện lại, chọn lọc dữ liệu và can thiệp.",
+         "Sai! Frontier AI cần cập nhật và tinh chỉnh do con người thực hiện.",
+         "Sai! Dù AGI có thể học, khái niệm tự cải thiện đệ quy vượt ngoài giới hạn con người là đặc trưng của Siêu AI.",
+         "Đúng! Siêu AI (Artificial Superintelligence) được giả định sở hữu khả năng tự cải thiện đệ quy, tự phát triển vượt ngoài tầm kiểm soát của con người."
+        ],
+        "en": [
+         "Incorrect! Narrow AI requires human retraining, curation, and intervention.",
+         "Incorrect! Frontier AI models require human-driven updates and fine-tuning.",
+         "Incorrect! While AGI can learn, the specific concept of runaway recursive self-improvement without human limits defines Super AI.",
+         "Correct! Super AI (Artificial Superintelligence) is theorized to possess recursive self-improvement capabilities, evolving autonomously beyond human control."
+        ]
+       }
+      },
+      {
+       "id": "136",
+       "question": {
+        "vi": "Phương pháp học máy nào sử dụng dữ liệu có nhãn để huấn luyện?",
+        "en": "Which machine learning approach uses labeled data for training?"
+       },
+       "options": {
+        "vi": [
+         "1. Học tăng cường",
+         "2. Học không giám sát",
+         "3. Học có giám sát",
+         "4. Học mờ (Fuzzy Learning)"
+        ],
+        "en": [
+         "1. Reinforcement Learning",
+         "2. Unsupervised Learning",
+         "3. Supervised Learning",
+         "4. Fuzzy Learning"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Học tăng cường dựa trên phần thưởng và hình phạt từ môi trường, không dựa trên tập dữ liệu có nhãn.",
+         "Sai! Học không giám sát làm việc với dữ liệu không có nhãn để khám phá các mẫu hoặc cụm ẩn.",
+         "Đúng! Học có giám sát huấn luyện thuật toán bằng cách ghép các đặc trưng đầu vào với nhãn mục tiêu chính xác (ground truth).",
+         "Sai! Không phải là một paradigm huấn luyện học máy cốt lõi phổ biến."
+        ],
+        "en": [
+         "Incorrect! Reinforcement learning relies on rewards and penalties from an environment, not labeled datasets.",
+         "Incorrect! Unsupervised learning works with unlabeled data to discover hidden patterns or clusters.",
+         "Correct! Supervised learning specifically trains algorithms using input features paired with ground-truth target labels.",
+         "Incorrect! Not a standard core machine learning training paradigm."
+        ]
+       }
+      },
+      {
+       "id": "137",
+       "question": {
+        "vi": "Một mô hình học máy nhóm khách hàng thành các phân khúc tương tự nhau mà không có nhãn định sẵn. Phương pháp học nào đang được sử dụng?",
+        "en": "A machine learning model groups customers into similar segments without predefined labels. Which learning approach is being used?"
+       },
+       "options": {
+        "vi": [
+         "1. Học có giám sát",
+         "2. Học tăng cường",
+         "3. Học sâu",
+         "4. Học không giám sát"
+        ],
+        "en": [
+         "1. Supervised Learning",
+         "2. Reinforcement Learning",
+         "3. Deep Learning",
+         "4. Unsupervised Learning"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cần có nhãn sẵn để huấn luyện.",
+         "Sai! Dựa trên thử-sai thông qua tương tác với môi trường.",
+         "Sai! Học sâu có thể là học có giám sát, không giám sát hoặc tăng cường; việc nhóm dữ liệu không có nhãn mô tả học không giám sát.",
+         "Đúng! Các thuật toán phân cụm nhóm dữ liệu không có nhãn dựa trên những điểm tương đồng tiềm ẩn."
+        ],
+        "en": [
+         "Incorrect! Requires pre-existing labels for training.",
+         "Incorrect! Relies on trial-and-error interaction with an environment.",
+         "Incorrect! Deep learning can be supervised, unsupervised, or reinforcement-based; grouping without labels describes unsupervised learning.",
+         "Correct! Clustering algorithms group unlabeled data based on underlying similarities."
+        ]
+       }
+      },
+      {
+       "id": "138",
+       "question": {
+        "vi": "Paradigm học nào sử dụng phần thưởng và hình phạt để cải thiện hành vi?",
+        "en": "Which learning paradigm uses rewards and penalties to improve behavior?"
+       },
+       "options": {
+        "vi": [
+         "1. Học có giám sát",
+         "2. Học tăng cường",
+         "3. Học không giám sát",
+         "4. Học Bayes"
+        ],
+        "en": [
+         "1. Supervised Learning",
+         "2. Reinforcement Learning",
+         "3. Unsupervised Learning",
+         "4. Bayesian Learning"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Phương pháp này sử dụng nhãn mục tiêu rõ ràng.",
+         "Đúng! Tác nhân học cách đưa ra quyết định bằng cách nhận phần thưởng hoặc hình phạt dựa trên hành động của mình trong môi trường.",
+         "Sai! Phương pháp này tìm kiếm cấu trúc trong dữ liệu không có nhãn.",
+         "Sai! Phương pháp này dựa trên xác suất và định lý Bayes."
+        ],
+        "en": [
+         "Incorrect! Uses explicit target labels.",
+         "Correct! Agents learn to make decisions by receiving rewards or penalties based on their actions in an environment.",
+         "Incorrect! Finds structures in unlabeled data.",
+         "Incorrect! Based on probability and Bayes' theorem."
+        ]
+       }
+      },
+      {
+       "id": "139",
+       "question": {
+        "vi": "Kiến trúc mạng nơ-ron nào phù hợp nhất cho nhận dạng hình ảnh?",
+        "en": "Which neural network architecture is most suitable for image recognition?"
+       },
+       "options": {
+        "vi": [
+         "1. Transformer",
+         "2. RNN",
+         "3. CNN",
+         "4. SVM"
+        ],
+        "en": [
+         "1. Transformer",
+         "2. RNN",
+         "3. CNN",
+         "4. SVM"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Transformer chủ yếu được thiết kế cho dữ liệu tuần tự như văn bản (dù đã có vision transformer, CNN vẫn là nền tảng cổ điển).",
+         "Sai! RNN được thiết kế cho dữ liệu tuần tự như chuỗi thời gian hoặc văn bản.",
+         "Đúng! Mạng nơ-ron tích chập (CNN) được cấu trúc đặc biệt với các bộ lọc không gian, tối ưu cho việc xử lý dữ liệu dạng lưới như hình ảnh.",
+         "Sai! Máy vectơ hỗ trợ (SVM) là bộ phân loại học máy truyền thống, không phải kiến trúc mạng nơ-ron."
+        ],
+        "en": [
+         "Incorrect! Transformers are primarily designed for sequential data like text (though vision transformers exist, CNNs are the classic baseline).",
+         "Incorrect! RNNs are designed for sequential time-series or text data.",
+         "Correct! Convolutional Neural Networks (CNNs) are specifically structured with spatial filters optimized for processing grid-like image data.",
+         "Incorrect! Support Vector Machines are traditional machine learning classifiers, not neural network architectures."
+        ]
+       }
+      },
+      {
+       "id": "140",
+       "question": {
+        "vi": "Mối quan hệ giữa AI, ML và DL là gì?",
+        "en": "What is the relationship between AI, ML and DL?"
+       },
+       "options": {
+        "vi": [
+         "1. DL chứa ML, và ML chứa AI",
+         "2. AI chứa DL, và DL chứa ML",
+         "3. AI chứa ML, và ML chứa DL",
+         "4. ML chứa AI, và AI chứa DL"
+        ],
+        "en": [
+         "1. DL contains ML which contains AI",
+         "2. AI contains DL which contains ML",
+         "3. AI contains ML which contains DL",
+         "4. ML contains AI which contains DL"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Chiều bao hàm bị đảo ngược.",
+         "Sai! Học sâu là một tập con chuyên biệt của học máy.",
+         "Đúng! Trí tuệ nhân tạo là lĩnh vực bao trùm, học máy là tập con của AI, còn học sâu là tập con chuyên biệt của học máy sử dụng mạng nơ-ron nhiều lớp.",
+         "Sai! AI bao hàm ML, không phải ngược lại."
+        ],
+        "en": [
+         "Incorrect! The containment direction is inverted.",
+         "Incorrect! Deep Learning is a specialized subset of Machine Learning.",
+         "Correct! Artificial Intelligence is the broad umbrella field, Machine Learning is a subset of AI, and Deep Learning is a specialized subset of Machine Learning using multi-layered neural networks.",
+         "Incorrect! AI encompasses ML, not the other way around."
+        ]
+       }
+      },
+      {
+       "id": "141",
+       "question": {
+        "vi": "Công nghệ nào là nền tảng chính của các mô hình ngôn ngữ lớn (LLM) hiện đại?",
+        "en": "Which technology is the primary foundation of modern large language models?"
+       },
+       "options": {
+        "vi": [
+         "1. Random Forest",
+         "2. Mô hình Bayes",
+         "3. Cây quyết định",
+         "4. Transformer"
+        ],
+        "en": [
+         "1. Random Forest",
+         "2. Bayesian Models",
+         "3. Decision Trees",
+         "4. Transformers"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là phương pháp tập hợp dựa trên cây, không phải nền tảng của LLM hiện đại.",
+         "Sai! Đây là các mô hình thống kê dùng để ước lượng xác suất.",
+         "Sai! Đây là mô hình cổ điển cho dữ liệu dạng bảng.",
+         "Đúng! Kiến trúc Transformer (sử dụng cơ chế tự chú ý - self-attention) là nền tảng cốt lõi của các mô hình ngôn ngữ lớn hiện đại như GPT."
+        ],
+        "en": [
+         "Incorrect! An ensemble tree-based method, not the foundation of modern LLMs.",
+         "Incorrect! Statistical models used for probability estimation.",
+         "Incorrect! Classical tabular models.",
+         "Correct! The Transformer architecture (utilizing self-attention mechanisms) serves as the core foundation for modern large language models like GPT."
+        ]
+       }
+      },
+      {
+       "id": "142",
+       "question": {
+        "vi": "Công nghệ AI nào chủ yếu liên quan đến phân tích cảm xúc và dịch máy?",
+        "en": "Which AI technology is primarily concerned with sentiment analysis and machine translation?"
+       },
+       "options": {
+        "vi": [
+         "1. NLP",
+         "2. Thị giác máy tính",
+         "3. Logic mờ",
+         "4. Random Forest"
+        ],
+        "en": [
+         "1. NLP",
+         "2. Computer Vision",
+         "3. Fuzzy Logic",
+         "4. Random Forest"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Xử lý ngôn ngữ tự nhiên (NLP) xử lý văn bản và giọng nói, bao gồm các tác vụ như phân tích cảm xúc và dịch máy.",
+         "Sai! Lĩnh vực này xử lý hình ảnh và video.",
+         "Sai! Logic mờ xử lý suy luận với mức độ đúng thay vì chỉ đúng/sai tuyệt đối.",
+         "Sai! Đây là một thuật toán học máy, không phải lĩnh vực công nghệ cốt lõi như NLP."
+        ],
+        "en": [
+         "Correct! Natural Language Processing (NLP) deals with text and speech analysis, including tasks like sentiment analysis and machine translation.",
+         "Incorrect! Deals with images and video.",
+         "Incorrect! Handles reasoning with degrees of truth rather than true/false.",
+         "Incorrect! A machine learning algorithm, not a core technology domain like NLP."
+        ]
+       }
+      },
+      {
+       "id": "143",
+       "question": {
+        "vi": "Đặc điểm chính của AI tác tử (Agentic AI) là gì?",
+        "en": "What is a key characteristic of Agentic AI?"
+       },
+       "options": {
+        "vi": [
+         "1. Chỉ phân loại dữ liệu.",
+         "2. Chỉ sinh văn bản.",
+         "3. Lập kế hoạch, suy luận và hành động tự chủ để đạt mục tiêu.",
+         "4. Thay thế học tăng cường."
+        ],
+        "en": [
+         "1. It only classifies data.",
+         "2. It only generates text.",
+         "3. It plans, reasons and acts autonomously toward goals.",
+         "4. It replaces reinforcement learning."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Quá hẹp; các hệ thống agentic thực hiện các quy trình làm việc phức tạp.",
+         "Sai! Chúng vượt xa việc sinh văn bản đơn giản.",
+         "Đúng! Hệ thống AI agentic có khả năng tự chủ suy luận, chia nhỏ kế hoạch nhiều bước, sử dụng công cụ và thực thi hành động nhằm đạt mục tiêu cụ thể.",
+         "Sai! Các hệ thống agentic thường tận dụng hoặc xây dựng trên các nguyên lý học tăng cường."
+        ],
+        "en": [
+         "Incorrect! Too narrow; agentic systems perform complex workflows.",
+         "Incorrect! They go beyond simple generation.",
+         "Correct! Agentic AI systems possess autonomous capabilities to reason, break down multi-step plans, use tools, and execute actions to achieve specific objectives.",
+         "Incorrect! Agentic systems often leverage or build upon reinforcement learning principles."
+        ]
+       }
+      },
+      {
+       "id": "144",
+       "question": {
+        "vi": "Công nghệ nào sử dụng hai mạng nơ-ron cạnh tranh với nhau để sinh dữ liệu tổng hợp chân thực?",
+        "en": "Which technology uses two neural networks competing against each other to generate realistic synthetic data?"
+       },
+       "options": {
+        "vi": [
+         "1. Transformer",
+         "2. Mô hình khuếch tán (Diffusion Model)",
+         "3. GAN",
+         "4. Random Forest"
+        ],
+        "en": [
+         "1. Transformer",
+         "2. Diffusion Model",
+         "3. GAN",
+         "4. Random Forest"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Transformer sử dụng cơ chế chú ý để mô hình hóa chuỗi.",
+         "Sai! Mô hình này sinh dữ liệu bằng cách loại bỏ nhiễu lặp đi lặp lại.",
+         "Đúng! Mạng đối sinh (GAN) gồm một mạng sinh (generator) và một mạng phân biệt (discriminator) cạnh tranh với nhau để tạo ra dữ liệu tổng hợp chân thực.",
+         "Sai! Đây là phương pháp tập hợp dựa trên cây."
+        ],
+        "en": [
+         "Incorrect! Uses attention mechanisms for sequence modeling.",
+         "Incorrect! Generates data by iterative noise removal.",
+         "Correct! Generative Adversarial Networks (GANs) consist of a generator and a discriminator network competing against each other to produce realistic synthetic data.",
+         "Incorrect! A tree-based ensemble method."
+        ]
+       }
+      },
+      {
+       "id": "145",
+       "question": {
+        "vi": "Mô hình khuếch tán (diffusion model) tạo ra nội dung chất lượng cao bằng cách nào?",
+        "en": "How do diffusion models generate high-quality content?"
+       },
+       "options": {
+        "vi": [
+         "1. Áp dụng thuật toán phân cụm",
+         "2. Thêm nhiễu vào dữ liệu rồi loại bỏ nhiễu",
+         "3. Sử dụng suy luận dựa trên quy tắc",
+         "4. Sử dụng học tăng cường"
+        ],
+        "en": [
+         "1. By applying clustering algorithms",
+         "2. By adding and then removing noise from data",
+         "3. By using rule-based reasoning",
+         "4. By using reinforcement learning"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Phân cụm dùng để nhóm dữ liệu không giám sát.",
+         "Đúng! Mô hình khuếch tán học cách khử nhiễu lặp đi lặp lại, biến nhiễu Gauss ngẫu nhiên thành hình ảnh hoặc nội dung có cấu trúc, chất lượng cao.",
+         "Sai! Đây là các mô hình sinh học sâu mang tính xác suất.",
+         "Sai! Chúng được huấn luyện thông qua quá trình khuếch tán, dù RLHF có thể được áp dụng sau đó."
+        ],
+        "en": [
+         "Incorrect! Clustering is for unsupervised grouping.",
+         "Correct! Diffusion models work by learning to iteratively denoise random Gaussian noise into structured, high-quality images or content.",
+         "Incorrect! They are probabilistic deep generative models.",
+         "Incorrect! They are trained via diffusion processes, though RLHF can be applied later."
+        ]
+       }
+      },
+      {
+       "id": "146",
+       "question": {
+        "vi": "Cơ chế nào là trung tâm của các mô hình Transformer?",
+        "en": "What mechanism is central to transformer models?"
+       },
+       "options": {
+        "vi": [
+         "1. Phân cụm",
+         "2. Tăng cường gradient (Gradient Boosting)",
+         "3. Cơ chế tự chú ý (Self-Attention)",
+         "4. Quy tắc quyết định"
+        ],
+        "en": [
+         "1. Clustering",
+         "2. Gradient Boosting",
+         "3. Self-Attention",
+         "4. Decision Rules"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Là phương pháp phân vùng không giám sát.",
+         "Sai! Là phương pháp tập hợp dựa trên cây.",
+         "Đúng! Cơ chế tự chú ý cho phép mô hình Transformer đánh giá mức độ quan trọng của các từ/token khác nhau trong một chuỗi, bất kể khoảng cách vị trí giữa chúng.",
+         "Sai! Hệ thống dựa trên quy tắc là hệ thống thông thường."
+        ],
+        "en": [
+         "Incorrect! Unsupervised partitioning method.",
+         "Incorrect! Ensemble tree method.",
+         "Correct! The self-attention mechanism allows transformer models to weigh the importance of different words/tokens in a sequence regardless of their positional distance.",
+         "Incorrect! Rule-based systems are conventional."
+        ]
+       }
+      },
+      {
+       "id": "147",
+       "question": {
+        "vi": "Phát biểu nào về AI tạo sinh (Generative AI) là ĐÚNG?",
+        "en": "Which statement about Generative AI is TRUE?"
+       },
+       "options": {
+        "vi": [
+         "1. Chỉ giới hạn ở các tác vụ phân loại.",
+         "2. Có thể tạo nội dung mới như văn bản, hình ảnh và âm thanh.",
+         "3. Chỉ hoạt động với dữ liệu có cấu trúc.",
+         "4. Hoàn toàn dựa trên học tăng cường."
+        ],
+        "en": [
+         "1. It is limited to classification tasks.",
+         "2. It can create new content such as text, images, and audio.",
+         "3. It only works with structured data.",
+         "4. It is based exclusively on reinforcement learning."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Phân loại là AI dự đoán; GenAI tạo ra đầu ra mới.",
+         "Đúng! Các mô hình AI tạo sinh được thiết kế để tổng hợp nội dung hoàn toàn mới ở nhiều dạng thức như văn bản, hình ảnh, video và âm thanh.",
+         "Sai! Chúng chủ yếu xử lý dữ liệu phi cấu trúc (văn bản, điểm ảnh, dạng sóng âm thanh).",
+         "Sai! Chúng chủ yếu được huấn luyện bằng học tự giám sát trước, sau đó tinh chỉnh."
+        ],
+        "en": [
+         "Incorrect! Classification is predictive AI; GenAI creates new outputs.",
+         "Correct! Generative AI models are specifically designed to synthesize brand-new content across modalities like text, images, video, and audio.",
+         "Incorrect! It primarily operates on unstructured data (text, pixels, audio waveforms).",
+         "Incorrect! They are primarily trained on self-supervised pre-training followed by fine-tuning."
+        ]
+       }
+      },
+      {
+       "id": "148",
+       "question": {
+        "vi": "Mô hình nền tảng (foundation model) thường được sử dụng để làm gì?",
+        "en": "What is a foundation model typically used for?"
+       },
+       "options": {
+        "vi": [
+         "1. Được triển khai trực tiếp mà không cần chỉnh sửa.",
+         "2. Được tinh chỉnh cho các ứng dụng cụ thể.",
+         "3. Thay thế tất cả các mô hình học máy.",
+         "4. Chỉ hỗ trợ sinh hình ảnh."
+        ],
+        "en": [
+         "1. It is directly deployed without modification.",
+         "2. It is fine-tuned for specific applications.",
+         "3. It replaces all machine learning models.",
+         "4. It only supports image generation."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Dù việc dùng trực tiếp qua prompt (zero-shot) khá phổ biến, chúng thường được điều chỉnh hoặc tinh chỉnh thêm.",
+         "Đúng! Mô hình nền tảng là các mô hình cơ sở được huấn luyện sẵn trên quy mô lớn, sau đó được tinh chỉnh hoặc điều chỉnh cho các tác vụ đặc thù ở giai đoạn sau.",
+         "Sai! Chúng không thể thay thế mọi mô hình học máy chuyên biệt.",
+         "Sai! Chúng hỗ trợ văn bản, đầu vào đa phương thức, mã nguồn và nhiều loại khác."
+        ],
+        "en": [
+         "Incorrect! While zero-shot prompting is common, they are frequently adapted or fine-tuned.",
+         "Correct! Foundation models serve as broad, pre-trained base models that are subsequently fine-tuned or adapted for downstream domain-specific tasks.",
+         "Incorrect! They are not universal replacements for every specialized ML task.",
+         "Incorrect! They support text, multimodal inputs, code, and more."
+        ]
+       }
+      },
+      {
+       "id": "149",
+       "question": {
+        "vi": "Mối lo ngại nào liên quan trực tiếp đến tác động môi trường của GenAI?",
+        "en": "Which concern is directly associated with the environmental impact of GenAI?"
+       },
+       "options": {
+        "vi": [
+         "1. Quá khớp (overfitting)",
+         "2. Gán nhãn dữ liệu",
+         "3. Dấu chân carbon",
+         "4. Lỗi phân cụm"
+        ],
+        "en": [
+         "1. Overfitting",
+         "2. Data Labeling",
+         "3. Carbon Footprint",
+         "4. Clustering Errors"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là vấn đề về khả năng tổng quát hóa của mô hình, không phải vấn đề môi trường.",
+         "Sai! Đây là mối quan tâm về chi phí và công sức chuẩn bị dữ liệu.",
+         "Đúng! Việc huấn luyện và vận hành các mô hình nền tảng AI tạo sinh quy mô lớn tiêu tốn lượng điện năng khổng lồ, tạo ra dấu chân carbon đáng kể.",
+         "Sai! Đây là vấn đề về chỉ số đánh giá của học không giám sát."
+        ],
+        "en": [
+         "Incorrect! A model generalization issue, not environmental.",
+         "Incorrect! A data preparation cost/effort concern.",
+         "Correct! Training and running massive generative AI foundation models consume immense electrical energy, resulting in a significant carbon footprint.",
+         "Incorrect! An unsupervised learning metric issue."
+        ]
+       }
+      },
+      {
+       "id": "150",
+       "question": {
+        "vi": "Một mô hình có thể xử lý văn bản, hình ảnh và âm thanh như cả đầu vào và đầu ra. Theo đề cương, mô hình này được mô tả đúng nhất là:",
+        "en": "A model can process text, images, and audio as both inputs and outputs. According to the syllabus, this model is best described as:"
+       },
+       "options": {
+        "vi": [
+         "1. Có giám sát",
+         "2. Đa phương thức (Multimodal)",
+         "3. Dựa trên quy tắc",
+         "4. Bayes"
+        ],
+        "en": [
+         "1. Supervised",
+         "2. Multimodal",
+         "3. Rule-Based",
+         "4. Bayesian"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đề cập đến phương pháp huấn luyện có nhãn.",
+         "Đúng! Mô hình AI đa phương thức có khả năng xử lý, tích hợp và sinh ra nhiều loại dữ liệu hoặc phương thức khác nhau (văn bản, hình ảnh, âm thanh).",
+         "Sai! Là logic lập trình truyền thống.",
+         "Sai! Là mô hình toán học xác suất."
+        ],
+        "en": [
+         "Incorrect! Refers to training methodology with labels.",
+         "Correct! Multimodal AI models are capable of processing, integrating, and generating multiple data types or modalities (text, images, audio).",
+         "Incorrect! Traditional programmatic logic.",
+         "Incorrect! Probabilistic mathematical model."
+        ]
+       }
+      },
+      {
+       "id": "151",
+       "question": {
+        "vi": "Đặc điểm phần cứng nào đặc biệt có lợi cho việc huấn luyện mô hình học máy?",
+        "en": "Which hardware characteristic is particularly beneficial for training machine learning models?"
+       },
+       "options": {
+        "vi": [
+         "1. Chỉ tốc độ xung nhịp cao",
+         "2. Xử lý song song quy mô lớn",
+         "3. Lưu trữ cơ học",
+         "4. Thực thi trên một nhân"
+        ],
+        "en": [
+         "1. High clock speed only",
+         "2. Massively parallel processing",
+         "3. Mechanical storage",
+         "4. Single-core execution"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tốc độ xung nhịp của một nhân ít quan trọng hơn khả năng song song đối với các phép toán ma trận.",
+         "Đúng! Huấn luyện mạng nơ-ron bao gồm rất nhiều phép nhân ma trận, được tăng tốc hiệu quả nhờ kiến trúc xử lý song song quy mô lớn (như GPU/TPU).",
+         "Sai! Là điểm nghẽn chậm; huấn luyện hiện đại cần SSD/RAM tốc độ cao.",
+         "Sai! Kém hiệu quả đối với khối lượng công việc học sâu."
+        ],
+        "en": [
+         "Incorrect! Single-core clock speed is less critical than parallelism for matrix math.",
+         "Correct! Neural network training involves massive matrix multiplications that are efficiently accelerated through massively parallel processing architectures (like GPUs/TPUs).",
+         "Incorrect! Slow bottlenecks; modern training requires high-speed SSDs/RAM.",
+         "Incorrect! Inefficient for deep learning workloads."
+        ]
+       }
+      },
+      {
+       "id": "152",
+       "question": {
+        "vi": "Tại sao GPU thường vượt trội hơn CPU trong các ứng dụng học máy?",
+        "en": "Why do GPUs generally outperform CPUs in machine learning applications?"
+       },
+       "options": {
+        "vi": [
+         "1. GPU sử dụng ít bộ nhớ hơn",
+         "2. GPU có tốc độ xung nhịp cao hơn",
+         "3. GPU chứa hàng nghìn nhân được tối ưu cho xử lý song song",
+         "4. GPU chỉ hỗ trợ số học độ chính xác thấp"
+        ],
+        "en": [
+         "1. GPUs use less memory",
+         "2. GPUs have higher clock speeds",
+         "3. GPUs contain thousands of cores optimized for parallel processing",
+         "4. GPUs only support low-precision arithmetic"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! GPU thường quản lý các nhóm VRAM lớn.",
+         "Sai! CPU thường có tốc độ xung nhịp trên mỗi nhân cao hơn.",
+         "Đúng! GPU có hàng nghìn nhân nhỏ hơn, được thiết kế để thực thi đồng thời các phép toán tensor và ma trận song song.",
+         "Sai! GPU cũng hỗ trợ số học độ chính xác cao (số thực dấu phẩy động)."
+        ],
+        "en": [
+         "Incorrect! GPUs often manage large VRAM pools.",
+         "Incorrect! CPUs often have higher single-core clock speeds.",
+         "Correct! GPUs feature thousands of smaller cores designed to execute parallel tensor and matrix operations simultaneously.",
+         "Incorrect! They support high-precision float arithmetic as well."
+        ]
+       }
+      },
+      {
+       "id": "153",
+       "question": {
+        "vi": "Mục đích chính của lượng tử hóa (quantization) trong phần cứng học máy là gì?",
+        "en": "What is the primary purpose of quantization in machine learning hardware?"
+       },
+       "options": {
+        "vi": [
+         "1. Tăng độ phức tạp của mô hình",
+         "2. Cải thiện bảo mật mạng",
+         "3. Giảm độ chính xác tính toán để tăng hiệu quả",
+         "4. Tăng kích thước tập dữ liệu huấn luyện"
+        ],
+        "en": [
+         "1. Increase model complexity",
+         "2. Improve network security",
+         "3. Reduce computational precision to improve efficiency",
+         "4. Increase training dataset size"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Lượng tử hóa làm giảm dung lượng của mô hình.",
+         "Sai! Đây không phải cơ chế bảo mật.",
+         "Đúng! Lượng tử hóa chuyển trọng số từ độ chính xác cao (ví dụ FP32) sang độ chính xác thấp hơn (ví dụ INT8/INT4), giảm yêu cầu băng thông bộ nhớ và tăng tốc độ suy luận.",
+         "Sai! Không liên quan đến khối lượng dữ liệu."
+        ],
+        "en": [
+         "Incorrect! Quantization reduces model footprint.",
+         "Incorrect! Not a security mechanism.",
+         "Correct! Quantization converts weights from higher precision (e.g., FP32) to lower precision (e.g., INT8/INT4), reducing memory bandwidth requirements and accelerating inference speed.",
+         "Incorrect! Unrelated to data volume."
+        ]
+       }
+      },
+      {
+       "id": "154",
+       "question": {
+        "vi": "Theo đề cương, phần cứng AI chuyên dụng như ASIC đặc biệt phù hợp với:",
+        "en": "According to the syllabus, AI-specific hardware such as ASICs is particularly suitable for:"
+       },
+       "options": {
+        "vi": [
+         "1. Xử lý bảng tính",
+         "2. Điện toán biên (edge computing)",
+         "3. Chuẩn hóa cơ sở dữ liệu",
+         "4. Kiểm thử phần mềm thủ công"
+        ],
+        "en": [
+         "1. Spreadsheet processing",
+         "2. Edge computing",
+         "3. Database normalization",
+         "4. Manual software testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Được xử lý bởi các CPU đa dụng thông thường.",
+         "Đúng! Các mạch tích hợp chuyên dụng (ASIC) và đơn vị xử lý nơ-ron chuyên biệt mang lại hiệu suất năng lượng cao, đáp ứng yêu cầu triển khai mô hình AI trên thiết bị biên.",
+         "Sai! Là tác vụ của cơ sở dữ liệu quan hệ.",
+         "Sai! Được thực hiện bởi con người."
+        ],
+        "en": [
+         "Incorrect! Handled by standard general-purpose CPUs.",
+         "Correct! Application-Specific Integrated Circuits (ASICs) and specialized neural processing units provide high energy efficiency and performance required for deploying AI models on edge devices.",
+         "Incorrect! Relational database task.",
+         "Incorrect! Performed by humans."
+        ]
+       }
+      },
+      {
+       "id": "155",
+       "question": {
+        "vi": "Phát biểu nào về huấn luyện và suy luận (inference) là ĐÚNG?",
+        "en": "Which statement about training and inference is TRUE?"
+       },
+       "options": {
+        "vi": [
+         "1. Chúng luôn yêu cầu phần cứng giống nhau.",
+         "2. Suy luận thường cần nhiều sức tính toán hơn huấn luyện.",
+         "3. Huấn luyện có thể thực hiện trên đám mây, trong khi suy luận có thể chạy trên thiết bị cấu hình thấp hơn.",
+         "4. Suy luận chỉ có thể thực hiện trên GPU."
+        ],
+        "en": [
+         "1. They always require identical hardware.",
+         "2. Inference generally requires more computing power than training.",
+         "3. Training may be performed in the cloud, while inference can run on lower-end devices.",
+         "4. Inference can only be performed on GPUs."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Huấn luyện cần cụm máy chủ mạnh, trong khi suy luận có thể chạy trên điện thoại thông minh.",
+         "Sai! Huấn luyện tốn kém tính toán hơn nhiều.",
+         "Đúng! Huấn luyện đòi hỏi tài nguyên tính toán lớn, thường được đặt trên đám mây, trong khi suy luận thường có thể được tối ưu để chạy trên phần cứng nhẹ hơn hoặc thiết bị biên.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Training demands heavy clusters, whereas inference can run on smartphones.",
+         "Incorrect! Training is computationally much more intensive.",
+         "Correct! Training requires massive compute resources typically hosted in the cloud, whereas inference can often be optimized to run on lighter hardware or edge devices.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "156",
+       "question": {
+        "vi": "Điều gì phân biệt bộ xử lý neuromorphic với bộ xử lý truyền thống?",
+        "en": "What distinguishes neuromorphic processors from traditional processors?"
+       },
+       "options": {
+        "vi": [
+         "1. Chúng sử dụng tần số xung nhịp cao hơn.",
+         "2. Chúng dựa trên kiến trúc lấy cảm hứng từ não bộ thay vì kiến trúc von Neumann truyền thống.",
+         "3. Chúng chỉ hỗ trợ xử lý hình ảnh.",
+         "4. Chúng không thể sử dụng cho các ứng dụng AI."
+        ],
+        "en": [
+         "1. They use higher clock frequencies.",
+         "2. They are based on brain-inspired architectures rather than the traditional von Neumann architecture.",
+         "3. They only support image processing.",
+         "4. They cannot be used for AI applications."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tốc độ xung nhịp không phải đặc điểm định nghĩa của chúng.",
+         "Đúng! Chip neuromorphic mô phỏng não sinh học (mạng nơ-ron xung) để xử lý thông tin không đồng bộ và hiệu quả, khác với kiến trúc von Neumann tiêu chuẩn.",
+         "Sai! Chúng xử lý được các phép tính mạng nơ-ron nói chung.",
+         "Sai!"
+        ],
+        "en": [
+         "Incorrect! Clock speed is not their defining feature.",
+         "Correct! Neuromorphic chips mimic biological brains (spiking neural networks) to process information asynchronously and efficiently, departing from standard von Neumann architecture.",
+         "Incorrect! They handle general neural computations.",
+         "Incorrect!"
+        ]
+       }
+      },
+      {
+       "id": "157",
+       "question": {
+        "vi": "Lợi thế phổ biến khi lấy giải pháp AI từ nhà cung cấp bên thứ ba là gì?",
+        "en": "What is a common advantage of obtaining an AI solution from a third-party vendor?"
+       },
+       "options": {
+        "vi": [
+         "1. Tùy biến không giới hạn",
+         "2. Triển khai nhanh hơn và rút ngắn thời gian đưa ra thị trường",
+         "3. Loại bỏ hoàn toàn mọi lo ngại về bảo mật",
+         "4. Không cần bảo trì mô hình"
+        ],
+        "en": [
+         "1. Unlimited customization",
+         "2. Faster deployment and shorter time-to-market",
+         "3. Elimination of all security concerns",
+         "4. No need for model maintenance"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Giải pháp của bên thứ ba thường cho phép tùy biến hạn chế hơn so với tự xây dựng từ đầu.",
+         "Đúng! Sử dụng các giải pháp AI dựng sẵn hoặc API của bên thứ ba giúp giảm đáng kể thời gian phát triển và rút ngắn thời gian đưa ra thị trường.",
+         "Sai! Rủi ro bảo mật vẫn tồn tại và cần được quản lý khi tích hợp với nhà cung cấp bên ngoài.",
+         "Sai! Vẫn cần giám sát liên tục, bảo trì tích hợp và cập nhật từ nhà cung cấp."
+        ],
+        "en": [
+         "Incorrect! Third-party solutions typically offer limited customization compared to building from scratch.",
+         "Correct! Using pre-built third-party AI solutions or APIs significantly reduces development time and accelerates time-to-market.",
+         "Incorrect! Security risks still exist and must be managed when integrating external vendors.",
+         "Incorrect! Ongoing monitoring, integration maintenance, and vendor updates are still required."
+        ]
+       }
+      },
+      {
+       "id": "158",
+       "question": {
+        "vi": "Phát biểu nào về phát triển cục bộ (local development) là ĐÚNG?",
+        "en": "Which statement about local development is TRUE?"
+       },
+       "options": {
+        "vi": [
+         "1. Luôn yêu cầu hạ tầng đám mây.",
+         "2. Mang lại khả năng kiểm soát trực tiếp và quyền riêng tư.",
+         "3. Chỉ phù hợp với các mô hình ngôn ngữ lớn.",
+         "4. Loại bỏ chi phí phần cứng."
+        ],
+        "en": [
+         "1. It always requires cloud infrastructure.",
+         "2. It provides direct control and privacy.",
+         "3. It is only suitable for large language models.",
+         "4. It eliminates hardware costs."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Phát triển cục bộ chạy trên phần cứng tại chỗ (on-premise).",
+         "Đúng! Phát triển cục bộ trên phần cứng nội bộ giúp kiểm soát tối đa môi trường, quyền riêng tư dữ liệu và tuân thủ các yêu cầu bảo mật.",
+         "Sai! Phát triển cục bộ phù hợp với mô hình mọi kích thước, từ bộ phân loại nhỏ đến mạng lớn.",
+         "Sai! Phát triển cục bộ đòi hỏi mua sắm và bảo trì phần cứng nội bộ."
+        ],
+        "en": [
+         "Incorrect! Local development runs on local on-premise hardware.",
+         "Correct! Developing locally on internal hardware provides maximum control over the environment, data privacy, and security compliance.",
+         "Incorrect! Used for models of all sizes, from small classifiers to large networks.",
+         "Incorrect! Local development requires purchasing and maintaining local hardware."
+        ]
+       }
+      },
+      {
+       "id": "159",
+       "question": {
+        "vi": "Đặc điểm chính của phát triển trên đám mây công cộng (public cloud) là gì?",
+        "en": "What is a key characteristic of public cloud development?"
+       },
+       "options": {
+        "vi": [
+         "1. Năng lực hạ tầng cố định",
+         "2. Bắt buộc phải sở hữu phần cứng",
+         "3. Tính giá theo mức sử dụng (pay-as-you-go) và khả năng mở rộng",
+         "4. Không hỗ trợ khối lượng công việc AI"
+        ],
+        "en": [
+         "1. Fixed infrastructure capacity",
+         "2. Mandatory hardware ownership",
+         "3. Pay-as-you-go pricing and scalability",
+         "4. No support for AI workloads"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đám mây công cộng cung cấp khả năng mở rộng linh hoạt.",
+         "Sai! Nhà cung cấp đám mây sở hữu phần cứng vật lý.",
+         "Đúng! Nền tảng đám mây công cộng cung cấp tài nguyên tính toán linh hoạt, có khả năng mở rộng với mô hình giá theo nhu cầu sử dụng (pay-as-you-go).",
+         "Sai! Đám mây công cộng cung cấp các instance GPU/TPU chuyên dụng cho AI."
+        ],
+        "en": [
+         "Incorrect! Public clouds offer elastic scaling.",
+         "Incorrect! The cloud provider owns the physical hardware.",
+         "Correct! Public cloud platforms provide flexible, scalable compute resources with on-demand pay-as-you-go pricing models.",
+         "Incorrect! Public clouds provide specialized GPU/TPU instances for AI."
+        ]
+       }
+      },
+      {
+       "id": "160",
+       "question": {
+        "vi": "Lựa chọn lưu trữ nào thường cung cấp bảo mật nâng cao và khả năng tùy biến cao hơn với chi phí cao hơn?",
+        "en": "Which hosting option typically offers enhanced security and customization at a higher cost?"
+       },
+       "options": {
+        "vi": [
+         "1. Đám mây công cộng",
+         "2. Lưu trữ cục bộ",
+         "3. Đám mây riêng (private cloud)",
+         "4. AIaaS"
+        ],
+        "en": [
+         "1. Public Cloud",
+         "2. Local Hosting",
+         "3. Private Cloud",
+         "4. AIaaS"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hạ tầng dùng chung với mức bảo mật cơ bản thấp hơn so với môi trường riêng.",
+         "Sai! Lưu trữ cục bộ có chi phí đầu tư lớn, nhưng đám mây riêng đặc biệt kết hợp khả năng mở rộng của đám mây với bảo mật doanh nghiệp chuyên dụng.",
+         "Đúng! Môi trường đám mây riêng cung cấp hạ tầng chuyên dụng, các kiểm soát bảo mật nâng cao và khả năng tùy biến cao, thường với chi phí cao hơn đám mây công cộng.",
+         "Sai! AI as a Service thường được lưu trữ trên hạ tầng công cộng/dùng chung."
+        ],
+        "en": [
+         "Incorrect! Shared infrastructure with lower baseline security than private environments.",
+         "Incorrect! Local hosting has high capital costs, but private cloud specifically combines cloud scalability with dedicated enterprise security.",
+         "Correct! A private cloud environment provides dedicated infrastructure, enhanced security controls, and high customization, typically at a higher cost than public cloud options.",
+         "Incorrect! AI as a Service is usually hosted on public/shared infrastructure."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "num": 5,
+     "title": {
+      "vi": "Đề 5",
+      "en": "Exam 5"
+     },
+     "questions": [
+      {
+       "id": "161",
+       "question": {
+        "vi": "Theo syllabus, vì sao các tổ chức thường áp dụng cách tiếp cận lai (hybrid)?",
+        "en": "According to the syllabus, why do organizations often adopt hybrid approaches?"
+       },
+       "options": {
+        "vi": [
+         "1. Để tránh sử dụng mô hình AI",
+         "2. Để kết hợp ưu điểm của tài nguyên cục bộ và đám mây",
+         "3. Để loại bỏ các yêu cầu bảo mật",
+         "4. Để không cần GPU"
+        ],
+        "en": [
+         "1. To avoid using AI models",
+         "2. To combine the advantages of local and cloud resources",
+         "3. To eliminate security requirements",
+         "4. To remove the need for GPUs"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cách tiếp cận lai được dùng để triển khai AI.",
+         "Đúng! Mô hình lai cho phép tổ chức tận dụng hạ tầng cục bộ cho dữ liệu nhạy cảm và tuân thủ quy định, đồng thời sử dụng khả năng mở rộng của đám mây cho các khối lượng huấn luyện lớn.",
+         "Sai! Bảo mật vẫn là yêu cầu tối quan trọng.",
+         "Sai! GPU vẫn cần thiết cho khối lượng công việc AI."
+        ],
+        "en": [
+         "Incorrect! Hybrid approaches are used to deploy AI.",
+         "Correct! Hybrid models allow organizations to leverage local infrastructure for sensitive data and compliance while utilizing cloud scalability for heavy training workloads.",
+         "Incorrect! Security remains paramount.",
+         "Incorrect! GPUs are still required for AI workloads."
+        ]
+       }
+      },
+      {
+       "id": "162",
+       "question": {
+        "vi": "Yếu tố nào có thể ảnh hưởng đến việc lựa chọn chiến lược lưu trữ (hosting) và phát triển mô hình AI?",
+        "en": "Which factor may influence the choice of AI model hosting and development strategy?"
+       },
+       "options": {
+        "vi": [
+         "1. Kích thước mô hình",
+         "2. Ràng buộc ngân sách",
+         "3. Yêu cầu pháp lý",
+         "4. Tất cả các yếu tố trên"
+        ],
+        "en": [
+         "1. Model size",
+         "2. Budget constraints",
+         "3. Regulatory requirements",
+         "4. All of the above"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Chỉ là một phần đúng; kích thước mô hình quyết định nhu cầu tính toán.",
+         "Sai! Chỉ là một phần đúng; chi phí quyết định lựa chọn hosting.",
+         "Sai! Chỉ là một phần đúng; các quy định về quyền riêng tư dữ liệu quyết định việc lưu trữ cục bộ/riêng tư.",
+         "Đúng! Kích thước mô hình, ràng buộc ngân sách và yêu cầu pháp lý cùng ảnh hưởng đến chiến lược lưu trữ và phát triển tối ưu."
+        ],
+        "en": [
+         "Incorrect! Partial answer; model size dictates compute needs.",
+         "Incorrect! Partial answer; cost dictates hosting choices.",
+         "Incorrect! Partial answer; data privacy rules dictate local/private hosting.",
+         "Correct! Model size, budget constraints, and regulatory requirements all collectively influence the optimal hosting and development strategy."
+        ]
+       }
+      },
+      {
+       "id": "163",
+       "question": {
+        "vi": "Hoạt động nào sau đây thường là một phần của chức năng xử lý dữ liệu trong framework ML?",
+        "en": "Which of the following activities is typically part of the data handling functionality of an ML framework?"
+       },
+       "options": {
+        "vi": [
+         "1. Triển khai mô hình lên môi trường production",
+         "2. Làm sạch và biến đổi dữ liệu",
+         "3. Đo lường recall",
+         "4. Điều chỉnh trọng số mô hình"
+        ],
+        "en": [
+         "1. Deploying a model to production",
+         "2. Cleaning and transforming data",
+         "3. Measuring recall",
+         "4. Adjusting model weights"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là tác vụ triển khai/phục vụ mô hình.",
+         "Đúng! Framework ML cung cấp các tiện ích (như data loader, biến đổi tensor và pipeline tiền xử lý) cho việc xử lý dữ liệu.",
+         "Sai! Đây là tác vụ đánh giá.",
+         "Sai! Đây là tác vụ huấn luyện/tối ưu hóa."
+        ],
+        "en": [
+         "Incorrect! A deployment/serving task.",
+         "Correct! ML frameworks provide utilities (like data loaders, tensor transformations, and preprocessing pipelines) for data handling.",
+         "Incorrect! An evaluation task.",
+         "Incorrect! A training/optimization task."
+        ]
+       }
+      },
+      {
+       "id": "164",
+       "question": {
+        "vi": "Mục tiêu chính của huấn luyện và tối ưu hóa trong framework ML là gì?",
+        "en": "What is the primary objective of training and optimization in an ML framework?"
+       },
+       "options": {
+        "vi": [
+         "1. Giảm kích thước tập dữ liệu",
+         "2. Triển khai mô hình",
+         "3. Điều chỉnh tham số mô hình để cải thiện hiệu năng tác vụ",
+         "4. Chuyển đổi mô hình sang định dạng di động"
+        ],
+        "en": [
+         "1. Reduce dataset size",
+         "2. Deploy the model",
+         "3. Adjust model parameters to improve task performance",
+         "4. Convert the model into a mobile format"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Giảm dữ liệu là bước tiền xử lý.",
+         "Sai! Triển khai diễn ra sau khi huấn luyện.",
+         "Đúng! Huấn luyện và tối ưu hóa lặp đi lặp lại cập nhật trọng số và tham số nội tại của mô hình thông qua việc tối thiểu hóa hàm mất mát, nhằm nâng cao độ chính xác dự đoán.",
+         "Sai! Chuyển đổi/lượng tử hóa mô hình là một bước riêng sau huấn luyện."
+        ],
+        "en": [
+         "Incorrect! Data reduction is preprocessing.",
+         "Incorrect! Deployment happens after training.",
+         "Correct! Training and optimization iteratively update internal model weights and parameters via loss minimization to maximize predictive accuracy.",
+         "Incorrect! Model conversion/quantization is a separate post-training step."
+        ]
+       }
+      },
+      {
+       "id": "165",
+       "question": {
+        "vi": "Phát biểu nào về đánh giá (evaluation) là ĐÚNG?",
+        "en": "Which statement about evaluation is TRUE?"
+       },
+       "options": {
+        "vi": [
+         "1. Chỉ được thực hiện trước khi huấn luyện.",
+         "2. Đo lường hiệu năng trên dữ liệu chưa từng thấy.",
+         "3. Thay thế các hoạt động triển khai.",
+         "4. Chỉ dùng cho mô hình hồi quy."
+        ],
+        "en": [
+         "1. It is only performed before training.",
+         "2. It measures performance on unseen data.",
+         "3. It replaces deployment activities.",
+         "4. It is used only for regression models."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đánh giá diễn ra sau huấn luyện, trên tập xác thực và tập kiểm thử.",
+         "Đúng! Đánh giá mô hình kiểm tra mức độ tổng quát hóa của mô hình đã huấn luyện trên các tập dữ liệu xác thực và kiểm thử độc lập mà nó chưa gặp trong quá trình huấn luyện.",
+         "Sai! Đánh giá đi trước triển khai.",
+         "Sai! Được dùng cho phân loại, phân cụm, NLP và mọi loại mô hình."
+        ],
+        "en": [
+         "Incorrect! Evaluation happens after training on validation/test sets.",
+         "Correct! Model evaluation assesses how well the trained model generalizes to independent validation and test datasets it has not encountered during training.",
+         "Incorrect! Evaluation precedes deployment.",
+         "Incorrect! Used for classification, clustering, NLP, and all model types."
+        ]
+       }
+      },
+      {
+       "id": "166",
+       "question": {
+        "vi": "Đặc điểm chính của API cấp thấp (low-level API) là gì?",
+        "en": "What is a key characteristic of a low-level API?"
+       },
+       "options": {
+        "vi": [
+         "1. Ít code hơn và đơn giản hơn",
+         "2. Kiểm soát nhiều hơn việc xây dựng mô hình",
+         "3. Không hỗ trợ tùy biến",
+         "4. Chỉ dùng để triển khai"
+        ],
+        "en": [
+         "1. Less coding and more simplicity",
+         "2. More control over model construction",
+         "3. No support for customization",
+         "4. Intended only for deployment"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! API cấp thấp đòi hỏi code dài dòng và cài đặt thủ công hơn.",
+         "Đúng! API cấp thấp cho phép nhà phát triển kiểm soát chi tiết các phép toán tensor, kiến trúc lớp tùy chỉnh và việc tính gradient.",
+         "Sai! Chúng cung cấp khả năng tùy biến tối đa.",
+         "Sai! Được dùng nhiều trong nghiên cứu và thiết kế mô hình tùy chỉnh."
+        ],
+        "en": [
+         "Incorrect! Low-level APIs require more verbose code and manual implementation.",
+         "Correct! Low-level APIs give developers granular control over tensor operations, custom layer architectures, and gradient calculations.",
+         "Incorrect! They offer maximum customization.",
+         "Incorrect! Used heavily in custom research and model design."
+        ]
+       }
+      },
+      {
+       "id": "167",
+       "question": {
+        "vi": "Yếu tố nào có thể ảnh hưởng đến việc lựa chọn framework phát triển machine learning?",
+        "en": "Which factor may influence the selection of a machine learning development framework?"
+       },
+       "options": {
+        "vi": [
+         "1. Kinh nghiệm của người dùng",
+         "2. Yêu cầu triển khai",
+         "3. Sự hỗ trợ từ cộng đồng",
+         "4. Tất cả các yếu tố trên"
+        ],
+        "en": [
+         "1. User expertise",
+         "2. Deployment requirements",
+         "3. Community support",
+         "4. All of the above"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Chỉ là một yếu tố riêng lẻ.",
+         "Sai! Chỉ là một yếu tố riêng lẻ.",
+         "Sai! Chỉ là một yếu tố riêng lẻ.",
+         "Đúng! Việc lựa chọn framework phụ thuộc vào kinh nghiệm của nhóm, môi trường triển khai, hệ sinh thái cộng đồng, tài liệu và hiệu năng."
+        ],
+        "en": [
+         "Incorrect! Partial factor.",
+         "Incorrect! Partial factor.",
+         "Incorrect! Partial factor.",
+         "Correct! Framework selection depends on team expertise, deployment targets, community ecosystem, documentation, and performance."
+        ]
+       }
+      },
+      {
+       "id": "168",
+       "question": {
+        "vi": "Một framework được thiết kế riêng cho tác vụ nhận dạng giọng nói. Theo syllabus, framework này được mô tả đúng nhất là:",
+        "en": "A framework is designed specifically for speech recognition tasks. According to the syllabus, this framework is best described as:"
+       },
+       "options": {
+        "vi": [
+         "1. Đa dụng (general-purpose)",
+         "2. Chuyên biệt (specialized)",
+         "3. Phân tán (distributed)",
+         "4. Nhúng (embedded)"
+        ],
+        "en": [
+         "1. General-purpose",
+         "2. Specialized",
+         "3. Distributed",
+         "4. Embedded"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Framework đa dụng xử lý nhiều lĩnh vực (ví dụ PyTorch, TensorFlow).",
+         "Đúng! Các framework được thiết kế cho một lĩnh vực đơn lẻ (như âm thanh, giọng nói hoặc một số tác vụ thị giác cụ thể) được phân loại là framework chuyên biệt.",
+         "Sai! Đề cập đến khả năng huấn luyện đa nút (multi-node).",
+         "Sai! Đề cập đến việc triển khai trên phần cứng biên (edge)."
+        ],
+        "en": [
+         "Incorrect! General-purpose frameworks handle multiple domains (e.g., PyTorch, TensorFlow).",
+         "Correct! Frameworks tailored for a single domain (like audio, speech, or specific vision tasks) are classified as specialized frameworks.",
+         "Incorrect! Refers to multi-node training capability.",
+         "Incorrect! Refers to edge hardware deployment."
+        ]
+       }
+      },
+      {
+       "id": "169",
+       "question": {
+        "vi": "Mục tiêu chính của các quy định và tiêu chuẩn về AI là gì?",
+        "en": "What is the primary objective of AI regulations and standards?"
+       },
+       "options": {
+        "vi": [
+         "1. Loại bỏ tất cả hệ thống AI",
+         "2. Tăng hiệu năng phần cứng",
+         "3. Xây dựng niềm tin vào AI đồng thời giảm thiểu các tác hại tiềm ẩn",
+         "4. Thay thế các hoạt động kiểm thử phần mềm"
+        ],
+        "en": [
+         "1. Eliminate all AI systems",
+         "2. Increase hardware performance",
+         "3. Foster trust in AI while mitigating potential harms",
+         "4. Replace software testing activities"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Quy định nhằm quản lý, không cấm các hệ thống AI có lợi.",
+         "Sai! Hiệu năng phần cứng được thúc đẩy bởi kỹ thuật, không phải chính sách.",
+         "Đúng! Quy định và tiêu chuẩn AI tạo ra các rào chắn để đảm bảo an toàn, đạo đức, tính minh bạch và trách nhiệm giải trình, đồng thời thúc đẩy đổi mới đáng tin cậy.",
+         "Sai! Quy định yêu cầu kiểm thử nghiêm ngặt."
+        ],
+        "en": [
+         "Incorrect! Regulations aim to govern, not ban, beneficial AI.",
+         "Incorrect! Hardware performance is driven by engineering, not policy.",
+         "Correct! AI regulations and standards establish guardrails to ensure safety, ethics, transparency, and accountability while promoting trustworthy innovation.",
+         "Incorrect! Regulations mandate rigorous testing."
+        ]
+       }
+      },
+      {
+       "id": "170",
+       "question": {
+        "vi": "Đâu là ví dụ về công cụ soft law?",
+        "en": "Which of the following is an example of a soft law instrument?"
+       },
+       "options": {
+        "vi": [
+         "1. EU AI Act",
+         "2. ISO/IEC TR 29119-11",
+         "3. Nguyên tắc AI của OECD",
+         "4. Luật quốc gia"
+        ],
+        "en": [
+         "1. EU AI Act",
+         "2. ISO/IEC TR 29119-11",
+         "3. OECD AI Principles",
+         "4. National legislation"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là hard law (luật ràng buộc).",
+         "Sai! Đây là tiêu chuẩn/hướng dẫn kỹ thuật.",
+         "Đúng! Nguyên tắc AI của OECD là các hướng dẫn chính sách không ràng buộc, nên là ví dụ điển hình của công cụ soft law.",
+         "Sai! Đây là hard law."
+        ],
+        "en": [
+         "Incorrect! Hard law (binding legislation).",
+         "Incorrect! Technical standard / guideline.",
+         "Correct! OECD AI Principles are non-binding policy guidelines, making them a classic example of soft law instruments.",
+         "Incorrect! Hard law."
+        ]
+       }
+      },
+      {
+       "id": "171",
+       "question": {
+        "vi": "EU AI Act sử dụng cách tiếp cận quản lý nào?",
+        "en": "What regulatory approach is used by the EU AI Act?"
+       },
+       "options": {
+        "vi": [
+         "1. Cách tiếp cận dựa trên phần cứng",
+         "2. Cách tiếp cận dựa trên rủi ro",
+         "3. Cách tiếp cận dựa trên chi phí",
+         "4. Cách tiếp cận dựa trên hiệu năng"
+        ],
+        "en": [
+         "1. Hardware-Based Approach",
+         "2. Risk-Based Approach",
+         "3. Cost-Based Approach",
+         "4. Performance-Based Approach"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Không liên quan đến phân loại phần cứng.",
+         "Đúng! EU AI Act phân loại hệ thống AI thành các mức (không chấp nhận được, rủi ro cao, rủi ro hạn chế, rủi ro tối thiểu) và áp dụng nghĩa vụ pháp lý tương ứng với mức rủi ro.",
+         "Sai! Không dựa trên chi phí tài chính.",
+         "Sai! Tập trung chủ yếu vào các mức rủi ro."
+        ],
+        "en": [
+         "Incorrect! Unrelated to hardware classification.",
+         "Correct! The EU AI Act categorizes AI systems into different tiers (unacceptable, high, limited, minimal risk) and applies regulatory obligations proportionally.",
+         "Incorrect! Not based on financial cost.",
+         "Incorrect! Focused primarily on risk tiers."
+        ]
+       }
+      },
+      {
+       "id": "172",
+       "question": {
+        "vi": "Yêu cầu nào gắn liền cụ thể với hệ thống AI rủi ro cao theo EU AI Act?",
+        "en": "Which requirement is specifically associated with high-risk AI systems under the EU AI Act?"
+       },
+       "options": {
+        "vi": [
+         "1. Loại bỏ sự giám sát của con người",
+         "2. Loại bỏ các hoạt động kiểm thử",
+         "3. Kiểm thử nghiêm ngặt và quản trị dữ liệu",
+         "4. Bắt buộc công bố mã nguồn mở"
+        ],
+        "en": [
+         "1. Removal of human oversight",
+         "2. Elimination of testing activities",
+         "3. Rigorous testing and data governance",
+         "4. Mandatory open-source publication"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Sự giám sát của con người là yêu cầu bắt buộc, không bị loại bỏ.",
+         "Sai! Kiểm thử là yêu cầu bắt buộc.",
+         "Đúng! Hệ thống AI rủi ro cao phải đáp ứng các yêu cầu nghiêm ngặt về chất lượng dữ liệu, tài liệu, quản lý rủi ro, khả năng truy vết, giám sát của con người và kiểm thử nghiêm ngặt.",
+         "Sai! Mã nguồn mở không phải là yêu cầu pháp lý theo đạo luật này."
+        ],
+        "en": [
+         "Incorrect! Human oversight is mandated, not removed.",
+         "Incorrect! Testing is strictly required.",
+         "Correct! High-risk AI systems must meet strict requirements regarding data quality, documentation, risk management, traceability, human oversight, and rigorous testing.",
+         "Incorrect! Open-source is not a legal mandate under the act."
+        ]
+       }
+      },
+      {
+       "id": "173",
+       "question": {
+        "vi": "Tiêu chuẩn nào cung cấp hướng dẫn chi tiết về kiểm thử hệ thống dựa trên AI?",
+        "en": "Which standard provides detailed guidance for testing AI-based systems?"
+       },
+       "options": {
+        "vi": [
+         "1. ISO/IEC TR 29119-11",
+         "2. Nguyên tắc AI của OECD",
+         "3. EU AI Act",
+         "4. IEEE 802.11"
+        ],
+        "en": [
+         "1. ISO/IEC TR 29119-11",
+         "2. OECD AI Principles",
+         "3. EU AI Act",
+         "4. IEEE 802.11"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! ISO/IEC TR 29119-11 là báo cáo/tiêu chuẩn kỹ thuật quốc tế cung cấp hướng dẫn riêng về kiểm thử AI.",
+         "Sai! Là các nguyên tắc chính sách ở mức cao.",
+         "Sai! Là văn bản pháp luật, không phải tiêu chuẩn kỹ thuật về kiểm thử.",
+         "Sai! Là chuẩn mạng không dây Wi-Fi."
+        ],
+        "en": [
+         "Correct! ISO/IEC TR 29119-11 is the international technical report/standard specifically providing guidance on AI testing.",
+         "Incorrect! High-level policy principles.",
+         "Incorrect! Legislative regulation, not a testing technical standard.",
+         "Incorrect! Wi-Fi wireless networking standard."
+        ]
+       }
+      },
+      {
+       "id": "174",
+       "question": {
+        "vi": "Vì sao các tiêu chuẩn và quy định về AI cần được cập nhật thường xuyên?",
+        "en": "Why must AI regulations and standards be regularly updated?"
+       },
+       "options": {
+        "vi": [
+         "1. Vì hệ thống AI không còn cần kiểm thử",
+         "2. Vì phần cứng trở nên lỗi thời",
+         "3. Vì công nghệ AI phát triển nhanh chóng",
+         "4. Vì dịch vụ đám mây yêu cầu kiểm toán hằng năm"
+        ],
+        "en": [
+         "1. Because AI systems no longer require testing",
+         "2. Because hardware becomes obsolete",
+         "3. Because AI technology evolves rapidly",
+         "4. Because cloud services require yearly audits"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Kiểm thử vẫn rất quan trọng.",
+         "Sai! Phần cứng là yếu tố thứ yếu so với tiến bộ về thuật toán.",
+         "Đúng! Sự phát triển nhanh chóng của năng lực, kỹ thuật và mô hình triển khai AI đòi hỏi tiêu chuẩn và quy định phải liên tục thích ứng với rủi ro mới.",
+         "Sai! Không liên quan đến vòng đời cập nhật quy định."
+        ],
+        "en": [
+         "Incorrect! Testing remains critical.",
+         "Incorrect! Hardware is a secondary factor compared to algorithmic advancement.",
+         "Correct! The fast-paced evolution of AI capabilities, techniques, and deployment models requires standards and regulations to adapt continuously to new risks.",
+         "Incorrect! Unrelated to regulatory lifecycle updates."
+        ]
+       }
+      },
+      {
+       "id": "175",
+       "question": {
+        "vi": "Đặc tính chất lượng riêng của AI nào ghi nhận rằng hệ thống AI có thể tạo ra một mức độ kết quả sai chấp nhận được?",
+        "en": "Which AI-specific quality characteristic recognizes that AI systems may produce a certain acceptable level of incorrect outputs?"
+       },
+       "options": {
+        "vi": [
+         "1. Tính bền vững của AI (AI Robustness)",
+         "2. Khả năng kiểm soát của người dùng",
+         "3. Tính đúng đắn chức năng của AI",
+         "4. Tính minh bạch"
+        ],
+        "en": [
+         "1. AI Robustness",
+         "2. User Controllability",
+         "3. AI Functional Correctness",
+         "4. Transparency"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Liên quan đến khả năng chống chịu trước các nhiễu loạn.",
+         "Sai! Liên quan đến sự can thiệp của người dùng.",
+         "Đúng! Tính đúng đắn chức năng của AI đánh giá mức độ chính xác khi một mô hình xác suất thực hiện tác vụ được giao, thừa nhận rằng hệ thống xác suất vốn cho phép một biên sai số chấp nhận được.",
+         "Sai! Liên quan đến khả năng giải thích."
+        ],
+        "en": [
+         "Incorrect! Relates to resilience against perturbations.",
+         "Incorrect! Relates to user intervention.",
+         "Correct! AI functional correctness evaluates how accurately a probabilistic model performs its intended task, acknowledging that probabilistic systems inherently allow for an acceptable error margin.",
+         "Incorrect! Relates to explainability."
+        ]
+       }
+      },
+      {
+       "id": "176",
+       "question": {
+        "vi": "Khả năng thích ứng chức năng (Functional Adaptability) là gì?",
+        "en": "What is Functional Adaptability?"
+       },
+       "options": {
+        "vi": [
+         "1. Khả năng giải thích các quyết định",
+         "2. Khả năng tự động thích ứng sau khi triển khai",
+         "3. Khả năng ngăn ngừa rủi ro nguy hiểm",
+         "4. Khả năng duy trì các biện pháp kiểm soát bảo mật"
+        ],
+        "en": [
+         "1. The ability to explain decisions",
+         "2. The ability to autonomously adapt after deployment",
+         "3. The ability to prevent hazards",
+         "4. The ability to maintain security controls"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô tả tính minh bạch/khả năng giải thích.",
+         "Đúng! Khả năng thích ứng chức năng là năng lực của một hệ thống tự học để điều chỉnh hành vi và tham số khi dữ liệu vận hành thay đổi sau khi triển khai.",
+         "Sai! Mô tả an toàn/khả năng can thiệp.",
+         "Sai! Mô tả bảo mật."
+        ],
+        "en": [
+         "Incorrect! Describes transparency/explainability.",
+         "Correct! Functional adaptability refers to a self-learning system's capacity to adjust its behavior and parameters in response to changing operational data post-deployment.",
+         "Incorrect! Describes safety/intervenability.",
+         "Incorrect! Describes security."
+        ]
+       }
+      },
+      {
+       "id": "177",
+       "question": {
+        "vi": "Đặc tính nào tập trung vào việc duy trì hiệu năng khi gặp đầu vào thiên lệch, đối kháng hoặc không hợp lệ?",
+        "en": "Which characteristic focuses on maintaining performance despite biased, adversarial, or invalid inputs?"
+       },
+       "options": {
+        "vi": [
+         "1. Tính minh bạch",
+         "2. Tính bền vững của AI (AI Robustness)",
+         "3. Khả năng can thiệp (Intervenability)",
+         "4. Mức độ hài lòng"
+        ],
+        "en": [
+         "1. Transparency",
+         "2. AI Robustness",
+         "3. Intervenability",
+         "4. Satisfaction"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Liên quan đến khả năng diễn giải.",
+         "Đúng! Tính bền vững của AI đo lường khả năng chống chịu và duy trì hiệu năng chức năng đúng đắn khi hệ thống gặp đầu vào nhiễu, thiên lệch, đối kháng hoặc nằm ngoài phân phối.",
+         "Sai! Liên quan đến việc dừng hoặc ghi đè hệ thống.",
+         "Sai! Không phải đặc tính chất lượng cốt lõi của AI theo ISTQB."
+        ],
+        "en": [
+         "Incorrect! Relates to interpretability.",
+         "Correct! AI robustness measures a system's resilience and ability to maintain correct functional performance when subjected to noisy, biased, adversarial, or out-of-distribution inputs.",
+         "Incorrect! Relates to stopping or overriding the system.",
+         "Incorrect! Not a core ISTQB AI quality characteristic."
+        ]
+       }
+      },
+      {
+       "id": "178",
+       "question": {
+        "vi": "Điều gì phân biệt Intervenability với User Controllability?",
+        "en": "What distinguishes Intervenability from User Controllability?"
+       },
+       "options": {
+        "vi": [
+         "1. Intervenability liên quan đến triển khai",
+         "2. Intervenability tập trung vào ngăn ngừa tác hại hoặc rủi ro nguy hiểm",
+         "3. Intervenability chỉ áp dụng cho hệ thống đám mây",
+         "4. Không có sự khác biệt"
+        ],
+        "en": [
+         "1. Intervenability relates to deployment",
+         "2. Intervenability focuses on preventing harm or hazards",
+         "3. Intervenability applies only to cloud systems",
+         "4. There is no difference"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Không liên quan.",
+         "Đúng! Trong khi user controllability bao quát tương tác thông thường, intervenability nhấn mạnh cụ thể khả năng con người tạm dừng, ghi đè hoặc dừng hệ thống để ngăn ngừa nguy hiểm hoặc sự cố an toàn.",
+         "Sai! Cũng áp dụng cho hệ thống biên và hệ thống tự hành.",
+         "Sai! Hai khái niệm có các sắc thái khác nhau trong tiêu chuẩn an toàn."
+        ],
+        "en": [
+         "Incorrect! Unrelated.",
+         "Correct! While user controllability covers general interaction, intervenability specifically emphasizes the ability of humans to interrupt, override, or halt the system to prevent hazards or safety failures.",
+         "Incorrect! Applies to edge/autonomous systems as well.",
+         "Incorrect! They have distinct nuances in safety standards."
+        ]
+       }
+      },
+      {
+       "id": "179",
+       "question": {
+        "vi": "Thách thức an toàn nào phát sinh vì các yêu cầu của AI thường được học ngầm từ dữ liệu huấn luyện?",
+        "en": "Which safety challenge arises because AI requirements are often learned implicitly through training data?"
+       },
+       "options": {
+        "vi": [
+         "1. Tự học (self-learning)",
+         "2. Khả năng giải thích",
+         "3. Đặc tả (Specifications)",
+         "4. Tính không xác định (non-determinism)"
+        ],
+        "en": [
+         "1. Self-learning",
+         "2. Explainability",
+         "3. Specifications",
+         "4. Non-determinism"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Liên quan đến việc thích ứng sau triển khai.",
+         "Sai! Liên quan đến việc diễn giải mô hình hộp đen.",
+         "Đúng! Thách thức ‘specification gaming’ hay đặc tả không đầy đủ xuất hiện vì yêu cầu trong AI được suy ra ngầm từ dữ liệu huấn luyện thay vì được mã hóa tường minh, dẫn đến hành vi không mong đợi.",
+         "Sai! Liên quan đến kết quả thực thi thay đổi."
+        ],
+        "en": [
+         "Incorrect! Relates to post-deployment adaptation.",
+         "Incorrect! Relates to black-box interpretation.",
+         "Correct! The 'specification gaming' or incomplete specification challenge occurs because requirements in AI are derived implicitly from training data rather than explicitly coded, leading to unexpected behaviors.",
+         "Incorrect! Relates to varying execution outputs."
+        ]
+       }
+      },
+      {
+       "id": "180",
+       "question": {
+        "vi": "Vì sao tự học (self-learning) đặt ra thách thức về an toàn?",
+        "en": "Why does self-learning present a safety challenge?"
+       },
+       "options": {
+        "vi": [
+         "1. Nó làm giảm tính minh bạch",
+         "2. Nó làm giảm hiệu năng phần cứng",
+         "3. Hành vi hệ thống có thể trôi dạt khỏi hành vi đã được kiểm thử ban đầu",
+         "4. Nó loại bỏ sự giám sát của con người"
+        ],
+        "en": [
+         "1. It reduces transparency",
+         "2. It causes lower hardware performance",
+         "3. The system behaviour may drift away from the originally tested behaviour",
+         "4. It eliminates human oversight"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Là mối quan tâm thứ yếu so với sự trôi dạt hành vi.",
+         "Sai! Không liên quan đến phần cứng.",
+         "Đúng! Vì hệ thống tự học liên tục cập nhật mô hình nội tại từ dữ liệu thực, hành vi vận hành có thể thay đổi và trôi dạt khỏi những gì đã được xác thực trong giai đoạn kiểm thử trước triển khai.",
+         "Sai! Việc giám sát vẫn có thể được duy trì."
+        ],
+        "en": [
+         "Incorrect! Secondary concern compared to behavioral drift.",
+         "Incorrect! Unrelated to hardware.",
+         "Correct! Because self-learning systems continually update their internal models from live data, their operational behavior can evolve and drift away from what was initially validated during pre-deployment testing.",
+         "Incorrect! Oversight can be maintained."
+        ]
+       }
+      },
+      {
+       "id": "181",
+       "question": {
+        "vi": "LIME chủ yếu được dùng để làm gì?",
+        "en": "What is LIME primarily used for?"
+       },
+       "options": {
+        "vi": [
+         "1. Nén dữ liệu",
+         "2. Huấn luyện phân tán",
+         "3. Trí tuệ nhân tạo có khả năng giải thích (Explainable AI)",
+         "4. Triển khai mô hình"
+        ],
+        "en": [
+         "1. Data compression",
+         "2. Distributed training",
+         "3. Explainable AI",
+         "4. Model deployment"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Không liên quan.",
+         "Sai! Được xử lý bởi các framework như Horovod hoặc PyTorch DDP.",
+         "Đúng! Local Interpretable Model-agnostic Explanations (LIME) là kỹ thuật phổ biến trong Explainable AI (XAI), dùng để giải thích từng dự đoán riêng lẻ của mô hình hộp đen.",
+         "Sai! Được xử lý bởi các công cụ phục vụ mô hình (ví dụ Triton, TorchServe)."
+        ],
+        "en": [
+         "Incorrect! Unrelated.",
+         "Incorrect! Handled by frameworks like Horovod or PyTorch DDP.",
+         "Correct! Local Interpretable Model-agnostic Explanations (LIME) is a popular technique used in Explainable AI (XAI) to explain individual black-box model predictions.",
+         "Incorrect! Handled by serving tools (e.g., Triton, TorchServe)."
+        ]
+       }
+      },
+      {
+       "id": "182",
+       "question": {
+        "vi": "Một yêu cầu quy định rằng người vận hành máy bay không người lái tự hành phải có thể chuyển sang điều khiển thủ công trong vòng 0,5 giây sau khi nhận cảnh báo. Yêu cầu này chủ yếu đề cập đến đặc tính chất lượng nào?",
+        "en": "A requirement states that an autonomous drone operator must be able to assume manual control within 0.5 seconds after receiving an alert. Which quality characteristic does this requirement primarily address?"
+       },
+       "options": {
+        "vi": [
+         "1. Tính bền vững của AI (AI Robustness)",
+         "2. Tính minh bạch",
+         "3. Khả năng kiểm soát của người dùng (User Controllability)",
+         "4. Khả năng thích ứng chức năng"
+        ],
+        "en": [
+         "1. AI Robustness",
+         "2. Transparency",
+         "3. User Controllability",
+         "4. Functional Adaptability"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Liên quan đến khả năng chống chịu nhiễu loạn.",
+         "Sai! Liên quan đến sự rõ ràng trong vận hành.",
+         "Đúng! Cho phép người vận hành chuyển sang điều khiển thủ công trực tiếp đáp ứng yêu cầu về khả năng kiểm soát của người dùng và ghi đè hệ thống.",
+         "Sai! Liên quan đến học tự động."
+        ],
+        "en": [
+         "Incorrect! Relates to disturbance resilience.",
+         "Incorrect! Relates to clarity of operation.",
+         "Correct! Allowing a human operator to take over manual control directly addresses user controllability and override requirements.",
+         "Incorrect! Relates to self-learning."
+        ]
+       }
+      },
+      {
+       "id": "183",
+       "question": {
+        "vi": "Một hệ thống AI phải tiếp tục hoạt động và chuyển sang chế độ tiết kiệm năng lượng khi nhiệt độ vượt 85°C, thay vì tắt máy. Đặc tính chất lượng nào đang được đánh giá?",
+        "en": "An AI system must continue operating and switch to a reduced-power mode when its temperature exceeds 85°C instead of shutting down. Which quality characteristic is being evaluated?"
+       },
+       "options": {
+        "vi": [
+         "1. Khả năng can thiệp (Intervenability)",
+         "2. Tính bền vững của AI (AI Robustness)",
+         "3. Tính minh bạch",
+         "4. An toàn (Safety)"
+        ],
+        "en": [
+         "1. Intervenability",
+         "2. AI Robustness",
+         "3. Transparency",
+         "4. Safety"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Khả năng can thiệp liên quan đến việc con người ghi đè, trong khi cơ chế chuyển chế độ theo nhiệt độ là khả năng chống chịu tự động của hệ thống.",
+         "Đúng! Duy trì hoạt động cốt lõi trong điều kiện môi trường khắc nghiệt (như nhiệt độ cao) thể hiện tính bền vững và khả năng chịu lỗi.",
+         "Sai! Không liên quan.",
+         "Sai! Dù an toàn được hỗ trợ, tính bền vững là đặc tính kỹ thuật chính bao quát các trạng thái vận hành bất lợi."
+        ],
+        "en": [
+         "Incorrect! Intervenability involves human override, whereas thermal fallback is an automated system resilience measure.",
+         "Correct! Maintaining core operation under extreme environmental conditions (like high temperature) demonstrates robustness and fault tolerance.",
+         "Incorrect! Unrelated.",
+         "Incorrect! While safety is supported, robustness is the primary technical characteristic covering adverse operational states."
+        ]
+       }
+      },
+      {
+       "id": "184",
+       "question": {
+        "vi": "Một chatbot không được tạo nội dung thù ghét, bạo lực hoặc hướng dẫn tự gây hại, và phải đạt ít nhất 95% trong kiểm thử red-team. Đặc tính chất lượng nào liên quan nhất?",
+        "en": "A chatbot must not generate hate speech, violent content, or self-harm instructions and must achieve at least 95% in red-team testing. Which quality characteristic is most relevant?"
+       },
+       "options": {
+        "vi": [
+         "1. Tính đúng đắn chức năng của AI",
+         "2. Khả năng kiểm soát của người dùng",
+         "3. Giảm thiểu rủi ro xã hội và đạo đức",
+         "4. Khả năng thích ứng chức năng"
+        ],
+        "en": [
+         "1. AI Functional Correctness",
+         "2. User Controllability",
+         "3. Societal and Ethical Risk Mitigation",
+         "4. Functional Adaptability"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Là độ chính xác tác vụ chung, không phải ranh giới đạo đức.",
+         "Sai! Không liên quan đến lọc nội dung an toàn.",
+         "Đúng! Ngăn chặn đầu ra có hại như thù ghét và bạo lực thông qua red-teaming trực tiếp giải quyết việc giảm thiểu rủi ro xã hội và đạo đức.",
+         "Sai! Không liên quan."
+        ],
+        "en": [
+         "Incorrect! General task accuracy rather than ethical boundaries.",
+         "Incorrect! Unrelated to content safety filtering.",
+         "Correct! Preventing harmful outputs like hate speech and violence through red-teaming directly addresses societal and ethical risk mitigation.",
+         "Incorrect! Unrelated."
+        ]
+       }
+      },
+      {
+       "id": "185",
+       "question": {
+        "vi": "Một yêu cầu quy định rằng mô hình dự đoán đã triển khai phải cung cấp số phiên bản và tài liệu qua một API endpoint. Đặc tính chất lượng nào được đề cập chủ yếu?",
+        "en": "A requirement states that a deployed prediction model must expose its version number and documentation through an API endpoint. Which quality characteristic is primarily addressed?"
+       },
+       "options": {
+        "vi": [
+         "1. Tính minh bạch",
+         "2. Tính bền vững của AI (AI Robustness)",
+         "3. Khả năng can thiệp (Intervenability)",
+         "4. An toàn (Safety)"
+        ],
+        "en": [
+         "1. Transparency",
+         "2. AI Robustness",
+         "3. Intervenability",
+         "4. Safety"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Việc công bố metadata, phiên bản và tài liệu đảm bảo tính minh bạch và khả năng truy vết đối với mô hình đang thực thi.",
+         "Sai! Liên quan đến nhiễu loạn đầu vào.",
+         "Sai! Liên quan đến việc con người ghi đè.",
+         "Sai! Liên quan đến phòng ngừa rủi ro nguy hiểm."
+        ],
+        "en": [
+         "Correct! Exposing metadata, versioning, and documentation ensures transparency and traceability regarding the model being executed.",
+         "Incorrect! Relates to input disturbances.",
+         "Incorrect! Relates to human overrides.",
+         "Incorrect! Relates to hazard prevention."
+        ]
+       }
+      },
+      {
+       "id": "186",
+       "question": {
+        "vi": "Một hệ thống nhận dạng hình ảnh phải đạt độ chính xác ít nhất 95%. Đây là ví dụ về tiêu chí chấp nhận cho:",
+        "en": "An image recognition system must achieve at least 95% accuracy. This is an example of acceptance criteria for:"
+       },
+       "options": {
+        "vi": [
+         "1. Tính bền vững của AI (AI Robustness)",
+         "2. Tính đúng đắn chức năng của AI",
+         "3. Tính minh bạch",
+         "4. Khả năng kiểm soát của người dùng"
+        ],
+        "en": [
+         "1. AI Robustness",
+         "2. AI Functional Correctness",
+         "3. Transparency",
+         "4. User Controllability"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tính bền vững đo khả năng chống chịu nhiễu/tấn công.",
+         "Đúng! Đặt ngưỡng độ chính xác mục tiêu (ví dụ 95%) là tiêu chí chấp nhận tiêu chuẩn cho tính đúng đắn và hiệu năng chức năng của AI.",
+         "Sai! Liên quan đến khả năng giải thích.",
+         "Sai! Liên quan đến việc ghi đè của người dùng."
+        ],
+        "en": [
+         "Incorrect! Robustness measures resilience to noise/attacks.",
+         "Correct! Specifying a target accuracy threshold (e.g., 95%) is the standard acceptance criterion for AI functional performance and correctness.",
+         "Incorrect! Relates to explainability.",
+         "Incorrect! Relates to user overrides."
+        ]
+       }
+      },
+      {
+       "id": "187",
+       "question": {
+        "vi": "Theo ISO/IEC 25059, đặc tính chất lượng nào được định nghĩa là một sub-characteristic mới của RELIABILITY (độ tin cậy), cho phép hệ thống dựa trên AI duy trì mức đúng đắn chức năng bất chấp đầu vào không hợp lệ, điều kiện môi trường bất lợi hoặc sử dụng sai của người vận hành?",
+        "en": "According to ISO/IEC 25059, which quality characteristic is defined as a new sub-characteristic of RELIABILITY that enables an AI-based system to maintain its level of functional correctness despite the presence of invalid inputs, adverse environmental conditions, or operator misuse?"
+       },
+       "options": {
+        "vi": [
+         "A. Khả năng thích ứng chức năng",
+         "B. Tính bền vững của AI (AI robustness)",
+         "C. Khả năng can thiệp (Intervenability)",
+         "D. Khả năng kiểm soát của người dùng"
+        ],
+        "en": [
+         "A. Functional adaptability",
+         "B. AI robustness",
+         "C. Intervenability",
+         "D. User controllability"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! *Khả năng thích ứng chức năng* là sub-characteristic của *Functional Suitability* (không phải Reliability), đề cập đến khả năng hệ thống tự thích ứng hành vi với thay đổi của môi trường vận hành sau triển khai.",
+         "Đúng! ISO/IEC 25059 định nghĩa **tính bền vững của AI** là sub-characteristic của *Reliability*. Đặc tính này đo khả năng duy trì tính đúng đắn chức năng của AI bất kể điều kiện bất lợi, đầu vào nhiễu, nhiễu loạn đối kháng hoặc sử dụng sai.",
+         "Sai! *Khả năng can thiệp* là sub-characteristic của *Security* (không phải Reliability), đề cập đến mức độ người vận hành có thể can thiệp kịp thời nhằm ngăn ngừa tác hại hoặc nguy hiểm.",
+         "Sai! *Khả năng kiểm soát của người dùng* là sub-characteristic của *Interaction Capability* (thay thế cho Usability), cho phép con người hoặc tác nhân bên ngoài can thiệp vào hoạt động bình thường của hệ thống."
+        ],
+        "en": [
+         "Incorrect! * *unctional adaptability* is a sub-characteristic of *Functional Suitability* (not Reliability) and refers to the system’s ability to autonomously adapt its behavior to changes in its operational environment after deployment. ",
+         "Correct! ISO/IEC 25059 defines **AI robustness** as a sub-characteristic of *Reliability*. It specifically measures the system’s ability to maintain its AI functional correctness regardless of adverse conditions, noisy inputs, adversarial perturbations, or operator misuse.",
+         "Incorrect! *Intervenability* is a sub-characteristic of *Security* (not Reliability) and refers to the degree to which an operator can intervene in a timely manner specifically to prevent harm or hazard.",
+         "Incorrect! *User controllability* is a sub-characteristic of *Interaction Capability* (which replaced Usability) and allows a human or external agent to intervene in normal system functioning"
+        ]
+       }
+      },
+      {
+       "id": "188",
+       "question": {
+        "vi": "Một đánh đổi chính khi sử dụng Application-Specific Integrated Circuits (ASIC) trong triển khai AI là gì?",
+        "en": "What is a primary trade-off associated with using Application-Specific Integrated Circuits (ASICs) in AI deployments?"
+       },
+       "options": {
+        "vi": [
+         "A. Chúng kết hợp mô thần kinh sinh học với chip silicon von Neumann truyền thống.",
+         "B. Chúng cho hiệu năng tối ưu và tiết kiệm năng lượng cho tác vụ chuyên dụng nhưng thiếu tính linh hoạt đa dụng.",
+         "C. Chúng yêu cầu cập nhật mã nguồn thủ công liên tục để thay đổi trọng số đã học sau triển khai.",
+         "D. Chúng chuyển các mạng nơ-ron sâu thành các hệ chuyên gia tĩnh dựa trên luật."
+        ],
+        "en": [
+         "A. They combine biological nerve tissue with traditional von Neumann silicon chips.",
+         "B. They offer optimized performance and energy efficiency for dedicated tasks but lack general-purpose flexibility.",
+         "C. They require continuous manual source code updates to alter learned weights post-deployment.",
+         "D. They convert deep neural networks into static, rule-based expert systems."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "ASIC hoàn toàn là chip silicon tổng hợp và không chứa mô sinh học. Kiến trúc mô phỏng nơ-ron sinh học lấy cảm hứng từ não bộ thuộc về bộ xử lý neuromorphic.",
+         "Đúng! ASIC là mạch tích hợp silicon được thiết kế riêng cho các phép toán học máy cụ thể (như nhân ma trận). Dù đạt tốc độ thực thi cao và tiêu thụ điện năng thấp, chúng khó thích ứng khi kiến trúc thuật toán thay đổi do thiếu tính linh hoạt đa dụng.",
+         "Việc lựa chọn phần cứng không quyết định việc phải cập nhật mã thủ công để điều chỉnh trọng số; trọng số được cập nhật thông qua huấn luyện lại mô hình.",
+         "ASIC thực thi các phép tính tensor của ML và không chuyển đổi mạng nơ-ron thành hệ chuyên gia dựa trên luật mệnh lệnh."
+        ],
+        "en": [
+         "ASICs are entirely synthetic silicon chips and contain no biological tissue. Brain-inspired architectures that mimic biological neurons are Neuromorphic Processors.",
+         "Correct! ASICs are silicon integrated circuits custom-built for specific machine learning operations (such as matrix multiplication). While they achieve high execution speed and low power consumption, they cannot easily adapt if underlying algorithm architectures change, lacking general-purpose flexibility.",
+         "Hardware selection does not dictate manual code updates for weight adjustments; weights are updated through model retraining.",
+         "ASICs execute ML tensor computations and do not convert neural networks into imperative rule-based expert systems."
+        ]
+       }
+      },
+      {
+       "id": "189",
+       "question": {
+        "vi": "Một hệ thống robot công nghiệp tự động có giao thức ghi đè khẩn cấp cho phép giám sát viên dừng robot trong vòng 0,5 giây nếu nó vi phạm vùng an toàn vật lý, nhằm ngăn ngừa thương tích cho con người. Theo ISO/IEC 25059, yêu cầu này thể hiện đặc tính chất lượng nào TỐT NHẤT?",
+        "en": "An automated industrial robot system includes an emergency override protocol that allows a supervisor to halt the robot within 0.5 seconds if it breaches its physical safety zone to prevent human injury. Under ISO/IEC 25059, which quality characteristic does this requirement BEST represent?"
+       },
+       "options": {
+        "vi": [
+         "A. Khả năng kiểm soát của người dùng thuộc Interaction Capability",
+         "B. Khả năng can thiệp (Intervenability) thuộc Security",
+         "C. Khả năng thích ứng chức năng thuộc Functional Suitability",
+         "D. Tính minh bạch thuộc Quality in Use"
+        ],
+        "en": [
+         "A. User controllability under Interaction Capability",
+         "B. Intervenability under Security",
+         "C. Functional adaptability under Functional Suitability",
+         "D. Transparency under Quality in Use"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Khả năng kiểm soát của người dùng thuộc Interaction Capability (Product Quality) và đề cập đến việc ghi đè thủ công thông thường đối với hoạt động bình thường của hệ thống, trong khi can thiệp khẩn cấp để ngăn ngừa thương tích vật lý thuộc Intervenability (Security).",
+         "Đúng! Khả năng can thiệp là sub-characteristic của Security theo ISO/IEC 25059, được định nghĩa là mức độ người vận hành có thể can thiệp kịp thời nhằm ngăn ngừa tác hại hoặc nguy hiểm.",
+         "Sai! Khả năng thích ứng chức năng đo lường năng lực của hệ thống AI tự động cập nhật hành vi khi môi trường vận hành thay đổi.",
+         "Sai! Tính minh bạch đo mức độ thông tin phù hợp về hệ thống AI (nguồn gốc dữ liệu, phiên bản mô hình) được truyền đạt đến các bên liên quan."
+        ],
+        "en": [
+         "Incorrect! User controllability falls under Interaction Capability (Product Quality) and addresses routine manual overrides of normal system operations, whereas emergency interventions to prevent physical harm fall under Intervenability (Security).",
+         "Correct!. Intervenability is a sub-characteristic of Security under ISO/IEC 25059, defined as the degree to which an operator can intervene in a timely manner specifically to prevent harm or hazard.",
+         "Inccorect! Functional adaptability measures the AI system's capability to autonomously update its behavior when operational environments change.",
+         "Inccorect! Transparency measures the degree to which appropriate information about the AI system (data provenance, model versions) is communicated to stakeholders."
+        ]
+       }
+      },
+      {
+       "id": "190",
+       "question": {
+        "vi": "Một đội QA đang kiểm thử mô hình chuyển giọng nói thành văn bản dựa trên AI, trong đó không có bản chép chuẩn (ground truth) cho âm thanh nền nhiễu. Đội kiểm tra rằng khi tiếng ồn nền giảm, độ chính xác phiên âm phải tăng hoặc giữ nguyên, nhưng không bao giờ giảm. Kỹ thuật kiểm thử nào đang được áp dụng?",
+        "en": "A QA team is testing a speech-to-text AI model where ground-truth transcriptions are unavailable for noisy background audio. The team verifies that when background noise is reduced, output transcription accuracy must improve or remain equal, but never degrade. Which testing technique is being applied?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử back-to-back sử dụng pseudo-oracle",
+         "B. Kiểm thử biến hình (metamorphic testing) sử dụng quan hệ đơn điệu (Monotonicity)",
+         "C. Phân tích tác động không đồng đều (Disparate Impact Analysis) sử dụng thuộc tính phản thực (counterfactual)",
+         "D. Kiểm thử A/B trong production"
+        ],
+        "en": [
+         "A. Back-to-Back Testing using a pseudo-oracle",
+         "B. Metamorphic Testing using a Monotonicity relation",
+         "C. Disparate Impact Analysis using counterfactual attributes",
+         "D. A/B Testing in production"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Kiểm thử back-to-back so sánh trực tiếp đầu ra của SUT với một cài đặt tham chiếu độc lập (pseudo-oracle).",
+         "Kiểm thử biến hình (MT) đánh giá các quan hệ biến hình (metamorphic relation) giữa ca kiểm thử nguồn và ca kiểm thử theo sau khi không có test oracle chính xác. Kỳ vọng độ chính xác giữ nguyên hoặc tăng (không bao giờ giảm) khi chất lượng đầu vào được cải thiện là một quan hệ biến hình kiểu đơn điệu (Monotonicity).",
+         "Phân tích tác động không đồng đều kiểm tra tính công bằng và thiên lệch bằng cách hoán đổi các thuộc tính nhân khẩu học nhạy cảm.",
+         "Kiểm thử A/B so sánh lưu lượng khách hàng thực giữa hai biến thể mô hình để đánh giá các chỉ số hiệu năng kinh doanh."
+        ],
+        "en": [
+         "Back-to-Back testing compares SUT outputs directly against an independent reference implementation (pseudo-oracle).",
+         "Metamorphic Testing (MT) evaluates relational properties (Metamorphic Relations) between source and follow-up test cases when an exact test oracle is unavailable. Expecting accuracy to stay equal or improve (never degrade) upon input quality enhancement is a Monotonicity Metamorphic Relation.",
+         "Disparate Impact Analysis tests for fairness and bias by swapping sensitive demographic attributes.",
+         "A/B testing compares live customer traffic across two operational model variants to evaluate business performance metrics."
+        ]
+       }
+      },
+      {
+       "id": "191",
+       "question": {
+        "vi": "Một nhóm kiểm thử đánh giá hệ thống chấm điểm tín dụng dựa trên AI về khả năng thiên lệch giới tính. Họ tạo hai hồ sơ ứng viên giống hệt nhau, chỉ khác nhau ở thuộc tính giới tính (từ nam sang nữ), rồi phân tích xem điểm dự đoán có khác biệt đáng kể hay không. Kỹ thuật nào đang được thực hiện?",
+        "en": "A testing team evaluates an AI credit scoring system for potential gender bias. They create two identical applicant profiles, differing only by changing the gender attribute from male to female, and analyze whether prediction scores vary significantly. Which technique is being executed?"
+       },
+       "options": {
+        "vi": [
+         "A. Phân tích tác động không đồng đều (Disparate Impact Analysis) sử dụng thuộc tính phản thực (counterfactual)",
+         "B. Kiểm thử tính đại diện của dữ liệu sử dụng kiểm định Kolmogorov-Smirnov",
+         "C. Kiểm thử chuyển đổi mô hình sử dụng lượng tử hóa",
+         "D. Kiểm thử đối kháng hộp đen sử dụng mô hình thay thế (surrogate)"
+        ],
+        "en": [
+         "A. Disparate Impact Analysis using counterfactual attributes",
+         "B. Data Representativeness Testing using the Kolmogorov-Smirnov test",
+         "C. Model Conversion Testing using quantization",
+         "D. Black-box Adversarial Testing using surrogate models"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Phân tích tác động không đồng đều phát hiện thiên lệch của hệ thống bằng cách xác định các thuộc tính nhạy cảm, tạo ca kiểm thử phản thực (hoán đổi giá trị nhạy cảm như giới tính hoặc chủng tộc trong khi giữ nguyên các biến khác) và đánh giá sự khác biệt của đầu ra.",
+         "Kiểm định Kolmogorov-Smirnov so sánh phân phối các đặc trưng liên tục giữa tập mẫu và hồ sơ vận hành trong kiểm thử tính đại diện của dữ liệu.",
+         "Kiểm thử chuyển đổi mô hình kiểm tra việc giữ độ chính xác và độ trễ sau khi chuyển mô hình sang định dạng triển khai đích (ví dụ ONNX, lượng tử hóa 4-bit).",
+         "Kiểm thử đối kháng hộp đen tạo ra các nhiễu loạn đầu vào khó nhận thấy để gây ra phân loại sai."
+        ],
+        "en": [
+         "Disparate Impact Analysis detects system bias by identifying sensitive attributes, generating counterfactual test cases (swapping sensitive values like gender or race while holding other variables constant), and evaluating output disparities.",
+         "Kolmogorov-Smirnov testing compares continuous feature distributions between sample datasets and operational profiles during representativeness testing.",
+         "Model conversion testing verifies accuracy retention and latency after converting models into target deployment formats (e.g., ONNX, 4-bit quantization).",
+         "Black-box adversarial testing generates imperceptible input perturbations to trigger misclassifications."
+        ]
+       }
+      },
+      {
+       "id": "192",
+       "question": {
+        "vi": "Một đội QA cần kiểm thử mô hình phân loại hình ảnh có kiến trúc và tham số nội bộ bị ẩn (truy cập hộp đen). Họ nên khai thác thuộc tính hoặc kỹ thuật nào để tạo đầu vào kiểm thử đối kháng hiệu quả?",
+        "en": "A QA team needs to test an image classification model whose internal architecture and parameters are hidden (black-box access). Which property or technique should they leverage to craft effective adversarial test inputs?"
+       },
+       "options": {
+        "vi": [
+         "A. Phân tích tác động không đồng đều (Disparate Impact Analysis) sử dụng thuộc tính phản thực (counterfactual)",
+         "B. Thuộc tính chuyển giao (transferability) sử dụng mô hình thay thế hộp trắng (white-box surrogate)",
+         "C. Local Interpretable Model-agnostic Explanations (LIME)",
+         "D. Đồng thuận giữa người gán nhãn (Inter-Annotator Agreement) sử dụng hệ số Cohen's Kappa"
+        ],
+        "en": [
+         "A. Disparate Impact Analysis using counterfactual attributes",
+         "B. Transferability property using a white-box surrogate model",
+         "C. Local Interpretable Model-agnostic Explanations (LIME)",
+         "D. Inter-Annotator Agreement using Cohen's Kappa"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Phân tích tác động không đồng đều đo lường tính công bằng và thiên lệch nhân khẩu học, chứ không đo khả năng chống chịu đối kháng trước nhiễu hình ảnh.",
+         "Thuộc tính chuyển giao nêu rằng các ví dụ đối kháng được tạo ra trên một mô hình thay thế hộp trắng hoàn toàn truy cập được thường đánh lừa thành công một mô hình hộp đen độc lập được huấn luyện trên tác vụ tương tự.",
+         "LIME cung cấp khả năng giải thích hậu kỳ, cục bộ cho dự đoán của mô hình hộp đen; nó không tạo ra đầu vào kiểm thử đối kháng.",
+         "Cohen's Kappa đo lường độ đồng thuận giữa người gán nhãn trong kiểm thử tính đúng đắn của nhãn."
+        ],
+        "en": [
+         "Disparate Impact Analysis measures demographic fairness and bias, not adversarial robustness against image perturbations.",
+         "The transferability property states that adversarial examples generated against a fully accessible white-box surrogate model often transfer successfully to fool an independent black-box target model trained on similar tasks.",
+         "LIME provides local post-hoc explainability for black-box predictions; it does not generate adversarial test inputs.",
+         "Cohen's Kappa measures Inter-Annotator Agreement during label correctness testing."
+        ]
+       }
+      },
+      {
+       "id": "193",
+       "question": {
+        "vi": "Một công ty phần mềm tài chính muốn kiểm thử mô hình phát hiện gian lận mới cập nhật với các giao dịch thực tế của khách hàng theo thời gian thực. Tuy nhiên, quy định tuân thủ nghiêm ngặt yêu cầu rằng dự đoán chưa được xác thực KHÔNG ĐƯỢC trả về cho khách hàng thực. Chiến lược kiểm thử triển khai nào PHÙ HỢP NHẤT?",
+        "en": "A financial software company wants to test a newly updated fraud detection model against real-time live customer transactions. However, strict compliance regulations state that unverified model predictions MUST NOT be returned to live customers. Which deployment testing strategy is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử Canary",
+         "B. Kiểm thử Shadow",
+         "C. Kiểm thử Rollback",
+         "D. Kiểm thử khả năng cài đặt (Installability Testing)"
+        ],
+        "en": [
+         "A. Canary Testing",
+         "B. Shadow Testing",
+         "C. Rollback Testing",
+         "D. Installability Testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Kiểm thử canary thực sự trả về phản hồi của mô hình mới cho một nhóm nhỏ (ví dụ 5%) người dùng thực trong môi trường sản xuất.",
+         "Kiểm thử shadow định tuyến các yêu cầu sản xuất trực tiếp đến cả mô hình hiện tại và mô hình mới đồng thời theo thời gian thực, nhưng chỉ trả về kết quả của mô hình hiện tại cho người dùng. Nhờ vậy có thể đánh giá an toàn trên dữ liệu vận hành thực mà không gây rủi ro cho người dùng.",
+         "Kiểm thử rollback xác minh cơ chế khôi phục để quay lại an toàn trạng thái ổn định trước đó nếu việc triển khai thất bại.",
+         "Kiểm thử khả năng cài đặt xác minh phần mềm được cài đặt, cấu hình và gỡ bỏ đúng cách trên phần cứng đích."
+        ],
+        "en": [
+         "Canary testing actively returns the new model's responses to a small subset (e.g., 5%) of live production users.",
+         "Shadow testing routes live production requests to both the current and new models simultaneously in real time, but only returns the output of the current model to live users. This enables safe evaluation on live operational data with zero risk to users.",
+         "Rollback testing verifies recovery mechanisms to safely revert to a previous stable state if deployment fails.",
+         "Installability testing verifies that software installs, configures, and uninstalls correctly across target hardware."
+        ]
+       }
+      },
+      {
+       "id": "194",
+       "question": {
+        "vi": "Chọn HAI phát biểu ĐÚNG về tập dữ liệu huấn luyện, tập dữ liệu xác thực và tập dữ liệu kiểm thử trong học máy?",
+        "en": "Which TWO statements regarding Machine Learning training datasets, validation datasets, and test datasets are TRUE?"
+       },
+       "options": {
+        "vi": [
+         "A. Tập dữ liệu xác thực được thuật toán sử dụng trực tiếp để điều chỉnh trọng số nút trong quá trình lan truyền ngược (backpropagation).",
+         "B. Tập dữ liệu xác thực được dùng để đánh giá hiệu năng mô hình và điều chỉnh siêu tham số.",
+         "C. Tập dữ liệu kiểm thử giữ lại (holdout) phải hoàn toàn độc lập với huấn luyện và điều chỉnh siêu tham số để đánh giá cuối cùng không thiên lệch.",
+         "D. Tập dữ liệu kiểm thử giữ lại nên được gộp với dữ liệu huấn luyện trong cross-validation để tối đa hóa độ chính xác.",
+         "E. Siêu tham số của thuật toán được học tự động trong quá trình huấn luyện trên tập kiểm thử."
+        ],
+        "en": [
+         "A. The validation dataset is used directly by the algorithm to adjust node weights during backpropagation.",
+         "B. The validation dataset is used to evaluate model performance and tune hyperparameters.",
+         "C. The holdout test dataset must remain completely independent of training and hyperparameter tuning to provide an unbiased final evaluation.",
+         "D. The holdout test dataset should be merged with training data during cross-validation to maximize accuracy.",
+         "E. Algorithm hyperparameters are learned automatically during model training on the test set."
+        ]
+       },
+       "answers": [
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Chính tập dữ liệu huấn luyện (không phải tập xác thực) được thuật toán sử dụng trực tiếp để tối ưu trọng số và bias của nút.",
+         "Đúng! Trong cách chia dữ liệu ba phần chuẩn, tập xác thực được dùng để đánh giá trung gian và điều chỉnh siêu tham số, còn tập kiểm thử giữ lại độc lập chỉ dành riêng cho kiểm thử cuối cùng không thiên lệch.",
+         "Đúng!",
+         "Gộp dữ liệu kiểm thử giữ lại vào dữ liệu huấn luyện hoặc cross-validation gây rò rỉ dữ liệu (data leakage), dẫn đến các chỉ số bị đánh giá quá lạc quan.",
+         "Siêu tham số của thuật toán (ví dụ tốc độ học, số epoch) được cấu hình trước khi huấn luyện, còn tham số mô hình (trọng số/bias) được học trong quá trình huấn luyện."
+        ],
+        "en": [
+         "The training dataset (not the validation set) is used directly by the algorithm to optimize node weights and biases.",
+         "Correct! In standard 3-way data splitting, the validation set is used for intermediate evaluation and hyperparameter tuning, while the independent holdout test set is reserved exclusively for unbiased final testing.",
+         "Correct!",
+         "Merging holdout test data into training or cross-validation causes data leakage, resulting in optimistically biased metrics.",
+         "Algorithm hyperparameters (e.g., learning rate, epoch count) are configured prior to training, while model parameters (weights/biases) are learned during training."
+        ]
+       }
+      },
+      {
+       "id": "195",
+       "question": {
+        "vi": "Cặp ghép nào sau đây đúng giữa một sub-characteristic chất lượng theo ISO/IEC 25059 với đặc tính cha của nó trong khung ISO/IEC 25010 đã cập nhật?",
+        "en": "Which of the following correctly pairs an ISO/IEC 25059 quality sub-characteristic with its parent characteristic in the updated ISO/IEC 25010 framework?"
+       },
+       "options": {
+        "vi": [
+         "A. Functional adaptability là sub-characteristic của Performance Efficiency.",
+         "B. User controllability là sub-characteristic của Interaction Capability.",
+         "C. AI robustness là sub-characteristic của Maintainability.",
+         "D. Intervenability là sub-characteristic của Freedom from Risk."
+        ],
+        "en": [
+         "A. Functional adaptability is a sub-characteristic of Performance Efficiency.",
+         "B. User controllability is a sub-characteristic of Interaction Capability.",
+         "C. AI robustness is a sub-characteristic of Maintainability.",
+         "D. Intervenability is a sub-characteristic of Freedom from Risk."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Functional adaptability là sub-characteristic của Functional Suitability, không phải Performance Efficiency.",
+         "Đúng! Trong ISO/IEC 25059, User controllability (khả năng kiểm soát của người dùng) được bổ sung chính thức làm sub-characteristic mới của Interaction Capability (thuật ngữ thay thế Usability trong ISO/IEC 25010:2023).",
+         "Sai! AI robustness là sub-characteristic của Reliability, không phải Maintainability.",
+         "Sai! Intervenability là sub-characteristic của Security (Product Quality). Còn Societal and ethical risk mitigation (giảm thiểu rủi ro xã hội và đạo đức) mới là sub-characteristic thuộc Freedom from Risk (Quality in Use)."
+        ],
+        "en": [
+         "Incorect! *Functional adaptability* is a sub-characteristic of *Functional Suitability*, not Performance Efficiency",
+         "Correct! In ISO/IEC 25059, *User controllability* is explicitly added as a new sub-characteristic of *Interaction Capability* (the term replacing *Usability* in ISO/IEC 25010:2023)",
+         "Incorrect! *AI robustness* is a sub-characteristic of *Reliability*, not Maintainability.",
+         "Incorrect! *Intervenability* is a sub-characteristic of *Security* (Product Quality). *Societal and ethical risk mitigation* is the sub-characteristic that belongs to *Freedom from Risk* (Quality in Use)"
+        ]
+       }
+      },
+      {
+       "id": "196",
+       "question": {
+        "vi": "**Chọn HAI phát biểu ĐÚNG về “Transparency” (tính minh bạch) trong tiêu chuẩn ISO/IEC 25059?** *(Chọn 2 đáp án)*",
+        "en": "Which TWO of the following statements regarding \"Transparency\" in the ISO/IEC 25059 standard are TRUE?** *(Select 2 options)"
+       },
+       "options": {
+        "vi": [
+         "A. Transparency được xếp vào cả hai nhóm sub-characteristic: Product Quality và Quality in Use.",
+         "B. Transparency là sub-characteristic của Reliability, đảm bảo khả năng giải thích 100% về mặt toán học đối với mạng nơ-ron sâu.",
+         "C. Transparency được xếp dưới Interaction Capability (Product Quality) và Satisfaction (Quality in Use).",
+         "D. Transparency yêu cầu trọng số và bias bên trong của mô hình học sâu phải được đóng băng sau khi triển khai.",
+         "E. Transparency đo độ trễ thực thi phát sinh khi chạy các script giải thích LIME."
+        ],
+        "en": [
+         "A. Transparency is classified as both a Product Quality and a Quality in Use sub-characteristic.",
+         "B. Transparency is a sub-characteristic of Reliability that guarantees 100% mathematical explainability for deep neural networks.",
+         "C. Transparency is classified under Interaction Capability (Product Quality) and Satisfaction (Quality in Use).",
+         "D. Transparency requires that the internal weights and biases of deep learning models remain frozen post-deployment.",
+         "E. Transparency measures the execution latency added when running LIME explanation scripts"
+        ]
+       },
+       "answers": [
+        0,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! ISO/IEC 25059 đặt **Transparency** ở cả hai chiều chính: *Product Quality* và *Quality in Use*.",
+         "Sai! Transparency không phải sub-characteristic của Reliability, và cũng không đảm bảo khả năng giải thích 100% về mặt toán học đối với mạng nơ-ron hộp đen.",
+         "Đúng! Trong Product Quality, Transparency là sub-characteristic của **Interaction Capability**; trong Quality in Use, nó là sub-characteristic của **Satisfaction**.",
+         "Sai! Việc đóng băng trọng số mô tả một *hệ thống AI bị khóa*, chứ không phải Transparency.",
+         "Sai! Đo độ trễ do LIME gây ra liên quan đến *Performance Efficiency*, không phải định nghĩa của Transparency."
+        ],
+        "en": [
+         "Correct! ISO/IEC 25059 uniquely positions **Transparency** across both main dimensions: *Product Quality* and *Quality in Use*",
+         "Incorrect! Transparency is not a sub-characteristic of Reliability, nor does it guarantee 100% mathematical explainability for black-box neural networks.",
+         "Correct! Under Product Quality, Transparency is a sub-characteristic of **Interaction Capability**; under Quality in Use, it is a sub-characteristic of **Satisfaction**.",
+         "Incorrect! Freezing weights describes a *locked AI-based system*, not Transparency.",
+         "Incorrect! Measuring latency caused by LIME relates to *Performance Efficiency*, not the definition of Transparency."
+        ]
+       }
+      },
+      {
+       "id": "197",
+       "question": {
+        "vi": "Một đội y tế triển khai Local Interpretable Model-agnostic Explanations (LIME) để cung cấp cho bác sĩ lâm sàng các minh họa trực quan về lý do của hệ thống phát hiện tổn thương bằng AI. Đánh đổi nào được syllabus ISTQB CT-AI nêu rõ đối với các công cụ Explainable AI (XAI) như vậy?",
+        "en": "A medical team implements Local Interpretable Model-agnostic Explanations (LIME) to provide clinicians with visual rationales for an AI lesion-detection system. Which trade-off is explicitly highlighted in the ISTQB CTAI syllabus regarding such Explainable AI (XAI) tools?"
+       },
+       "options": {
+        "vi": [
+         "A. Công cụ XAI chuyển đổi mô hình học sâu thành các nhị phân luật cố định, mang tính xác định.",
+         "B. Chi phí tính toán bổ sung để tạo ra các giải thích có thể làm ảnh hưởng đến hiệu năng tổng thể của hệ thống.",
+         "C. Công cụ XAI tự động loại bỏ tính không xác định trong các phép toán ma trận trên GPU.",
+         "D. Công cụ XAI vi phạm các yêu cầu tuân thủ EU AI Act đối với hệ thống rủi ro cao."
+        ],
+        "en": [
+         "A. XAI tools convert deep learning models into locked, deterministic rule binaries.",
+         "B. The extra computational overhead required to generate explanations may compromise overall system performance.",
+         "C. XAI tools automatically remove non-determinism from GPU-based matrix operations.",
+         "D. XAI tools violate the EU AI Act compliance mandates for high-risk systems."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! LIME là lớp giải thích hậu kỳ bên ngoài; nó không thay đổi hay chuyển đổi mạng nơ-ron thành nhị phân luật.",
+         "Đúng! Syllabus ISTQB CT-AI (mục 2.1.2) nêu rõ rằng dù các công cụ XAI như LIME cung cấp thông tin về quá trình ra quyết định của hệ thống AI, chúng tốn nhiều tính toán và **có thể ảnh hưởng đến hiệu năng hệ thống** (ví dụ làm tăng độ trễ phản hồi).",
+         "Sai! LIME không thay đổi thực thi song song trên GPU hay loại bỏ tính không xác định.",
+         "Sai! EU AI Act yêu cầu tính minh bạch và khả năng giải thích đối với hệ thống rủi ro cao; công cụ XAI giúp đáp ứng kỳ vọng pháp lý chứ không vi phạm."
+        ],
+        "en": [
+         "Inccorect! LIME is an external post-hoc explanation wrapper; it does not change or convert the underlying neural network into a rule binary",
+         "Correct! The ISTQB CTAI syllabus (Section 2.1.2) explicitly states that while XAI tools like LIME provide insights into an AI system's decision-making process, they are computationally intensive and **may compromise system performance** (e.g., adding response latency).",
+         "Incorect! LIME does not alter hardware/GPU parallel execution or eliminate non-determinism.",
+         "Incorect! The EU AI Act requires transparency and explainability for high-risk systems; XAI tools help fulfill regulatory expectations rather than violating them."
+        ]
+       }
+      },
+      {
+       "id": "198",
+       "question": {
+        "vi": "**Chọn HAI yếu tố làm cho việc đảm bảo hành vi chính xác trở nên khó khăn về bản chất trong các hệ thống AI liên quan đến an toàn?** *(Chọn 2 đáp án)*",
+        "en": "**Which TWO of the following factors make guaranteeing precise behavior inherently challenging in safety-related AI-based systems?** *(Select 2 options)*"
+       },
+       "options": {
+        "vi": [
+         "A. Tính không xác định gây ra bởi khởi tạo random seed hoặc các thay đổi nhỏ của đầu vào.",
+         "B. Cấu trúc mã nguồn tĩnh trong lập trình mệnh lệnh truyền thống.",
+         "C. Sự trôi dạt hành vi do tự học liên tục sau triển khai.",
+         "D. Tuân thủ chuẩn ISO 26262-6 đối với các thành phần phần cứng không phải AI.",
+         "E. Các đảm bảo độ chính xác 100% bắt buộc do framework học sâu cung cấp."
+        ],
+        "en": [
+         "A. Non-determinism caused by random seed initialization or minor input variations.",
+         "B. Static source code structure in conventional imperative programming.",
+         "C. Behavioral drift resulting from continuous post-deployment self-learning.",
+         "D. Standardized compliance with ISO 26262-6 in non-AI hardware components.",
+         "E. Mandatory 100% accuracy guarantees offered by deep learning frameworks."
+        ]
+       },
+       "answers": [
+        0,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Tính không xác định (do độ chính xác số thực, song song hóa GPU hoặc random seed) gây ra sự khác biệt đầu ra với đầu vào giống nhau hoặc chỉ thay đổi nhẹ.",
+         "Sai! Mã nguồn tĩnh thuộc về phần mềm truyền thống, nơi hành vi có thể dự đoán và xác định.",
+         "Đúng! Tự học làm thay đổi tham số mô hình động trong môi trường thực, đưa hệ thống ra khỏi trạng thái đã được kiểm thử.",
+         "Sai! Tuân thủ ISO 26262-6 cho các thành phần không phải AI giúp đơn giản hóa việc kiểm chứng an toàn truyền thống; đây không phải yếu tố gây khó lường của AI.",
+         "Sai! Mô hình học sâu có tính xác suất và không bao giờ có thể đảm bảo độ chính xác 100%."
+        ],
+        "en": [
+         "Correct! Non-determinism (from floating-point precision, GPU parallelism, or random seeds) causes output variations for identical or slightly modified inputs.",
+         "Inccorect! Static source code pertains to conventional software, where behavior is predictable and deterministic.",
+         "Correct! Self-learning changes model parameters dynamically in live environments, moving the system away from its tested state.",
+         "Inccorect! ISO 26262-6 compliance for non-AI components simplifies traditional safety verification; it is not an AI unpredictability factor.",
+         "Incorect! Deep learning models are probabilistic and can *never* guarantee 100% accuracy."
+        ]
+       }
+      },
+      {
+       "id": "199",
+       "question": {
+        "vi": "Tiêu chí chấp nhận (acceptance criteria) cho hệ thống dựa trên AI thường khác với hệ thống phần mềm truyền thống như thế nào?",
+        "en": "How do acceptance criteria for AI-based systems generally differ from those applied to conventional software systems?"
+       },
+       "options": {
+        "vi": [
+         "A. Tiêu chí chấp nhận của AI luôn là các phát biểu đạt/không đạt nhị phân dựa trên logic boolean cứng nhắc.",
+         "B. Tiêu chí chấp nhận của AI hoàn toàn định tính và không thể phát biểu bằng các con số.",
+         "C. Tiêu chí chấp nhận của AI thường mang tính thống kê, xác suất hoặc dựa trên ngưỡng do sự biến thiên vốn có của đầu ra.",
+         "D. Tiêu chí chấp nhận của AI chỉ áp dụng cho mức tiêu thụ điện năng của phần cứng chứ không phải đầu ra chức năng của mô hình."
+        ],
+        "en": [
+         "A. AI acceptance criteria are always binary pass/fail statements based on rigid boolean logic.",
+         "B. AI acceptance criteria are purely qualitative and cannot be stated using numerical figures.",
+         "C. AI acceptance criteria are frequently statistical, probabilistic, or threshold-based due to inherent output variability.",
+         "D. AI acceptance criteria apply only to hardware power consumption rather than functional model outputs."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Điều kiện đạt/không đạt nhị phân phù hợp với mã truyền thống xác định, nhưng không đánh giá công bằng hiệu năng xác suất của AI.",
+         "Sai! Các chỉ số AI có tính định lượng cao (ví dụ Precision, F1-score, ngưỡng độ trễ).",
+         "Đúng! Vì mô hình ML tạo ra đầu ra xác suất chứ không phải kết quả xác định, tiêu chí chấp nhận phải tính đến biên sai số chấp nhận được bằng các chỉ số thống kê, xác suất hoặc giới hạn ngưỡng (ví dụ Accuracy >= 95%, Recall >= 90%).",
+         "Sai! Tiêu chí chấp nhận áp dụng cho mọi đặc tính chất lượng sản phẩm và chất lượng khi sử dụng, không chỉ mức tiêu thụ điện năng của phần cứng."
+        ],
+        "en": [
+         "Inccorect! Binary pass/fail conditions work for deterministic conventional code, but fail to evaluate probabilistic AI performance fairly",
+         "Inccorect! AI metrics are highly quantitative (e.g., Precision, F1-score, latency thresholds).",
+         "Correct! Because ML models produce probabilistic outputs rather than deterministic results, acceptance criteria must accommodate acceptable error margins using statistical metrics, probabilities, or threshold limits (e.g., Accuracy >=95%, Recall >=90%).",
+         "Inccorect! Acceptance criteria apply across all product quality and quality in use characteristics, not just hardware power usage."
+        ]
+       }
+      },
+      {
+       "id": "200",
+       "question": {
+        "vi": "Chọn BA ví dụ HỢP LỆ về tiêu chí chấp nhận cho các đặc tính chất lượng riêng của AI được quy định trong ISO/IEC 25059?",
+        "en": "Which THREE of the following are VALID examples of acceptance criteria for AI-specific quality characteristics specified in ISO/IEC 25059?"
+       },
+       "options": {
+        "vi": [
+         "A. Mô hình nhận dạng hình ảnh phải đạt độ chính xác ít nhất 95% trên tập dữ liệu kiểm thử.** *(Tính đúng đắn chức năng của AI)",
+         "B. Hệ thống quản lý lưới điện phải cung cấp khoảng thời gian 30 giây để kỹ sư phủ quyết một hành động quan trọng do AI đề xuất trước khi thực thi.** *(Khả năng can thiệp)",
+         "C. Framework học sâu phải được biên dịch bằng các câu lệnh C++ mệnh lệnh mà không có phép nhân ma trận.",
+         "D. Hệ thống quản lý động cơ phải tự điều chỉnh tham số trong vòng 20 giây khi vượt qua một ngưỡng độ cao xác định.** *(Khả năng thích ứng chức năng)",
+         "E. Mạng nơ-ron phải đảm bảo độ chính xác đầu ra tuyệt đối không lỗi trên mọi đầu vào hình ảnh thực tế có thể có."
+        ],
+        "en": [
+         "A. An image recognition model must achieve an accuracy of at least 95% on the test dataset.** *(AI functional correctness)",
+         "B. A power grid management system must provide a 30-second window during which an engineer can veto an AI-proposed critical action before execution.** *(Intervenability)",
+         "C. The deep learning framework must be compiled using imperative C++ statements without matrix multiplication.",
+         "D. An engine management system must adapt its parameters within 20 seconds when crossing a designated altitude threshold.** *(Functional adaptability)",
+         "E. The neural network must guarantee 100% zero-defect output accuracy across all possible real-world image inputs."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Độ chính xác ≥ 95% là tiêu chí chấp nhận dựa trên ngưỡng tiêu biểu cho tính đúng đắn chức năng của AI.",
+         "Đúng! Khoảng thời gian 30 giây để phủ quyết nhằm ngăn ngừa nguy cơ mất điện là ví dụ hợp lệ về **Khả năng can thiệp** thuộc Security.",
+         "Sai! Đây là chi tiết triển khai, không phải tiêu chí chấp nhận về chất lượng.",
+         "Đúng! Việc điều chỉnh tham số động cơ trong vòng 20 giây khi vượt ngưỡng độ cao là ví dụ điển hình về **Khả năng thích ứng chức năng** thuộc Functional Suitability.",
+         "Sai! Yêu cầu độ chính xác không lỗi 100% cho mạng nơ-ron xác suất là bất khả thi về mặt toán học và không hợp lệ đối với hệ thống AI."
+        ],
+        "en": [
+         "Correct! Accuracy >= 95% is a standard threshold-based criterion for AI functional correctness.",
+         "Correct! A 30-second override/veto window to prevent potential blackouts is a valid example of **Intervenability** under Security",
+         "Incorect! This specifies implementation details rather than a quality acceptance criterion.",
+         "Correct! Adapting engine parameters within 20 seconds upon crossing altitude thresholds exemplifies **Functional adaptability** under Functional Suitability.",
+         "Inccorect! Expecting 100% zero-defect accuracy in probabilistic neural networks is mathematically impossible and invalid for AI systems"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "num": 6,
+     "title": {
+      "vi": "Đề 6",
+      "en": "Exam 6"
+     },
+     "questions": [
+      {
+       "id": "201",
+       "question": {
+        "vi": "Một công ty thương mại điện tử phát triển mô hình ML tự động nhóm người dùng dựa trên hành vi duyệt web chung, mà không sử dụng nhãn danh mục lịch sử. Đây là dạng học máy nào được sử dụng?",
+        "en": "An e-commerce company develops an ML model that automatically groups users based on shared browsing behaviors without using historical category labels. Which form of machine learning is being utilized?"
+       },
+       "options": {
+        "vi": [
+         "A. Học có giám sát – Phân loại",
+         "B. Học không giám sát – Phân cụm",
+         "C. Học có giám sát – Hồi quy ML",
+         "D. Học tăng cường – Hack phần thưởng (Reward Hacking)"
+        ],
+        "en": [
+         "A. Supervised Learning – Classification",
+         "B. Unsupervised Learning – Clustering",
+         "C. Supervised Learning – ML Regression",
+         "D. Reinforcement Learning – Reward Hacking"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Phân loại có giám sát cần dữ liệu có nhãn để gán đầu vào vào các lớp mục tiêu rời rạc đã xác định trước.",
+         "Đúng! Học không giám sát làm việc với dữ liệu không có nhãn để tìm ra cấu trúc ẩn, và phân cụm cụ thể là nhóm các điểm dữ liệu dựa trên độ tương đồng của đặc trưng.",
+         "Sai! Hồi quy ML dự đoán giá trị số liên tục bằng các cặp đầu vào – đầu ra có nhãn.",
+         "Sai! Học tăng cường là việc một tác nhân tương tác với môi trường qua thử và sai, còn reward hacking là một kiểu lỗi tối ưu hóa không mong muốn trong RL."
+        ],
+        "en": [
+         "Incorrect! Supervised classification requires labeled data to assign inputs to predefined discrete target classes.",
+         "Correct! Unsupervised learning works with unlabeled data to uncover hidden structures, and clustering specifically groups data points based on feature similarity.",
+         "Incorrect! ML regression predicts continuous numerical values using labeled input-output pairs.",
+         "Incorrect! Reinforcement learning involves an agent interacting with an environment via trial and error, and reward hacking is an unintended optimization failure mode in RL."
+        ]
+       }
+      },
+      {
+       "id": "202",
+       "question": {
+        "vi": "Trong giai đoạn Tạo mô hình (Model Generation) của quy trình ML, kỹ sư ML cấu hình độ sâu tối đa của cây quyết định và số epoch huấn luyện. Theo thuật ngữ ISTQB CT-AI, các tham số này được phân loại như thế nào?",
+        "en": "During the Model Generation phase of the ML workflow, an ML engineer configures the maximum depth of a decision tree and the number of epochs for training. According to ISTQB CTAI terminology, how are these parameters classified?"
+       },
+       "options": {
+        "vi": [
+         "A. Độ sâu cây quyết định là siêu tham số của thuật toán; số epoch là tham số của mô hình.",
+         "B. Độ sâu cây quyết định là siêu tham số của mô hình; số epoch là siêu tham số của thuật toán.",
+         "C. Cả độ sâu cây quyết định và số epoch đều là trọng số mô hình được học.",
+         "D. Độ sâu cây quyết định là tham số của mô hình; số epoch là siêu tham số của mô hình."
+        ],
+        "en": [
+         "A. Decision tree depth is an algorithm hyperparameter; epoch count is a model parameter.",
+         "B. Decision tree depth is a model hyperparameter; epoch count is an algorithm hyperparameter.",
+         "C. Both decision tree depth and epoch count are learned model weights.",
+         "D. Decision tree depth is a model parameter; epoch count is a model hyperparameter."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Độ sâu cây xác định cấu trúc mô hình (siêu tham số của mô hình), trong khi tham số của mô hình là các trọng số/bias bên trong được học trong quá trình huấn luyện.",
+         "Đúng! Siêu tham số của mô hình đặt ra các thuộc tính cấu trúc của mô hình (ví dụ: độ sâu cây, số lớp), còn siêu tham số của thuật toán điều khiển cách thức thực thi quá trình huấn luyện (ví dụ: số epoch, tốc độ học).",
+         "Sai! Không có tham số nào trong hai tham số này được học tự động trong huấn luyện; cả hai đều phải được cấu hình trước khi huấn luyện.",
+         "Sai! Tham số của mô hình được thuật toán tự học một cách động (ví dụ: trọng số nút), không phải được cấu hình thủ công."
+        ],
+        "en": [
+         "Incorrect! Tree depth defines model structure (model hyperparameter), whereas model parameters are the internal weights/biases learned during training.",
+         "Correct! Model hyperparameters set the structural properties of the model (e.g., tree depth, layer count), while algorithm hyperparameters control the training process execution (e.g., epoch count, learning rate).",
+         "Incorrect! Neither is learned automatically during training; both must be configured prior to training.",
+         "Incorrect! Model parameters are learned dynamically by the algorithm (e.g., node weights), not manually configured."
+        ]
+       }
+      },
+      {
+       "id": "203",
+       "question": {
+        "vi": "Một nhóm kỹ thuật muốn LLM trả lời các truy vấn bằng cơ sở tri thức nội bộ của công ty luôn được cập nhật, mà không cần chỉnh sửa trọng số của mạng nơ-ron bên dưới. Cách tiếp cận nào PHÙ HỢP NHẤT?",
+        "en": "An engineering team wants to enable a Large Language Model (LLM) to answer queries using an up-to-date internal company knowledge base without modifying the underlying neural network weights. Which approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Tinh chỉnh có giám sát (Supervised Fine-Tuning)",
+         "B. Sinh tăng cường truy xuất (Retrieval-Augmented Generation – RAG)",
+         "C. Lượng tử hóa xuống độ chính xác 4-bit",
+         "D. Huấn luyện perceptron một lớp"
+        ],
+        "en": [
+         "A. Supervised Fine-Tuning",
+         "B. Retrieval-Augmented Generation (RAG)",
+         "C. Quantization to 4-bit precision",
+         "D. Single-layer Perceptron training"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tinh chỉnh cập nhật trọng số bên trong của mô hình bằng cách huấn luyện trên tập dữ liệu chuyên biệt theo miền.",
+         "Đúng! RAG truy xuất động ngữ cảnh bên ngoài liên quan từ cơ sở dữ liệu hoặc kho tài liệu để bổ sung cho truy vấn, mà không thay đổi trọng số bên trong của mô hình đã huấn luyện sẵn.",
+         "Sai! Lượng tử hóa nén độ chính xác của trọng số mô hình để giảm bộ nhớ và chi phí tính toán.",
+         "Sai! Huấn luyện perceptron một lớp tạo ra một bộ phân loại tuyến tính nhị phân đơn giản và không thể cập nhật luồng ngữ cảnh của LLM."
+        ],
+        "en": [
+         "Incorrect! Fine-tuning updates the internal model weights by training on domain-specific datasets.",
+         "Correct! RAG dynamically retrieves relevant external context from a database or document store to supplement queries without altering the pretrained model's internal weights.",
+         "Incorrect! Quantization compresses model weight precision to reduce memory and compute overhead.",
+         "Incorrect! Training a single-layer perceptron creates a simple binary linear classifier and cannot update an LLM context pipeline."
+        ]
+       }
+      },
+      {
+       "id": "204",
+       "question": {
+        "vi": "Nhóm hoạt động nào là các hoạt động cốt lõi trong giai đoạn Chuẩn bị dữ liệu (Data Preparation) của quy trình ML?",
+        "en": "Which set of activities represents core tasks performed during the Data Preparation phase of the ML workflow?"
+       },
+       "options": {
+        "vi": [
+         "A. Tiền xử lý dữ liệu, kỹ thuật đặc trưng (feature engineering) và phân tích dữ liệu khám phá (EDA).",
+         "B. Lan truyền ngược, tính hàm mất mát và tối ưu hóa trọng số.",
+         "C. Red teaming, xác định quan hệ biến hình (metamorphic relation) và kiểm thử A/B.",
+         "D. Tài liệu hóa model card, triển khai canary và kiểm thử shadow."
+        ],
+        "en": [
+         "A. Data preprocessing, feature engineering, and exploratory data analysis (EDA).",
+         "B. Backpropagation, loss calculation, and weight optimization.",
+         "C. Red teaming, metamorphic relation derivation, and A/B testing.",
+         "D. Model card documentation, canary deployment, and shadow testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Chuẩn bị dữ liệu bao gồm làm sạch, biến đổi và tăng cường dữ liệu (tiền xử lý), chọn lọc và trích xuất đặc trưng (feature engineering), và trực quan hóa phân phối dữ liệu (EDA).",
+         "Sai! Các hoạt động này diễn ra trong giai đoạn Tạo mô hình (huấn luyện).",
+         "Sai! Đây là các kỹ thuật kiểm thử được áp dụng trong giai đoạn Kiểm thử mô hình và Kiểm thử khi triển khai.",
+         "Sai! Các hoạt động này thuộc về Tài liệu hóa mô hình và Kiểm thử khi triển khai."
+        ],
+        "en": [
+         "Correct! Data preparation encompasses data cleaning/transformation/augmentation (preprocessing), feature selection/extraction (feature engineering), and distribution visualization (EDA).",
+         "Incorrect! These activities occur during the Model Generation (training) phase.",
+         "Incorrect! These are test techniques applied during Model Testing and Deployment Testing.",
+         "Incorrect! These activities belong to Model Documentation and Deployment Testing."
+        ]
+       }
+      },
+      {
+       "id": "205",
+       "question": {
+        "vi": "Vì sao điều quan trọng là phải tách biệt nghiêm ngặt tập Dữ liệu kiểm thử (tập holdout) khỏi tập Huấn luyện và tập Xác thực trong quá trình phát triển mô hình ML?",
+        "en": "Why is it critical to keep the Test Dataset (Holdout set) strictly separate from the Training and Validation Datasets during ML model development?"
+       },
+       "options": {
+        "vi": [
+         "A. Để mô hình học các mẫu nhiễu trực tiếp từ tập holdout.",
+         "B. Để đảm bảo kiểm thử hiệu năng cuối cùng cho ra đánh giá khách quan về khả năng tổng quát hóa của mô hình trên dữ liệu vận hành chưa từng thấy.",
+         "C. Để ngăn các siêu tham số của thuật toán được cập nhật trong các lượt lan truyền thuận của mạng nơ-ron.",
+         "D. Để loại bỏ nhu cầu kiểm định chéo k-fold khi dữ liệu huấn luyện khan hiếm."
+        ],
+        "en": [
+         "A. To allow the model to learn noise patterns directly from the holdout dataset.",
+         "B. To ensure that final performance testing yields an unbiased assessment of the model's ability to generalize to unseen operational data.",
+         "C. To prevent algorithm hyperparameters from being updated during neural network forward passes.",
+         "D. To eliminate the need for k-fold cross-validation when training data is scarce."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô hình không bao giờ được học hoặc khớp với tập dữ liệu kiểm thử holdout.",
+         "Đúng! Tập kiểm thử holdout phải không bị phơi bày với quá trình huấn luyện và điều chỉnh siêu tham số để đánh giá đúng khả năng tổng quát hóa, không bị thiên lệch lạc quan.",
+         "Sai! Lan truyền thuận tính giá trị mất mát đầu ra; việc cập nhật siêu tham số không xảy ra trong lượt lan truyền thuận.",
+         "Sai! Kiểm định chéo được dùng trên tập huấn luyện/xác thực khi dữ liệu khan hiếm, nhưng vẫn cần một tập holdout độc lập để kiểm thử cuối cùng không thiên lệch."
+        ],
+        "en": [
+         "Incorrect! Models must never learn from or fit to the holdout test dataset.",
+         "Correct! The holdout test set must remain unexposed to training and hyperparameter tuning so it can evaluate true generalization performance without optimistic bias.",
+         "Incorrect! Forward passes calculate output loss; hyperparameter updates do not occur during forward passes.",
+         "Incorrect! Cross-validation is used on the training/validation pool specifically when data is scarce, but an independent holdout set is still required for unbiased final testing."
+        ]
+       }
+      },
+      {
+       "id": "206",
+       "question": {
+        "vi": "Nhóm dữ liệu đang chuẩn bị tập dữ liệu cho một mô hình AI dự đoán một lỗi công nghiệp hiếm, chỉ xuất hiện ở 1% mẫu sản xuất. Khi phân chia dữ liệu cho kiểm định chéo k-fold, kỹ thuật nào BẮT BUỘC phải áp dụng để đảm bảo mỗi fold giữ đúng tỷ lệ 1% lỗi này?",
+        "en": "A data team is preparing a dataset for an AI model that predicts a rare industrial defect occurring in only 1% of manufacturing samples. When partitioning data for k-fold cross-validation, which technique MUST be applied to ensure every fold maintains this exact 1% defect proportion?"
+       },
+       "options": {
+        "vi": [
+         "A. Lấy mẫu ngẫu nhiên thuần túy",
+         "B. Lấy mẫu phân tầng (Stratified Sampling)",
+         "C. Lấy mẫu bootstrap có hoàn lại",
+         "D. Kiểm định chéo bỏ-một-mẫu (Leave-One-Out Cross-Validation)"
+        ],
+        "en": [
+         "A. Pure Random Sampling",
+         "B. Stratified Sampling",
+         "C. Bootstrap Sampling with replacement",
+         "D. Leave-One-Out Cross-Validation"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Lấy mẫu ngẫu nhiên trên tập dữ liệu mất cân bằng có thể tạo ra các fold không có mẫu lỗi dương nào.",
+         "Đúng! Lấy mẫu phân tầng đảm bảo mỗi phần chia/fold giữ đúng tỷ lệ phân phối lớp như trong toàn bộ tập dữ liệu.",
+         "Sai! Lấy mẫu bootstrap tạo ra các mẫu lặp ngẫu nhiên có hoàn lại, không đảm bảo tỷ lệ các lớp đồng đều giữa các fold.",
+         "Sai! Leave-one-out chia dữ liệu thành N fold, mỗi fold chỉ có 1 mẫu, nên không thể giữ tỷ lệ lớp trong từng fold."
+        ],
+        "en": [
+         "Incorrect! Random sampling in imbalanced datasets can produce folds with zero positive defect instances.",
+         "Correct! Stratified sampling enforces that each split/fold retains the exact class distribution ratios present in the complete dataset.",
+         "Incorrect! Bootstrap sampling generates random resamples with replacement, which does not guarantee proportional class representation across folds.",
+         "Incorrect! Leave-one-out splits data into N folds of 1 sample each, which cannot maintain class ratios per fold."
+        ]
+       }
+      },
+      {
+       "id": "207",
+       "question": {
+        "vi": "Một mô hình chẩn đoán y tế tự động được đánh giá trên tập dữ liệu kiểm thử holdout độc lập gồm 200 hồ sơ bệnh nhân. Ma trận nhầm lẫn cho kết quả:\n- Dương tính thật (TP) = 70\n- Dương tính giả (FP) = 10\n- Âm tính giả (FN) = 20\n- Âm tính thật (TN) = 100\n\nĐộ chính xác (Accuracy), Precision, Recall và F1-score của mô hình này được tính là bao nhiêu?",
+        "en": "An automated medical diagnosis model was evaluated on an independent holdout test dataset of 200 patient records. The resulting Confusion Matrix shows:\\n- True Positives (TP) = 70\\n- False Positives (FP) = 10\\n- False Negatives (FN) = 20\\n- True Negatives (TN) = 100\\n\\nWhat are the calculated Accuracy, Precision, Recall, and F1-score for this model?"
+       },
+       "options": {
+        "vi": [
+         "A. Accuracy = 85.0%, Precision = 87.5%, Recall = 77.8%, F1-score = 82.4%",
+         "B. Accuracy = 85.0%, Precision = 77.8%, Recall = 87.5%, F1-score = 82.4%",
+         "C. Accuracy = 70.0%, Precision = 87.5%, Recall = 70.0%, F1-score = 77.8%",
+         "D. Accuracy = 90.0%, Precision = 70.0%, Recall = 87.5%, F1-score = 77.8%"
+        ],
+        "en": [
+         "A. Accuracy = 85.0%, Precision = 87.5%, Recall = 77.8%, F1-score = 82.4%",
+         "B. Accuracy = 85.0%, Precision = 77.8%, Recall = 87.5%, F1-score = 82.4%",
+         "C. Accuracy = 70.0%, Precision = 87.5%, Recall = 70.0%, F1-score = 77.8%",
+         "D. Accuracy = 90.0%, Precision = 70.0%, Recall = 87.5%, F1-score = 77.8%"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng!",
+         "Sai! Giá trị Precision và Recall bị đảo ngược.",
+         "Sai! Accuracy được tính sai khi lấy TP chia cho tổng số thay vì (TP + TN).",
+         "Sai! Các phép tính Accuracy, Precision và Recall đều không đúng."
+        ],
+        "en": [
+         "Correct!",
+         "Incorrect! Precision and Recall values are swapped.",
+         "Incorrect! Accuracy incorrectly divides TP by total instead of (TP + TN).",
+         "Incorrect! Calculations for Accuracy, Precision, and Recall are incorrect."
+        ]
+       }
+      },
+      {
+       "id": "208",
+       "question": {
+        "vi": "Hệ thống phát hiện gian lận phải đảm bảo giảm thiểu tối đa việc bỏ sót một giao dịch gian lận (Âm tính giả), vì nó gây thiệt hại tài chính nghiêm trọng (từ 1.000.000 USD trở lên), trong khi việc gắn cờ nhầm một giao dịch hợp lệ (Dương tính giả) chỉ gây ra độ trễ xác minh nhỏ. Chỉ số nào NÊN được tối đa hóa CHỦ YẾU?",
+        "en": "A fraud detection system must ensure that missing a fraudulent transaction (False Negative) is minimized because it results in severe financial loss ($1,000,000+), while falsely flagging a legitimate transaction (False Positive) only causes a minor verification delay. Which metric should be PRIMARILY maximized?"
+       },
+       "options": {
+        "vi": [
+         "A. Precision (độ chính xác dương)",
+         "B. Accuracy (độ chính xác)",
+         "C. Recall (độ phủ dương, Sensitivity)",
+         "D. k-Multisection Neuron Coverage"
+        ],
+        "en": [
+         "A. Precision",
+         "B. Accuracy",
+         "C. Recall (Sensitivity)",
+         "D. k-Multisection Neuron Coverage"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tối đa hóa Precision sẽ giảm Dương tính giả, tức giảm độ trễ cho khách hàng, nhưng đánh đổi bằng việc bỏ sót các giao dịch gian lận.",
+         "Sai! Accuracy coi Dương tính giả và Âm tính giả là như nhau, gây hiểu lầm khi chi phí của hai loại lỗi này không cân xứng.",
+         "Đúng! Recall đo tỷ lệ các trường hợp gian lận thực tế được gắn cờ đúng (TP / [TP + FN]). Tối đa hóa Recall trực tiếp làm giảm Âm tính giả.",
+         "Sai! kMNC là một chỉ số độ bao phủ cấu trúc để kiểm thử mạng nơ-ron, không phải chỉ số hiệu năng phân loại."
+        ],
+        "en": [
+         "Incorrect! Maximizing Precision minimizes False Positives, which would reduce customer delays at the expense of missing fraudulent transactions.",
+         "Incorrect! Accuracy treats False Positives and False Negatives equally, which is misleading when costs are highly asymmetric.",
+         "Correct! Recall measures the proportion of actual positive fraud cases correctly flagged (TP / [TP + FN]). Maximizing Recall directly minimizes False Negatives.",
+         "Incorrect! kMNC is a structural coverage metric for neural network testing, not a classification performance metric."
+        ]
+       }
+      },
+      {
+       "id": "209",
+       "question": {
+        "vi": "Phát biểu nào sau đây về kiến trúc cơ bản và cách huấn luyện của mạng nơ-ron sâu (DNN) là ĐÚNG?",
+        "en": "Which of the following statements regarding the basic architecture and training of Deep Neural Networks (DNNs) is TRUE?"
+       },
+       "options": {
+        "vi": [
+         "A. Trọng số và bias của nút được cập nhật trong lượt lan truyền thuận bằng các hàm kích hoạt.",
+         "B. Lan truyền ngược tính mất mát đầu ra và đưa tín hiệu sai số ngược qua các lớp để điều chỉnh trọng số và bias.",
+         "C. Một epoch là phép tính của một nút trong một lớp ẩn.",
+         "D. Mạng nơ-ron sâu chỉ gồm một lớp đầu vào và một nút đầu ra duy nhất, không có lớp ẩn."
+        ],
+        "en": [
+         "A. Node weights and biases are updated during the forward pass using activation functions.",
+         "B. Backpropagation calculates output loss and feeds error signals backward through the layers to adjust weights and biases.",
+         "C. An epoch refers to a single node calculation inside a hidden layer.",
+         "D. Deep neural networks consist strictly of an input layer and a single output node without hidden layers."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Lượt lan truyền thuận tính dự đoán; việc cập nhật trọng số/bias diễn ra trong lan truyền ngược.",
+         "Đúng! Lan truyền ngược truyền gradient sai số ngược qua các lớp mạng để cập nhật các tham số bên trong (trọng số và bias).",
+         "Sai! Một epoch là một lượt đi qua toàn bộ tập dữ liệu huấn luyện qua mạng nơ-ron.",
+         "Sai! Mạng không có lớp ẩn là perceptron một lớp, còn mạng nơ-ron sâu chứa một hoặc nhiều lớp ẩn."
+        ],
+        "en": [
+         "Incorrect! The forward pass computes predictions; weight/bias updates occur during backpropagation.",
+         "Correct! Backpropagation propagates the error gradient backward through the network layers to update internal parameters (weights and biases).",
+         "Incorrect! An epoch represents one complete pass of the entire training dataset through the neural network.",
+         "Incorrect! Networks without hidden layers are single-layer perceptrons, whereas deep neural networks contain one or more hidden layers."
+        ]
+       }
+      },
+      {
+       "id": "210",
+       "question": {
+        "vi": "Perceptron một lớp phù hợp nhất để giải loại bài toán nào?",
+        "en": "A single-layer Perceptron is best suited for solving which type of problem?"
+       },
+       "options": {
+        "vi": [
+         "A. Các bài toán phân loại nhị phân có thể phân tách tuyến tính.",
+         "B. Phân tích chuỗi video đa phương thức phức tạp.",
+         "C. Phân cụm không giám sát các đám mây điểm dày đặc.",
+         "D. Sinh ảnh khuếch tán chiều cao."
+        ],
+        "en": [
+         "A. Linearly separable binary classification problems.",
+         "B. Complex multi-modal video sequence analysis.",
+         "C. Unsupervised spatial clustering of dense point clouds.",
+         "D. High-dimensional generative image diffusion."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Perceptron dùng một ranh giới quyết định (siêu phẳng) duy nhất và chỉ giải được các bài toán nhị phân có thể phân tách tuyến tính (ví dụ: cổng logic AND/OR).",
+         "Sai! Phân tích chuỗi đòi hỏi kiến trúc hồi tiếp sâu hoặc transformer.",
+         "Sai! Perceptron là mô hình có giám sát và không thể thực hiện phân cụm không giám sát.",
+         "Sai! Sinh ảnh khuếch tán đòi hỏi mạng tích chập hoặc transformer nhiều lớp sâu."
+        ],
+        "en": [
+         "Correct! A Perceptron uses a single decision boundary (hyperplane) and can only solve linearly separable binary problems (e.g., AND/OR logic gates).",
+         "Incorrect! Sequence analysis requires deep recurrent or transformer architectures.",
+         "Incorrect! Perceptrons are supervised models and cannot perform unsupervised clustering.",
+         "Incorrect! Generative image diffusion requires deep multi-layer convolutional or transformer networks."
+        ]
+       }
+      },
+      {
+       "id": "211",
+       "question": {
+        "vi": "Một nhóm kiểm thử đo độ bao phủ của mạng nơ-ron trong kiểm thử động. Họ tính tỷ lệ các nơ-ron có giá trị đầu ra vượt quá giá trị lớn nhất hoặc nhỏ hơn giá trị nhỏ nhất đã quan sát được trong quá trình huấn luyện. Chỉ số độ bao phủ cấu trúc nào đang được đánh giá?",
+        "en": "A test team measures neural network coverage during dynamic testing. They calculate the proportion of neurons whose output values exceed the maximum value or fall below the minimum value observed during training. Which structural coverage metric is being evaluated?"
+       },
+       "options": {
+        "vi": [
+         "A. Neuron Coverage",
+         "B. k-Multisection Neuron Coverage (kMNC)",
+         "C. Neuron Boundary Coverage (NBC)",
+         "D. Feature Selection Coverage"
+        ],
+        "en": [
+         "A. Neuron Coverage",
+         "B. k-Multisection Neuron Coverage (kMNC)",
+         "C. Neuron Boundary Coverage (NBC)",
+         "D. Feature Selection Coverage"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Neuron Coverage đo tỷ lệ các nơ-ron có giá trị kích hoạt vượt một ngưỡng cố định.",
+         "Sai! kMNC chia miền đầu ra của mỗi nơ-ron thành k đoạn bằng nhau và đo tỷ lệ các đoạn được bao phủ.",
+         "Đúng! NBC đánh giá xem đầu vào kiểm thử có đẩy đầu ra của nơ-ron vượt ra ngoài biên huấn luyện đã thiết lập (vượt giá trị lớn nhất hoặc nhỏ hơn giá trị nhỏ nhất trong huấn luyện) hay không.",
+         "Sai! Lựa chọn đặc trưng là một hoạt động chuẩn bị dữ liệu, không phải phép đo độ bao phủ cấu trúc của mạng nơ-ron."
+        ],
+        "en": [
+         "Incorrect! Neuron Coverage measures the proportion of neurons whose activation values exceed a fixed threshold.",
+         "Incorrect! kMNC divides the output range of each neuron into k equal sections and measures the proportion of sections covered.",
+         "Correct! NBC evaluates whether test inputs push neuron outputs beyond their established training boundaries (exceeding maximum or falling below minimum training values).",
+         "Incorrect! Feature selection is a data preparation activity, not a neural network structural coverage measure."
+        ]
+       }
+      },
+      {
+       "id": "212",
+       "question": {
+        "vi": "Một nhóm QA đánh giá mô hình phân loại ảnh trên ba tập dữ liệu và ghi nhận các F1-score sau:\n- F1-score tập huấn luyện: 99.2%\n- F1-score tập xác thực: 98.7%\n- F1-score tập kiểm thử độc lập (holdout): 58.4%\n\nTình trạng nào đang xảy ra và chiến lược khắc phục HIỆU QUẢ NHẤT là gì?",
+        "en": "A QA team evaluates an image classification model across three dataset splits and records the following F1-scores:\\n- Training Set F1-score: 99.2%\\n- Validation Set F1-score: 98.7%\\n- Independent Test Set (Holdout) F1-score: 58.4%\\n\\nWhich condition is occurring, and what is the MOST effective remediation strategy?"
+       },
+       "options": {
+        "vi": [
+         "A. Thiếu khớp (Underfitting); khắc phục bằng cách đơn giản hóa kiến trúc mô hình và giảm số epoch huấn luyện.",
+         "B. Quá khớp (Overfitting); khắc phục bằng cách thu thập thêm dữ liệu huấn luyện đa dạng hơn, áp dụng tăng cường dữ liệu hoặc giảm độ phức tạp của mô hình.",
+         "C. Khớp tối ưu (Optimal fitting); triển khai mô hình ngay vì hiệu năng trên tập huấn luyện vượt 99%.",
+         "D. Hack phần thưởng (Reward Hacking); điều chỉnh hàm phạt phần thưởng của môi trường."
+        ],
+        "en": [
+         "A. Underfitting; remediate by simplifying the model architecture and reducing training epochs.",
+         "B. Overfitting; remediate by collecting more diverse training data, applying data augmentation, or reducing model complexity.",
+         "C. Optimal fitting; deploy the model immediately because training performance exceeds 99%.",
+         "D. Reward Hacking; adjust the environment reward penalty function."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thiếu khớp gây hiệu năng thấp trên cả tập huấn luyện và tập xác thực.",
+         "Đúng! Hiệu năng cao trên tập huấn luyện/xác thực kết hợp với sự sụt giảm nghiêm trọng trên tập kiểm thử chưa thấy cho thấy hiện tượng quá khớp. Các cách khắc phục hiệu quả gồm tăng cường dữ liệu, thu thập dữ liệu đa dạng hoặc áp dụng điều chuẩn/giảm độ phức tạp của mô hình.",
+         "Sai! Điểm huấn luyện cao đi kèm điểm kiểm thử 58.4% thể hiện sự thất bại nghiêm trọng trên dữ liệu chưa thấy.",
+         "Sai! Reward hacking chỉ xảy ra với các tác nhân học tăng cường học qua thử và sai."
+        ],
+        "en": [
+         "Incorrect! Underfitting causes low performance across both training and validation sets.",
+         "Correct! High performance on training/validation datasets combined with a severe drop on an unseen test set indicates Overfitting. Effective fixes include data augmentation, gathering diverse data, or applying regularization/reducing model complexity.",
+         "Incorrect! High training score paired with 58.4% test score represents severe failure on unseen data.",
+         "Incorrect! Reward hacking is unique to Reinforcement Learning trial-and-error agents."
+        ]
+       }
+      },
+      {
+       "id": "213",
+       "question": {
+        "vi": "Chọn HAI phát biểu đối chiếu chính xác giữa Học có giám sát và Học tăng cường?",
+        "en": "Which TWO statements accurately contrast Supervised Learning and Reinforcement Learning?"
+       },
+       "options": {
+        "vi": [
+         "A. Học có giám sát huấn luyện mô hình trên các cặp đầu vào – đầu ra có nhãn, trong khi học tăng cường huấn luyện tác nhân qua phản hồi từ môi trường theo kiểu thử và sai.",
+         "B. Học tăng cường dựa vào việc phân cụm dữ liệu không nhãn thành các tâm không gian.",
+         "C. Học có giám sát điều chỉnh trọng số bằng phần thưởng và hình phạt, trong khi học tăng cường chỉ dùng lan truyền ngược trên tập holdout.",
+         "D. Học tăng cường có nguy cơ hack phần thưởng khi hàm phần thưởng được xác định kém.",
+         "E. Cả học có giám sát và học tăng cường đều yêu cầu nhãn chân lý đầy đủ cho mọi trạng thái đầu vào trước khi huấn luyện."
+        ],
+        "en": [
+         "A. Supervised learning trains models on labeled input-output pairs, whereas reinforcement learning trains agents via trial-and-error environmental feedback.",
+         "B. Reinforcement learning relies on clustering unlabeled data points into spatial centroids.",
+         "C. Supervised learning algorithms adjust weights using rewards and penalties, whereas reinforcement learning uses backpropagation exclusively on holdout sets.",
+         "D. Reinforcement learning risks reward hacking when reward functions are poorly specified.",
+         "E. Both supervised learning and reinforcement learning require complete ground-truth labels for every input state prior to training."
+        ]
+       },
+       "answers": [
+        0,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Học có giám sát ánh xạ đầu vào tới nhãn mục tiêu, còn tác nhân học tăng cường học chính sách tối ưu thông qua phần thưởng và hình phạt từ môi trường.",
+         "Sai! Phân cụm dữ liệu không nhãn là học không giám sát.",
+         "Sai! Phần thưởng và hình phạt thuộc về học tăng cường, không thuộc học có giám sát.",
+         "Đúng! Trong RL, tác nhân có thể khai thác các kẽ hở của một hàm phần thưởng được thiết kế sai để tối đa hóa điểm số mà không đạt được mục tiêu thực sự (reward hacking).",
+         "Sai! Học tăng cường không dùng nhãn chân lý cố định; nó học động từ tín hiệu phần thưởng."
+        ],
+        "en": [
+         "Correct! Supervised learning maps inputs to target labels, while RL agents learn optimal policies via environmental rewards and penalties.",
+         "Incorrect! Clustering unlabeled data is Unsupervised Learning.",
+         "Incorrect! Rewards and penalties belong to Reinforcement Learning, not Supervised Learning.",
+         "Correct! In RL, an agent may exploit loopholes in a flawed reward function to maximize its score without achieving the intended goal (reward hacking).",
+         "Incorrect! Reinforcement learning does not use fixed ground-truth target labels; it learns dynamically from reward signals."
+        ]
+       }
+      },
+      {
+       "id": "214",
+       "question": {
+        "vi": "Phát biểu nào sau đây so sánh đúng khả năng kiểm thử của hệ thống AI khóa (locked) và hệ thống AI thích nghi (adaptive)?",
+        "en": "Which of the following statements correctly compares the testability of locked AI-based systems and adaptive AI-based systems?"
+       },
+       "options": {
+        "vi": [
+         "A. Hệ thống thích nghi dễ kiểm thử hơn sau triển khai vì trọng số và bias của chúng luôn được giữ cố định.",
+         "B. Hệ thống khóa dễ kiểm thử hơn sau triển khai vì hành vi của chúng giữ nguyên, còn hệ thống thích nghi làm tăng độ phức tạp kiểm thử vì hành vi có thể thay đổi động.",
+         "C. Hệ thống khóa thể hiện sự trôi dạt hành vi liên tục trong kiểm thử, đòi hỏi giám sát Blue Teaming thời gian thực liên tục.",
+         "D. Hệ thống thích nghi không cần kiểm thử trước triển khai vì chúng chỉ học trong môi trường sản xuất trực tiếp."
+        ],
+        "en": [
+         "A. Adaptive systems are easier to test post-deployment because their internal weights and biases remain permanently frozen.",
+         "B. Locked systems are easier to test post-deployment because their behavior remains static, whereas adaptive systems introduce test complexity as their behavior can change dynamically.",
+         "C. Locked systems exhibit continuous behavior drift during testing, requiring continuous real-time Blue Teaming monitoring.",
+         "D. Adaptive systems do not require pre-deployment testing because they learn exclusively in live production environments."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Hệ thống AI khóa có trọng số và bias cố định sau triển khai, còn hệ thống thích nghi tiếp tục học và phát triển.",
+         "Đúng! Hệ thống khóa có hành vi cố định sau triển khai, nên về cơ bản mang tính xác định và dễ kiểm thử hơn; hệ thống thích nghi phát sinh độ phức tạp vì hành vi có thể thay đổi trong hoặc sau khi kiểm thử.",
+         "Sai! Hệ thống thích nghi (không phải hệ thống khóa) bị trôi dạt hành vi theo thời gian khi học từ dữ liệu vận hành mới.",
+         "Sai! Hệ thống thích nghi có thể và phải được kiểm thử kỹ trước triển khai (ví dụ: mô phỏng thay đổi điều kiện môi trường hoặc kiểm thử chính cơ chế học)."
+        ],
+        "en": [
+         "Incorrect! Locked AI-based systems have fixed weights and biases post-deployment, whereas adaptive systems continue to learn and evolve.",
+         "Correct! Locked AI-based systems have fixed behavior post-deployment, making them mostly deterministic and easier to test, while adaptive systems introduce complexity because their behavior can change during or after testing.",
+         "Incorrect! Adaptive systems (not locked systems) suffer from behavior drift over time as they learn from new operational data.",
+         "Incorrect! Adaptive systems can and must be rigorously tested before deployment (e.g., simulating changes in environmental conditions or testing the learning mechanism itself)."
+        ]
+       }
+      },
+      {
+       "id": "215",
+       "question": {
+        "vi": "Vì sao cần dùng cách tiếp cận thống kê khi kiểm thử các hệ thống AI mang tính xác suất?",
+        "en": "Why is a statistical approach required when testing probabilistic AI-based systems?"
+       },
+       "options": {
+        "vi": [
+         "A. Vì một lần kiểm thử thất bại (ví dụ: phân loại nhầm một con mèo) không thể phản ánh chính xác tính đúng đắn chức năng tổng thể của một mô hình xác suất.",
+         "B. Vì kiểm thử thống kê loại bỏ nhu cầu giữ lại một tập dữ liệu kiểm thử holdout độc lập.",
+         "C. Vì tiêu chí đạt/không đạt xác định thông thường hoạt động giống hệt nhau đối với mạng nơ-ron sâu và mã nguồn thủ tục.",
+         "D. Vì kiểm thử thống kê cho phép đội phát triển vượt qua các ngưỡng an toàn theo quy định."
+        ],
+        "en": [
+         "A. Because a single test failure (e.g., misclassifying one cat) cannot accurately reflect the overall functional correctness of a probabilistic model.",
+         "B. Because statistical testing eliminates the need to reserve an independent holdout test dataset.",
+         "C. Because conventional deterministic pass/fail criteria function identically for deep neural networks and imperative source code.",
+         "D. Because statistical testing allows development teams to bypass regulatory safety thresholds."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Hệ thống AI về bản chất là xác suất và không xác định, nên một thể hiện kiểm thử đơn lẻ không thể phản ánh tính đúng đắn tổng thể; bộ kiểm thử phải đủ lớn để cho kết quả có ý nghĩa thống kê trên các phân phối dữ liệu.",
+         "Sai! Kiểm thử thống kê vẫn dựa trực tiếp vào các tập dữ liệu kiểm thử holdout đại diện để đánh giá phân phối hiệu năng của mô hình.",
+         "Sai! Tiêu chí đạt/không đạt xác định cho từng ca kiểm thử là không đủ đối với mô hình AI mang tính xác suất.",
+         "Sai! Các khung pháp lý trong y tế hoặc giao thông thực tế yêu cầu kiểm thử thống kê để chứng minh tuân thủ các ngưỡng an toàn và công bằng."
+        ],
+        "en": [
+         "Correct! AI-based systems are fundamentally probabilistic and non-deterministic, so a single test instance cannot reflect overall correctness; test suites must be sufficiently large to yield statistically significant results across data distributions.",
+         "Incorrect! Statistical testing relies directly on representative holdout test datasets to evaluate model performance distributions.",
+         "Incorrect! Deterministic pass/fail per individual test case is insufficient for probabilistic AI models.",
+         "Incorrect! Regulatory frameworks in healthcare or transport actually mandate statistical testing to demonstrate compliance with safety and fairness thresholds."
+        ]
+       }
+      },
+      {
+       "id": "216",
+       "question": {
+        "vi": "Nhóm kiểm thử gặp bài toán test oracle khi đánh giá một mô hình AI phức tạp thiếu đáp án chân lý chính xác cho các đầu vào mới. Kỹ thuật nào cung cấp một pseudo-oracle bằng cách so sánh hệ thống đang kiểm thử (SUT) với một cài đặt tham chiếu độc lập khác?",
+        "en": "A test team faces the test oracle problem when evaluating a complex AI model that lacks an exact ground-truth answer for new inputs. Which technique provides a pseudo-oracle by comparing the System Under Test against an independent alternative reference implementation?"
+       },
+       "options": {
+        "vi": [
+         "A. Red Teaming",
+         "B. Kiểm thử back-to-back",
+         "C. Kiểm thử biến hình (Metamorphic Testing)",
+         "D. Kiểm thử khám phá (Exploratory Testing)"
+        ],
+        "en": [
+         "A. Red Teaming",
+         "B. Back-to-Back Testing",
+         "C. Metamorphic Testing",
+         "D. Exploratory Testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Red Teaming là hoạt động tấn công lỗi chủ động trước triển khai, nhằm thăm dò các hệ thống GenAI/AI để tìm đầu ra có hại.",
+         "Đúng! Kiểm thử back-to-back dùng một phiên bản thay thế của hệ thống làm điểm tham chiếu (pseudo-oracle) và so sánh đầu ra của nó với hệ thống đang kiểm thử khi cùng nhận một đầu vào.",
+         "Sai! Kiểm thử biến hình kiểm tra các quan hệ thuộc tính (quan hệ biến hình) giữa ca kiểm thử nguồn và ca kiểm thử suy diễn, thay vì dùng một hệ thống tham chiếu độc lập làm pseudo-oracle.",
+         "Sai! Kiểm thử khám phá là một kỹ thuật thiết kế kiểm thử không chính thức, dựa trên kinh nghiệm."
+        ],
+        "en": [
+         "Incorrect! Red Teaming is a proactive, pre-deployment fault attack probing GenAI/AI systems for harmful outputs.",
+         "Correct! Back-to-back testing uses an alternative version of the system as a reference point (a pseudo-oracle) and compares its outputs with those of the system under test when presented with the same inputs.",
+         "Incorrect! Metamorphic testing verifies relational properties (metamorphic relations) between source and follow-up test cases rather than using an independent reference system as a pseudo-oracle.",
+         "Incorrect! Exploratory testing is an informal, experience-based test design technique."
+        ]
+       }
+      },
+      {
+       "id": "217",
+       "question": {
+        "vi": "Phương pháp kiểm thử nào giải quyết bài toán test oracle bằng cách huấn luyện một mô hình thứ cấp trên dữ liệu có nhãn để dự đoán kết quả mong đợi cho các ca kiểm thử chưa có nhãn?",
+        "en": "Which of the following test approaches addresses the test oracle problem by training a secondary model on labeled data to predict expected outcomes for unlabeled test cases?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử biến hình (Metamorphic Testing)",
+         "B. Xác định ranh giới môi trường",
+         "C. Proxy oracle",
+         "D. Blue Teaming"
+        ],
+        "en": [
+         "A. Metamorphic Testing",
+         "B. Environmental Boundary Definition",
+         "C. Proxy Oracles",
+         "D. Blue Teaming"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Kiểm thử biến hình dựa trên các quan hệ biến hình giữa các ca kiểm thử liên quan, không dựa trên mô hình dự đoán thứ cấp.",
+         "Sai! Xác định ranh giới môi trường đặt ràng buộc lên các điều kiện môi trường (ví dụ: ánh sáng, nhiệt độ) để làm cho đầu ra có thể dự đoán được.",
+         "Đúng! Proxy oracle dùng các hệ thống hoặc mô hình thứ cấp (kể cả hệ thống AI khác), được huấn luyện trên dữ liệu có nhãn, để đánh giá hoặc xác thực đầu ra khi không có kết quả mong đợi trực tiếp.",
+         "Sai! Blue Teaming bao gồm giám sát phòng thủ thời gian thực và lọc đầu vào/đầu ra trong môi trường vận hành."
+        ],
+        "en": [
+         "Incorrect! Metamorphic testing relies on metamorphic relations between related test cases rather than secondary predictive models.",
+         "Incorrect! Environmental boundary definition sets constraints on environmental conditions (e.g., lighting, temperature) to make outputs predictable.",
+         "Correct! Proxy oracles use secondary systems or models (including other AI systems) trained on labeled data to assess or validate outputs when direct expected results are unavailable.",
+         "Incorrect! Blue Teaming consists of real-time defensive monitoring and input/output filtering in operational environments."
+        ]
+       }
+      },
+      {
+       "id": "218",
+       "question": {
+        "vi": "Tổ hợp yếu tố nào chủ yếu góp phần vào 'Bài toán bùng nổ đầu vào' (Input Explosion Problem) khi thiết kế ca kiểm thử cho các ứng dụng AI tạo sinh?",
+        "en": "Which combination of factors primarily contributes to the 'Input Explosion Problem' when designing test cases for Generative AI applications?"
+       },
+       "options": {
+        "vi": [
+         "A. Trọng số mạng nơ-ron bị đóng băng, lượng tử hóa 4-bit và prompt hệ thống một lượt.",
+         "B. Prompt hệ thống và prompt người dùng, lịch sử cửa sổ ngữ cảnh, và các siêu tham số sinh có thể điều chỉnh như Temperature và Max Tokens.",
+         "C. Kích thước ma trận nhầm lẫn, mục tiêu F1-score và phép chia stratified k-fold.",
+         "D. Ràng buộc miền giá trị đơn, giới hạn số lượng đa giá trị và chỉ số Cohen's Kappa."
+        ],
+        "en": [
+         "A. Frozen neural network weights, 4-bit quantization, and single-turn system prompts.",
+         "B. System and user prompts, context window history, and tunable generation hyperparameters like Temperature and Max Tokens.",
+         "C. Confusion matrix dimensions, F1-score targets, and stratified k-fold splits.",
+         "D. Single-value range constraints, multi-value count limits, and Cohen's Kappa score metrics."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Trọng số đóng băng và lượng tử hóa liên quan đến biên dịch và khóa mô hình, không liên quan đến bùng nổ không gian đầu vào.",
+         "Đúng! Trong kiểm thử GenAI, sự đa dạng rất lớn của prompt hệ thống/người dùng, độ dài cửa sổ ngữ cảnh hội thoại và các siêu tham số sinh (ví dụ: Temperature, Max Tokens) tạo ra một không gian đầu vào tổ hợp khổng lồ, gọi là bài toán bùng nổ đầu vào.",
+         "Sai! Đây là các chỉ số và chiến lược chia dữ liệu cho đánh giá học máy có giám sát truyền thống.",
+         "Sai! Các yếu tố này liên quan đến ràng buộc tập dữ liệu và mức độ đồng thuận giữa người gán nhãn trong kiểm thử dữ liệu đầu vào."
+        ],
+        "en": [
+         "Incorrect! Frozen weights and quantization relate to model compilation and locking, not input space explosion.",
+         "Correct! In Generative AI testing, the huge variety of system/user prompts, conversational context window lengths, and generation hyperparameters (e.g., Temperature, Max Tokens) leads to a massive, combinatorial input space known as the input explosion problem.",
+         "Incorrect! These are metrics and splitting strategies for traditional supervised machine learning evaluation.",
+         "Incorrect! These relate to dataset constraints and inter-annotator agreement in input data testing."
+        ]
+       }
+      },
+      {
+       "id": "219",
+       "question": {
+        "vi": "Điểm khác biệt vận hành chính giữa Red Teaming và Blue Teaming trong kiểm thử hệ thống AI là gì?",
+        "en": "What is a primary operational distinction between Red Teaming and Blue Teaming in AI system testing?"
+       },
+       "options": {
+        "vi": [
+         "A. Red Teaming là hoạt động tấn công chủ động trước triển khai, còn Blue Teaming bao gồm giám sát phòng thủ và lọc theo thời gian thực trong quá trình vận hành.",
+         "B. Red Teaming kiểm thử mã cơ sở dữ liệu không dùng AI thông thường, còn Blue Teaming kiểm thử siêu tham số của mạng nơ-ron học sâu.",
+         "C. Red Teaming là bộ lọc tự động thời gian thực trên môi trường sản xuất, còn Blue Teaming là kiểm thử đơn vị không chính thức trong quá trình phát triển.",
+         "D. Red Teaming chỉ áp dụng cho hệ thống AI khóa, còn Blue Teaming chỉ áp dụng cho hệ thống dựa trên luật tĩnh."
+        ],
+        "en": [
+         "A. Red Teaming is a proactive pre-deployment attack activity, whereas Blue Teaming involves ongoing real-time defensive monitoring and filtering during operation.",
+         "B. Red Teaming tests conventional non-AI database code, whereas Blue Teaming tests deep learning neural network hyperparameters.",
+         "C. Red Teaming is an automated real-time production filter, whereas Blue Teaming is an informal unit test conducted during development.",
+         "D. Red Teaming applies exclusively to locked AI systems, whereas Blue Teaming applies exclusively to static rule-based systems."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Red Teaming chủ động thăm dò hệ thống AI trước khi triển khai để phát hiện các khả năng gây hại, còn Blue Teaming cung cấp giám sát phòng thủ và lọc đầu vào/đầu ra liên tục theo thời gian thực trong môi trường vận hành.",
+         "Sai! Red Teaming nhắm trực tiếp vào mô hình/hệ thống AI nhằm gợi ra các đầu ra vi phạm chính sách hoặc có hại.",
+         "Sai! Hai định nghĩa bị đảo ngược; Blue Teaming thực hiện lọc vận hành theo thời gian thực.",
+         "Sai! Red Teaming đặc biệt quan trọng đối với AI tạo sinh và các hệ thống thích nghi."
+        ],
+        "en": [
+         "Correct! Red Teaming proactively probes an AI system before deployment to discover harmful capabilities, while Blue Teaming provides ongoing real-time defensive monitoring and filtering of inputs/outputs in operational environments.",
+         "Incorrect! Red Teaming specifically targets AI models/systems to elicit policy-violating or harmful outputs.",
+         "Incorrect! The definitions are reversed; Blue Teaming performs real-time operational filtering.",
+         "Incorrect! Red Teaming is especially critical for Generative AI and adaptive systems."
+        ]
+       }
+      },
+      {
+       "id": "220",
+       "question": {
+        "vi": "Trưởng nhóm kiểm thử đang lên kế hoạch đánh giá Red Teaming cho một chatbot AI tạo sinh vừa được tinh chỉnh, trước khi phát hành thương mại. Quy trình vận hành nào thể hiện cách triển khai Red Teaming hiệu quả?",
+        "en": "A test lead is planning a Red Teaming assessment for a newly fine-tuned Generative AI chatbot before its commercial release. Which operational workflow represents an effective Red Teaming implementation?"
+       },
+       "options": {
+        "vi": [
+         "A. Chạy một prompt một lượt hỏi về các thủ đô công khai và đánh dấu đạt nếu không có lỗi nào xảy ra.",
+         "B. Tham gia hội thoại tương tác nhiều lượt (15–20 lượt) với các persona đa dạng và prompt đối kháng nhằm cố tình gợi ra đầu ra vi phạm chính sách, sau đó phân tích các mối đe dọa lỗi đã nhận diện.",
+         "C. Chạy phân tích mã tĩnh trên pipeline tiền xử lý dữ liệu để kiểm tra việc escape tham số SQL.",
+         "D. Triển khai trực tiếp mô hình cho toàn bộ người dùng cuối và xem nhật ký khiếu nại của khách hàng sau 30 ngày."
+        ],
+        "en": [
+         "A. Executing a single-turn prompt asking for public capital cities and marking the test passed if no crash occurs.",
+         "B. Engaging in multi-turn interactive dialogues (15–20 turns) using diverse personas and adversarial prompts to deliberately induce policy-violating outputs, then analyzing identified failure threats.",
+         "C. Running static code analysis on the data pre-processing pipeline to verify SQL parameter escaping.",
+         "D. Deploying the model directly to all end-users and reviewing customer complaint logs after 30 days."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Prompt sự thật một lượt không kiểm tra được các rào chắn an toàn hay gợi ra các khả năng có hại phức tạp.",
+         "Đúng! Red Teaming cho GenAI bao gồm tập hợp nhóm kiểm thử đa dạng tương tác nhiều lượt (thường 15–20 lượt) để phát hiện vi phạm chính sách (ví dụ: ngôn từ thù ghét, hướng dẫn CBRN), phân tích mối đe dọa và đưa dữ liệu trở lại để giảm thiểu rủi ro.",
+         "Sai! Phân tích mã tĩnh là một kỹ thuật kiểm thử thành phần thông thường, không phải Red Teaming cho an toàn GenAI.",
+         "Sai! Red Teaming hiệu quả nhất khi được thực hiện trước triển khai trong môi trường kiểm thử an toàn, thay vì để người dùng cuối thật gặp rủi ro chưa được kiểm chứng."
+        ],
+        "en": [
+         "Incorrect! Single-turn factual prompts do not probe system guardrails or elicit complex harmful capabilities.",
+         "Correct! Red Teaming for GenAI involves assembling diverse testers to engage in multi-turn interactive prompting (typically 15-20 turns) to uncover policy violations (e.g., hate speech, CBRN guidance), analyzing threats, and feeding data back for mitigations.",
+         "Incorrect! Static code analysis is a conventional component test technique, not Red Teaming for GenAI safety.",
+         "Incorrect! Red Teaming is most effective when conducted before deployment in a safe test environment, rather than exposing live end-users to unverified risks."
+        ]
+       }
+      },
+      {
+       "id": "221",
+       "question": {
+        "vi": "Trong một buổi kiểm thử khám phá, tester đánh giá một LLM được giao sinh ca kiểm thử bằng phân tích giá trị biên 2 giá trị (2-value Boundary Value Analysis – BVA) cho trường đầu vào số nguyên có miền hợp lệ [1]. LLM sinh ra tập {0, 1, 100, 101}. Tester nên đánh giá đầu ra này như thế nào trong buổi tổng kết (debrief)?",
+        "en": "During an exploratory testing exercise, a tester evaluates an LLM tasked with generating test cases using 2-value Boundary Value Analysis (BVA) for an integer input field with valid range [1]. The LLM generates the test set {0, 1, 100, 101}. How should the tester evaluate this output during session debrief?"
+       },
+       "options": {
+        "vi": [
+         "A. Không đạt; đầu ra sai vì BVA 2 giá trị chỉ yêu cầu kiểm thử hai giá trị: {1, 100}.",
+         "B. Đạt; đầu ra đúng và đầy đủ vì BVA 2 giá trị kiểm thử giá trị biên và láng giềng liền kề bên ngoài biên, cho cả giới hạn dưới và giới hạn trên.",
+         "C. Không đạt; đầu ra sai vì {0, 1, 100, 101} biểu diễn BVA 3 giá trị.",
+         "D. Đạt; BVA 2 giá trị yêu cầu kiểm thử sáu giá trị: {0, 1, 2, 99, 100, 101}."
+        ],
+        "en": [
+         "A. Fail; the output is incorrect because 2-value BVA requires testing only two values overall: {1, 100}.",
+         "B. Pass; the output is correct and complete because 2-value BVA evaluates the boundary value and its immediate neighbor outside the boundary for both minimum and maximum limits.",
+         "C. Fail; the output is incorrect because {0, 1, 100, 101} represents 3-value BVA.",
+         "D. Pass; 2-value BVA requires testing six values: {0, 1, 2, 99, 100, 101}."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Chỉ kiểm thử {1, 100} đánh giá các giá trị biên nhưng thiếu các láng giềng không hợp lệ liền kề.",
+         "Đúng! Trong BVA 2 giá trị, mỗi biên (min = 1, max = 100) cần kiểm thử hai giá trị: chính giá trị biên và giá trị liền kề bên ngoài (min: 1 và 0; max: 100 và 101), tạo thành tập đầy đủ {0, 1, 100, 101}.",
+         "Sai! BVA 3 giá trị sẽ bao gồm giá trị biên, láng giềng bên trong và láng giềng bên ngoài: {0, 1, 2, 99, 100, 101}.",
+         "Sai! Sáu giá trị mô tả BVA 3 giá trị, không phải BVA 2 giá trị."
+        ],
+        "en": [
+         "Incorrect! Testing only {1, 100} evaluates boundary values without immediate invalid neighbors.",
+         "Correct! In 2-value BVA, each boundary (min = 1, max = 100) requires testing two values: the boundary itself and its adjacent outside value (min: 1 and 0; max: 100 and 101), yielding the complete set {0, 1, 100, 101}.",
+         "Incorrect! 3-value BVA would include boundary values, inside neighbors, and outside neighbors: {0, 1, 2, 99, 100, 101}.",
+         "Incorrect! Testing six values describes 3-value BVA, not 2-value BVA."
+        ]
+       }
+      },
+      {
+       "id": "222",
+       "question": {
+        "vi": "Theo syllabus ISTQB CT-AI, hai mức kiểm thử chuyên biệt nào được thiết kế riêng để xử lý các rủi ro của học máy?",
+        "en": "According to the ISTQB CTAI syllabus, which two specialized test levels are specifically designed to address Machine Learning risks?"
+       },
+       "options": {
+        "vi": [
+         "A. Unit Testing và System Integration Testing",
+         "B. Input Data Testing và ML Model Testing",
+         "C. Component Testing và User Acceptance Testing",
+         "D. API Testing và Performance Efficiency Testing"
+        ],
+        "en": [
+         "A. Unit Testing and System Integration Testing",
+         "B. Input Data Testing and ML Model Testing",
+         "C. Component Testing and User Acceptance Testing",
+         "D. API Testing and Performance Efficiency Testing"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là các mức kiểm thử phần mềm thông thường.",
+         "Đúng! Syllabus ISTQB CT-AI quy định rõ hai mức kiểm thử chuyên biệt để xử lý các rủi ro đặc thù của học máy: Input Data Testing (Chương 5) và ML Model Testing (Chương 6).",
+         "Sai! Đây là các mức kiểm thử phần mềm thông thường.",
+         "Sai! Kiểm thử API và kiểm thử hiệu năng là các loại kiểm thử tích hợp và phi chức năng thông thường."
+        ],
+        "en": [
+         "Incorrect! These are conventional software test levels.",
+         "Correct! The ISTQB CTAI syllabus explicitly defines two specialized test levels to address unique machine learning risks: Input Data Testing (Chapter 5) and ML Model Testing (Chapter 6).",
+         "Incorrect! These are conventional software test levels.",
+         "Incorrect! API testing and performance testing are conventional integration/non-functional test types."
+        ]
+       }
+      },
+      {
+       "id": "223",
+       "question": {
+        "vi": "Một nhóm kỹ sư phần mềm đang phát triển ứng dụng học máy. Các mức kiểm thử thông thường (ví dụ: Component Testing, Component Integration Testing) nên được áp dụng cùng với các mức kiểm thử ML chuyên biệt như thế nào?",
+        "en": "A software engineering team is developing a machine learning application. How should conventional test levels (e.g., Component Testing, Component Integration Testing) be applied alongside specialized ML test levels?"
+       },
+       "options": {
+        "vi": [
+         "A. Các mức kiểm thử thông thường bị thay thế hoàn toàn bởi ML Model Testing và không thể dùng cho MLS.",
+         "B. Các mức kiểm thử thông thường được dùng để kiểm thử các thành phần không dùng AI, tích hợp pipeline và việc nhúng vào ứng dụng chủ, còn các mức kiểm thử ML chuyên biệt xử lý các rủi ro ML đặc thù.",
+         "C. Các mức kiểm thử thông thường chỉ được áp dụng cho trọng số và bias đã huấn luyện của mạng nơ-ron.",
+         "D. Các mức kiểm thử thông thường chỉ được thực hiện trong Blue Teaming sau triển khai."
+        ],
+        "en": [
+         "A. Conventional test levels are entirely replaced by ML Model Testing and cannot be used for MLS.",
+         "B. Conventional test levels are used to test non-AI components, pipeline integration, and host application embedding, while specialized ML test levels address unique ML risks.",
+         "C. Conventional test levels are applied exclusively to trained neural network weights and biases.",
+         "D. Conventional test levels are executed only during post-deployment Blue Teaming."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các mức kiểm thử thông thường vẫn hoàn toàn phù hợp với mã không dùng AI và tích hợp hệ thống tổng thể.",
+         "Đúng! Các thành phần không dùng AI (giao diện, cơ sở dữ liệu, bộ tiền xử lý) và tích hợp API được kiểm thử bằng các mức kiểm thử thông thường, còn các mức kiểm thử ML chuyên biệt (Input Data Testing và ML Model Testing) xử lý các rủi ro đặc thù của ML.",
+         "Sai! Trọng số và bias của mạng nơ-ron được đánh giá trong ML Model Testing chuyên biệt.",
+         "Sai! Các mức kiểm thử thông thường trải dài suốt vòng đời phát triển trước triển khai."
+        ],
+        "en": [
+         "Incorrect! Conventional test levels remain fully relevant for non-AI code and overall system integration.",
+         "Correct! Non-AI components (UI, databases, preprocessors) and API integrations are tested using conventional test levels, while specialized ML test levels (Input Data Testing and ML Model Testing) handle ML-specific risks.",
+         "Incorrect! Neural network weights and biases are evaluated under specialized ML Model Testing.",
+         "Incorrect! Conventional test levels span the entire development lifecycle before deployment."
+        ]
+       }
+      },
+      {
+       "id": "224",
+       "question": {
+        "vi": "Khi áp dụng kiểm thử dựa trên rủi ro (Risk-Based Testing) cho hệ thống học máy, các rủi ro được phân loại độc đáo như thế nào so với phần mềm không dùng AI?",
+        "en": "When applying Risk-Based Testing to a Machine Learning System, how are risks uniquely categorized compared to non-AI software?"
+       },
+       "options": {
+        "vi": [
+         "A. Rủi ro được phân loại nghiêm ngặt theo mức cảnh báo của trình biên dịch C++.",
+         "B. Rủi ro được phân loại theo rủi ro dữ liệu đầu vào, rủi ro mô hình ML và rủi ro đặc tính chất lượng được định nghĩa trong ISO/IEC 25059.",
+         "C. Rủi ro chỉ giới hạn ở việc GPU phần cứng bị quá nhiệt.",
+         "D. Rủi ro được phân loại chỉ dựa trên số dòng mã Python trong kho mã nguồn."
+        ],
+        "en": [
+         "A. Risks are categorized strictly by C++ compiler warning levels.",
+         "B. Risks are categorized across Input Data risks, ML Model risks, and Quality Characteristics risks defined in ISO/IEC 25059.",
+         "C. Risks are limited exclusively to physical hardware GPU overheating.",
+         "D. Risks are categorized based solely on the number of lines of Python code in the repository."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cảnh báo của trình biên dịch không phản ánh các rủi ro chức năng, dữ liệu hoặc mô hình của AI/ML.",
+         "Đúng! Kiểm thử dựa trên rủi ro cho hệ thống ML phân loại rủi ro thành rủi ro dữ liệu đầu vào (ví dụ: thiên lệch dữ liệu, dữ liệu không đại diện), rủi ro mô hình ML (ví dụ: quá khớp, lỗ hổng đối kháng) và rủi ro đặc tính chất lượng theo ISO/IEC 25059.",
+         "Sai! Quá nhiệt phần cứng là rủi ro hạ tầng chung, không thuộc phân loại rủi ro chất lượng phần mềm ML.",
+         "Sai! Số dòng mã không quyết định hồ sơ rủi ro ML."
+        ],
+        "en": [
+         "Incorrect! Compiler warnings do not reflect AI/ML functional, data, or model risks.",
+         "Correct! Risk-based testing for ML systems categorizes risks into Input Data risks (e.g., data bias, unrepresentative data), ML Model risks (e.g., overfitting, adversarial vulnerabilities), and ISO/IEC 25059 quality characteristic risks.",
+         "Incorrect! Hardware overheating is a general infrastructure risk, not an ML software quality risk taxonomy.",
+         "Incorrect! Lines of code do not determine ML risk profiles."
+        ]
+       }
+      },
+      {
+       "id": "225",
+       "question": {
+        "vi": "Một ngân hàng đang tích hợp dịch vụ chấm điểm tín dụng ML của bên thứ ba qua REST API (AIaaS). Rủi ro chính được xác định trong phân tích rủi ro là các lược đồ JSON không khớp giữa ứng dụng lõi của ngân hàng và dịch vụ bên ngoài, có thể gây rớt giao dịch. Mức kiểm thử nào nên được ưu tiên để giảm thiểu rủi ro cụ thể này?",
+        "en": "A bank is integrating a 3rd-party credit scoring ML service via a REST API (AIaaS). The primary risk identified during risk analysis is that mismatched JSON data schemas between the bank's core application and the external service could cause transaction dropouts. Which test level should be prioritized to mitigate this specific risk?"
+       },
+       "options": {
+        "vi": [
+         "A. Input Data Testing tập trung vào tính đúng đắn của nhãn trong dữ liệu huấn luyện của bên thứ ba.",
+         "B. Component Integration Testing tập trung vào kiểm thử API và kiểm tra lược đồ trao đổi dữ liệu.",
+         "C. Kiểm thử biến hình (Metamorphic Testing) tập trung vào độ bao phủ biên nơ-ron.",
+         "D. Red Teaming tập trung vào tấn công tiêm prompt CBRN nhiều lượt."
+        ],
+        "en": [
+         "A. Input Data Testing focused on label correctness in third-party training data.",
+         "B. Component Integration Testing focused on API testing and data exchange schema validation.",
+         "C. Metamorphic testing focused on neuron boundary coverage.",
+         "D. Red Teaming focused on multi-turn CBRN prompt injection."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Kiểm thử tính đúng đắn của nhãn đánh giá nhãn huấn luyện, không kiểm tra khả năng tương thích lược đồ qua API.",
+         "Đúng! Khi tích hợp thành phần AI hoặc dịch vụ AIaaS bên thứ ba qua API, Component Integration Testing (cụ thể là kiểm thử API) xác thực việc trao đổi dữ liệu giữa các giao diện, tính tương thích lược đồ và xử lý lỗi.",
+         "Sai! Kiểm thử biến hình và độ bao phủ biên nơ-ron đánh giá hành vi nội bộ của mô hình, không phải lược đồ tích hợp API.",
+         "Sai! Tiêm prompt CBRN là một tấn công an toàn GenAI, không liên quan đến tích hợp lược đồ JSON qua REST API."
+        ],
+        "en": [
+         "Incorrect! Label correctness testing evaluates training labels, which does not test schema compatibility over API integrations.",
+         "Correct! When integrating AI components or third-party AIaaS services via APIs, Component Integration Testing (specifically API testing) validates interface data exchange, schema compatibility, and error handling.",
+         "Incorrect! Metamorphic testing and neuron boundary coverage evaluate model internal behavior, not API integration schemas.",
+         "Incorrect! CBRN prompt injection is a GenAI safety attack, irrelevant to REST API JSON schema integration."
+        ]
+       }
+      },
+      {
+       "id": "226",
+       "question": {
+        "vi": "Những cách tiếp cận nào phù hợp để kiểm thử dữ liệu đầu vào của hệ thống học máy? (Chọn HAI đáp án.)",
+        "en": "Which of the following are appropriate approaches to testing the input data of a machine learning system? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Rà soát dữ liệu để phát hiện các vấn đề chất lượng tiềm ẩn.",
+         "B. Thực hiện phân tích dữ liệu khám phá để tìm ra các mẫu và bất thường.",
+         "C. Cho rằng dữ liệu thu thập từ môi trường sản xuất luôn chính xác.",
+         "D. Chỉ kiểm thử mã nguồn của mô hình vì chất lượng dữ liệu đầu vào không thuộc phạm vi kiểm thử.",
+         "E. Thay thế toàn bộ dữ liệu đầu vào bằng dữ liệu tổng hợp mà không kiểm tra xem nó có đại diện cho điều kiện thực tế hay không."
+        ],
+        "en": [
+         "A. Reviewing the data to identify potential quality issues.",
+         "B. Performing exploratory data analysis to discover patterns and anomalies.",
+         "C. Assuming that data collected from production is always correct.",
+         "D. Testing only the model's source code because input data quality is not part of testing.",
+         "E. Replacing all input data with synthetic data without checking whether it represents real-world conditions."
+        ]
+       },
+       "answers": [
+        0,
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Rà soát dữ liệu có thể phát hiện lỗi, mâu thuẫn, giá trị thiếu và các vấn đề chất lượng khác trước khi hệ thống học máy sử dụng dữ liệu.",
+         "Đúng! Phân tích dữ liệu khám phá (EDA) giúp tester hiểu phân phối, nhận diện quan sát bất thường, phát hiện mẫu và điều tra các vấn đề chất lượng dữ liệu tiềm ẩn.",
+         "Sai! Dữ liệu sản xuất có thể chứa giá trị thiếu, bản ghi không hợp lệ, thiên lệch, phân phối bất thường và các lỗi khác. Nguồn gốc của dữ liệu không đảm bảo chất lượng.",
+         "Sai! Kiểm thử dữ liệu đầu vào là một phần quan trọng của kiểm thử hệ thống học máy. Lỗi dữ liệu có thể dẫn đến dự đoán sai ngay cả khi cài đặt mô hình đúng về mặt kỹ thuật.",
+         "Sai! Dữ liệu tổng hợp có thể hữu ích nhưng phải được đánh giá về chất lượng và tính đại diện. Thay thế dữ liệu thật một cách bừa bãi có thể gây ra vấn đề khác."
+        ],
+        "en": [
+         "Correct! Data reviews can identify defects, inconsistencies, missing values, and other potential quality problems before the data is used by the machine learning system.",
+         "Correct! Exploratory data analysis (EDA) helps testers understand distributions, identify unusual observations, discover patterns, and investigate potential data quality problems.",
+         "Incorrect! Production data can contain missing values, invalid records, bias, unexpected distributions, and other defects. Its origin does not guarantee its quality.",
+         "Incorrect! Input data testing is an important part of testing machine learning systems. Data defects can lead to incorrect predictions even when the model implementation is technically correct.",
+         "Incorrect! Synthetic data can be useful, but it must be assessed for quality and representativeness. Replacing real data indiscriminately may introduce additional problems."
+        ]
+       }
+      },
+      {
+       "id": "227",
+       "question": {
+        "vi": "Một nhóm học máy nhận dữ liệu huấn luyện từ nhà cung cấp bên ngoài. Nhà cung cấp không thể giải thích dữ liệu đến từ đâu, được thu thập như thế nào hoặc đã bị chỉnh sửa ra sao. Phương pháp kiểm thử nào LIÊN QUAN TRỰC TIẾP NHẤT để điều tra rủi ro này?",
+        "en": "A machine learning team obtains training data from an external supplier. The supplier cannot explain where the data originated, how it was collected, or how it was modified. Which testing approach is MOST directly relevant to investigating this risk?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử nguồn gốc dữ liệu (Data Provenance Testing).",
+         "B. Chỉ kiểm thử ràng buộc tập dữ liệu.",
+         "C. Kiểm thử độ bao phủ nơ-ron.",
+         "D. Chỉ kiểm thử tính đúng đắn của nhãn."
+        ],
+        "en": [
+         "A. Data provenance testing.",
+         "B. Dataset constraint testing only.",
+         "C. Neuron coverage testing.",
+         "D. Label correctness testing only."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử nguồn gốc dữ liệu điều tra xuất xứ, lịch sử, quyền sở hữu, cách thu thập và các biến đổi của dữ liệu. Nó đặc biệt liên quan khi dữ liệu đến từ nguồn không đáng tin cậy hoặc được quản lý kém.",
+         "Sai! Kiểm thử ràng buộc kiểm tra xem bản ghi có thỏa mãn các quy tắc định trước như kiểu dữ liệu và miền giá trị hợp lệ hay không. Bản thân nó không xác định được dữ liệu xuất phát từ đâu hoặc nguồn có đáng tin cậy hay không.",
+         "Sai! Độ bao phủ nơ-ron là một phép đo độ bao phủ cấu trúc khi kiểm thử mạng nơ-ron. Nó không trực tiếp điều tra nguồn gốc hay lịch sử của dữ liệu huấn luyện.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra xem nhãn được gán có chính xác và nhất quán hay không. Nhãn đúng không chứng minh nguồn dữ liệu là đáng tin cậy."
+        ],
+        "en": [
+         "Correct! Data provenance testing investigates the origin, history, ownership, collection, and transformations of data. It is particularly relevant when data comes from untrustworthy sources or is poorly managed.",
+         "Incorrect! Constraint testing checks whether records satisfy predefined rules, such as valid types and ranges. It does not, by itself, establish where the data originated or whether its source is trustworthy.",
+         "Incorrect! Neuron coverage is a structural coverage measure used when testing neural networks. It does not directly investigate the origin or history of training data.",
+         "Incorrect! Label correctness testing checks whether assigned labels are accurate and consistent. Correct labels do not establish that the data source is trustworthy."
+        ]
+       }
+      },
+      {
+       "id": "228",
+       "question": {
+        "vi": "Phát biểu nào về rủi ro dữ liệu đầu vào và các biện pháp giảm thiểu là ĐÚNG? (Chọn BA đáp án.)",
+        "en": "Which statements about input data risks and their mitigations are CORRECT? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểu dữ liệu sai và giá trị ngoài miền có thể được điều tra bằng kiểm thử ràng buộc tập dữ liệu.",
+         "B. Dữ liệu thiếu và độ bao phủ không đủ các lớp mục tiêu có thể được điều tra bằng kiểm thử tính đại diện của dữ liệu.",
+         "C. Nhãn sai hoặc không nhất quán có thể được điều tra bằng kiểm thử tính đúng đắn của nhãn.",
+         "D. Dữ liệu được quản lý kém có thể được coi là an toàn nếu mô hình đạt độ chính xác cao.",
+         "E. Các vấn đề về lựa chọn đặc trưng luôn có thể được giải quyết bằng cách tăng kích thước tập huấn luyện."
+        ],
+        "en": [
+         "A. Incorrect data types and out-of-range values can be investigated using dataset constraint testing.",
+         "B. Missing data and insufficient coverage of target classes can be investigated using data representativeness testing.",
+         "C. Incorrect or inconsistent labels can be investigated using label correctness testing.",
+         "D. Poorly managed data can be considered safe if the model achieves high accuracy.",
+         "E. Feature selection problems can always be solved by increasing the size of the training dataset."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử ràng buộc tập dữ liệu kiểm tra xem tập dữ liệu có tuân thủ các yêu cầu định trước hay không, bao gồm kiểu dữ liệu cho phép, miền giá trị và quy tắc nhất quán.",
+         "Đúng! Kiểm thử tính đại diện của dữ liệu giúp xác định khoảng trống trong tập dữ liệu, bao gồm thông tin bị thiếu, độ bao phủ lớp không đủ và thiếu đại diện cho các trường hợp sử dụng liên quan.",
+         "Đúng! Kiểm thử tính đúng đắn của nhãn điều tra xem nhãn có mô tả chính xác và nhất quán dữ liệu liên quan hay không.",
+         "Sai! Độ chính xác tổng thể cao không chứng minh được nguồn gốc, tính toàn vẹn, công bằng hoặc an toàn của dữ liệu. Mô hình có thể hoạt động tốt trên một tập dữ liệu cụ thể nhưng vẫn có các vấn đề chất lượng dữ liệu nghiêm trọng.",
+         "Sai! Tăng kích thước tập dữ liệu không nhất thiết cải thiện lựa chọn đặc trưng. Kiểm thử đặc trưng và kỹ thuật đặc trưng liên quan trực tiếp hơn trong việc xác định các đặc trưng được chọn có thông tin và phù hợp hay không."
+        ],
+        "en": [
+         "Correct! Dataset constraint testing checks whether the dataset conforms to predefined requirements, including permitted data types, value ranges, and consistency rules.",
+         "Correct! Data representativeness testing helps identify gaps in the dataset, including missing information, inadequate class coverage, and insufficient representation of relevant use cases.",
+         "Correct! Label correctness testing investigates whether the labels accurately and consistently describe the associated data.",
+         "Incorrect! High overall accuracy does not establish data provenance, integrity, fairness, or security. A model can perform well on a particular dataset while still having serious data quality problems.",
+         "Incorrect! Increasing the dataset size does not necessarily improve feature selection. Feature testing and feature engineering are more directly relevant to determining whether selected features are informative and appropriate."
+        ]
+       }
+      },
+      {
+       "id": "229",
+       "question": {
+        "vi": "Một mô hình tuyển dụng được huấn luyện trên dữ liệu tuyển dụng lịch sử. Tập dữ liệu lịch sử chứa số ứng viên thành công thuộc một giới tính ít hơn đáng kể do các thực hành tuyển dụng phân biệt đối xử trong quá khứ. Phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+        "en": "A recruitment model is trained on historical hiring data. The historical dataset contains substantially fewer successful applicants from one gender because of past discriminatory hiring practices. Which statements are CORRECT? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Sự lệch lịch sử trong dữ liệu huấn luyện có thể là một nguồn gây thiên lệch.",
+         "B. Một mô hình được huấn luyện trên các quyết định lịch sử nhất thiết là công bằng vì các quyết định đó do con người đưa ra.",
+         "C. Kiểm thử thiên lệch nên xem xét liệu hệ thống có đối xử khác nhau với mọi người dựa trên các thuộc tính nhạy cảm hay không.",
+         "D. Độ chính xác phân loại tổng thể cao chứng minh rằng mô hình không phân biệt đối xử.",
+         "E. Loại bỏ toàn bộ bản ghi liên quan đến giới tính ít được đại diện là một giải pháp chung phù hợp."
+        ],
+        "en": [
+         "A. Historical skews in the training data can be a source of bias.",
+         "B. A model trained on historical decisions is necessarily fair because the decisions were made by humans.",
+         "C. Testing for bias should consider whether the system treats people differently based on sensitive attributes.",
+         "D. High overall classification accuracy proves that the model does not discriminate.",
+         "E. Removing all records associated with the underrepresented gender is an appropriate general solution."
+        ]
+       },
+       "answers": [
+        0,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Dữ liệu lịch sử có thể mã hóa các thực hành phân biệt đối xử trước đây. Mô hình có thể học và tái tạo các mẫu này nếu rủi ro không được nhận diện và xử lý.",
+         "Sai! Quyết định của con người cũng có thể chứa thiên lệch. Học từ các quyết định lịch sử không đảm bảo kết quả công bằng.",
+         "Đúng! Kiểm thử thiên lệch điều tra các khác biệt không công bằng liên quan đến thuộc tính nhạy cảm như giới tính, tuổi hoặc chủng tộc.",
+         "Sai! Độ chính xác tổng thể không chứng minh được tính công bằng giữa các nhóm nhân khẩu học. Các chỉ số theo nhóm và phân tích công bằng phù hợp có thể phát hiện chênh lệch bị độ chính xác tổng hợp che giấu.",
+         "Sai! Loại bỏ toàn bộ một nhóm có thể làm giảm tính đại diện và tính công bằng. Giảm thiểu phù hợp đòi hỏi tìm hiểu nguồn gốc thiên lệch và chọn biện pháp can thiệp có cơ sở."
+        ],
+        "en": [
+         "Correct! Historical data can encode previous discriminatory practices. A model may learn and reproduce these patterns unless the risks are identified and addressed.",
+         "Incorrect! Human decisions can themselves contain bias. Learning from historical decisions does not guarantee fair outcomes.",
+         "Correct! Bias testing investigates potentially unfair differences associated with sensitive attributes such as gender, age, or race.",
+         "Incorrect! Overall accuracy does not establish fairness across demographic groups. Group-specific metrics and appropriate fairness analyses may reveal disparities hidden by aggregate performance.",
+         "Incorrect! Removing an entire group can worsen representativeness and fairness. Appropriate mitigation requires investigating the source of bias and selecting a justified intervention."
+        ]
+       }
+      },
+      {
+       "id": "230",
+       "question": {
+        "vi": "Những yếu tố nào là nguồn tiềm ẩn gây thiên lệch trong hệ thống học máy? (Chọn BA đáp án.)",
+        "en": "Which of the following are potential sources of bias in a machine learning system? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Dữ liệu huấn luyện không đại diện.",
+         "B. Sự lệch lịch sử trong dữ liệu.",
+         "C. Các vấn đề trong thuật toán, mô hình hoặc framework phát triển ML gây ra bất công mang tính hệ thống.",
+         "D. Việc tồn tại một tập dữ liệu xác thực.",
+         "E. Sử dụng kiểu dữ liệu phù hợp cho một đặc trưng số."
+        ],
+        "en": [
+         "A. Unrepresentative training data.",
+         "B. Historical skews in the data.",
+         "C. Problems in the algorithm, model, or ML development framework that introduce systemic unfairness.",
+         "D. The existence of a validation dataset.",
+         "E. Using an appropriate data type for a numerical feature."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Nếu dữ liệu huấn luyện không đại diện đầy đủ cho quần thể hoặc các trường hợp sử dụng liên quan, mô hình thu được có thể hoạt động khác nhau giữa các nhóm hoặc tình huống.",
+         "Đúng! Các bất bình đẳng hoặc mất cân bằng có sẵn trong dữ liệu lịch sử có thể bị mô hình học và tái tạo trong dự đoán.",
+         "Đúng! Thiên lệch không chỉ là vấn đề của dữ liệu. Thuật toán, thiết kế mô hình hoặc framework phát triển cũng có thể góp phần tạo ra kết quả bất công.",
+         "Sai! Tập dữ liệu xác thực là một phần bình thường của quá trình phát triển mô hình. Sự tồn tại của nó tự thân không phải là nguồn thiên lệch, dù chất lượng và tính đại diện của nó có quan trọng.",
+         "Sai! Sử dụng kiểu dữ liệu đúng là một thực hành chất lượng dữ liệu. Nó không tự gây ra thiên lệch, dù việc biểu diễn hoặc tiền xử lý không phù hợp có thể gây vấn đề."
+        ],
+        "en": [
+         "Correct! If training data does not adequately represent the relevant population or use cases, the resulting model may perform differently across groups or situations.",
+         "Correct! Existing inequalities or imbalances in historical data can be learned by the model and reproduced in its predictions.",
+         "Correct! Bias is not exclusively a data problem. The algorithm, model design, or development framework can also contribute to unfair outcomes.",
+         "Incorrect! A validation dataset is a normal part of model development. Its existence is not inherently a source of bias, although its quality and representativeness matter.",
+         "Incorrect! Using the correct data type is a data quality practice. It does not inherently introduce bias, although inappropriate representation or preprocessing could cause problems."
+        ]
+       }
+      },
+      {
+       "id": "231",
+       "question": {
+        "vi": "Một ngân hàng cho vay muốn điều tra xem việc thay đổi giới tính của người nộp đơn, trong khi giữ nguyên các đặc điểm liên quan khác, có ảnh hưởng đến dự đoán của mô hình cho vay hay không. Phương pháp kiểm thử nào LIÊN QUAN TRỰC TIẾP NHẤT?",
+        "en": "A lender wants to investigate whether changing an applicant's gender, while keeping other relevant characteristics unchanged, affects the loan model's prediction. Which testing approach is MOST directly relevant?"
+       },
+       "options": {
+        "vi": [
+         "A. Phân tích tác động không tương xứng (disparate impact) sử dụng các ví dụ phản thực (counterfactual).",
+         "B. Kiểm thử ràng buộc tập dữ liệu chỉ trên miền giá trị số.",
+         "C. Kiểm thử hiệu năng pipeline dữ liệu.",
+         "D. Kiểm thử độ bao phủ nơ-ron."
+        ],
+        "en": [
+         "A. Disparate impact analysis using counterfactual examples.",
+         "B. Dataset constraint testing of numerical ranges only.",
+         "C. Data pipeline performance testing.",
+         "D. Neuron coverage testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Cách tiếp cận này có thể bao gồm xác định các thuộc tính nhạy cảm, tạo ra các ví dụ phản thực thay đổi những thuộc tính đó, thu thập đầu ra của mô hình và so sánh kết quả để tìm các khác biệt bất công tiềm ẩn.",
+         "Sai! Kiểm tra miền giá trị số có thể phát hiện dữ liệu không hợp lệ nhưng không trực tiếp điều tra việc một thuộc tính nhạy cảm có ảnh hưởng đến quyết định của mô hình hay không.",
+         "Sai! Kiểm thử hiệu năng pipeline điều tra các đặc tính vận hành như thông lượng và độ trễ. Nó không trực tiếp đánh giá việc đối xử phân biệt theo giới tính.",
+         "Sai! Độ bao phủ nơ-ron đo số nơ-ron được kích hoạt vượt một ngưỡng xác định trong kiểm thử. Nó không trực tiếp xác định việc mô hình có đối xử công bằng với người nộp đơn hay không."
+        ],
+        "en": [
+         "Correct! The approach can involve identifying sensitive attributes, generating counterfactuals that change those attributes, obtaining model outputs, and comparing the results for potentially unfair differences.",
+         "Incorrect! Checking numerical ranges can identify invalid data but does not directly investigate whether a sensitive attribute affects model decisions.",
+         "Incorrect! Pipeline performance testing investigates operational characteristics such as throughput and latency. It does not directly assess disparate treatment based on gender.",
+         "Incorrect! Neuron coverage measures how many neurons are activated beyond a specified threshold during testing. It does not directly establish whether the model treats applicants fairly."
+        ]
+       }
+      },
+      {
+       "id": "232",
+       "question": {
+        "vi": "Phát biểu nào về kiểm thử pipeline dữ liệu là ĐÚNG? (Chọn BA đáp án.)",
+        "en": "Which statements about data pipeline testing are CORRECT? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử thành phần có thể kiểm tra các thành phần thu nhận dữ liệu và các script biến đổi.",
+         "B. Kiểm thử pipeline dữ liệu có thể điều tra xem các lỗi chất lượng dữ liệu có làm sai lệch đầu ra của pipeline hay không.",
+         "C. Các pipeline dữ liệu vận hành có thể cần được kiểm thử về độ tin cậy, hiệu năng và khả năng bảo trì.",
+         "D. Kiểm thử pipeline dữ liệu là không cần thiết nếu các kiểm thử mô hình riêng lẻ đều đạt.",
+         "E. Kiểm thử pipeline dữ liệu chỉ giới hạn ở việc kiểm tra xem pipeline có tạo ra đầu ra mà không có lỗi hay không."
+        ],
+        "en": [
+         "A. Component testing can examine data ingestion components and transformation scripts.",
+         "B. Data pipeline testing can investigate whether data quality defects compromise pipeline outputs.",
+         "C. Operational data pipelines may require testing for reliability, performance, and maintainability.",
+         "D. Data pipeline testing is unnecessary if individual model tests pass.",
+         "E. Data pipeline testing is limited to checking whether the pipeline produces output without errors."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử thành phần pipeline có thể kiểm tra các phần tử riêng lẻ như thu nhận dữ liệu, logic biến đổi và giao diện cảm biến.",
+         "Đúng! Kiểm thử pipeline kiểm tra xem dữ liệu có được xử lý và biến đổi đúng cách hay không, và liệu các lỗi có ảnh hưởng đến dữ liệu đầu ra hay không.",
+         "Đúng! Pipeline vận hành phải hỗ trợ xử lý đáng tin cậy, hiệu quả và dễ bảo trì. Ưu tiên kiểm thử của chúng khác với các pipeline khám phá dùng cho huấn luyện.",
+         "Sai! Mô hình có thể đạt kiểm thử khi được cung cấp dữ liệu kiểm thử đã chuẩn bị sẵn, trong khi pipeline sản xuất vẫn gây lỗi, làm rớt bản ghi hoặc biến đổi đặc trưng sai.",
+         "Sai! Tạo ra đầu ra không đảm bảo đầu ra đó đúng, đầy đủ, an toàn hoặc kịp thời. Kiểm thử pipeline phải giải quyết nhiều hơn việc thực thi thành công."
+        ],
+        "en": [
+         "Correct! Pipeline component testing can examine individual elements such as data ingestion, transformation logic, and sensor interfaces.",
+         "Correct! Pipeline testing checks whether data is handled and transformed correctly and whether defects affect the resulting data.",
+         "Correct! Operational pipelines must support dependable, efficient, and maintainable processing. Their testing priorities differ from those of exploratory training pipelines.",
+         "Incorrect! A model may pass tests when supplied with prepared test data while the production pipeline still introduces errors, drops records, or transforms features incorrectly.",
+         "Incorrect! Producing output does not guarantee that the output is correct, complete, secure, or timely. Pipeline testing must address more than successful execution."
+        ]
+       }
+      },
+      {
+       "id": "233",
+       "question": {
+        "vi": "Một pipeline dữ liệu sản xuất biến đổi bản ghi khách hàng trước khi chuyển cho mô hình ML. Mã biến đổi chạy không có ngoại lệ, nhưng pipeline âm thầm chuyển đổi một số số tiền từ tiền tệ này sang tiền tệ khác mà không áp dụng đúng tỷ giá hối đoái. Kết luận PHÙ HỢP NHẤT là gì?",
+        "en": "A production data pipeline transforms customer records before passing them to a machine learning model. The transformation code runs without exceptions, but the pipeline silently converts some monetary amounts from one currency to another without applying the correct exchange rate. What is the MOST appropriate conclusion?"
+       },
+       "options": {
+        "vi": [
+         "A. Pipeline đúng vì chạy không có ngoại lệ.",
+         "B. Pipeline có lỗi biến đổi dữ liệu có thể làm suy giảm chất lượng dữ liệu đầu ra.",
+         "C. Vấn đề chỉ có thể được phát hiện bằng cách kiểm thử độ bao phủ nơ-ron của mô hình.",
+         "D. Vấn đề hoàn toàn là vấn đề về tính đúng đắn của nhãn."
+        ],
+        "en": [
+         "A. The pipeline is correct because it executes without exceptions.",
+         "B. The pipeline has a data transformation defect that can compromise output data quality.",
+         "C. The issue can only be detected by testing the model's neural network coverage.",
+         "D. The issue is exclusively a label correctness problem."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thực thi thành công không chứng minh tính đúng đắn về ngữ nghĩa. Một pipeline có thể chạy thành công nhưng vẫn tạo ra giá trị sai.",
+         "Đúng! Phép biến đổi áp dụng logic nghiệp vụ sai, nên dữ liệu đầu ra sai dù pipeline hoàn thành việc thực thi.",
+         "Sai! Độ bao phủ nơ-ron không phải kỹ thuật chính phù hợp. Kiểm thử logic biến đổi và xác minh đầu ra của pipeline có thể phát hiện trực tiếp lỗi này.",
+         "Sai! Lỗi này ảnh hưởng đến biến đổi đặc trưng số, không nhất thiết là nhãn gán cho một mẫu. Đây chủ yếu là vấn đề về pipeline và tính toàn vẹn dữ liệu."
+        ],
+        "en": [
+         "Incorrect! Successful execution does not prove semantic correctness. A pipeline can run successfully while producing incorrect values.",
+         "Correct! The transformation applies incorrect business logic, so the resulting data is wrong even though the pipeline completes execution.",
+         "Incorrect! Neural network coverage is not the appropriate primary technique. Testing the transformation logic and verifying the pipeline's outputs can directly reveal the defect.",
+         "Incorrect! The defect affects a numerical feature transformation, not necessarily the label assigned to an example. It is primarily a pipeline and data integrity problem."
+        ]
+       }
+      },
+      {
+       "id": "234",
+       "question": {
+        "vi": "Phát biểu nào về tính đại diện của dữ liệu là ĐÚNG? (Chọn BA đáp án.)",
+        "en": "Which statements about data representativeness are CORRECT? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Tập dữ liệu huấn luyện nên bao phủ đầy đủ các lớp mục tiêu và trường hợp sử dụng liên quan.",
+         "B. Một tập dữ liệu chứa số lượng bản ghi rất lớn tự động có tính đại diện.",
+         "C. Phân phối dữ liệu và miền giá trị đặc trưng nên được xem xét khi đánh giá tính đại diện.",
+         "D. Dữ liệu thiếu và độ bao phủ không đủ có thể là dấu hiệu của các vấn đề về tính đại diện.",
+         "E. Tăng cường dữ liệu luôn cải thiện tính đại diện bất kể các mẫu được sinh ra."
+        ],
+        "en": [
+         "A. The training dataset should adequately cover relevant target classes and use cases.",
+         "B. A dataset containing a very large number of records is automatically representative.",
+         "C. Data distributions and feature ranges should be considered when assessing representativeness.",
+         "D. Missing data and insufficient coverage can be indicators of representativeness problems.",
+         "E. Data augmentation always improves representativeness regardless of the generated samples."
+        ]
+       },
+       "answers": [
+        0,
+        2,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Tập dữ liệu nên phản ánh phạm vi các tình huống liên quan mà mô hình dự kiến xử lý. Thiếu bao phủ lớp hoặc trường hợp sử dụng có thể dẫn đến khả năng tổng quát hóa kém.",
+         "Sai! Kích thước dữ liệu riêng lẻ không đảm bảo tính đại diện. Một tập dữ liệu lớn vẫn có thể loại trừ một cách có hệ thống các nhóm, lớp hoặc điều kiện vận hành quan trọng.",
+         "Đúng! Hiểu phân phối và miền giá trị của các đặc trưng liên quan giúp xác định xem tập dữ liệu có phản ánh đầy đủ các điều kiện vận hành dự kiến hay không.",
+         "Đúng! Thông tin bị thiếu và độ bao phủ không đầy đủ có thể khiến các phần quan trọng của quần thể hoặc trường hợp sử dụng dự kiến bị thiếu đại diện.",
+         "Sai! Tăng cường dữ liệu có thể đưa vào thiên lệch hoặc mẫu không thực tế. Ảnh hưởng của nó đến tính đại diện phụ thuộc vào cách dữ liệu bổ sung được sinh ra và liệu nó có phản ánh các điều kiện thực tế liên quan hay không."
+        ],
+        "en": [
+         "Correct! The dataset should reflect the range of relevant situations the model is expected to handle. Insufficient class or use-case coverage can lead to poor generalization.",
+         "Incorrect! Dataset size alone does not guarantee representativeness. A large dataset can still systematically exclude important populations, classes, or operating conditions.",
+         "Correct! Understanding the distributions and ranges of relevant features helps identify whether the dataset adequately reflects expected operational conditions.",
+         "Correct! Missing information and inadequate coverage can leave important parts of the intended population or use cases underrepresented.",
+         "Incorrect! Augmentation can introduce skew or unrealistic samples. Its effect on representativeness depends on how the additional data is generated and whether it reflects relevant real-world conditions."
+        ]
+       }
+      },
+      {
+       "id": "235",
+       "question": {
+        "vi": "Một công ty huấn luyện mô hình phân loại ảnh bằng các bức ảnh được chụp hầu như hoàn toàn dưới ánh sáng ban ngày. Sau triển khai, mô hình hoạt động kém với ảnh chụp ban đêm. Hoạt động kiểm thử nào sẽ TRỰC TIẾP giúp điều tra vấn đề này trước khi triển khai?",
+        "en": "A company trains an image classification model using photographs captured almost exclusively in bright daylight. After deployment, the model performs poorly on photographs captured at night. Which testing activity would MOST directly help investigate this problem before deployment?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử tính đại diện của dữ liệu bằng cách kiểm tra độ bao phủ các điều kiện ánh sáng liên quan.",
+         "B. Kiểm tra xem tất cả tên tệp ảnh có cùng quy ước đặt tên hay không.",
+         "C. Đo độ bao phủ nơ-ron mà không xem xét dữ liệu huấn luyện.",
+         "D. Chỉ xác minh rằng pipeline huấn luyện hoàn thành thành công."
+        ],
+        "en": [
+         "A. Testing data representativeness by checking coverage of relevant lighting conditions.",
+         "B. Checking whether all image filenames use the same naming convention.",
+         "C. Measuring neuron coverage without examining the training data.",
+         "D. Verifying only that the training pipeline completes successfully."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Điều kiện ban đêm là một phần của môi trường vận hành dự kiến. Đánh giá xem tập dữ liệu có đại diện cho các điều kiện này hay không có thể phát hiện khoảng trống bao phủ trước khi triển khai.",
+         "Sai! Tính nhất quán của tên tệp có thể hữu ích cho quản lý dữ liệu, nhưng không trực tiếp giải quyết việc thiếu ảnh chụp ban đêm.",
+         "Sai! Độ bao phủ nơ-ron có thể cho biết nơ-ron nào được kích hoạt trong kiểm thử, nhưng không trực tiếp xác định dữ liệu có đại diện cho các điều kiện ánh sáng khác nhau hay không.",
+         "Sai! Thực thi thành công không xác nhận tính đại diện của dữ liệu hay khả năng tổng quát hóa sang các điều kiện bị thiếu trong dữ liệu huấn luyện."
+        ],
+        "en": [
+         "Correct! Night-time conditions are part of the expected operational environment. Assessing whether the dataset represents these conditions can reveal a coverage gap before deployment.",
+         "Incorrect! Filename consistency may be useful for data management, but it does not directly address the lack of night-time images.",
+         "Incorrect! Neuron coverage may provide information about which neurons activate during testing, but it does not directly establish whether the dataset represents different lighting conditions.",
+         "Incorrect! Successful execution does not establish data representativeness or generalization to conditions missing from the training data."
+        ]
+       }
+      },
+      {
+       "id": "236",
+       "question": {
+        "vi": "Một tập dữ liệu chứa tuổi khách hàng phải là số nguyên từ 18 đến 100 (bao gồm cả hai đầu). Những bản ghi nào sau đây vi phạm ràng buộc tuổi? (Chọn HAI đáp án.)",
+        "en": "A dataset contains customer ages that must be integers between 18 and 100 inclusive. Which of the following records violate the age constraint? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Tuổi = 18",
+         "B. Tuổi = 45",
+         "C. Tuổi = 101",
+         "D. Tuổi = 17",
+         "E. Tuổi = 100"
+        ],
+        "en": [
+         "A. Age = 18",
+         "B. Age = 45",
+         "C. Age = 101",
+         "D. Age = 17",
+         "E. Age = 100"
+        ]
+       },
+       "answers": [
+        2,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai (không phải vi phạm). Giá trị này hợp lệ vì giới hạn dưới 18 là bao gồm.",
+         "Sai (không phải vi phạm). Giá trị này là một số nguyên nằm trong miền cho phép.",
+         "Đúng! Giá trị này vượt quá tuổi tối đa cho phép là 100 và vi phạm ràng buộc miền giá trị.",
+         "Đúng! Giá trị này thấp hơn tuổi tối thiểu cho phép là 18 và vi phạm ràng buộc miền giá trị.",
+         "Sai (không phải vi phạm). Giá trị này hợp lệ vì giới hạn trên 100 là bao gồm."
+        ],
+        "en": [
+         "Incorrect as a violation. The value is valid because the lower boundary of 18 is inclusive.",
+         "Incorrect as a violation. The value is an integer within the permitted range.",
+         "Correct! The value exceeds the maximum permitted age of 100 and violates the range constraint.",
+         "Correct! The value is below the minimum permitted age of 18 and violates the range constraint.",
+         "Incorrect as a violation. The value is valid because the upper boundary of 100 is inclusive."
+        ]
+       }
+      },
+      {
+       "id": "237",
+       "question": {
+        "vi": "Một tập dữ liệu học máy có các ràng buộc sau: customer_id phải là duy nhất, age phải là số nguyên từ 18 đến 100 (bao gồm cả hai đầu), income phải không âm, và loan_status phải là APPROVED hoặc REJECTED. Những bản ghi nào vi phạm ít nhất một ràng buộc? (Chọn BA đáp án.)",
+        "en": "A machine learning dataset has the following constraints: customer_id must be unique, age must be an integer between 18 and 100 inclusive, income must be non-negative, and loan_status must be either APPROVED or REJECTED. Which records violate at least one constraint? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. customer_id = 1001, age = 25, income = 50000, loan_status = APPROVED",
+         "B. customer_id = 1002, age = 17, income = 30000, loan_status = REJECTED",
+         "C. customer_id = 1003, age = 40, income = -500, loan_status = APPROVED",
+         "D. customer_id = 1004, age = 35, income = 60000, loan_status = PENDING",
+         "E. customer_id = 1001, age = 30, income = 40000, loan_status = REJECTED"
+        ],
+        "en": [
+         "A. customer_id = 1001, age = 25, income = 50000, loan_status = APPROVED",
+         "B. customer_id = 1002, age = 17, income = 30000, loan_status = REJECTED",
+         "C. customer_id = 1003, age = 40, income = -500, loan_status = APPROVED",
+         "D. customer_id = 1004, age = 35, income = 60000, loan_status = PENDING",
+         "E. customer_id = 1001, age = 30, income = 40000, loan_status = REJECTED"
+        ]
+       },
+       "answers": [
+        1,
+        2,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai (không phải vi phạm). Tuổi nằm trong miền, income không âm và loan_status là giá trị được phép. Giả sử đây là lần xuất hiện đầu tiên của customer_id 1001, bản ghi này thỏa mãn các ràng buộc.",
+         "Đúng! Tuổi 17 thấp hơn mức tối thiểu cho phép là 18.",
+         "Đúng! Income âm vi phạm ràng buộc income phải không âm.",
+         "Đúng! PENDING không thuộc các giá trị loan_status được phép, tức APPROVED và REJECTED.",
+         "Đúng! Bản ghi này trùng customer_id 1001 ở phương án A, vi phạm ràng buộc duy nhất. Lưu ý rằng điều này có nghĩa là câu hỏi có BỐN bản ghi vi phạm, chứ không phải BA."
+        ],
+        "en": [
+         "Incorrect as a violation. The age is within range, income is non-negative, and loan_status is an allowed value. Assuming this is the first occurrence of customer_id 1001, the record satisfies the constraints.",
+         "Correct! The age of 17 is below the permitted minimum of 18.",
+         "Correct! The income is negative, violating the non-negative income constraint.",
+         "Correct! PENDING is not one of the permitted loan_status values, which are APPROVED and REJECTED.",
+         "Correct! This record duplicates customer_id 1001 from option A, violating the uniqueness constraint. Note that this means the question has FOUR violating records, not THREE."
+        ]
+       }
+      },
+      {
+       "id": "238",
+       "question": {
+        "vi": "Tester cần xác minh rằng trường transaction_date của một tập dữ liệu chứa ngày hợp lệ, transaction_amount là số, và transaction_id là duy nhất. Phương pháp kiểm thử nào PHÙ HỢP NHẤT?",
+        "en": "A tester needs to verify that a dataset's transaction_date field contains valid dates, that transaction_amount is numeric, and that transaction_id is unique. Which testing approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử ràng buộc tập dữ liệu (Dataset Constraint Testing).",
+         "B. Phân tích tác động không tương xứng (Disparate Impact Analysis).",
+         "C. Kiểm thử tính đúng đắn của nhãn (Label Correctness Testing).",
+         "D. Chỉ kiểm thử tính đại diện của dữ liệu."
+        ],
+        "en": [
+         "A. Dataset constraint testing.",
+         "B. Disparate impact analysis.",
+         "C. Label correctness testing.",
+         "D. Data representativeness testing only."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử ràng buộc tập dữ liệu xác minh sự tuân thủ các quy tắc định trước, bao gồm kiểu dữ liệu, giá trị hợp lệ, trường bắt buộc và ràng buộc duy nhất.",
+         "Sai! Phân tích tác động không tương xứng điều tra các khác biệt bất công liên quan đến thuộc tính nhạy cảm. Nó không trực tiếp kiểm tra kiểu trường hay tính duy nhất của định danh.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra xem nhãn được gán có chính xác và nhất quán hay không. Các yêu cầu đã nêu liên quan đến toàn vẹn dữ liệu nói chung.",
+         "Sai! Kiểm thử tính đại diện điều tra xem tập dữ liệu có bao phủ đầy đủ quần thể và điều kiện liên quan hay không. Đây không phải phương pháp chính để kiểm tra kiểu dữ liệu và tính duy nhất của định danh."
+        ],
+        "en": [
+         "Correct! Dataset constraint testing verifies compliance with predefined rules, including data types, valid values, required fields, and uniqueness constraints.",
+         "Incorrect! Disparate impact analysis investigates potentially unfair differences associated with sensitive attributes. It does not directly validate field types or unique identifiers.",
+         "Incorrect! Label correctness testing checks whether assigned labels are accurate and consistent. The stated requirements concern general dataset integrity.",
+         "Incorrect! Representativeness testing investigates whether the dataset adequately covers the intended population and relevant conditions. It is not the primary method for checking data types and identifier uniqueness."
+        ]
+       }
+      },
+      {
+       "id": "239",
+       "question": {
+        "vi": "Vì sao kiểm thử tính đúng đắn của nhãn quan trọng đối với học máy có giám sát? (Chọn HAI đáp án.)",
+        "en": "Why is label correctness testing important for supervised machine learning? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Nhãn sai có thể khiến mô hình học các liên hệ sai giữa thuộc tính đầu vào và kết quả.",
+         "B. Nhãn không chính xác hoặc không nhất quán có thể làm suy giảm hiệu năng và khả năng tổng quát hóa của mô hình.",
+         "C. Nhãn đúng đảm bảo mô hình sẽ không bao giờ bị quá khớp.",
+         "D. Kiểm thử tính đúng đắn của nhãn loại bỏ nhu cầu có dữ liệu huấn luyện đại diện.",
+         "E. Kiểm thử tính đúng đắn của nhãn chứng minh rằng kiến trúc mô hình là tối ưu."
+        ],
+        "en": [
+         "A. Incorrect labels can cause a model to learn incorrect associations between input attributes and outcomes.",
+         "B. Inaccurate or inconsistent labels can undermine model performance and generalization.",
+         "C. Correct labels guarantee that the model will never overfit.",
+         "D. Label correctness testing eliminates the need for representative training data.",
+         "E. Label correctness testing proves that the model's architecture is optimal."
+        ]
+       },
+       "answers": [
+        0,
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Trong học có giám sát, nhãn cung cấp kết quả mục tiêu dùng trong huấn luyện. Nhãn sai có thể dạy mô hình những liên hệ gây hiểu lầm.",
+         "Đúng! Chất lượng nhãn ảnh hưởng trực tiếp đến quá trình học. Nhãn sai hoặc không nhất quán có thể làm giảm khả năng dự đoán đáng tin cậy của mô hình trên dữ liệu chưa thấy.",
+         "Sai! Ngay cả với nhãn đúng, mô hình vẫn có thể quá khớp bằng cách học các mẫu không tổng quát hóa tốt sang dữ liệu mới.",
+         "Sai! Nhãn đúng không bù đắp cho các lớp bị thiếu, mẫu không đại diện hoặc độ bao phủ không đủ các điều kiện vận hành liên quan.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn đánh giá chất lượng của nhãn mục tiêu, không phải việc kiến trúc mô hình có tối ưu hay không."
+        ],
+        "en": [
+         "Correct! In supervised learning, labels provide the target outcomes used during training. Incorrect labels can teach the model misleading relationships.",
+         "Correct! Label quality directly affects the learning process. Incorrect or inconsistent labels can reduce the model's ability to make reliable predictions on unseen data.",
+         "Incorrect! Even with correct labels, a model can overfit by learning patterns that do not generalize well to new data.",
+         "Incorrect! Correct labels do not compensate for missing classes, unrepresentative samples, or insufficient coverage of relevant operating conditions.",
+         "Incorrect! Label correctness testing evaluates the quality of the target labels, not whether the model architecture is optimal."
+        ]
+       }
+      },
+      {
+       "id": "240",
+       "question": {
+        "vi": "Một tập dữ liệu ảnh y tế chứa các ảnh được gán nhãn BENIGN (lành tính) hoặc MALIGNANT (ác tính). Những cách tiếp cận nào có thể dùng để điều tra xem nhãn có đúng hay không? (Chọn BA đáp án.)",
+        "en": "A medical image dataset contains images labeled BENIGN or MALIGNANT. Which approaches can be used to investigate whether the labels are correct? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Nhờ chuyên gia y tế có trình độ xem xét một mẫu ảnh đã gán nhãn.",
+         "B. Yêu cầu nhiều người gán nhãn có trình độ gán nhãn độc lập cho cùng các ảnh và so sánh mức đồng thuận của họ.",
+         "C. Kiểm tra hướng dẫn gán nhãn xem có mơ hồ hoặc mâu thuẫn hay không.",
+         "D. Cho rằng mọi nhãn đều đúng vì được nhập bởi người gán nhãn đã qua đào tạo.",
+         "E. Đo thông lượng pipeline dữ liệu và coi thông lượng cao là bằng chứng cho thấy nhãn đúng."
+        ],
+        "en": [
+         "A. Ask qualified medical experts to review a sample of labeled images.",
+         "B. Have multiple qualified annotators independently label the same images and compare their agreement.",
+         "C. Check the labeling guidelines for ambiguity and inconsistency.",
+         "D. Assume that every label is correct because it was entered by a trained annotator.",
+         "E. Measure the data pipeline's throughput and treat high throughput as evidence that the labels are correct."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Đánh giá của chuyên gia có thể phát hiện nhãn không chính xác bằng cách so sánh chú thích với kiến thức chuyên môn và tiêu chí gán nhãn phù hợp.",
+         "Đúng! Gán nhãn nhiều lần có thể làm lộ ra các bất đồng và giúp đánh giá tính nhất quán của chú thích. Các bất đồng có thể cần phân xử hoặc làm rõ hướng dẫn.",
+         "Đúng! Quy tắc gán nhãn mơ hồ hoặc không nhất quán có thể gây ra lỗi chú thích mang tính hệ thống. Rà soát và cải thiện hướng dẫn giúp giải quyết nguyên nhân gốc.",
+         "Sai! Người gán nhãn đã qua đào tạo vẫn có thể mắc lỗi, hiểu sai hướng dẫn hoặc bất đồng về các trường hợp mơ hồ. Đào tạo không đảm bảo tính đúng đắn.",
+         "Sai! Thông lượng đo hiệu năng xử lý, không đo độ chính xác ngữ nghĩa của nhãn. Một pipeline có thể xử lý nhanh các nhãn sai."
+        ],
+        "en": [
+         "Correct! Expert review can identify inaccurate labels by comparing annotations with domain knowledge and appropriate labeling criteria.",
+         "Correct! Multiple annotation can reveal disagreements and help assess annotation consistency. Disagreements may require adjudication or clarification of the guidelines.",
+         "Correct! Ambiguous or inconsistent labeling rules can cause systematic annotation errors. Reviewing and improving the guidelines helps address the underlying problem.",
+         "Incorrect! Trained annotators can still make mistakes, misunderstand guidelines, or disagree about ambiguous cases. Training does not guarantee correctness.",
+         "Incorrect! Throughput measures processing performance, not semantic label accuracy. A pipeline can process incorrect labels quickly."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "num": 7,
+     "title": {
+      "vi": "Đề 7",
+      "en": "Exam 7"
+     },
+     "questions": [
+      {
+       "id": "241",
+       "question": {
+        "vi": "Hai người gán nhãn (annotator) độc lập cùng gán nhãn một tập hình ảnh. Họ bất đồng ở 30% số hình ảnh, đặc biệt là những hình chứa đặc trưng thị giác mơ hồ. Bước tiếp theo PHÙ HỢP NHẤT là gì?",
+        "en": "Two annotators independently label the same set of images. They disagree on 30% of the images, especially those containing ambiguous visual features. What is the MOST appropriate next step?"
+       },
+       "options": {
+        "vi": [
+         "A. Giả định người gán nhãn thứ nhất luôn đúng.",
+         "B. Điều tra các trường hợp bất đồng, rà soát hướng dẫn gán nhãn, và sử dụng đánh giá của chuyên gia có đủ năng lực hoặc quy trình phân xử khi thích hợp.",
+         "C. Xóa mọi hình ảnh mà người gán nhãn bất đồng mà không điều tra thêm.",
+         "D. Kết luận rằng mô hình bị quá khớp vì người gán nhãn bất đồng với nhau."
+        ],
+        "en": [
+         "A. Assume the first annotator is always correct.",
+         "B. Investigate the disagreements, review the labeling guidelines, and use qualified review or adjudication where appropriate.",
+         "C. Delete every image on which the annotators disagree without further investigation.",
+         "D. Conclude that the model is overfitting because the annotators disagree."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Không có cơ sở nào để cho rằng người gán nhãn thứ nhất chính xác hơn. Các trường hợp bất đồng cần được điều tra dựa trên bằng chứng phù hợp và quy tắc gán nhãn.",
+         "Đúng! Mức bất đồng cao có thể cho thấy các trường hợp mơ hồ, hướng dẫn chưa rõ ràng hoặc lỗi gán nhãn. Điều tra các trường hợp bất đồng giúp cải thiện chất lượng và tính nhất quán của nhãn.",
+         "Sai! Loại bỏ tùy tiện các mẫu gây tranh cãi có thể làm giảm kích thước và tính đại diện của tập dữ liệu, đồng thời có thể loại bỏ các trường hợp khó nhưng quan trọng.",
+         "Sai! Việc người gán nhãn bất đồng là bằng chứng cho một vấn đề tiềm ẩn về chất lượng nhãn hoặc tính mơ hồ, không phải bằng chứng cho thấy mô hình bị quá khớp. Quá khớp liên quan đến khả năng tổng quát hóa của mô hình ngoài dữ liệu huấn luyện."
+        ],
+        "en": [
+         "Incorrect! There is no basis for assuming that the first annotator is more accurate. Disagreements should be investigated using appropriate evidence and labeling rules.",
+         "Correct! High disagreement can indicate ambiguous cases, unclear guidelines, or annotation errors. Investigating disagreements helps improve label quality and consistency.",
+         "Incorrect! Removing disputed examples indiscriminately can reduce dataset size and representativeness and may eliminate difficult but important cases.",
+         "Incorrect! Annotator disagreement is evidence of a potential label quality or ambiguity problem, not proof of model overfitting. Overfitting concerns the model's ability to generalize beyond its training data."
+        ]
+       }
+      },
+      {
+       "id": "242",
+       "question": {
+        "vi": "Các phát biểu nào về mối quan hệ giữa kiểm thử dữ liệu đầu vào và chất lượng mô hình là ĐÚNG? (Chọn BA đáp án.)",
+        "en": "Which statements about the relationship between input data testing and model quality are CORRECT? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Dữ liệu đầu vào chất lượng cao là quan trọng để học máy hoạt động đáng tin cậy.",
+         "B. Mô hình có thể học các liên hệ sai lệch từ nhãn huấn luyện không chính xác.",
+         "C. Các vấn đề chất lượng dữ liệu đầu vào vẫn có thể tồn tại ngay cả khi cài đặt mô hình không có lỗi lập trình.",
+         "D. Vượt qua tất cả kiểm thử ràng buộc của tập dữ liệu chứng minh rằng mô hình công bằng và tổng quát hóa tốt.",
+         "E. Kiểm thử dữ liệu đầu vào loại bỏ nhu cầu kiểm thử mô hình đã huấn luyện."
+        ],
+        "en": [
+         "A. High-quality input data is important for reliable machine learning behavior.",
+         "B. A model can learn misleading associations from incorrect training labels.",
+         "C. Input data quality problems can remain even when the model implementation contains no coding defects.",
+         "D. Passing all dataset constraint tests proves that the model is fair and generalizes well.",
+         "E. Testing the input data removes the need to test the trained model."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Hệ thống học máy phụ thuộc vào dữ liệu để huấn luyện và dự đoán. Các vấn đề về chất lượng dữ liệu có thể làm ảnh hưởng đến hành vi của mô hình.",
+         "Đúng! Nhãn không chính xác có thể khiến mô hình liên kết đặc trưng đầu vào với kết quả mục tiêu sai.",
+         "Đúng! Một cài đặt đúng về mặt kỹ thuật vẫn có thể học từ dữ liệu thiên lệch, thiếu sót, không nhất quán hoặc gán nhãn sai.",
+         "Sai! Kiểm thử ràng buộc chỉ kiểm tra các quy tắc dữ liệu đã định sẵn. Nó không xác lập được tính công bằng, tính đại diện hay khả năng tổng quát hóa.",
+         "Sai! Kiểm thử dữ liệu đầu vào và kiểm thử mô hình giải quyết các rủi ro khác nhau. Cả hai đều cần thiết để có bằng chứng phù hợp về chất lượng của hệ thống học máy."
+        ],
+        "en": [
+         "Correct! Machine learning systems depend on data for training and prediction. Data quality problems can compromise model behavior.",
+         "Correct! Incorrect labels can cause the model to associate input features with incorrect target outcomes.",
+         "Correct! A technically correct implementation can still learn from biased, incomplete, inconsistent, or incorrectly labeled data.",
+         "Incorrect! Constraint testing checks predefined data rules. It does not establish fairness, representativeness, or generalization.",
+         "Incorrect! Input data testing and model testing address different risks. Both are necessary to obtain appropriate evidence about the quality of a machine learning system."
+        ]
+       }
+      },
+      {
+       "id": "243",
+       "question": {
+        "vi": "Một công ty sử dụng tăng cường dữ liệu (data augmentation) để tăng số lượng ảnh huấn luyện. Sau khi tăng cường, tập dữ liệu chứa nhiều ảnh của một lớp mục tiêu hơn hẳn các lớp khác, và một số ảnh được sinh ra không thực tế. Những phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+        "en": "A company uses data augmentation to increase the number of training images. After augmentation, the dataset contains many more images of one target class than the others, and several generated images are unrealistic. Which statements are CORRECT? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Tăng cường dữ liệu có thể đưa độ lệch (skew) vào tập dữ liệu.",
+         "B. Tập dữ liệu lớn hơn luôn mang tính đại diện hơn tập dữ liệu nhỏ hơn.",
+         "C. Kiểm thử tính đại diện của dữ liệu có thể giúp điều tra sự mất cân bằng lớp và độ bao phủ.",
+         "D. Dữ liệu tổng hợp hoặc dữ liệu tăng cường không bao giờ cần đánh giá chất lượng.",
+         "E. Vấn đề chỉ có thể được giải quyết bằng cách tăng số lớp của mạng nơ-ron."
+        ],
+        "en": [
+         "A. Data augmentation can introduce skew into a dataset.",
+         "B. A larger dataset is always more representative than a smaller dataset.",
+         "C. Data representativeness testing can help investigate class imbalance and coverage.",
+         "D. Synthetic or augmented data never requires quality assessment.",
+         "E. The problem can only be resolved by increasing the number of neural network layers."
+        ]
+       },
+       "answers": [
+        0,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Tăng cường có thể thay đổi tỷ lệ các lớp hoặc tạo ra các mẫu không thực tế. Tác động của nó đến chất lượng tập dữ liệu cần được đánh giá thay vì giả định là có lợi.",
+         "Sai! Tập dữ liệu lớn hơn có thể chứa nhiều mẫu trùng lặp, thiên lệch, không thực tế hoặc không liên quan. Kích thước riêng lẻ không đảm bảo tính đại diện.",
+         "Đúng! Kiểm thử này có thể phát hiện xem tập dữ liệu có đại diện đầy đủ cho các lớp mục tiêu và các trường hợp sử dụng liên quan hay không.",
+         "Sai! Dữ liệu được sinh ra có thể gây ra lỗi, làm méo phân phối, hoặc không phản ánh đúng điều kiện thực tế. Cần đánh giá dữ liệu theo đúng mục đích sử dụng.",
+         "Sai! Thêm tầng không khắc phục được một tập dữ liệu thiếu tính đại diện. Cần xem xét lại quy trình sinh và chuẩn bị dữ liệu."
+        ],
+        "en": [
+         "Correct! Augmentation can change class proportions or create unrealistic patterns. Its impact on dataset quality should be assessed rather than assumed to be beneficial.",
+         "Incorrect! A larger dataset may contain more duplicated, biased, unrealistic, or irrelevant samples. Size alone does not guarantee representativeness.",
+         "Correct! This testing can reveal whether the dataset adequately represents target classes and relevant use cases.",
+         "Incorrect! Generated data can introduce defects, distort distributions, or fail to reflect real-world conditions. It should be assessed for its intended purpose.",
+         "Incorrect! Adding layers does not correct an unrepresentative dataset. The data generation and preparation process should be investigated."
+        ]
+       }
+      },
+      {
+       "id": "244",
+       "question": {
+        "vi": "Phát biểu nào sau đây ghép đúng một rủi ro của mô hình học máy với cách tiếp cận kiểm thử phù hợp? (Chọn BA đáp án.)",
+        "en": "Which of the following correctly matches a machine learning model risk with an appropriate testing approach? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Mô hình đưa ra dự đoán không công bằng cho các nhóm nhân khẩu học khác nhau — kiểm thử thiên lệch (bias).",
+         "B. Mô hình hoạt động tốt trên dữ liệu huấn luyện nhưng kém trên dữ liệu chưa thấy — kiểm thử quá khớp.",
+         "C. Phân phối dữ liệu đầu vào của mô hình thay đổi sau khi triển khai — kiểm thử trôi dạt (drift).",
+         "D. Mô hình có lỗi API — chỉ kiểm thử biến hình.",
+         "E. Mô hình tạo ra đầu ra có hại hoặc không mong muốn — chỉ kiểm thử ràng buộc tập dữ liệu."
+        ],
+        "en": [
+         "A. A model produces unfair predictions for different demographic groups — testing for bias.",
+         "B. A model performs well on training data but poorly on unseen data — testing for overfitting.",
+         "C. A model's input data distribution changes after deployment — drift testing.",
+         "D. A model has an API defect — metamorphic testing only.",
+         "E. A model produces harmful or undesirable outputs — dataset constraint testing only."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử thiên lệch điều tra xem mô hình có tạo ra kết quả có khả năng không công bằng hay không, bao gồm các chênh lệch liên quan đến thuộc tính nhạy cảm.",
+         "Đúng! Quá khớp xảy ra khi mô hình học dữ liệu huấn luyện quá cụ thể và không tổng quát hóa đủ tốt cho các mẫu chưa thấy.",
+         "Đúng! Kiểm thử trôi dạt theo dõi những thay đổi trong dữ liệu vận hành và mối quan hệ giữa đầu vào với kết quả mong đợi.",
+         "Sai! Kiểm thử API là cách tiếp cận trực tiếp để phát hiện lỗi API. Kiểm thử biến hình xử lý các quan hệ chức năng giữa các đầu vào và đầu ra liên quan, đặc biệt khi khó xác định kết quả mong đợi.",
+         "Sai! Kiểm thử khám phá và red teaming là các cách tiếp cận phù hợp để khảo sát đầu ra có hại. Ràng buộc tập dữ liệu một mình không thể chứng minh rằng đầu ra do mô hình sinh ra là an toàn hoặc phù hợp."
+        ],
+        "en": [
+         "Correct! Testing for bias investigates whether the model produces potentially unfair outcomes, including differences associated with sensitive attributes.",
+         "Correct! Overfitting occurs when a model learns the training data too specifically and fails to generalize adequately to unseen examples.",
+         "Correct! Drift testing monitors changes in operational data and the relationships between inputs and expected outcomes.",
+         "Incorrect! API testing is the direct approach for detecting API defects. Metamorphic testing addresses functional relationships between related inputs and outputs, especially when expected outputs are difficult to determine.",
+         "Incorrect! Exploratory testing and red teaming are relevant approaches for investigating harmful outputs. Dataset constraints alone cannot establish that a model's generated outputs are safe or appropriate."
+        ]
+       }
+      },
+      {
+       "id": "245",
+       "question": {
+        "vi": "Một bản cập nhật mô hình đưa vào lỗi khiến dịch vụ dự đoán hiện có trả về kết quả sai cho các đầu vào đã được hỗ trợ trước đó. Những cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT để phát hiện các vấn đề này? (Chọn HAI đáp án.)",
+        "en": "A model update introduces a defect that causes an existing prediction service to return incorrect results for previously supported inputs. Which testing approaches are MOST appropriate for detecting these problems? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử khám phá mô hình đã cập nhật.",
+         "B. Kiểm thử hồi quy để kiểm tra xem hành vi hoạt động trước đó có bị ảnh hưởng hay không.",
+         "C. Chỉ kiểm thử tính đại diện của tập dữ liệu.",
+         "D. Chỉ kiểm thử tính đúng đắn của nhãn.",
+         "E. Chỉ kiểm thử nguồn gốc dữ liệu (data provenance)."
+        ],
+        "en": [
+         "A. Exploratory testing of the updated model.",
+         "B. Regression testing to check whether previously working behavior has been affected.",
+         "C. Dataset representativeness testing only.",
+         "D. Label correctness testing only.",
+         "E. Data provenance testing only."
+        ]
+       },
+       "answers": [
+        0,
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử khám phá có thể giúp phát hiện các hành vi bất ngờ và lỗi do bản cập nhật mô hình gây ra.",
+         "Đúng! Kiểm thử hồi quy kiểm tra xem các thay đổi có làm cho chức năng vốn hoạt động trước đó bị lỗi hoặc hoạt động sai hay không.",
+         "Sai! Kiểm thử tính đại diện kiểm tra xem dữ liệu có phản ánh đúng quần thể và điều kiện vận hành dự kiến hay không. Nó không trực tiếp xác định việc cập nhật có làm hỏng chức năng hiện có hay không.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn xem xét độ chính xác và tính nhất quán của nhãn. Nó không đủ để phát hiện mọi lỗi do bản cập nhật mô hình gây ra.",
+         "Sai! Kiểm thử nguồn gốc dữ liệu xem xét nguồn gốc và lịch sử của dữ liệu. Nó không trực tiếp kiểm tra hành vi của mô hình đã cập nhật với các đầu vào đã được hỗ trợ trước đó."
+        ],
+        "en": [
+         "Correct! Exploratory testing can help discover unexpected behaviors and defects introduced by the model update.",
+         "Correct! Regression testing checks whether changes have caused previously working functionality to fail or behave incorrectly.",
+         "Incorrect! Representativeness testing investigates whether data adequately reflects the intended population and operating conditions. It does not directly establish whether an update has broken existing functionality.",
+         "Incorrect! Label correctness testing examines the accuracy and consistency of labels. It is not sufficient to detect every defect introduced by a model update.",
+         "Incorrect! Data provenance testing examines data origin and history. It does not directly test the updated model's behavior against previously supported inputs."
+        ]
+       }
+      },
+      {
+       "id": "246",
+       "question": {
+        "vi": "Vì sao việc rà soát tài liệu mô hình học máy là quan trọng? (Chọn BA đáp án.)",
+        "en": "Why is reviewing machine learning model documentation important? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Nó giúp phát hiện thông tin thiếu sót, không chính xác hoặc không nhất quán về mô hình.",
+         "B. Nó giúp người kiểm thử hiểu mục đích sử dụng dự kiến, các giới hạn và kết quả đánh giá của mô hình.",
+         "C. Nó giúp xác định xem có đủ thông tin để hỗ trợ kiểm thử, triển khai và bảo trì hay không.",
+         "D. Nó đảm bảo rằng các dự đoán của mô hình là chính xác.",
+         "E. Nó loại bỏ nhu cầu kiểm thử mô hình vì tài liệu là bằng chứng đầy đủ về chất lượng."
+        ],
+        "en": [
+         "A. It helps identify missing, inaccurate, or inconsistent information about the model.",
+         "B. It helps testers understand the model's intended purpose, limitations, and evaluation results.",
+         "C. It helps determine whether sufficient information is available to support testing, deployment, and maintenance.",
+         "D. It guarantees that the model's predictions are correct.",
+         "E. It eliminates the need for testing the model because documentation is sufficient evidence of quality."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Rà soát tài liệu đánh giá tính đầy đủ, chính xác, nhất quán, rõ ràng và tính hữu dụng của thông tin được cung cấp về mô hình.",
+         "Đúng! Tài liệu cần giúp các bên liên quan hiểu mô hình được dự kiến làm gì, được đánh giá như thế nào và có những giới hạn hoặc rủi ro nào đã biết.",
+         "Đúng! Tài liệu cung cấp thông tin cần thiết cho lập kế hoạch kiểm thử, đánh giá, giám sát vận hành, bảo trì và các quyết định triển khai có cơ sở.",
+         "Sai! Tài liệu mô tả mô hình và cung cấp bằng chứng về việc đánh giá nó, nhưng việc rà soát tài liệu không thể đảm bảo các dự đoán đúng.",
+         "Sai! Rà soát tài liệu bổ sung cho kiểm thử mô hình, chứ không thay thế. Các tuyên bố và kết quả báo cáo có thể cần được xác minh bằng kiểm thử độc lập."
+        ],
+        "en": [
+         "Correct! Documentation reviews assess the completeness, accuracy, consistency, clarity, and usefulness of the information provided about the model.",
+         "Correct! Documentation should help stakeholders understand what the model is intended to do, how it was evaluated, and what limitations or risks are known.",
+         "Correct! Documentation provides information needed for test planning, evaluation, operational monitoring, maintenance, and informed deployment decisions.",
+         "Incorrect! Documentation describes the model and provides evidence about its evaluation, but reviewing the documentation cannot guarantee correct predictions.",
+         "Incorrect! Documentation review complements, rather than replaces, model testing. Claims and reported results may need to be verified through independent testing."
+        ]
+       }
+      },
+      {
+       "id": "247",
+       "question": {
+        "vi": "Thông tin nào có liên quan khi rà soát tài liệu mô hình học máy? (Chọn BỐN đáp án.)",
+        "en": "Which information would be relevant when reviewing machine learning model documentation? (Choose FOUR answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Mục đích sử dụng, người dùng dự kiến và các giới hạn đã biết của mô hình.",
+         "B. Các tập dữ liệu dùng để huấn luyện, xác thực và kiểm thử, bao gồm đặc điểm và nguồn gốc của chúng.",
+         "C. Các chỉ số đánh giá của mô hình và tiêu chí chấp nhận được dùng để đánh giá hiệu năng của nó.",
+         "D. Các chỉ số giám sát vận hành, cảnh báo và chiến lược cập nhật hoặc khôi phục (rollback) mô hình.",
+         "E. Chỉ tên nhà phát triển của mô hình, vì các chi tiết khác là không cần thiết cho kiểm thử."
+        ],
+        "en": [
+         "A. The model's intended purpose, intended users, and known limitations.",
+         "B. The datasets used for training, validation, and testing, including their characteristics and sources.",
+         "C. The model's evaluation metrics and the acceptance criteria used to assess its performance.",
+         "D. Operational monitoring metrics, alerts, and the strategy for updating or rolling back the model.",
+         "E. Only the name of the model's developer, because other details are unnecessary for testing."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Những chi tiết này xác lập bối cảnh mà mô hình cần được đánh giá và giúp nhận diện các cách sử dụng không phù hợp hoặc các giả định không được hỗ trợ.",
+         "Đúng! Tài liệu về tập dữ liệu giúp người rà soát đánh giá mức độ phù hợp của dữ liệu, nguồn gốc, tính đại diện và tính độc lập của các tập dữ liệu đánh giá.",
+         "Đúng! Người rà soát cần hiểu mô hình được đánh giá như thế nào và những tiêu chí nào quyết định hiệu năng của nó có được chấp nhận hay không.",
+         "Đúng! Tài liệu vận hành hỗ trợ việc giám sát liên tục và giúp các nhóm ứng phó khi hiệu năng suy giảm hoặc khi bản cập nhật mô hình gây vấn đề.",
+         "Sai! Việc xác định nhà phát triển có thể hữu ích, nhưng chưa đủ. Kiểm thử đòi hỏi thông tin về mục đích, thiết kế, dữ liệu, đánh giá, giới hạn và hành vi vận hành của mô hình."
+        ],
+        "en": [
+         "Correct! These details establish the context in which the model should be evaluated and help identify inappropriate uses or unsupported assumptions.",
+         "Correct! Dataset documentation helps reviewers assess data suitability, provenance, representativeness, and the independence of evaluation datasets.",
+         "Correct! Reviewers need to understand how the model was evaluated and what criteria determine whether its performance is acceptable.",
+         "Correct! Operational documentation supports ongoing monitoring and helps teams respond to performance degradation or problematic model updates.",
+         "Incorrect! Identifying the developer may be useful, but it is not sufficient. Testing requires information about the model's purpose, design, data, evaluation, limitations, and operational behavior."
+        ]
+       }
+      },
+      {
+       "id": "248",
+       "question": {
+        "vi": "Một bộ phân loại học máy xác suất được yêu cầu đạt độ chính xác (accuracy) ít nhất 95%. Cách tiếp cận NÀO PHÙ HỢP NHẤT để đánh giá xem nó có đáp ứng yêu cầu này không?",
+        "en": "A probabilistic machine learning classifier is required to achieve at least 95% accuracy. Which approach is MOST appropriate for evaluating whether it meets this requirement?"
+       },
+       "options": {
+        "vi": [
+         "A. Thực hiện một ca kiểm thử và chấp nhận mô hình nếu dự đoán đúng.",
+         "B. Đánh giá mô hình bằng một tập dữ liệu kiểm thử đủ lớn, đại diện và độc lập, rồi so sánh kết quả thống kê với các tiêu chí chấp nhận đã định trước.",
+         "C. Chỉ đánh giá mô hình trên tập dữ liệu huấn luyện vì nó chứa các ví dụ đã dùng để tạo ra mô hình.",
+         "D. Chấp nhận mô hình nếu nhà phát triển báo cáo rằng nó hoạt động tốt trong quá trình huấn luyện."
+        ],
+        "en": [
+         "A. Execute one test case and accept the model if the prediction is correct.",
+         "B. Evaluate the model using a sufficiently large, representative, independent test dataset and compare the statistical results with predefined acceptance criteria.",
+         "C. Evaluate the model using only the training dataset because it contains the examples used to create the model.",
+         "D. Accept the model if its developer reports that it performed well during training."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Một dự đoán đúng đơn lẻ không đủ bằng chứng để chứng minh rằng mô hình xác suất đáp ứng yêu cầu độ chính xác ở mức tổng thể.",
+         "Đúng! Kiểm thử hiệu năng chức năng ML sử dụng tập dữ liệu kiểm thử độc lập và đại diện để đo hiệu năng và xác định xem các tiêu chí chấp nhận thống kê có được đáp ứng hay không.",
+         "Sai! Dữ liệu huấn luyện không phải là sự thay thế phù hợp cho tập dữ liệu kiểm thử độc lập. Hiệu năng trên dữ liệu huấn luyện có thể bị lạc quan hóa, đặc biệt khi mô hình bị quá khớp.",
+         "Sai! Báo cáo của nhà phát triển không thay thế việc đánh giá độc lập theo các tiêu chí chấp nhận đã định nghĩa."
+        ],
+        "en": [
+         "Incorrect! A single correct prediction does not provide sufficient evidence that a probabilistic model meets a population-level accuracy requirement.",
+         "Correct! ML functional performance testing uses an independent and representative test dataset to measure performance and determine whether the statistical acceptance criteria are satisfied.",
+         "Incorrect! Training data is not an appropriate substitute for an independent test dataset. Performance on training data may be optimistic, particularly when the model is overfitted.",
+         "Incorrect! A developer's report does not replace independent evaluation against defined acceptance criteria."
+        ]
+       }
+      },
+      {
+       "id": "249",
+       "question": {
+        "vi": "Một yêu cầu kiểm thử ghi rằng: 'Mô hình phải đạt độ chính xác 98% với sai số ±4% ở mức tin cậy 95%.' Những phát biểu nào là ĐÚNG? (Chọn BA đáp án.)",
+        "en": "A test requirement states: 'The model must achieve 98% accuracy with a margin of error of ±4% at a 95% confidence level.' Which statements are CORRECT? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Tiêu chí chấp nhận bao gồm cả mục tiêu hiệu năng và các yêu cầu về độ không chắc chắn thống kê.",
+         "B. Tăng kích thước mẫu có thể làm cho ước lượng hiệu năng chặt chẽ hơn.",
+         "C. Kết quả cần được diễn giải theo mức tin cậy và sai số đã nêu.",
+         "D. Một dự đoán thành công duy nhất chứng minh rằng mô hình đáp ứng yêu cầu.",
+         "E. Tập huấn luyện có thể thay thế tập kiểm thử độc lập vì độ chính xác yêu cầu đã được nêu rõ."
+        ],
+        "en": [
+         "A. The acceptance criterion includes both a performance target and statistical uncertainty requirements.",
+         "B. Increasing the sample size can improve the precision of the estimated performance.",
+         "C. The results should be interpreted in relation to the specified confidence level and margin of error.",
+         "D. A single successful prediction proves that the model meets the requirement.",
+         "E. The training dataset can replace the independent test dataset because the required accuracy is explicitly stated."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Yêu cầu này đặt ra một độ chính xác mục tiêu và đồng thời giới hạn độ không chắc chắn của ước lượng độ chính xác thông qua sai số và mức tin cậy.",
+         "Đúng! Khi mức tin cậy được cố định, tăng kích thước mẫu thường làm giảm sai số, khiến ước lượng chặt chẽ hơn.",
+         "Đúng! Các tiêu chí chấp nhận thống kê đòi hỏi phải diễn giải hiệu năng đo được cùng với độ không chắc chắn của nó, chứ không chỉ xem mỗi kết quả là đạt hoặc không đạt một cách đơn giản.",
+         "Sai! Một dự đoán đơn lẻ cung cấp bằng chứng thống kê không đủ để khẳng định mô hình đạt độ chính xác đã nêu.",
+         "Sai! Yêu cầu về hiệu năng không loại bỏ nhu cầu có tập kiểm thử độc lập. Dữ liệu kiểm thử cũng cần đại diện cho miền đầu vào vận hành dự kiến."
+        ],
+        "en": [
+         "Correct! The requirement specifies a target accuracy and also constrains the uncertainty of the estimated accuracy through a margin of error and confidence level.",
+         "Correct! With the confidence level fixed, increasing the sample size generally reduces the margin of error, making the estimate more precise.",
+         "Correct! Statistical acceptance criteria require interpretation of the measured performance and its uncertainty rather than treating every result as a simple pass or fail without context.",
+         "Incorrect! One prediction provides insufficient statistical evidence to establish that the model achieves the specified accuracy.",
+         "Incorrect! A performance requirement does not remove the need for an independent test dataset. The test data should also represent the intended operational input domain."
+        ]
+       }
+      },
+      {
+       "id": "250",
+       "question": {
+        "vi": "Những phát biểu nào mô tả đúng về kiểm thử đối kháng (adversarial testing) đối với hệ thống học máy? (Chọn BA đáp án.)",
+        "en": "Which statements correctly describe adversarial testing of machine learning systems? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Nó kiểm tra xem các đầu vào được tạo có chủ đích có thể gây ra hành vi sai hoặc không mong muốn của mô hình hay không.",
+         "B. Ví dụ đối kháng có thể liên quan đến những thay đổi nhỏ trên đầu vào khiến mô hình dự đoán sai.",
+         "C. Nó có thể được thực hiện thủ công hoặc bằng các thuật toán tự động tạo ra các biến thể đầu vào.",
+         "D. Nó chỉ liên quan đến việc kiểm tra API có trả về mã trạng thái HTTP hợp lệ hay không.",
+         "E. Nó chỉ có thể được thực hiện khi người kiểm thử có toàn quyền truy cập vào kiến trúc và tham số bên trong của mô hình."
+        ],
+        "en": [
+         "A. It investigates whether deliberately crafted inputs can cause incorrect or undesirable model behavior.",
+         "B. Adversarial examples may involve small changes to inputs that cause a model to make an incorrect prediction.",
+         "C. It can be performed manually or with automated algorithms that generate input variations.",
+         "D. It is exclusively concerned with checking whether the model's API returns a valid HTTP status code.",
+         "E. It can only be performed when the tester has complete access to the model's internal architecture and parameters."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử đối kháng chủ động khai thác điểm yếu bằng cách xây dựng các đầu vào được thiết kế để phơi bày lỗ hổng trong hành vi của mô hình.",
+         "Đúng! Một ví dụ đối kháng có thể được tạo bằng cách sửa đổi đầu vào để mô hình cho ra kết quả sai hoặc không mong muốn, đôi khi dù thay đổi đó khó nhận ra với con người.",
+         "Đúng! Người kiểm thử có thể tạo ví dụ đối kháng thủ công hoặc sử dụng các kỹ thuật tự động để sinh ra nhiều đầu vào ứng viên.",
+         "Sai! Kiểm tra phản hồi API là một mối quan tâm kiểm thử khác. Kiểm thử đối kháng tập trung vào các lỗ hổng của mô hình được phơi bày bởi đầu vào được thiết kế có chủ đích.",
+         "Sai! Kiểm thử đối kháng có thể dùng cách tiếp cận hộp đen, dựa trên đầu vào và đầu ra quan sát được. Truy cập hộp trắng có thể giúp xây dựng một số cuộc tấn công dễ hơn nhưng không phải lúc nào cũng cần thiết."
+        ],
+        "en": [
+         "Correct! Adversarial testing deliberately probes weaknesses by constructing inputs designed to expose vulnerabilities in the model's behavior.",
+         "Correct! An adversarial example may be created by modifying an input so that the model produces an incorrect or undesirable result, sometimes despite the change being difficult for a human to notice.",
+         "Correct! Testers may construct adversarial examples manually or use automated techniques to generate many candidate inputs.",
+         "Incorrect! API response validation is a different testing concern. Adversarial testing focuses on model vulnerabilities exposed by deliberately crafted inputs.",
+         "Incorrect! Adversarial testing can use black-box approaches that rely on observed inputs and outputs. White-box access can make certain attacks easier to construct but is not always required."
+        ]
+       }
+      },
+      {
+       "id": "251",
+       "question": {
+        "vi": "Một mô hình nhận dạng khuôn mặt nhận diện sai người khi có những thay đổi nhỏ, được thiết kế cẩn thận trên ảnh đầu vào. Cách tiếp cận kiểm thử NÀO LIÊN QUAN TRỰC TIẾP NHẤT để điều tra điểm yếu này?",
+        "en": "A face recognition model incorrectly identifies people when small, carefully designed changes are made to input images. Which testing approach is MOST directly relevant to investigating this weakness?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử đối kháng.",
+         "B. Chỉ kiểm thử ràng buộc phần mở rộng tệp ảnh.",
+         "C. Chỉ rà soát tài liệu.",
+         "D. Kiểm thử A/B hai bố cục trang web."
+        ],
+        "en": [
+         "A. Adversarial testing.",
+         "B. Dataset constraint testing of image file extensions only.",
+         "C. Documentation review only.",
+         "D. A/B testing of two website layouts."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử đối kháng điều tra xem các đầu vào được tạo có chủ đích, bao gồm cả ảnh đã bị sửa đổi cẩn thận, có thể khai thác điểm yếu của mô hình học máy hay không.",
+         "Sai! Kiểm tra phần mở rộng tệp ảnh có thể phát hiện lỗi định dạng đầu vào nhưng không trực tiếp điều tra khả năng bị tác động bởi các chỉnh sửa đối kháng trên ảnh.",
+         "Sai! Rà soát tài liệu có thể phát hiện các giới hạn hoặc rủi ro đã biết, nhưng thực thi các kiểm thử đối kháng liên quan trực tiếp hơn đến điểm yếu đã quan sát.",
+         "Sai! So sánh các bố cục trang web không liên quan đến lỗ hổng đối kháng trong nhận dạng khuôn mặt."
+        ],
+        "en": [
+         "Correct! Adversarial testing investigates whether deliberately crafted inputs, including carefully modified images, can exploit weaknesses in a machine learning model.",
+         "Incorrect! Checking image file extensions may identify input format problems but does not directly investigate susceptibility to adversarial image modifications.",
+         "Incorrect! Documentation review may identify known limitations or risks, but executing adversarial tests is more directly relevant to investigating the observed weakness.",
+         "Incorrect! Comparing website layouts does not address adversarial vulnerabilities in face recognition."
+        ]
+       }
+      },
+      {
+       "id": "252",
+       "question": {
+        "vi": "Một tester đánh giá mô hình nhận dạng hình ảnh, nhưng không thể xác định kết quả đúng cho mọi ảnh có thể có. Tester muốn sinh ra các ca kiểm thử tiếp theo từ một ca kiểm thử đã pass trước đó. Kỹ thuật kiểm thử NÀO PHÙ HỢP NHẤT?",
+        "en": "A tester is evaluating an image recognition model, but it is impractical to determine the correct output for every possible image. The tester wants to generate follow-up test cases from a previously passed test case. Which testing technique is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử biến hình (metamorphic testing).",
+         "B. Kiểm thử nguồn gốc tập dữ liệu.",
+         "C. Chỉ kiểm thử khói (smoke testing).",
+         "D. Kiểm thử khả năng sử dụng (usability testing)."
+        ],
+        "en": [
+         "A. Metamorphic testing.",
+         "B. Dataset provenance testing.",
+         "C. Smoke testing only.",
+         "D. Usability testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử biến hình suy ra các ca kiểm thử tiếp theo từ ca kiểm thử nguồn bằng một quan hệ biến hình. Nó đặc biệt hữu ích khi các kết quả mong đợi đáng tin cậy khó hoặc tốn kém để thu được.",
+         "Sai! Kiểm thử nguồn gốc dữ liệu xem xét nguồn gốc và lịch sử của dữ liệu, chứ không xem xét quan hệ giữa các đầu ra của mô hình với các đầu vào liên quan.",
+         "Sai! Kiểm thử khói kiểm tra xem các chức năng thiết yếu có hoạt động sau khi build hoặc triển khai hay không. Nó không sinh ra ca kiểm thử tiếp theo dựa trên quan hệ đầu vào-đầu ra.",
+         "Sai! Kiểm thử khả năng sử dụng đánh giá mức độ dễ dàng để người dùng tương tác với hệ thống. Nó không trực tiếp giải quyết bài toán test oracle được mô tả."
+        ],
+        "en": [
+         "Correct! Metamorphic testing derives follow-up test cases from source test cases using a metamorphic relation. It is particularly useful when reliable expected outputs are difficult or expensive to obtain.",
+         "Incorrect! Data provenance testing investigates the origin and history of data rather than relationships between model outputs for related inputs.",
+         "Incorrect! Smoke testing checks whether essential functionality works after a build or deployment. It does not specifically derive follow-up cases using input-output relationships.",
+         "Incorrect! Usability testing evaluates how easily users can interact with a system. It does not directly address the test oracle problem described."
+        ]
+       }
+      },
+      {
+       "id": "253",
+       "question": {
+        "vi": "Một mô hình định tuyến tối ưu hóa đề xuất một lộ trình giữa hai địa điểm. Tester tạo một ca kiểm thử tiếp theo bằng cách đảo ngược điểm xuất phát và điểm đến. Tester kỳ vọng lộ trình thu được kết nối các điểm cuối đã đảo, nhưng không giả định rằng lộ trình phải giống hệt. Phát biểu NÀO MÔ TẢ ĐÚNG NHẤT cách tiếp cận này?",
+        "en": "A route optimization model recommends a route between two locations. A tester creates a follow-up test by reversing the origin and destination. The tester expects the resulting route to connect the reversed endpoints but does not assume that the route must be identical. Which statement BEST describes this approach?"
+       },
+       "options": {
+        "vi": [
+         "A. Nó sử dụng một quan hệ biến hình định nghĩa mối quan hệ mong đợi giữa kết quả của ca kiểm thử nguồn và ca kiểm thử tiếp theo.",
+         "B. Nó chứng minh rằng mô hình phải trả về đúng lộ trình giống nhau theo cả hai chiều.",
+         "C. Đây là kiểm thử back-to-back vì hai triển khai mô hình được so sánh.",
+         "D. Đây là kiểm thử A/B vì hai lộ trình khác nhau được hiển thị."
+        ],
+        "en": [
+         "A. It uses a metamorphic relation that defines an expected relationship between the source and follow-up test results.",
+         "B. It proves that the model must return exactly the same route in both directions.",
+         "C. It is back-to-back testing because two model implementations are compared.",
+         "D. It is A/B testing because two different routes are displayed."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Quan hệ biến hình xác định kết quả mong đợi liên hệ thế nào với kết quả của đầu vào đã biến đổi. Ở đây, lộ trình phải kết nối các điểm cuối đã đảo, còn lộ trình cụ thể có thể khác một cách hợp lệ.",
+         "Sai! Đảo ngược điểm đầu cuối nói chung không suy ra rằng mô hình sẽ trả về cùng một lộ trình theo chiều ngược lại. Đường một chiều, giao thông và tiêu chí tối ưu hóa lộ trình có thể làm thay đổi kết quả.",
+         "Sai! Kiểm thử back-to-back so sánh đầu ra của hai hoặc nhiều triển khai hoặc phiên bản với cùng hoặc tương đương đầu vào. Kịch bản này mô tả việc suy ra một đầu vào tiếp theo bằng quan hệ biến hình.",
+         "Sai! Kiểm thử A/B so sánh các phiên bản hoặc biến thể thay thế trong một thiết lập thử nghiệm phù hợp. Việc chỉ có hai kết quả lộ trình không cấu thành kiểm thử A/B."
+        ],
+        "en": [
+         "Correct! A metamorphic relation specifies how an expected result should relate to the result of a modified input. Here, the route should connect the reversed endpoints, while the precise route may legitimately differ.",
+         "Incorrect! Reversing the endpoints does not generally imply that the same route will be returned in reverse order. One-way streets, traffic, and route optimization criteria can change the result.",
+         "Incorrect! Back-to-back testing compares the outputs of two or more implementations or versions for the same or equivalent inputs. The scenario describes deriving a follow-up input using a metamorphic relation.",
+         "Incorrect! A/B testing compares alternative versions or variants under an appropriate experimental setup. Merely obtaining two route results does not constitute A/B testing."
+        ]
+       }
+      },
+      {
+       "id": "254",
+       "question": {
+        "vi": "Một mô hình phân tích cảm xúc phân loại một đánh giá của khách hàng là TIÊU CỰC. Tester sau đó thay đổi tên khách hàng trong đánh giá nhưng giữ nguyên nội dung mang cảm xúc. Tester kỳ vọng kết quả phân loại cảm xúc vẫn không đổi. Lựa chọn NÀO MÔ TẢ ĐÚNG NHẤT ca kiểm thử này?",
+        "en": "A sentiment analysis model classifies a customer review as NEGATIVE. The tester then changes the customer's name in the review while leaving the review's sentiment-bearing content unchanged. The tester expects the sentiment classification to remain unchanged. Which option BEST describes the test?"
+       },
+       "options": {
+        "vi": [
+         "A. Một kiểm thử biến hình sử dụng quan hệ bất biến (invariance relation).",
+         "B. Một kiểm thử đối kháng nhất thiết phải có một cuộc tấn công độc hại.",
+         "C. Một kiểm thử trôi dạt đo lường sự thay đổi của dữ liệu vận hành qua nhiều tháng.",
+         "D. Một kiểm thử back-to-back so sánh hai mô hình khác nhau."
+        ],
+        "en": [
+         "A. A metamorphic test using an invariance relation.",
+         "B. An adversarial test that necessarily requires a malicious attack.",
+         "C. A drift test measuring changes in operational data over months.",
+         "D. A back-to-back test comparing two different models."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Tester thay đổi một thuộc tính đầu vào không được ảnh hưởng đến cảm xúc và kiểm tra xem đầu ra có ổn định hay không. Đây là một quan hệ bất biến. Tính hợp lệ của kiểm thử phụ thuộc vào việc đổi tên không làm thay đổi ý nghĩa mang cảm xúc của đánh giá.",
+         "Sai! Kịch bản này không đòi hỏi một cuộc tấn công độc hại. Kiểm thử biến hình có thể kiểm tra tính nhất quán chức năng thông thường mà không cần cố khai thác lỗ hổng.",
+         "Sai! Kiểm thử trôi dạt theo dõi sự thay đổi theo thời gian trong phân phối dữ liệu vận hành hoặc mối quan hệ giữa đầu vào và kết quả. Kịch bản này so sánh các đầu vào liên quan trong một ca kiểm thử.",
+         "Sai! Không có hai triển khai nào đang được so sánh. Tester kiểm tra mối quan hệ giữa các đầu ra của hai đầu vào liên quan."
+        ],
+        "en": [
+         "Correct! The tester changes an input property that should not affect sentiment and checks whether the output remains stable. This is an invariance relation. The validity of the test depends on the name change not altering the sentiment-bearing meaning.",
+         "Incorrect! The scenario does not require a malicious attack. Metamorphic testing can investigate ordinary functional consistency without attempting to exploit a vulnerability.",
+         "Incorrect! Drift testing monitors changes over time in operational data distributions or relationships between inputs and outcomes. The scenario compares related inputs in a test.",
+         "Incorrect! No two implementations are being compared. The tester checks the relationship between outputs from two related inputs."
+        ]
+       }
+      },
+      {
+       "id": "255",
+       "question": {
+        "vi": "Những phát biểu nào về kiểm thử biến hình là ĐÚNG? (Chọn BA đáp án.)",
+        "en": "Which statements about metamorphic testing are CORRECT? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Một quan hệ biến hình mô tả việc thay đổi đầu vào sẽ ảnh hưởng đến kết quả mong đợi như thế nào.",
+         "B. Các ca kiểm thử tiếp theo có thể được suy ra từ một ca kiểm thử nguồn đã pass trước đó.",
+         "C. Nó hữu ích khi không có test oracle đáng tin cậy hoặc khi sử dụng oracle tốn kém.",
+         "D. Mọi quan hệ biến hình đều phải yêu cầu đầu ra của ca nguồn và ca tiếp theo phải giống hệt nhau.",
+         "E. Kiểm thử biến hình đảm bảo tính đúng đắn ngay cả khi không có ca kiểm thử nguồn nào pass."
+        ],
+        "en": [
+         "A. A metamorphic relation describes how a change in input should affect the expected result.",
+         "B. Follow-up test cases can be derived from a previously passed source test case.",
+         "C. It is useful when a reliable test oracle is unavailable or expensive to use.",
+         "D. Every metamorphic relation must require the source and follow-up outputs to be identical.",
+         "E. Metamorphic testing guarantees correctness even when no source test case has passed."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Quan hệ biến hình xác định mối quan hệ mong đợi giữa kết quả của ca kiểm thử nguồn và kết quả của ca kiểm thử tiếp theo sau khi đầu vào được biến đổi.",
+         "Đúng! Một đặc điểm chính của kiểm thử biến hình là sinh ra các ca tiếp theo từ các ca nguồn bằng các biến đổi và quan hệ đã định nghĩa.",
+         "Đúng! Kiểm thử biến hình đặc biệt hữu ích khi không thể xác định dễ dàng kết quả mong đợi chính xác cho mọi đầu vào.",
+         "Sai! Một số quan hệ đòi hỏi tính bất biến, trong đó đầu ra không đổi. Số khác đòi hỏi một thay đổi có thể dự đoán được, chẳng hạn một thay đổi có hướng trong đầu ra.",
+         "Sai! Kiểm thử biến hình không đảm bảo tính đúng đắn. Độ tin cậy của kết luận phụ thuộc vào tính hợp lệ của các quan hệ và ca kiểm thử. Một ca nguồn đã pass cung cấp cơ sở hữu ích để suy ra các ca tiếp theo."
+        ],
+        "en": [
+         "Correct! A metamorphic relation defines the expected relationship between the source test's result and the follow-up test's result after the input is transformed.",
+         "Correct! A key feature of metamorphic testing is generating follow-up cases from source cases using defined transformations and relations.",
+         "Correct! Metamorphic testing is particularly useful when the exact expected result cannot easily be determined for every input.",
+         "Incorrect! Some relations require invariance, where outputs remain the same. Others require a predictable change, such as a directional change in the output.",
+         "Incorrect! Metamorphic testing does not guarantee correctness. The reliability of its conclusions depends on the validity of the relations and the test cases. A previously passed source case provides a useful basis for deriving follow-up cases."
+        ]
+       }
+      },
+      {
+       "id": "256",
+       "question": {
+        "vi": "Một mô hình triển khai nhận các giao dịch của khách hàng. Trong vài tháng, phân phối số tiền giao dịch và tuổi khách hàng thay đổi đáng kể so với dữ liệu huấn luyện. Loại trôi dạt NÀO trực tiếp nhất được chỉ ra?",
+        "en": "A deployed model receives customer transactions. Over several months, the distribution of transaction amounts and customer ages changes substantially compared with the training data. Which type of drift does this MOST directly indicate?"
+       },
+       "options": {
+        "vi": [
+         "A. Trôi dạt dữ liệu (data drift).",
+         "B. Trôi dạt khái niệm (concept drift).",
+         "C. Quá khớp.",
+         "D. Reward hacking."
+        ],
+        "en": [
+         "A. Data drift.",
+         "B. Concept drift.",
+         "C. Overfitting.",
+         "D. Reward hacking."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Trôi dạt dữ liệu xảy ra khi thuộc tính thống kê hoặc phân phối của dữ liệu đầu vào vận hành thay đổi theo thời gian so với dữ liệu tham chiếu.",
+         "Sai! Trôi dạt khái niệm đề cập đến sự thay đổi trong mối quan hệ giữa đầu vào và kết quả mục tiêu. Chỉ riêng sự thay đổi phân phối đầu vào trực tiếp cho thấy trôi dạt dữ liệu.",
+         "Sai! Quá khớp xảy ra khi mô hình học dữ liệu huấn luyện quá cụ thể và tổng quát hóa kém trên dữ liệu chưa thấy. Nó không mô tả sự thay đổi theo thời gian của phân phối đầu vào được quan sát.",
+         "Sai! Reward hacking xảy ra khi mô hình khai thác điểm yếu trong định nghĩa phần thưởng hoặc mục tiêu thay vì đạt được mục tiêu dự kiến. Nó không liên quan đến sự thay đổi phân phối đã nêu."
+        ],
+        "en": [
+         "Correct! Data drift occurs when the statistical properties or distribution of operational input data change over time relative to the reference data.",
+         "Incorrect! Concept drift refers to changes in the relationship between inputs and the target outcome. A change in input distributions alone most directly indicates data drift.",
+         "Incorrect! Overfitting occurs when a model learns the training data too specifically and generalizes poorly to unseen data. It does not describe the observed temporal change in input distributions.",
+         "Incorrect! Reward hacking occurs when a model exploits weaknesses in a reward or objective definition rather than achieving the intended goal. It is unrelated to the stated distribution change."
+        ]
+       }
+      },
+      {
+       "id": "257",
+       "question": {
+        "vi": "Một mô hình phát hiện gian lận tiếp tục nhận các giao dịch của khách hàng với phân phối đặc trưng xấp xỉ như trước đây. Tuy nhiên, kẻ gian thay đổi hành vi, nên mối quan hệ giữa đặc điểm giao dịch và việc gian lận thực tế xảy ra thay đổi. Loại trôi dạt NÀO được chỉ ra trực tiếp nhất?",
+        "en": "A fraud detection model continues to receive customer transactions with approximately the same feature distributions as before. However, fraudsters change their behavior, so the relationship between transaction characteristics and the actual occurrence of fraud changes. Which type of drift is MOST directly indicated?"
+       },
+       "options": {
+        "vi": [
+         "A. Trôi dạt khái niệm (concept drift).",
+         "B. Chỉ trôi dạt dữ liệu.",
+         "C. Vi phạm ràng buộc tập dữ liệu.",
+         "D. Trôi dạt định dạng nhãn (label format drift)."
+        ],
+        "en": [
+         "A. Concept drift.",
+         "B. Data drift only.",
+         "C. Dataset constraint violation.",
+         "D. Label format drift."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Trôi dạt khái niệm xảy ra khi mối quan hệ giữa các đặc trưng đầu vào và kết quả mục tiêu thay đổi theo thời gian. Các mẫu gian lận thay đổi có thể làm cho các mối quan hệ đã học trước đó kém tin cậy hơn.",
+         "Sai! Trôi dạt dữ liệu liên quan đến sự thay đổi thuộc tính thống kê của dữ liệu đầu vào. Kịch bản nêu rõ rằng phân phối đặc trưng gần như ổn định trong khi mối quan hệ với mục tiêu thay đổi.",
+         "Sai! Vi phạm ràng buộc xảy ra khi dữ liệu không thỏa mãn các quy tắc đã định sẵn. Kịch bản mô tả mối quan hệ thay đổi giữa đầu vào và kết quả, chứ không phải bản ghi không hợp lệ.",
+         "Sai! Kịch bản không mô tả sự thay đổi trong cách biểu diễn hoặc định dạng nhãn. Nó mô tả sự thay đổi về ý nghĩa hoặc mối quan hệ dự đoán của các đặc trưng đầu vào."
+        ],
+        "en": [
+         "Correct! Concept drift occurs when the relationship between the input features and the target outcome changes over time. Changing fraud patterns can make previously learned relationships less reliable.",
+         "Incorrect! Data drift concerns changes in the statistical properties of the input data. The scenario specifically states that feature distributions remain approximately stable while the relationship with the target changes.",
+         "Incorrect! A constraint violation occurs when data fails predefined rules. The scenario describes a changing relationship between inputs and outcomes, not invalid records.",
+         "Incorrect! The scenario does not describe a change in label representation or format. It describes a change in the meaning or predictive relationship of the input features."
+        ]
+       }
+      },
+      {
+       "id": "258",
+       "question": {
+        "vi": "Những hoạt động nào phù hợp khi kiểm thử một hệ thống học máy vận hành để phát hiện trôi dạt? (Chọn BA đáp án.)",
+        "en": "Which activities are appropriate when testing an operational machine learning system for drift? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Giám sát phân phối đầu vào vận hành và so sánh chúng với dữ liệu tham chiếu phù hợp.",
+         "B. Điều tra sự thay đổi hiệu năng của mô hình và mối quan hệ giữa đầu vào với kết quả mục tiêu.",
+         "C. Xác định ngưỡng hoặc điều kiện phù hợp để kích hoạt việc điều tra hoặc huấn luyện lại.",
+         "D. Giả định rằng mô hình sẽ vẫn hợp lệ vô thời hạn sau khi vượt qua các kiểm thử chấp nhận ban đầu.",
+         "E. Tự động huấn luyện lại mô hình sau mỗi thay đổi nhỏ của đầu vào mà không đánh giá mức độ đáng kể của nó."
+        ],
+        "en": [
+         "A. Monitor operational input distributions and compare them with appropriate reference data.",
+         "B. Investigate changes in model performance and the relationship between inputs and target outcomes.",
+         "C. Define appropriate thresholds or conditions for triggering investigation or retraining.",
+         "D. Assume that the model will remain valid indefinitely once it passes its initial acceptance tests.",
+         "E. Retrain the model automatically after every small input change without assessing its significance."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Giám sát phân phối giúp nhận diện trôi dạt dữ liệu và có thể cảnh báo sớm rằng đầu vào vận hành khác với dữ liệu dùng trong quá trình phát triển.",
+         "Đúng! Sự thay đổi về hiệu năng và mối quan hệ đầu vào-kết quả có thể cho thấy trôi dạt khái niệm hoặc các vấn đề vận hành khác.",
+         "Đúng! Việc giám sát cần các tiêu chí có thể hành động được để những thay đổi đáng kể kích hoạt điều tra, hành động khắc phục hoặc huấn luyện lại khi có lý do chính đáng.",
+         "Sai! Môi trường vận hành và hành vi người dùng có thể thay đổi. Việc vượt qua kiểm thử chấp nhận ban đầu không đảm bảo hiệu năng tiếp tục được duy trì.",
+         "Sai! Không phải mọi thay đổi đều đáng kể hoặc gây hại. Việc huấn luyện lại cần dựa trên bằng chứng phù hợp và một quy trình có kiểm soát; nếu không, huấn luyện lại không cần thiết có thể đưa vào lỗi mới."
+        ],
+        "en": [
+         "Correct! Monitoring distributions helps identify data drift and can provide an early warning that operational inputs differ from the data used during development.",
+         "Correct! Changes in performance and input-outcome relationships can indicate concept drift or other operational problems.",
+         "Correct! Monitoring needs actionable criteria so that significant changes can trigger investigation, corrective action, or retraining when justified.",
+         "Incorrect! Operational environments and user behavior can change. Passing initial tests does not guarantee continued performance.",
+         "Incorrect! Not every change is significant or harmful. Retraining should be based on suitable evidence and a controlled process; otherwise, unnecessary retraining can introduce new defects."
+        ]
+       }
+      },
+      {
+       "id": "259",
+       "question": {
+        "vi": "Một mô hình phân loại đạt độ chính xác 99% trên tập dữ liệu huấn luyện nhưng chỉ đạt 72% trên tập dữ liệu kiểm thử độc lập. Kết luận NÀO PHÙ HỢP NHẤT?",
+        "en": "A classification model achieves 99% accuracy on its training dataset but only 72% accuracy on an independent test dataset. Which conclusion is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Mô hình có khả năng cao bị quá khớp.",
+         "B. Mô hình nhất thiết bị thiếu khớp.",
+         "C. Mô hình đã được chứng minh là công bằng.",
+         "D. Mô hình không có vấn đề tổng quát hóa vì độ chính xác khi huấn luyện cao."
+        ],
+        "en": [
+         "A. The model is likely overfitted.",
+         "B. The model is necessarily underfitted.",
+         "C. The model is proven to be fair.",
+         "D. The model has no generalization problem because its training accuracy is high."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Khoảng cách lớn giữa hiệu năng cao khi huấn luyện và hiệu năng thấp hơn đáng kể trên dữ liệu chưa thấy là dấu hiệu điển hình của quá khớp.",
+         "Sai! Thiếu khớp thường xảy ra khi mô hình không học đủ các mẫu liên quan, thường dẫn đến hiệu năng kém cả trên dữ liệu huấn luyện lẫn dữ liệu chưa thấy. Mẫu được nêu có xu hướng cho thấy quá khớp rõ hơn.",
+         "Sai! Chênh lệch độ chính xác giữa tập huấn luyện và tập kiểm thử không chứng minh được tính công bằng. Tính công bằng đòi hỏi đánh giá phù hợp về các kết quả có thể không công bằng.",
+         "Sai! Độ chính xác khi huấn luyện cao tự nó không chứng minh khả năng tổng quát hóa tốt. Độ chính xác trên tập kiểm thử thấp hơn đáng kể cho thấy khả năng tổng quát hóa là một mối quan tâm."
+        ],
+        "en": [
+         "Correct! A large gap between high training performance and substantially lower performance on unseen data is a typical indication of overfitting.",
+         "Incorrect! Underfitting generally occurs when a model fails to learn the relevant patterns adequately, often resulting in poor performance on both training and unseen data. The stated pattern more strongly suggests overfitting.",
+         "Incorrect! Accuracy differences between training and test datasets do not establish fairness. Fairness requires appropriate evaluation of potential unfair outcomes.",
+         "Incorrect! High training accuracy alone does not demonstrate good generalization. The substantially lower test accuracy indicates that generalization is a concern."
+        ]
+       }
+      },
+      {
+       "id": "260",
+       "question": {
+        "vi": "Một mô hình đạt độ chính xác thấp cả trên tập dữ liệu huấn luyện lẫn tập dữ liệu kiểm thử độc lập. Kết luận NÀO PHÙ HỢP NHẤT?",
+        "en": "A model achieves low accuracy on both its training dataset and an independent test dataset. Which conclusion is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Mô hình có thể bị thiếu khớp.",
+         "B. Mô hình nhất thiết bị quá khớp.",
+         "C. Mô hình chắc chắn sẽ hoạt động tốt sau khi triển khai.",
+         "D. Mô hình đã chứng minh rằng tập dữ liệu huấn luyện có tính đại diện."
+        ],
+        "en": [
+         "A. The model may be underfitted.",
+         "B. The model is necessarily overfitted.",
+         "C. The model is guaranteed to perform well after deployment.",
+         "D. The model has proven that the training dataset is representative."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Hiệu năng kém trên cả dữ liệu huấn luyện và dữ liệu kiểm thử có thể cho thấy mô hình chưa học đủ các mẫu liên quan. Các nguyên nhân khác, như chất lượng dữ liệu kém hoặc thiết lập đánh giá không phù hợp, cũng cần được điều tra.",
+         "Sai! Quá khớp thường được nhận biết qua hiệu năng huấn luyện mạnh kết hợp với hiệu năng yếu hơn trên dữ liệu chưa thấy. Hiệu năng kém trên cả hai tập phù hợp hơn với thiếu khớp, dù vẫn cần điều tra thêm.",
+         "Sai! Hiệu năng kém trên cả hai tập dữ liệu không cung cấp cơ sở nào để đảm bảo hoạt động tốt khi vận hành.",
+         "Sai! Độ chính xác của mô hình tự nó không chứng minh được tính đại diện. Tính đại diện của dữ liệu cần được đánh giá bằng bằng chứng phù hợp về quần thể mục tiêu và điều kiện vận hành."
+        ],
+        "en": [
+         "Correct! Poor performance on both training and test data can indicate that the model has not learned the relevant patterns adequately. Other causes, such as poor data quality or an inappropriate evaluation setup, should also be investigated.",
+         "Incorrect! Overfitting is typically indicated by strong training performance combined with weaker unseen-data performance. Poor performance on both datasets is more consistent with underfitting, although further investigation is necessary.",
+         "Incorrect! Poor performance on both datasets provides no basis for guaranteeing good operational behavior.",
+         "Incorrect! Model accuracy does not by itself prove representativeness. Data representativeness must be assessed using appropriate evidence about the target population and operating conditions."
+        ]
+       }
+      },
+      {
+       "id": "261",
+       "question": {
+        "vi": "Một công ty muốn so sánh một mô hình học máy mới với mô hình sản xuất hiện có để xác định xem mô hình mới có cải thiện một chỉ số kinh doanh hoặc hiệu năng đã định trước hay không. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT?",
+        "en": "A company wants to compare a new machine learning model with its existing production model to determine whether the new model improves a predefined business or performance metric. Which testing approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử A/B.",
+         "B. Kiểm thử ràng buộc tập dữ liệu.",
+         "C. Kiểm thử tính đúng đắn của nhãn.",
+         "D. Kiểm thử nguồn gốc dữ liệu."
+        ],
+        "en": [
+         "A. A/B testing.",
+         "B. Dataset constraint testing.",
+         "C. Label correctness testing.",
+         "D. Data provenance testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử A/B so sánh hai biến thể, chẳng hạn mô hình hiện có và mô hình mới, bằng các chỉ số phù hợp và phân tích thống kê để xác định xem chênh lệch quan sát được có ủng hộ một cải thiện hay không.",
+         "Sai! Kiểm thử ràng buộc kiểm tra xem dữ liệu có thỏa mãn các quy tắc đã định sẵn hay không. Nó không trực tiếp so sánh hiệu năng của hai biến thể mô hình.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn điều tra xem nhãn mục tiêu có chính xác và nhất quán hay không. Nó không trực tiếp đánh giá hiệu năng so sánh của hai mô hình.",
+         "Sai! Kiểm thử nguồn gốc xem xét nguồn gốc và lịch sử của dữ liệu. Nó không trực tiếp đo xem mô hình mới có vượt trội hơn mô hình hiện có hay không."
+        ],
+        "en": [
+         "Correct! A/B testing compares two variants, such as an existing model and a new model, using appropriate metrics and statistical analysis to determine whether the observed difference supports an improvement.",
+         "Incorrect! Constraint testing checks whether data satisfies predefined rules. It does not directly compare the performance of two model variants.",
+         "Incorrect! Label correctness testing investigates whether target labels are accurate and consistent. It does not directly evaluate the comparative performance of two models.",
+         "Incorrect! Provenance testing investigates data origin and history. It does not directly measure whether the new model outperforms the existing model."
+        ]
+       }
+      },
+      {
+       "id": "262",
+       "question": {
+        "vi": "Những phát biểu nào mô tả đúng kiểm thử A/B trong bối cảnh hệ thống học máy? (Chọn BA đáp án.)",
+        "en": "Which statements correctly describe A/B testing in the context of machine learning systems? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Nó so sánh hai biến thể bằng các chỉ số hiệu năng hoặc kinh doanh đã định trước.",
+         "B. Nó có thể sử dụng các phương pháp thống kê để đánh giá xem các chênh lệch quan sát được có ý nghĩa hay không.",
+         "C. Nó có thể giúp xác định xem một mô hình mới có cải thiện hiệu năng so với mô hình hiện có hay không.",
+         "D. Nó đảm bảo rằng mô hình mới sẽ tốt hơn trong mọi tình huống vận hành.",
+         "E. Nó giống như kiểm tra xem hai triển khai có tạo ra đầu ra giống hệt nhau với cùng đầu vào hay không."
+        ],
+        "en": [
+         "A. It compares two variants using predefined performance or business metrics.",
+         "B. It can use statistical methods to assess whether observed differences are meaningful.",
+         "C. It can help determine whether a new model improves performance compared with an existing model.",
+         "D. It guarantees that the new model will be better in every operational situation.",
+         "E. It is the same as testing whether two implementations produce identical outputs for the same inputs."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử A/B so sánh các biến thể bằng các chỉ số đã chọn, chẳng hạn tỷ lệ chuyển đổi, độ chính xác hoặc một kết quả liên quan khác.",
+         "Đúng! Phân tích thống kê giúp xác định xem một chênh lệch quan sát được có khả năng phản ánh hiệu ứng thực hay chỉ là biến động ngẫu nhiên.",
+         "Đúng! Kiểm thử A/B có thể cung cấp bằng chứng về việc một mô hình mới có cải thiện các kết quả đã định trước so với mô hình hiện có hay không.",
+         "Sai! Kiểm thử A/B cung cấp bằng chứng về các kết quả đo được trong các điều kiện đã kiểm thử. Nó không thể đảm bảo tính vượt trội trong mọi tình huống có thể xảy ra.",
+         "Sai! Mô tả đó gần với kiểm thử back-to-back hơn. Kiểm thử A/B đánh giá sự khác biệt về kết quả so sánh, và các kết quả này có thể khác nhau giữa các biến thể."
+        ],
+        "en": [
+         "Correct! A/B testing compares variants using selected metrics, such as conversion rate, accuracy, or another relevant outcome.",
+         "Correct! Statistical analysis helps determine whether an observed difference is likely to reflect a real effect rather than random variation.",
+         "Correct! A/B testing can provide evidence about whether a new model improves predefined outcomes relative to an existing model.",
+         "Incorrect! A/B testing provides evidence about the measured outcomes under the tested conditions. It cannot guarantee superiority in every possible situation.",
+         "Incorrect! That description is more closely associated with back-to-back testing. A/B testing evaluates comparative outcomes, which may differ between the variants."
+        ]
+       }
+      },
+      {
+       "id": "263",
+       "question": {
+        "vi": "Một nhóm có hai triển khai của cùng một thuật toán học máy. Nhóm cung cấp cùng các đầu vào kiểm thử cho cả hai triển khai và so sánh đầu ra để tìm ra những khác biệt không mong đợi. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT?",
+        "en": "A team has two implementations of the same machine learning algorithm. The team supplies the same test inputs to both implementations and compares their outputs to identify unexpected differences. Which testing approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử back-to-back.",
+         "B. Chỉ kiểm thử A/B.",
+         "C. Kiểm thử trôi dạt.",
+         "D. Kiểm thử tính đúng đắn của nhãn."
+        ],
+        "en": [
+         "A. Back-to-back testing.",
+         "B. A/B testing exclusively.",
+         "C. Drift testing.",
+         "D. Label correctness testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử back-to-back so sánh đầu ra của hai hoặc nhiều triển khai hoặc phiên bản với cùng hoặc tương đương đầu vào. Các khác biệt có thể phát hiện lỗi hoặc hành vi bất ngờ.",
+         "Sai! Kiểm thử A/B so sánh các biến thể bằng các chỉ số đã chọn và một cách thiết lập thử nghiệm phù hợp. Việc trực tiếp so sánh đầu ra từ các triển khai được cung cấp cùng đầu vào là đặc trưng của kiểm thử back-to-back.",
+         "Sai! Kiểm thử trôi dạt điều tra sự thay đổi theo thời gian của phân phối đầu vào vận hành hoặc mối quan hệ đầu vào-kết quả.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra độ chính xác và tính nhất quán của nhãn, chứ không phải sự khác biệt giữa đầu ra của hai triển khai mô hình."
+        ],
+        "en": [
+         "Correct! Back-to-back testing compares the outputs of two or more implementations or versions for the same or equivalent inputs. Differences can reveal defects or unexpected behavior.",
+         "Incorrect! A/B testing compares variants using selected metrics and an appropriate experimental approach. Directly comparing outputs from implementations supplied with the same inputs is characteristic of back-to-back testing.",
+         "Incorrect! Drift testing investigates changes in operational input distributions or input-outcome relationships over time.",
+         "Incorrect! Label correctness testing checks the accuracy and consistency of labels, not differences between the outputs of two model implementations."
+        ]
+       }
+      },
+      {
+       "id": "264",
+       "question": {
+        "vi": "Một đội học máy thay thế một thư viện mô hình bằng một triển khai mới. Cả hai triển khai được kỳ vọng hoạt động tương đương với cùng đầu vào, nhưng không có cách nào chi phí hợp lý để xác định kết quả đúng cho mọi đầu vào có thể có. Cách tiếp cận NÀO PHÙ HỢP NHẤT để phát hiện các khác biệt không mong đợi?",
+        "en": "A machine learning team replaces a model library with a new implementation. Both implementations are expected to behave equivalently for the same inputs, but there is no affordable way to determine the correct output for every possible input. Which approach is MOST appropriate for identifying unexpected differences?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử back-to-back.",
+         "B. Chỉ kiểm thử tính đại diện của dữ liệu.",
+         "C. Chỉ rà soát tài liệu mô hình.",
+         "D. Chỉ kiểm thử tính đúng đắn của nhãn."
+        ],
+        "en": [
+         "A. Back-to-back testing.",
+         "B. Data representativeness testing only.",
+         "C. Model documentation review only.",
+         "D. Label correctness testing only."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử back-to-back so sánh đầu ra từ triển khai cũ và mới với cùng hoặc tương đương đầu vào. Nó có thể phát hiện các khác biệt không mong đợi mà không cần một đáp án đúng đã biết cho mọi đầu vào, miễn là có một oracle so sánh hoặc tiêu chí tương đương phù hợp.",
+         "Sai! Kiểm thử tính đại diện xem xét sự phù hợp và độ bao phủ của dữ liệu. Nó không trực tiếp so sánh hành vi của hai triển khai.",
+         "Sai! Rà soát tài liệu có thể xác định các giả định và hành vi mong đợi liên quan, nhưng không thay thế được việc thực thi cả hai triển khai và so sánh đầu ra của chúng.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn chỉ đánh giá nhãn có đúng hay không. Nó không trực tiếp so sánh hai triển khai mô hình."
+        ],
+        "en": [
+         "Correct! Back-to-back testing compares outputs from the old and new implementations for the same or equivalent inputs. It can reveal unexpected differences without requiring an independently known correct answer for every input, provided a suitable comparison oracle or equivalence criterion is available.",
+         "Incorrect! Representativeness testing examines the suitability and coverage of the data. It does not directly compare the behavior of two implementations.",
+         "Incorrect! Documentation review can identify relevant assumptions and expected behavior, but it does not replace executing both implementations and comparing their outputs.",
+         "Incorrect! Label correctness testing assesses whether labels are correct. It does not directly compare two model implementations."
+        ]
+       }
+      },
+      {
+       "id": "265",
+       "question": {
+        "vi": "Những phát biểu nào phân biệt đúng kiểm thử A/B với kiểm thử back-to-back? (Chọn BA đáp án.)",
+        "en": "Which statements correctly distinguish A/B testing from back-to-back testing? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử A/B so sánh các biến thể bằng các chỉ số đã định trước để đánh giá sự khác biệt về kết quả.",
+         "B. Kiểm thử back-to-back so sánh đầu ra từ các triển khai hoặc phiên bản khác nhau với cùng hoặc tương đương đầu vào.",
+         "C. Cả hai cách tiếp cận đều có thể giúp phát hiện vấn đề khi một mô hình học máy được thay đổi hoặc thay thế.",
+         "D. Kiểm thử back-to-back luôn chứng minh được triển khai nào đúng về mặt khách quan, ngay cả khi không biết hành vi tham chiếu.",
+         "E. Kiểm thử A/B yêu cầu hai biến thể phải cho ra dự đoán giống hệt nhau."
+        ],
+        "en": [
+         "A. A/B testing compares variants using predefined metrics to evaluate differences in outcomes.",
+         "B. Back-to-back testing compares outputs from different implementations or versions using the same or equivalent inputs.",
+         "C. Both approaches can help identify problems when an ML model is changed or replaced.",
+         "D. Back-to-back testing always proves which implementation is objectively correct, even when no reference behavior is known.",
+         "E. A/B testing requires both variants to produce identical predictions."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử A/B tập trung so sánh kết quả hoặc các chỉ số hiệu năng của các biến thể khác nhau bằng cách tiếp cận thử nghiệm và thống kê phù hợp.",
+         "Đúng! Ý tưởng cốt lõi là so sánh các triển khai hoặc phiên bản trong các điều kiện đầu vào tương đương và điều tra những khác biệt không mong đợi.",
+         "Đúng! Kiểm thử A/B có thể cho thấy sự suy giảm hoặc cải thiện hiệu năng, trong khi kiểm thử back-to-back có thể phơi bày sự khác biệt hành vi giữa các phiên bản.",
+         "Sai! Một khác biệt giữa các đầu ra không cho biết đầu ra nào đúng. Người kiểm thử vẫn cần các kỳ vọng phù hợp, một triển khai tham chiếu, một tiêu chí tương đương có căn cứ, hoặc điều tra thêm.",
+         "Sai! Kiểm thử A/B được dùng để so sánh các biến thể, và các biến thể có thể cố ý cho ra dự đoán hoặc kết quả khác nhau. Mục tiêu là đánh giá mức độ đáng kể và tính mong muốn của những khác biệt đó."
+        ],
+        "en": [
+         "Correct! A/B testing focuses on comparing outcomes or performance measures for different variants using an appropriate experimental and statistical approach.",
+         "Correct! The central idea is to compare implementations or versions under comparable input conditions and investigate unexpected differences.",
+         "Correct! A/B testing can reveal performance degradation or improvement, while back-to-back testing can expose behavioral differences between versions.",
+         "Incorrect! A difference between outputs does not establish which output is correct. Testers still need appropriate expectations, a reference implementation, a justified equivalence criterion, or further investigation.",
+         "Incorrect! A/B testing is used to compare variants, which may intentionally produce different predictions or outcomes. The goal is to assess the significance and desirability of those differences."
+        ]
+       }
+      },
+      {
+       "id": "266",
+       "question": {
+        "vi": "Hiệu năng của một mô hình là chấp nhận được trong lần kiểm thử ban đầu. Vài tháng sau khi triển khai, giám sát cho thấy số lỗi dự đoán tăng đáng kể. Phân phối dữ liệu đầu vào cũng đã thay đổi. Những hành động NÀO PHÙ HỢP NHẤT? (Chọn BA đáp án.)",
+        "en": "A model's performance is acceptable during initial testing. Several months after deployment, monitoring indicates a significant increase in prediction errors. The input data distribution has also changed. Which actions are MOST appropriate? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Điều tra xem trôi dạt dữ liệu hay trôi dạt khái niệm giải thích được sự suy giảm hiệu năng.",
+         "B. So sánh hành vi vận hành hiện tại với dữ liệu lịch sử hoặc dữ liệu tham chiếu phù hợp.",
+         "C. Đánh giá xem việc huấn luyện lại hoặc một hành động khắc phục khác có được chứng cứ hỗ trợ hay không.",
+         "D. Giả định rằng kiểm thử chấp nhận ban đầu đảm bảo hiệu năng vận hành tiếp tục được duy trì.",
+         "E. Xóa toàn bộ dữ liệu giám sát lịch sử trước khi điều tra sự suy giảm."
+        ],
+        "en": [
+         "A. Investigate whether data drift or concept drift explains the degradation.",
+         "B. Compare current operational behavior with suitable historical or reference data.",
+         "C. Evaluate whether retraining or another corrective action is justified by the evidence.",
+         "D. Assume that the original acceptance test guarantees continued operational performance.",
+         "E. Delete all historical monitoring data before investigating the degradation."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Sự thay đổi trong phân phối đầu vào có thể cho thấy trôi dạt dữ liệu, còn sự thay đổi trong mối quan hệ đầu vào-kết quả có thể cho thấy trôi dạt khái niệm. Cả hai đều có thể góp phần làm giảm hiệu năng.",
+         "Đúng! So sánh với phân phối tham chiếu phù hợp và các phép đo hiệu năng giúp xác định điều gì đã thay đổi và mức độ suy giảm nghiêm trọng đến đâu.",
+         "Đúng! Khi đã hiểu nguyên nhân và mức độ nghiêm trọng của vấn đề, nhóm có thể đánh giá xem huấn luyện lại, cải thiện dữ liệu, thay thế mô hình hay một can thiệp khác có phù hợp hay không.",
+         "Sai! Kiểm thử chấp nhận ban đầu phản ánh các điều kiện và bằng chứng có sẵn tại thời điểm đó. Điều kiện vận hành có thể thay đổi, vì vậy việc giám sát liên tục là cần thiết.",
+         "Sai! Dữ liệu giám sát lịch sử là bằng chứng quý giá để hiểu xu hướng và nhận diện thay đổi. Xóa nó sẽ cản trở việc điều tra."
+        ],
+        "en": [
+         "Correct! A change in input distributions may indicate data drift, while a change in input-outcome relationships may indicate concept drift. Either can contribute to reduced performance.",
+         "Correct! Comparisons with appropriate reference distributions and performance measurements help establish what has changed and how significant the degradation is.",
+         "Correct! Once the cause and significance of the problem are understood, the team can assess whether retraining, data improvements, model replacement, or another intervention is appropriate.",
+         "Incorrect! Initial acceptance testing reflects the conditions and evidence available at that time. Operational conditions can change, so ongoing monitoring is necessary.",
+         "Incorrect! Historical monitoring data is valuable evidence for understanding trends and identifying changes. Deleting it would hinder investigation."
+        ]
+       }
+      },
+      {
+       "id": "267",
+       "question": {
+        "vi": "Một mô hình tạo ra phân loại chính xác cho một ảnh nguồn. Tester tạo một ảnh tiếp theo bằng cách thay đổi nhẹ độ sáng của ảnh. Dự đoán của mô hình được kỳ vọng sẽ không đổi vì thay đổi độ sáng nằm trong điều kiện vận hành được hỗ trợ. Những phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+        "en": "A model produces an accurate classification for a source image. A tester creates a follow-up image by slightly changing the image brightness. The model's prediction is expected to remain unchanged because the brightness change is within the supported operating conditions. Which statements are CORRECT? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Ảnh tiếp theo được suy ra bằng một phép biến đổi định nghĩa một ca kiểm thử biến hình.",
+         "B. Quan hệ mong đợi là tính bất biến: dự đoán phải không đổi.",
+         "C. Kiểm thử này không hợp lệ vì kiểm thử biến hình chỉ cho phép các phép biến đổi làm thay đổi đầu ra mong đợi.",
+         "D. Kiểm thử chứng minh rằng mô hình bền vững trước mọi phép biến đổi ảnh có thể có.",
+         "E. Kiểm thử này là một dạng kiểm thử nguồn gốc dữ liệu vì ảnh đã bị chỉnh sửa."
+        ],
+        "en": [
+         "A. The follow-up image is derived using a transformation that defines a metamorphic test case.",
+         "B. The expected relationship is invariance: the prediction should remain unchanged.",
+         "C. The test is invalid because metamorphic testing only permits transformations that change the expected output.",
+         "D. The test proves that the model is robust against every possible image transformation.",
+         "E. The test is a form of data provenance testing because the image has been modified."
+        ]
+       },
+       "answers": [
+        0,
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Một phiên bản đã biến đổi của đầu vào nguồn có thể được dùng làm ca kiểm thử tiếp theo khi phép biến đổi gắn với một quan hệ biến hình đã định nghĩa.",
+         "Đúng! Kiểm thử kỳ vọng dự đoán ổn định dưới một phép biến đổi không được ảnh hưởng đến phân loại trong điều kiện vận hành được hỗ trợ.",
+         "Sai! Quan hệ biến hình có thể yêu cầu đầu ra không đổi hoặc thay đổi theo cách có thể dự đoán được. Tính bất biến là một quan hệ hợp lệ.",
+         "Sai! Một ca kiểm thử chỉ đưa ra bằng chứng cho phép biến đổi và điều kiện cụ thể đã kiểm thử. Nó không thể chứng minh tính bền vững trước mọi phép biến đổi có thể có.",
+         "Sai! Kiểm thử nguồn gốc dữ liệu điều tra nguồn gốc và lịch sử của dữ liệu. Biến đổi ảnh để kiểm tra quan hệ mong đợi giữa các đầu ra là một cách tiếp cận kiểm thử biến hình."
+        ],
+        "en": [
+         "Correct! A transformed version of a source input can be used as a follow-up test case when the transformation is associated with a defined metamorphic relation.",
+         "Correct! The test expects the prediction to remain stable under a transformation that should not affect the classification within the supported operating conditions.",
+         "Incorrect! Metamorphic relations may require outputs to remain unchanged or to change in a predictable way. Invariance is a valid relationship.",
+         "Incorrect! A single test establishes evidence only for the particular transformation and conditions tested. It cannot prove robustness against every possible transformation.",
+         "Incorrect! Data provenance testing investigates the origin and history of data. Transforming an image to check an expected relationship between outputs is a metamorphic testing approach."
+        ]
+       }
+      },
+      {
+       "id": "268",
+       "question": {
+        "vi": "Một nhóm có quyền truy cập hạn chế vào cấu trúc bên trong của một mô hình học máy. Nhóm muốn điều tra xem các đầu vào không mong đợi có gây ra hành vi không ổn định hoặc sai hay không. Những cách tiếp cận kiểm thử NÀO LIÊN QUAN? (Chọn BA đáp án.)",
+        "en": "A team has limited access to the internal workings of a machine learning model. It wants to investigate whether unexpected inputs cause unstable or incorrect behavior. Which testing approaches are relevant? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử khám phá.",
+         "B. Kiểm thử đối kháng.",
+         "C. Kiểm thử fuzz.",
+         "D. Chỉ rà soát tài liệu mà không thực thi mô hình.",
+         "E. Cho rằng các mô hình hộp đen không thể được kiểm thử."
+        ],
+        "en": [
+         "A. Exploratory testing.",
+         "B. Adversarial testing.",
+         "C. Fuzz testing.",
+         "D. Documentation review as the only activity, without executing the model.",
+         "E. Assuming that black-box models cannot be tested."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử khám phá có thể phát hiện các hành vi bất ngờ bằng cách khảo sát phản hồi của mô hình với nhiều đầu vào, kịch bản và trường hợp biên khác nhau.",
+         "Đúng! Kiểm thử đối kháng có thể điều tra xem các đầu vào được tạo có chủ đích có khai thác điểm yếu hay không. Nó có thể được thực hiện bằng quan sát hộp đen cũng như thông tin hộp trắng.",
+         "Đúng! Kiểm thử fuzz cung cấp các đầu vào đa dạng, bất ngờ hoặc sai định dạng để phát hiện vấn đề về tính bền vững và các lỗi khác. Nó đặc biệt hữu ích khi việc xử lý đầu vào có thể thất bại trong điều kiện bất thường.",
+         "Sai! Rà soát tài liệu hữu ích nhưng không thay thế được kiểm thử dựa trên thực thi khi mục tiêu là quan sát phản hồi của mô hình trước các đầu vào bất ngờ.",
+         "Sai! Có thể kiểm thử hộp đen bằng các đầu vào và đầu ra quan sát được. Việc hạn chế truy cập vào chi tiết bên trong có thể ảnh hưởng đến các kỹ thuật khả dụng, nhưng không làm cho việc kiểm thử trở nên bất khả thi."
+        ],
+        "en": [
+         "Correct! Exploratory testing can uncover unexpected behaviors by investigating model responses to different inputs, scenarios, and edge cases.",
+         "Correct! Adversarial testing can investigate whether deliberately crafted inputs exploit weaknesses. It can be conducted using black-box observations as well as white-box information.",
+         "Correct! Fuzz testing supplies varied, unexpected, or malformed inputs to discover robustness problems and other defects. It is particularly useful when input handling may fail under unusual conditions.",
+         "Incorrect! Documentation review is useful but does not replace execution-based testing when the objective is to observe the model's response to unexpected inputs.",
+         "Incorrect! Black-box testing is possible using inputs and observable outputs. Limited access to internal details may affect the available techniques, but it does not make testing impossible."
+        ]
+       }
+      },
+      {
+       "id": "269",
+       "question": {
+        "vi": "Những phát biểu nào mô tả đúng phạm vi của kiểm thử phát triển học máy? (Chọn HAI đáp án.)",
+        "en": "Which statements correctly describe the scope of machine learning development testing? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Nó đề cập đến các rủi ro do công cụ phát triển ML, lựa chọn cấu hình và cơ chế triển khai gây ra.",
+         "B. Nó chỉ tập trung vào độ chính xác của mô hình đã huấn luyện, bất kể môi trường phát triển.",
+         "C. Nó bao gồm việc kiểm tra xem hệ thống ML có hoạt động đúng và đáng tin cậy trong môi trường mục tiêu hay không.",
+         "D. Nó thay thế mọi kiểm thử dữ liệu đầu vào và kiểm thử mô hình.",
+         "E. Nó chỉ quan tâm đến việc kiểm tra mã nguồn có biên dịch được hay không."
+        ],
+        "en": [
+         "A. It addresses risks introduced by ML development tools, configuration choices, and deployment mechanisms.",
+         "B. It focuses exclusively on the accuracy of the trained model, regardless of the development environment.",
+         "C. It includes testing whether an ML system functions correctly and reliably in its target environment.",
+         "D. It replaces all input data testing and model testing.",
+         "E. It is only concerned with checking whether the source code compiles."
+        ]
+       },
+       "answers": [
+        0,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Mục 7.1 của syllabus ISTQB CT-AI v2.0 tập trung vào các rủi ro phát sinh từ công cụ phát triển ML, lựa chọn cấu hình và cơ chế triển khai.",
+         "Sai! Kiểm thử phát triển không chỉ bao gồm độ chính xác dự đoán. Nó còn đề cập đến mức độ phù hợp của framework, cài đặt, cấu hình, giao diện, khả năng tương thích khi triển khai và hành vi vận hành.",
+         "Đúng! Kiểm thử triển khai xác minh rằng hệ thống ML hoạt động đúng và đáng tin cậy trong môi trường dự kiến, chẳng hạn nền tảng đám mây, thiết bị di động hoặc thiết bị biên.",
+         "Sai! Kiểm thử phát triển bổ sung cho kiểm thử dữ liệu đầu vào và kiểm thử mô hình. Mỗi loại giải quyết các rủi ro khác nhau trong vòng đời ML.",
+         "Sai! Biên dịch chỉ là một khía cạnh có thể có của xác minh phát triển. Syllabus còn bao gồm hiệu năng chức năng, bảo mật, mức độ phù hợp của framework và kiểm thử triển khai."
+        ],
+        "en": [
+         "Correct! Section 7.1 of the ISTQB CT-AI v2.0 syllabus focuses on risks arising from ML development tools, configuration choices, and deployment mechanisms.",
+         "Incorrect! Development testing covers more than predictive accuracy. It also addresses framework suitability, installation, configuration, interfaces, deployment compatibility, and operational behavior.",
+         "Correct! Deployment testing verifies that the ML system functions correctly and reliably in its intended environment, such as a cloud platform, mobile device, or edge device.",
+         "Incorrect! Development testing complements input data testing and model testing. Each addresses different risks in the ML lifecycle.",
+         "Incorrect! Compilation is only one possible aspect of development verification. The syllabus also covers functional performance, security, framework suitability, and deployment testing."
+        ]
+       }
+      },
+      {
+       "id": "270",
+       "question": {
+        "vi": "Một nhóm phát triển phát hiện rằng họ đã sử dụng sai API của một framework học máy, dẫn đến hành vi ngoài ý muốn trong quá trình huấn luyện mô hình. Cách tiếp cận kiểm thử NÀO LIÊN QUAN TRỰC TIẾP NHẤT để phát hiện vấn đề này?",
+        "en": "A development team discovers that it has used a machine learning framework API incorrectly, resulting in unintended behavior during model training. Which testing approach is MOST directly relevant to detecting this problem?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử API.",
+         "B. Kiểm thử đa thiết bị (cross-device testing).",
+         "C. Kiểm thử shadow.",
+         "D. Kiểm thử rollback."
+        ],
+        "en": [
+         "A. API testing.",
+         "B. Cross-device testing.",
+         "C. Shadow testing.",
+         "D. Rollback testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Syllabus xác định việc sử dụng sai hoặc không đúng mục đích các API của thư viện hoặc framework, chẳng hạn API của TensorFlow hoặc PyTorch, là một rủi ro phát triển có thể được giảm thiểu bằng kiểm thử API.",
+         "Sai! Kiểm thử đa thiết bị kiểm tra xem hệ thống ML có hoạt động đúng trên các mục tiêu triển khai dự kiến hay không. Nó không trực tiếp xử lý việc sử dụng sai API của framework phát triển.",
+         "Sai! Kiểm thử shadow chạy mô hình mới song song với mô hình sản xuất hiện tại bằng các yêu cầu thực, mà không cho phép mô hình mới ảnh hưởng đến phản hồi thực. Đây không phải là cách tiếp cận chính để phát hiện việc sử dụng sai API trong quá trình phát triển.",
+         "Sai! Kiểm thử rollback kiểm tra khả năng hệ thống quay về trạng thái ổn định trước đó sau một lần triển khai thất bại hoặc suy giảm."
+        ],
+        "en": [
+         "Correct! The syllabus identifies incorrect or unintended use of library or framework APIs, such as TensorFlow or PyTorch APIs, as a development risk that can be mitigated through API testing.",
+         "Incorrect! Cross-device testing checks whether the ML system performs correctly across its intended deployment targets. It does not directly address incorrect use of a development framework API.",
+         "Incorrect! Shadow testing runs a new model alongside the current production model using live requests without allowing the new model to affect live responses. It is not the primary approach for detecting incorrect API usage during development.",
+         "Incorrect! Rollback testing verifies that a system can return to a previously stable state after a failed or degraded deployment."
+        ]
+       }
+      },
+      {
+       "id": "271",
+       "question": {
+        "vi": "Một công ty đang chọn một framework học máy cho ứng dụng thị giác máy tính mới. Nhóm lo ngại framework đã chọn có thể không phù hợp với yêu cầu kỹ thuật của ứng dụng. Hoạt động kiểm thử NÀO PHÙ HỢP NHẤT?",
+        "en": "A company is selecting a machine learning framework for a new computer vision application. The team is concerned that its chosen framework may not be appropriate for the application's technical requirements. Which testing activity is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Rà soát mức độ phù hợp của framework.",
+         "B. Kiểm thử rollback.",
+         "C. Kiểm thử tính đúng đắn của nhãn.",
+         "D. Kiểm thử canary."
+        ],
+        "en": [
+         "A. Framework suitability review.",
+         "B. Rollback testing.",
+         "C. Label correctness testing.",
+         "D. Canary testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Syllabus xác định rà soát mức độ phù hợp của framework là biện pháp giảm thiểu phù hợp cho việc lựa chọn framework chưa tối ưu. Việc rà soát cần đánh giá xem framework có đáp ứng yêu cầu của ứng dụng hay không.",
+         "Sai! Kiểm thử rollback kiểm tra khả năng khôi phục trạng thái hệ thống ổn định trước đó sau một lần triển khai thất bại hoặc suy giảm. Nó không trực tiếp đánh giá việc lựa chọn framework.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn điều tra xem nhãn mục tiêu trong tập dữ liệu có chính xác và nhất quán hay không.",
+         "Sai! Kiểm thử canary đánh giá một lần triển khai mới bằng một phần nhỏ lưu lượng sản xuất. Nó không trực tiếp xác định framework phát triển đã chọn có phù hợp hay không."
+        ],
+        "en": [
+         "Correct! The syllabus identifies framework suitability review as an appropriate mitigation for suboptimal framework selection. The review should assess whether the framework meets the application's requirements.",
+         "Incorrect! Rollback testing checks the ability to restore a previously stable system state after a failed or degraded deployment. It does not directly assess framework selection.",
+         "Incorrect! Label correctness testing investigates whether the target labels in a dataset are accurate and consistent.",
+         "Incorrect! Canary testing evaluates a new deployment using a small subset of production traffic. It does not directly determine whether the selected development framework is suitable."
+        ]
+       }
+      },
+      {
+       "id": "272",
+       "question": {
+        "vi": "Một framework học máy tính toán sai các chỉ số đánh giá do lỗi trong phần cài đặt đánh giá của nó. Những cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT để giảm thiểu rủi ro này? (Chọn HAI đáp án.)",
+        "en": "An ML development framework calculates evaluation metrics incorrectly because of a defect in its evaluation implementation. Which testing approaches are MOST appropriate for mitigating this risk? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Rà soát mã đánh giá của framework.",
+         "B. Đối chiếu kết quả đánh giá của framework với các chuẩn thủ công độc lập.",
+         "C. Chỉ thực hiện kiểm thử rollback.",
+         "D. Chỉ thực hiện kiểm thử đa thiết bị.",
+         "E. Chỉ thực hiện kiểm thử tính đúng đắn của nhãn."
+        ],
+        "en": [
+         "A. Review the framework's evaluation code.",
+         "B. Cross-check the framework's evaluation results against independent manual benchmarks.",
+         "C. Perform rollback testing only.",
+         "D. Perform cross-device testing only.",
+         "E. Perform label correctness testing only."
+        ]
+       },
+       "answers": [
+        0,
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Syllabus xác định việc rà soát mã đánh giá của framework là biện pháp giảm thiểu cho lỗi trong phần cài đặt đánh giá của framework.",
+         "Đúng! Các chuẩn độc lập có thể phát hiện sự khác biệt giữa kết quả của framework và các kết quả mong đợi đã được xác lập một cách độc lập.",
+         "Sai! Kiểm thử rollback kiểm tra khả năng khôi phục sau các lần triển khai thất bại hoặc suy giảm. Nó không trực tiếp xác nhận tính đúng đắn của các phép tính đánh giá.",
+         "Sai! Kiểm thử đa thiết bị kiểm tra hành vi trên các mục tiêu triển khai. Nó không trực tiếp xác định xem các chỉ số đánh giá có được tính đúng hay không.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra nhãn của tập dữ liệu. Nhãn đúng không đảm bảo rằng framework tính toán các chỉ số đánh giá một cách chính xác."
+        ],
+        "en": [
+         "Correct! The syllabus identifies reviews of framework evaluation code as a mitigation for defects in the framework's evaluation implementation.",
+         "Correct! Independent benchmarks can reveal discrepancies between the framework's results and independently established expected results.",
+         "Incorrect! Rollback testing checks recovery from failed or degraded deployments. It does not directly validate the correctness of evaluation calculations.",
+         "Incorrect! Cross-device testing checks behavior across deployment targets. It does not directly establish whether evaluation metrics are calculated correctly.",
+         "Incorrect! Label correctness testing checks dataset labels. Correct labels do not guarantee that the framework calculates evaluation metrics correctly."
+        ]
+       }
+      },
+      {
+       "id": "273",
+       "question": {
+        "vi": "Một framework học máy phản hồi quá chậm trong quá trình huấn luyện và đánh giá, làm giảm hiệu quả của quy trình phát triển. Cách tiếp cận kiểm thử NÀO LIÊN QUAN TRỰC TIẾP NHẤT để điều tra vấn đề này?",
+        "en": "A machine learning framework responds too slowly during training and evaluation, reducing the efficiency of the development workflow. Which testing approach is MOST directly relevant to investigating this problem?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử hiệu năng.",
+         "B. Kiểm thử khả năng sử dụng.",
+         "C. Kiểm thử tính đúng đắn của nhãn.",
+         "D. Kiểm thử tính đại diện của dữ liệu."
+        ],
+        "en": [
+         "A. Performance testing.",
+         "B. Usability testing.",
+         "C. Label correctness testing.",
+         "D. Data representativeness testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Syllabus xác định hiệu năng xử lý kém, chẳng hạn framework phản hồi chậm, là một rủi ro có thể được giảm thiểu bằng kiểm thử hiệu năng.",
+         "Sai! Kiểm thử khả năng sử dụng điều tra mức độ dễ dàng để người dùng tương tác với framework. Nó không trực tiếp đo tốc độ xử lý hay thời gian phản hồi.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn điều tra xem nhãn gán cho các mẫu huấn luyện có chính xác và nhất quán hay không.",
+         "Sai! Kiểm thử tính đại diện của dữ liệu kiểm tra xem tập dữ liệu có đại diện đầy đủ cho quần thể và điều kiện vận hành dự kiến hay không."
+        ],
+        "en": [
+         "Correct! The syllabus identifies poor performance efficiency, such as a framework being slow to respond, as a risk that can be mitigated through performance testing.",
+         "Incorrect! Usability testing investigates how easily users can interact with a framework. It does not directly measure processing speed or response time.",
+         "Incorrect! Label correctness testing investigates whether labels assigned to training examples are accurate and consistent.",
+         "Incorrect! Data representativeness testing checks whether a dataset adequately represents the intended population and operating conditions."
+        ]
+       }
+      },
+      {
+       "id": "274",
+       "question": {
+        "vi": "Một nhóm lo ngại rằng giao diện của một framework học máy khó hiểu và khó sử dụng với lập trình viên, dẫn đến các lỗi cấu hình thường xuyên. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT để điều tra khả năng sử dụng của framework?",
+        "en": "A team is concerned that a machine learning framework's interface is difficult for developers to understand and use, leading to frequent configuration mistakes. Which testing approach is MOST appropriate for investigating the framework's usability?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử khả năng sử dụng.",
+         "B. Kiểm thử bảo mật.",
+         "C. Kiểm thử trôi dạt.",
+         "D. Kiểm thử chuyển đổi mô hình."
+        ],
+        "en": [
+         "A. Usability testing.",
+         "B. Security testing.",
+         "C. Drift testing.",
+         "D. Model conversion testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Syllabus xác định khả năng sử dụng kém của framework phát triển ML là một rủi ro có thể được giảm thiểu bằng kiểm thử khả năng sử dụng.",
+         "Sai! Kiểm thử bảo mật điều tra các lỗ hổng có thể làm tổn hại đến tính bảo mật, toàn vẹn, sẵn sàng hoặc các mục tiêu bảo mật khác. Nó không phải là cách tiếp cận chính để đánh giá khả năng sử dụng giao diện.",
+         "Sai! Kiểm thử trôi dạt điều tra sự thay đổi theo thời gian của phân phối đầu vào vận hành hoặc mối quan hệ giữa đầu vào và đầu ra.",
+         "Sai! Kiểm thử chuyển đổi mô hình kiểm tra xem mô hình có giữ được độ chính xác dự đoán, hành vi và hiệu quả vận hành chấp nhận được sau khi chuyển sang định dạng triển khai hay không."
+        ],
+        "en": [
+         "Correct! The syllabus identifies poor usability of an ML development framework as a risk that can be mitigated through usability testing.",
+         "Incorrect! Security testing investigates vulnerabilities that could compromise confidentiality, integrity, availability, or other security objectives. It is not the primary approach for assessing interface usability.",
+         "Incorrect! Drift testing investigates changes in operational input distributions or relationships between inputs and outputs over time.",
+         "Incorrect! Model conversion testing verifies that a model retains acceptable predictive accuracy, behavior, and operational efficiency after conversion to a deployment format."
+        ]
+       }
+      },
+      {
+       "id": "275",
+       "question": {
+        "vi": "Một nhóm nghi ngờ rằng một lỗi trong thư viện bên thứ ba được framework ML sử dụng đang ảnh hưởng đến dự đoán. Cách tiếp cận NÀO được syllabus nêu rõ là biện pháp giảm thiểu cho lỗi trong các thư viện mà framework sử dụng?",
+        "en": "A team suspects that a defect in a third-party library used by its ML framework is affecting predictions. Which approach is explicitly identified in the syllabus as a mitigation for defects in libraries used by a framework?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử hiệu năng chức năng ML.",
+         "B. Kiểm thử tính đúng đắn của nhãn.",
+         "C. Chỉ kiểm thử khả năng cài đặt.",
+         "D. Chỉ kiểm thử nguồn gốc dữ liệu."
+        ],
+        "en": [
+         "A. ML functional performance testing.",
+         "B. Label correctness testing.",
+         "C. Installability testing only.",
+         "D. Data provenance testing only."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Syllabus liệt kê kiểm thử hiệu năng chức năng ML là biện pháp giảm thiểu cho lỗi trong thư viện mà framework sử dụng, chẳng hạn lỗi trong PyTorch. Nó giúp đánh giá xem hành vi mô hình thu được có đáp ứng kỳ vọng hiệu năng hay không.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn điều tra các nhãn không chính xác hoặc không nhất quán. Nó không trực tiếp xác nhận hiệu năng chức năng của mô hình bị ảnh hưởng bởi lỗi thư viện.",
+         "Sai! Kiểm thử khả năng cài đặt kiểm tra xem hệ thống ML có thể được cài đặt, cấu hình và gỡ cài đặt thành công trong các môi trường được hỗ trợ hay không. Nó không trực tiếp xác định ảnh hưởng của lỗi thư viện đến dự đoán.",
+         "Sai! Kiểm thử nguồn gốc dữ liệu điều tra nguồn gốc và lịch sử của dữ liệu. Nó không trực tiếp xác định xem lỗi thư viện bên thứ ba có ảnh hưởng đến hiệu năng mô hình hay không."
+        ],
+        "en": [
+         "Correct! The syllabus lists ML functional performance testing as a mitigation for a defect in a library used by the framework, such as a defect in PyTorch. It helps assess whether the resulting model behavior meets performance expectations.",
+         "Incorrect! Label correctness testing investigates inaccurate or inconsistent labels. It does not directly validate the functional performance of a model affected by a library defect.",
+         "Incorrect! Installability testing checks whether the ML system can be installed, configured, and uninstalled successfully across supported environments. It does not directly establish the effect of a library defect on model predictions.",
+         "Incorrect! Data provenance testing investigates the origin and history of data. It does not directly establish whether a third-party library defect affects model performance."
+        ]
+       }
+      },
+      {
+       "id": "276",
+       "question": {
+        "vi": "Một thuật toán trong mô hình có thể chứa lỗi triển khai. Nhóm phát triển muốn so sánh hành vi của nó với một triển khai độc lập sử dụng các đầu vào tương đương. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT?",
+        "en": "A model's algorithm implementation may contain defects. The development team wants to compare its behavior against an independent implementation using equivalent inputs. Which testing approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử back-to-back.",
+         "B. Kiểm thử khả năng sử dụng.",
+         "C. Kiểm thử khả năng cài đặt.",
+         "D. Kiểm thử ràng buộc tập dữ liệu."
+        ],
+        "en": [
+         "A. Back-to-back testing.",
+         "B. Usability testing.",
+         "C. Installability testing.",
+         "D. Dataset constraint testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử back-to-back so sánh đầu ra từ các triển khai hoặc phiên bản khác nhau với cùng hoặc tương đương đầu vào. Syllabus xác định nó là biện pháp giảm thiểu cho các triển khai thuật toán bị lỗi.",
+         "Sai! Kiểm thử khả năng sử dụng đánh giá mức độ dễ dàng để con người tương tác với hệ thống hoặc framework. Nó không trực tiếp so sánh đầu ra của thuật toán.",
+         "Sai! Kiểm thử khả năng cài đặt kiểm tra xem hệ thống có thể được cài đặt, cấu hình và gỡ cài đặt trong các môi trường được hỗ trợ hay không.",
+         "Sai! Kiểm thử ràng buộc tập dữ liệu xác minh rằng các bản ghi thỏa mãn các quy tắc đã định sẵn, chẳng hạn kiểu dữ liệu, phạm vi giá trị, tính duy nhất và các trường bắt buộc."
+        ],
+        "en": [
+         "Correct! Back-to-back testing compares outputs from different implementations or versions using the same or equivalent inputs. The syllabus identifies it as a mitigation for defective algorithm implementations.",
+         "Incorrect! Usability testing assesses how easily people can interact with a system or framework. It does not directly compare algorithm outputs.",
+         "Incorrect! Installability testing checks whether the system can be installed, configured, and uninstalled in supported environments.",
+         "Incorrect! Dataset constraint testing verifies that records satisfy predefined rules, such as data types, ranges, uniqueness, and required fields."
+        ]
+       }
+      },
+      {
+       "id": "277",
+       "question": {
+        "vi": "Những ánh xạ rủi ro–biện pháp nào là ĐÚNG theo syllabus ISTQB CT-AI v2.0? (Chọn BỐN đáp án.)",
+        "en": "Which risk-to-mitigation mappings are CORRECT according to the ISTQB CT-AI v2.0 syllabus? (Choose FOUR answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Lỗ hổng bảo mật trong framework — kiểm thử bảo mật.",
+         "B. Tài liệu hướng dẫn người dùng framework kém — rà soát tài liệu framework.",
+         "C. Phân bổ dữ liệu sai vào các tập huấn luyện, xác thực và kiểm thử — rà soát phân bổ dữ liệu.",
+         "D. Lựa chọn framework chưa tối ưu — rà soát mức độ phù hợp của framework.",
+         "E. Lỗi trong cài đặt hoặc build framework — kiểm thử shadow.",
+         "F. Các vấn đề gây ra sự bất công có hệ thống — kiểm thử khả năng cài đặt."
+        ],
+        "en": [
+         "A. Security vulnerabilities in the framework — security testing.",
+         "B. Poor user documentation for the framework — framework documentation review.",
+         "C. Defective allocation of data to training, validation, and testing datasets — data allocation review.",
+         "D. Suboptimal framework selection — framework suitability review.",
+         "E. Defective framework installation or build — shadow testing.",
+         "F. Problems introducing systemic unfairness — installability testing."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử bảo mật được xác định rõ ràng là cách tiếp cận giảm thiểu các lỗ hổng bảo mật trong framework phát triển ML.",
+         "Đúng! Rà soát tài liệu framework có thể phát hiện hướng dẫn thiếu sót, không rõ ràng hoặc không đầy đủ, vốn tạo ra rủi ro phát triển.",
+         "Đúng! Rà soát phân bổ dữ liệu kiểm tra xem các tập dữ liệu đã được gán phù hợp với vai trò dự kiến hay chưa.",
+         "Đúng! Rà soát mức độ phù hợp của framework điều tra xem framework đã chọn có đáp ứng yêu cầu của ứng dụng hay không.",
+         "Sai! Syllabus xác định kiểm thử smoke là biện pháp giảm thiểu cho lỗi trong cài đặt hoặc build framework. Kiểm thử shadow là kỹ thuật triển khai, chạy mô hình mới song song với mô hình sản xuất hiện tại.",
+         "Sai! Kiểm thử thiên lệch (bias) là biện pháp giảm thiểu phù hợp cho các vấn đề trong thuật toán, mô hình hoặc framework phát triển gây ra sự bất công có hệ thống. Kiểm thử khả năng cài đặt kiểm tra việc cài đặt, cấu hình và gỡ cài đặt thành công."
+        ],
+        "en": [
+         "Correct! Security testing is explicitly identified as an approach for mitigating security vulnerabilities in an ML development framework.",
+         "Correct! Reviewing framework documentation can identify missing, unclear, or inadequate guidance that creates development risks.",
+         "Correct! A data allocation review checks whether the datasets have been assigned appropriately for their intended roles.",
+         "Correct! Framework suitability review investigates whether the selected framework meets the requirements of the application.",
+         "Incorrect! The syllabus identifies smoke testing as a mitigation for a defective framework installation or build. Shadow testing is a deployment technique that runs a new model alongside the current production model.",
+         "Incorrect! Testing for bias is the appropriate mitigation for problems in the algorithm, model, or development framework that introduce systemic unfairness. Installability testing checks successful installation, configuration, and uninstallation."
+        ]
+       }
+      },
+      {
+       "id": "278",
+       "question": {
+        "vi": "Một mô hình đã được tạo ra để triển khai lên một nền tảng mục tiêu, sử dụng một định dạng mô hình khác với định dạng huấn luyện ban đầu. Hoạt động kiểm thử NÀO PHÙ HỢP NHẤT để xác minh rằng việc chuyển đổi không gây ra vấn đề không thể chấp nhận?",
+        "en": "A team has generated a model for deployment on a target platform using a different model format from the original training format. Which testing activity is MOST appropriate for verifying that conversion has not introduced unacceptable problems?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử chuyển đổi mô hình.",
+         "B. Kiểm thử nguồn gốc dữ liệu.",
+         "C. Kiểm thử tính đúng đắn của nhãn.",
+         "D. Kiểm thử khả năng sử dụng của framework phát triển."
+        ],
+        "en": [
+         "A. Model conversion testing.",
+         "B. Data provenance testing.",
+         "C. Label correctness testing.",
+         "D. Usability testing of the development framework."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử chuyển đổi mô hình xác minh rằng độ chính xác dự đoán, hành vi và hiệu quả vận hành vẫn chấp nhận được sau khi chuyển sang định dạng phù hợp với môi trường sản xuất mục tiêu.",
+         "Sai! Kiểm thử nguồn gốc dữ liệu điều tra nơi dữ liệu phát sinh và cách dữ liệu được xử lý. Nó không trực tiếp xác nhận tác động của việc chuyển đổi định dạng mô hình.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn đánh giá xem nhãn tập dữ liệu có chính xác và nhất quán hay không. Nó không trực tiếp xác minh rằng mô hình đã chuyển đổi giữ được hành vi dự kiến.",
+         "Sai! Kiểm thử khả năng sử dụng của framework phát triển điều tra mức độ dễ dàng để người dùng tương tác với framework. Nó không trực tiếp xác minh việc chuyển đổi mô hình."
+        ],
+        "en": [
+         "Correct! Model conversion testing verifies that predictive accuracy, behavior, and operational efficiency remain acceptable after conversion to a format suitable for the target production environment.",
+         "Incorrect! Data provenance testing investigates where data originated and how it was handled. It does not directly validate the effects of converting a model format.",
+         "Incorrect! Label correctness testing assesses whether dataset labels are accurate and consistent. It does not directly verify that a converted model retains its expected behavior.",
+         "Incorrect! Usability testing investigates how easily users can interact with the development framework. It does not directly verify model conversion."
+        ]
+       }
+      },
+      {
+       "id": "279",
+       "question": {
+        "vi": "Một mô hình được chuyển đổi từ định dạng huấn luyện ban đầu sang một định dạng tối ưu hơn để triển khai. Những thuộc tính NÀO nên được kiểm tra trong quá trình kiểm thử chuyển đổi mô hình? (Chọn BA đáp án.)",
+        "en": "A model is converted from its original training format into an optimized format for deployment. Which properties should be checked during model conversion testing? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Độ chính xác dự đoán chấp nhận được.",
+         "B. Hành vi mô hình nhất quán.",
+         "C. Hiệu quả vận hành, chẳng hạn tốc độ suy luận và mức sử dụng bộ nhớ.",
+         "D. Số lượng lập trình viên đã đóng góp vào mô hình ban đầu.",
+         "E. Tập huấn luyện có chứa mã định danh duy nhất cho mọi bản ghi hay không, bất kể yêu cầu của ứng dụng."
+        ],
+        "en": [
+         "A. Acceptable predictive accuracy.",
+         "B. Consistent model behavior.",
+         "C. Operational efficiency, such as inference speed and memory usage.",
+         "D. The number of developers who contributed to the original model.",
+         "E. Whether the training dataset contains a unique identifier for every record, regardless of the application's requirements."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Việc chuyển đổi không nên làm giảm độ chính xác dự đoán xuống dưới yêu cầu chấp nhận được.",
+         "Đúng! Mô hình đã chuyển đổi cần hoạt động nhất quán với hành vi dự kiến của mô hình gốc trong các điều kiện tương đương.",
+         "Đúng! Kiểm thử chuyển đổi mô hình cũng xem xét hiệu quả vận hành, bao gồm tốc độ suy luận và mức tiêu thụ bộ nhớ.",
+         "Sai! Số lượng lập trình viên đóng góp không phải là thuộc tính mà kiểm thử chuyển đổi mô hình nhằm xác minh.",
+         "Sai! Yêu cầu về mã định danh bản ghi là một mối quan tâm về chất lượng dữ liệu riêng biệt. Nó không phải là mục tiêu chính của kiểm thử chuyển đổi mô hình."
+        ],
+        "en": [
+         "Correct! Conversion should not reduce predictive accuracy below acceptable requirements.",
+         "Correct! The converted model should behave consistently with the intended behavior of the original model under comparable conditions.",
+         "Correct! Model conversion testing also considers operational efficiency, including inference speed and memory consumption.",
+         "Incorrect! Developer count is not a property that model conversion testing is intended to verify.",
+         "Incorrect! Dataset identifier requirements are a separate data quality concern. They are not a primary objective of model conversion testing."
+        ]
+       }
+      },
+      {
+       "id": "280",
+       "question": {
+        "vi": "Một công ty triển khai hệ thống ML lên thiết bị di động, thiết bị biên và máy chủ đám mây. Công ty muốn xác minh rằng hệ thống hoạt động đúng trên tất cả các mục tiêu triển khai được hỗ trợ. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT?",
+        "en": "A company deploys an ML system to mobile devices, edge devices, and cloud servers. It wants to verify that the system works correctly across all supported deployment targets. Which testing approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử đa thiết bị.",
+         "B. Kiểm thử shadow.",
+         "C. Kiểm thử rollback.",
+         "D. Rà soát tài liệu framework."
+        ],
+        "en": [
+         "A. Cross-device testing.",
+         "B. Shadow testing.",
+         "C. Rollback testing.",
+         "D. Framework documentation review."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử đa thiết bị xác minh rằng hệ thống ML hoạt động đúng trên dải mục tiêu triển khai dự kiến, từ thiết bị di động và thiết bị biên đến máy chủ đám mây.",
+         "Sai! Kiểm thử shadow chạy mô hình mới song song với mô hình sản xuất hiện có bằng các yêu cầu thực, mà không ảnh hưởng đến phản hồi thực. Nó không trực tiếp xử lý khả năng tương thích giữa các loại thiết bị.",
+         "Sai! Kiểm thử rollback kiểm tra khả năng quay về trạng thái ổn định và vận hành được trước đó sau một lần triển khai thất bại hoặc suy giảm.",
+         "Sai! Rà soát tài liệu đánh giá chất lượng và tính đầy đủ của tài liệu framework. Nó không trực tiếp kiểm tra việc thực thi trên các thiết bị được hỗ trợ."
+        ],
+        "en": [
+         "Correct! Cross-device testing verifies that the ML system performs correctly across its intended range of deployment targets, from mobile and edge devices to cloud servers.",
+         "Incorrect! Shadow testing runs a new model alongside the existing production model using the same live requests without affecting live responses. It does not specifically address compatibility across device types.",
+         "Incorrect! Rollback testing verifies the ability to return to a previously stable and operational state after a degraded or failed deployment.",
+         "Incorrect! Documentation review assesses the quality and completeness of framework documentation. It does not directly verify execution across supported devices."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "num": 8,
+     "title": {
+      "vi": "Đề 8",
+      "en": "Exam 8"
+     },
+     "questions": [
+      {
+       "id": "281",
+       "question": {
+        "vi": "Một mô hình mới phải được cài đặt trên một thiết bị biên (edge) được hỗ trợ. Nhóm cần xác minh rằng các script cài đặt chạy đúng, driver GPU cần thiết có sẵn, các phụ thuộc tương thích với nhau, và mô hình sau đó có thể được gỡ cài đặt. Cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT?",
+        "en": "A new model must be installed on a supported edge device. The team needs to verify that installation scripts run correctly, required GPU drivers are available, dependencies are compatible, and the model can subsequently be uninstalled. Which testing approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử khả năng cài đặt (installability testing).",
+         "B. Kiểm thử canary (canary testing).",
+         "C. Kiểm thử A/B (A/B testing).",
+         "D. Kiểm thử biến hình (metamorphic testing)."
+        ],
+        "en": [
+         "A. Installability testing.",
+         "B. Canary testing.",
+         "C. A/B testing.",
+         "D. Metamorphic testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử khả năng cài đặt xác minh việc cài đặt, cấu hình và gỡ cài đặt thành công trên các môi trường được hỗ trợ. Nội dung này bao gồm kiểm tra các phụ thuộc, khả năng tương thích framework và các script cài đặt.",
+         "Sai! Kiểm thử canary phát hành một mô hình đã cập nhật cho một tập con nhỏ lưu lượng production và theo dõi các chỉ số trước khi triển khai rộng hơn.",
+         "Sai! Kiểm thử A/B so sánh hai biến thể theo các chỉ số đã định trước và phân tích thống kê phù hợp. Nó không trực tiếp kiểm chứng các script cài đặt hoặc phụ thuộc.",
+         "Sai! Kiểm thử biến hình kiểm tra các quan hệ kỳ vọng giữa đầu ra của những đầu vào kiểm thử có liên quan. Nó không trực tiếp kiểm chứng việc cài đặt và gỡ cài đặt."
+        ],
+        "en": [
+         "Correct! Installability testing verifies successful installation, configuration, and uninstallation across supported environments. It includes checking dependencies, framework compatibility, and installation scripts.",
+         "Incorrect! Canary testing releases an updated model to a small subset of production traffic and monitors metrics before a wider rollout.",
+         "Incorrect! A/B testing compares two variants using predefined metrics and appropriate statistical analysis. It does not directly validate installation scripts or dependencies.",
+         "Incorrect! Metamorphic testing checks expected relationships between outputs from related test inputs. It does not directly validate installation and uninstallation."
+        ]
+       }
+      },
+      {
+       "id": "282",
+       "question": {
+        "vi": "Việc triển khai mô hình thất bại sau khi một phiên bản mới gây ra độ trễ (latency) không chấp nhận được. Nhóm muốn xác minh rằng hệ thống có thể khôi phục phiên bản ổn định trước đó và, nếu cần, khôi phục cả pipeline dữ liệu liên quan. Cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT?",
+        "en": "A model deployment fails after a new version introduces unacceptable latency. The team wants to verify that it can restore the previous stable version and, if necessary, restore the associated data pipeline. Which testing approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử rollback (rollback testing).",
+         "B. Chỉ kiểm thử khả năng cài đặt (installability testing).",
+         "C. Kiểm thử đa thiết bị (cross-device testing).",
+         "D. Kiểm thử tính đúng đắn của nhãn (label correctness testing)."
+        ],
+        "en": [
+         "A. Rollback testing.",
+         "B. Installability testing only.",
+         "C. Cross-device testing.",
+         "D. Label correctness testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử rollback xác minh rằng hệ thống có thể quay về trạng thái ổn định trước đó sau một lần triển khai bị suy giảm hoặc thất bại. Nó có thể bao gồm chỉ mô hình hoặc toàn bộ hệ thống, kể cả pipeline dữ liệu. Syllabus nêu rằng khả năng rollback phải được kiểm thử trước khi triển khai.",
+         "Sai! Kiểm thử khả năng cài đặt xác minh việc cài đặt, cấu hình và gỡ cài đặt. Bản thân nó không chứng minh được rằng hệ thống có thể khôi phục về phiên bản ổn định trước đó.",
+         "Sai! Kiểm thử đa thiết bị kiểm tra hoạt động đúng trên các mục tiêu triển khai được hỗ trợ. Nó không trực tiếp xác minh khả năng khôi phục sau một lần triển khai thất bại.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn đánh giá độ chính xác và tính nhất quán của nhãn trong tập dữ liệu. Nó không xác minh khả năng rollback."
+        ],
+        "en": [
+         "Correct! Rollback testing verifies that the system can return to a previously stable state following a degraded or failed deployment. It can cover only the model or the complete system, including the data pipeline. The syllabus states that rollback readiness must be tested before deployment.",
+         "Incorrect! Installability testing verifies installation, configuration, and uninstallation. It does not by itself demonstrate that the system can recover to a previous stable version.",
+         "Incorrect! Cross-device testing checks correct operation across supported deployment targets. It does not directly verify recovery after a failed deployment.",
+         "Incorrect! Label correctness testing assesses the accuracy and consistency of dataset labels. It does not verify rollback capability."
+        ]
+       }
+      },
+      {
+       "id": "283",
+       "question": {
+        "vi": "Một công ty muốn triển khai mô hình ML mới lên production nhưng vẫn giới hạn tác động của các lỗi tiềm ẩn. Công ty chuyển 5% lưu lượng production sang mô hình mới, theo dõi độ trễ, độ chính xác và tỷ lệ lỗi, và mở rộng việc triển khai nếu kết quả chấp nhận được. Đây là cách tiếp cận kiểm thử triển khai nào?",
+        "en": "A company wants to deploy a new ML model to production while limiting the impact of potential defects. The company routes 5% of production traffic to the new model, monitors latency, accuracy, and error rates, and expands the rollout if the results are acceptable. Which deployment testing approach is being used?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử canary (canary testing).",
+         "B. Kiểm thử shadow (shadow testing).",
+         "C. Kiểm thử back-to-back (back-to-back testing).",
+         "D. Kiểm thử khả năng cài đặt (installability testing)."
+        ],
+        "en": [
+         "A. Canary testing.",
+         "B. Shadow testing.",
+         "C. Back-to-back testing.",
+         "D. Installability testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử canary phát hành một mô hình đã cập nhật cho một tập con nhỏ lưu lượng production, chẳng hạn 5% người dùng, và theo dõi các chỉ số thời gian thực để phát hiện hồi quy trước khi triển khai đầy đủ.",
+         "Sai! Kiểm thử shadow gửi cùng các yêu cầu đến mô hình mới và mô hình production hiện tại song song, nhưng phản hồi của mô hình mới không ảnh hưởng đến phản hồi thực tế. Kịch bản đề bài định tuyến trực tiếp lưu lượng production thật đến mô hình mới.",
+         "Sai! Kiểm thử back-to-back so sánh đầu ra từ hai phiên bản hoặc hai cách triển khai với cùng (hoặc tương đương) đầu vào để phát hiện lỗi. Bản thân nó không bao hàm việc chuyển dần một tỷ lệ nhỏ lưu lượng production thật sang mô hình mới.",
+         "Sai! Kiểm thử khả năng cài đặt xác minh việc cài đặt, cấu hình và gỡ cài đặt thành công trên các môi trường được hỗ trợ."
+        ],
+        "en": [
+         "Correct! Canary testing releases an updated model to a small subset of production traffic, such as 5% of users, and monitors real-time metrics to detect regressions before full rollout.",
+         "Incorrect! Shadow testing sends the same requests to a new model and the current production model in parallel, but the new model's responses do not affect live responses. The scenario explicitly routes real production traffic to the new model.",
+         "Incorrect! Back-to-back testing compares outputs from two implementations or versions for the same or equivalent inputs to detect defects. It does not inherently involve gradually routing a small proportion of live traffic to a new model.",
+         "Incorrect! Installability testing verifies successful installation, configuration, and uninstallation in supported environments."
+        ]
+       }
+      },
+      {
+       "id": "284",
+       "question": {
+        "vi": "Một mô hình phát hiện gian lận mới cần được đánh giá bằng các yêu cầu production thật trước khi được phép ảnh hưởng đến giao dịch của khách hàng. Mô hình production hiện tại vẫn quyết định phản hồi thực tế. Cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT?",
+        "en": "A new fraud detection model must be evaluated using real production requests before it is allowed to influence customer transactions. The current production model continues to determine the actual responses. Which testing approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử shadow (shadow testing).",
+         "B. Kiểm thử canary (canary testing).",
+         "C. Kiểm thử rollback (rollback testing).",
+         "D. Kiểm thử khả năng cài đặt (installability testing)."
+        ],
+        "en": [
+         "A. Shadow testing.",
+         "B. Canary testing.",
+         "C. Rollback testing.",
+         "D. Installability testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử shadow chạy mô hình mới song song với mô hình production hiện tại, gửi cùng các yêu cầu đến cả hai mà không cho phép mô hình mới ảnh hưởng đến phản hồi thực tế. Điều này cho phép so sánh dựa trên dữ liệu vận hành thật trong khi giới hạn rủi ro triển khai.",
+         "Sai! Kiểm thử canary cho phép một mô hình đã cập nhật xử lý một tập con nhỏ lưu lượng production thật. Trong kịch bản nêu trên, mô hình hiện tại phải tiếp tục quyết định phản hồi thực tế.",
+         "Sai! Kiểm thử rollback xác minh khả năng khôi phục về trạng thái ổn định trước đó sau một lần triển khai thất bại hoặc bị suy giảm.",
+         "Sai! Kiểm thử khả năng cài đặt xác minh rằng hệ thống ML có thể được cài đặt, cấu hình và gỡ cài đặt trên các môi trường được hỗ trợ."
+        ],
+        "en": [
+         "Correct! Shadow testing runs the new model in parallel with the current production model, routing the same requests to both without allowing the new model to affect live responses. This enables comparison using real operational data while limiting deployment risk.",
+         "Incorrect! Canary testing allows an updated model to handle a small subset of actual production traffic. In the stated scenario, the current model must continue determining live responses.",
+         "Incorrect! Rollback testing verifies the ability to restore a previous stable state following a failed or degraded deployment.",
+         "Incorrect! Installability testing verifies that the ML system can be installed, configured, and uninstalled across supported environments."
+        ]
+       }
+      },
+      {
+       "id": "285",
+       "question": {
+        "vi": "Những phát biểu nào phân biệt đúng giữa kiểm thử shadow và kiểm thử canary? (Chọn BA đáp án.)",
+        "en": "Which statements correctly distinguish shadow testing from canary testing? (Choose THREE answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử shadow chạy mô hình mới song song với mô hình production hiện tại, sử dụng cùng các yêu cầu.",
+         "B. Trong kiểm thử shadow, phản hồi của mô hình mới không ảnh hưởng đến phản hồi thực tế.",
+         "C. Kiểm thử canary phát hành một mô hình đã cập nhật cho một tập con nhỏ lưu lượng production và theo dõi hành vi của nó.",
+         "D. Kiểm thử shadow và kiểm thử canary luôn định tuyến cùng một tỷ lệ người dùng đến mô hình mới.",
+         "E. Kiểm thử canary yêu cầu mô hình mới phải hoàn toàn tách biệt khỏi mọi yêu cầu production."
+        ],
+        "en": [
+         "A. Shadow testing runs the new model alongside the current production model using the same requests.",
+         "B. In shadow testing, the new model's responses do not affect live responses.",
+         "C. Canary testing releases an updated model to a small subset of production traffic and monitors its behavior.",
+         "D. Shadow testing and canary testing always route the same percentage of users to the new model.",
+         "E. Canary testing requires the new model to remain completely isolated from all production requests."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Đặc trưng quyết định của kiểm thử shadow là cả hai mô hình cùng nhận các yêu cầu giống nhau theo thời gian thực, song song với nhau.",
+         "Đúng! Mô hình production hiện tại tiếp tục quyết định phản hồi thực tế, nhờ đó mô hình mới có thể được đánh giá mà không ảnh hưởng trực tiếp đến người dùng.",
+         "Đúng! Kiểm thử canary giới hạn mức độ tiếp xúc ban đầu của một lần triển khai mới và sử dụng các chỉ số được theo dõi để phát hiện hồi quy trước khi mở rộng ra diện rộng hơn.",
+         "Sai! Kiểm thử shadow sao chép yêu cầu đến mô hình mới mà không cho phép đầu ra của nó ảnh hưởng đến phản hồi thực tế. Kiểm thử canary định tuyến một tập con lưu lượng production thật đến phiên bản mới. Cách xử lý lưu lượng của hai loại này khác nhau.",
+         "Sai! Kiểm thử canary chính là đưa mô hình mới tiếp xúc với một tập con nhỏ lưu lượng production. Việc một mô hình nhận các yêu cầu được sao chép mà không ảnh hưởng đến phản hồi thực tế là đặc trưng của kiểm thử shadow."
+        ],
+        "en": [
+         "Correct! The defining feature of shadow testing is that both models receive the same live requests in parallel.",
+         "Correct! The current production model continues to determine the actual responses, allowing the new model to be evaluated without directly affecting users.",
+         "Correct! Canary testing limits the initial exposure of a new deployment and uses monitored metrics to identify regressions before a broader rollout.",
+         "Incorrect! Shadow testing mirrors requests to the new model without allowing its output to affect live responses. Canary testing routes a subset of actual production traffic to the new version. Their traffic handling differs.",
+         "Incorrect! Canary testing specifically exposes the new model to a small subset of production traffic. A model that receives mirrored requests without influencing live responses is characteristic of shadow testing."
+        ]
+       }
+      },
+      {
+       "id": "286",
+       "question": {
+        "vi": "Một dịch vụ ML đã triển khai cung cấp API cho các ứng dụng bên ngoài. Nhóm muốn xác minh rằng dịch vụ xử lý đúng các yêu cầu hợp lệ và không hợp lệ, trả về đầu ra và thông báo lỗi phù hợp, và tích hợp đúng với các luồng dữ liệu đầu vào (upstream). Cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT?",
+        "en": "A deployed ML service exposes an API to external applications. The team wants to verify that the service correctly handles valid and invalid requests, returns appropriate outputs and error messages, and integrates correctly with upstream data feeds. Which testing approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử API (API testing).",
+         "B. Kiểm thử chuyển đổi mô hình (model conversion testing).",
+         "C. Kiểm thử đa thiết bị (cross-device testing).",
+         "D. Kiểm thử rollback (rollback testing)."
+        ],
+        "en": [
+         "A. API testing.",
+         "B. Model conversion testing.",
+         "C. Cross-device testing.",
+         "D. Rollback testing."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Syllabus nêu rằng kiểm thử API xác minh các giao diện được định nghĩa rõ ràng, tuân thủ tiêu chuẩn, đồng thời kiểm tra cách xử lý đầu vào và đầu ra, thông báo lỗi, cũng như luồng tích hợp với các hệ thống bên ngoài.",
+         "Sai! Kiểm thử chuyển đổi mô hình kiểm tra xem mô hình sau chuyển đổi có giữ được độ chính xác dự đoán, hành vi nhất quán và hiệu quả vận hành chấp nhận được hay không.",
+         "Sai! Kiểm thử đa thiết bị xác minh hoạt động đúng trên các mục tiêu triển khai được hỗ trợ, chẳng hạn thiết bị di động, thiết bị biên và máy chủ đám mây.",
+         "Sai! Kiểm thử rollback xác minh khả năng khôi phục trạng thái ổn định trước đó của hệ thống sau một lần triển khai thất bại hoặc bị suy giảm."
+        ],
+        "en": [
+         "Correct! The syllabus states that API testing verifies well-defined, standards-compliant interfaces and checks input and output handling, error messages, and integration workflows with external systems.",
+         "Incorrect! Model conversion testing checks whether a converted model retains acceptable predictive accuracy, consistent behavior, and operational efficiency.",
+         "Incorrect! Cross-device testing verifies correct operation across supported deployment targets, such as mobile devices, edge devices, and cloud servers.",
+         "Incorrect! Rollback testing verifies the ability to restore a previous stable system state after a failed or degraded deployment."
+        ]
+       }
+      },
+      {
+       "id": "287",
+       "question": {
+        "vi": "Cách tiếp cận kiểm thử triển khai nào PHÙ HỢP NHẤT cho từng rủi ro sau đây? (Chọn BỐN đáp án.)",
+        "en": "Which deployment testing approach is MOST appropriate for each of the following risks? (Choose FOUR answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Mô hình không thể cài đặt vì thiếu một phụ thuộc bắt buộc — kiểm thử khả năng cài đặt (installability testing).",
+         "B. Hệ thống không thể khôi phục phiên bản ổn định sau một lần triển khai thất bại — kiểm thử rollback (rollback testing).",
+         "C. Một mô hình đã chuyển đổi có độ trễ suy luận (inference latency) không chấp nhận được — kiểm thử chuyển đổi mô hình (model conversion testing).",
+         "D. Một mô hình mới phải được đánh giá trên các yêu cầu production thật mà không ảnh hưởng đến phản hồi thực tế — kiểm thử shadow (shadow testing).",
+         "E. Mô hình mới nên nhận một tỷ lệ nhỏ lưu lượng thật trước khi triển khai đầy đủ — kiểm thử rollback (rollback testing).",
+         "F. Mô hình hoạt động sai trên các thiết bị di động được hỗ trợ — kiểm thử tính đúng đắn của nhãn (label correctness testing)."
+        ],
+        "en": [
+         "A. The model cannot be installed because a required dependency is missing — installability testing.",
+         "B. The system cannot restore a stable version after a failed deployment — rollback testing.",
+         "C. A converted model has unacceptable inference latency — model conversion testing.",
+         "D. A new model must be evaluated on real production requests without affecting live responses — shadow testing.",
+         "E. The new model should receive a small percentage of live traffic before full rollout — rollback testing.",
+         "F. The model behaves incorrectly on supported mobile devices — label correctness testing."
+        ]
+       },
+       "answers": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử khả năng cài đặt kiểm tra các script cài đặt, phụ thuộc, khả năng tương thích framework, cấu hình, cũng như việc cài đặt và gỡ cài đặt thành công.",
+         "Đúng! Kiểm thử rollback xác minh khả năng khôi phục về trạng thái ổn định và vận hành được trước đó sau một lần triển khai thất bại hoặc bị suy giảm.",
+         "Đúng! Kiểm thử chuyển đổi mô hình kiểm tra xem việc chuyển đổi có giữ được hiệu quả vận hành, bao gồm tốc độ suy luận và mức sử dụng bộ nhớ, cũng như độ chính xác và hành vi chấp nhận được hay không.",
+         "Đúng! Kiểm thử shadow gửi cùng các yêu cầu thật đến cả mô hình hiện tại và mô hình mới, đồng thời giữ cho đầu ra của mô hình mới không ảnh hưởng đến phản hồi thực tế.",
+         "Sai! Kịch bản này mô tả kiểm thử canary. Kiểm thử canary đưa một tập con nhỏ lưu lượng production đến mô hình mới và theo dõi hành vi của nó trước khi mở rộng việc triển khai.",
+         "Sai! Kiểm thử đa thiết bị là cách tiếp cận phù hợp để xác minh hành vi của mô hình trên các thiết bị được hỗ trợ. Kiểm thử tính đúng đắn của nhãn đánh giá độ chính xác và tính nhất quán của nhãn trong tập dữ liệu."
+        ],
+        "en": [
+         "Correct! Installability testing checks installation scripts, dependencies, framework compatibility, configuration, and successful installation and uninstallation.",
+         "Correct! Rollback testing verifies recovery to a previously stable and operational state following a failed or degraded deployment.",
+         "Correct! Model conversion testing checks whether conversion preserves operational efficiency, including inference speed and memory usage, as well as acceptable accuracy and behavior.",
+         "Correct! Shadow testing sends the same live requests to both the existing model and the new model while keeping the new model's outputs from affecting actual responses.",
+         "Incorrect! This scenario describes canary testing. Canary testing exposes a small subset of production traffic to the new model and monitors its behavior before expanding the rollout.",
+         "Incorrect! Cross-device testing is the appropriate approach for verifying model behavior across supported devices. Label correctness testing evaluates the accuracy and consistency of dataset labels."
+        ]
+       }
+      },
+      {
+       "id": "288",
+       "question": {
+        "vi": "Một mô hình ML mới đã được triển khai, nhưng nhóm lo ngại nó có thể không cải thiện so với mô hình production hiện tại. Nhóm muốn đánh giá mô hình mới bằng các yêu cầu vận hành thật trước khi quyết định có thay thế mô hình hiện tại hay không. Cách tiếp cận nào PHÙ HỢP NHẤT?",
+        "en": "A new ML model has been deployed, but the team is concerned that it may not improve on the current production model. The team wants to evaluate the new model using live operational requests before deciding whether to replace the current model. Which approach is MOST appropriate?"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử shadow (shadow testing).",
+         "B. Kiểm thử ràng buộc tập dữ liệu (dataset constraint testing).",
+         "C. Kiểm thử tính đúng đắn của nhãn (label correctness testing).",
+         "D. Chỉ kiểm thử khả năng cài đặt (installability testing)."
+        ],
+        "en": [
+         "A. Shadow testing.",
+         "B. Dataset constraint testing.",
+         "C. Label correctness testing.",
+         "D. Installability testing only."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Syllabus xác định kiểm thử shadow là biện pháp giảm thiểu rủi ro mô hình được triển khai không mang lại cải thiện so với mô hình hiện tại. Nó cho phép so sánh mô hình mới với mô hình production hiện tại bằng các yêu cầu thật mà không ảnh hưởng đến phản hồi thực tế.",
+         "Sai! Kiểm thử ràng buộc tập dữ liệu xác minh dữ liệu thoả mãn các quy tắc định trước, chẳng hạn kiểu dữ liệu hợp lệ, miền giá trị và tính duy nhất. Nó không trực tiếp so sánh mô hình đã triển khai với mô hình production hiện tại.",
+         "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra xem các nhãn có chính xác và nhất quán hay không. Nó không trực tiếp đánh giá việc mô hình mới đã triển khai có cải thiện so với mô hình hiện tại hay không.",
+         "Sai! Kiểm thử khả năng cài đặt kiểm tra xem mô hình có thể được cài đặt, cấu hình và gỡ cài đặt hay không. Việc cài đặt thành công không chứng minh được rằng mô hình mới tốt hơn mô hình hiện tại."
+        ],
+        "en": [
+         "Correct! The syllabus identifies shadow testing as a mitigation for the risk that a deployed model is no improvement over the current model. It allows the new model to be compared with the current production model using live requests without affecting live responses.",
+         "Incorrect! Dataset constraint testing verifies that data satisfies predefined rules, such as valid types, ranges, and uniqueness. It does not directly compare the deployed model with the current production model.",
+         "Incorrect! Label correctness testing investigates whether labels are accurate and consistent. It does not directly evaluate whether the new deployed model improves on the current model.",
+         "Incorrect! Installability testing checks whether the model can be installed, configured, and uninstalled. Successful installation does not demonstrate that the new model improves on the current model."
+        ]
+       }
+      },
+      {
+       "id": "289",
+       "question": {
+        "vi": "Một nhóm triển khai hệ thống ML lên một môi trường đám mây mới. Các dự đoán của mô hình phần lớn không thay đổi, nhưng môi trường mới làm tăng mức sử dụng bộ nhớ và độ trễ suy luận. Những phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+        "en": "A team deploys an ML system to a new cloud environment. The model's predictions are mostly unchanged, but the new environment causes increased memory usage and inference latency. Which statements are CORRECT? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử triển khai cần xác minh rằng hệ thống hoạt động đúng và tin cậy trong môi trường mục tiêu.",
+         "B. Kiểm thử chuyển đổi mô hình có thể liên quan nếu mô hình đã được chuyển sang một định dạng dành cho môi trường mới.",
+         "C. Độ chính xác dự đoán là thuộc tính duy nhất cần kiểm tra trong quá trình triển khai.",
+         "D. Kiểm thử đa thiết bị không liên quan bất cứ khi nào hệ thống được triển khai lên môi trường đám mây.",
+         "E. Cài đặt thành công chứng minh rằng độ trễ suy luận và mức sử dụng bộ nhớ là chấp nhận được."
+        ],
+        "en": [
+         "A. Deployment testing should verify that the system functions correctly and reliably in the target environment.",
+         "B. Model conversion testing may be relevant if the model was converted into a format intended for the new environment.",
+         "C. Predictive accuracy is the only property that needs to be checked during deployment.",
+         "D. Cross-device testing is irrelevant whenever a system is deployed to a cloud environment.",
+         "E. Successful installation proves that inference latency and memory usage are acceptable."
+        ]
+       },
+       "answers": [
+        0,
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử triển khai đánh giá xem hệ thống ML có hoạt động đúng và tin cậy trong môi trường dự kiến hay không. Điều này bao gồm việc điều tra các vấn đề vận hành liên quan.",
+         "Đúng! Nếu đã có chuyển đổi, kiểm thử chuyển đổi mô hình có thể đánh giá xem mô hình sau chuyển đổi có giữ được độ chính xác dự đoán, hành vi và hiệu quả chấp nhận được hay không, bao gồm tốc độ suy luận và mức sử dụng bộ nhớ.",
+         "Sai! Chất lượng triển khai không chỉ gồm độ chính xác dự đoán. Các khía cạnh liên quan bao gồm khả năng tương thích, độ tin cậy, hiệu quả vận hành, giao diện và hành vi đúng trong môi trường mục tiêu.",
+         "Sai! Kiểm thử đa thiết bị áp dụng cho dải mục tiêu triển khai dự kiến, bao gồm máy chủ đám mây. Nó có liên quan bất cứ khi nào hệ thống phải hoạt động trên nhiều loại mục tiêu được hỗ trợ.",
+         "Sai! Cài đặt thành công không đảm bảo hiệu năng chấp nhận được. Độ trễ và mức sử dụng bộ nhớ cần được đánh giá hiệu năng phù hợp."
+        ],
+        "en": [
+         "Correct! Deployment testing assesses whether the ML system operates correctly and reliably in its intended environment. This includes investigating relevant operational problems.",
+         "Correct! If conversion occurred, model conversion testing can assess whether the converted model retains acceptable predictive accuracy, behavior, and efficiency, including inference speed and memory usage.",
+         "Incorrect! Deployment quality includes more than predictive accuracy. Relevant aspects include compatibility, reliability, operational efficiency, interfaces, and correct behavior in the target environment.",
+         "Incorrect! Cross-device testing applies to the intended range of deployment targets, including cloud servers. It is relevant whenever the system must operate across multiple supported target types.",
+         "Incorrect! Successful installation does not establish acceptable performance. Latency and memory usage require appropriate performance evaluation."
+        ]
+       }
+      },
+      {
+       "id": "290",
+       "question": {
+        "vi": "Một nhà phát triển mô hình báo cáo rằng mô hình mới đạt độ chính xác cao hơn mô hình hiện tại trong quá trình huấn luyện. Trước khi thay thế mô hình production hiện tại, nhóm muốn có bằng chứng rằng mô hình mới có lợi trong điều kiện vận hành thực tế. Những phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+        "en": "A model developer reports that a new model achieves better accuracy than the current model during training. Before replacing the current production model, the team wants evidence that the new model is beneficial under real operational conditions. Which statements are CORRECT? (Choose TWO answers.)"
+       },
+       "options": {
+        "vi": [
+         "A. Kiểm thử shadow có thể so sánh mô hình mới và mô hình hiện tại bằng các yêu cầu thật mà không ảnh hưởng đến phản hồi thực tế.",
+         "B. Kiểm thử canary có thể đưa một tập con nhỏ lưu lượng production đến mô hình mới trong khi theo dõi hành vi của nó.",
+         "C. Chỉ riêng độ chính xác khi huấn luyện cao hơn đã chứng minh rằng mô hình mới sẽ cải thiện kết quả production.",
+         "D. Chỉ riêng kiểm thử khả năng cài đặt đã xác lập rằng mô hình mới tốt hơn mô hình hiện tại.",
+         "E. Kiểm thử rollback xác định mô hình nào có độ chính xác dự đoán cao nhất."
+        ],
+        "en": [
+         "A. Shadow testing can compare the new and current models using live requests without affecting live responses.",
+         "B. Canary testing can expose a small subset of production traffic to the new model while monitoring its behavior.",
+         "C. Higher training accuracy alone proves that the new model will improve production outcomes.",
+         "D. Installability testing alone establishes that the new model is better than the current model.",
+         "E. Rollback testing determines which model has the highest predictive accuracy."
+        ]
+       },
+       "answers": [
+        0,
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Kiểm thử shadow cung cấp một cách có kiểm soát để so sánh mô hình mới với mô hình production hiện tại bằng các yêu cầu vận hành thật, đồng thời giữ nguyên phản hồi thực tế của mô hình hiện tại.",
+         "Đúng! Kiểm thử canary đánh giá mô hình mới trong điều kiện tiếp xúc production giới hạn và theo dõi các chỉ số trước khi triển khai đầy đủ.",
+         "Sai! Độ chính xác khi huấn luyện không xác lập hiệu năng production hay khả năng tổng quát hóa. Cần thêm bằng chứng từ đánh giá trên dữ liệu phù hợp và kiểm thử triển khai có kiểm soát.",
+         "Sai! Kiểm thử khả năng cài đặt xác minh việc cài đặt, cấu hình và gỡ cài đặt. Nó không xác lập hiệu năng dự đoán so sánh giữa các mô hình.",
+         "Sai! Kiểm thử rollback xác minh khả năng khôi phục về trạng thái ổn định trước đó. Việc so sánh độ chính xác dự đoán đòi hỏi các kỹ thuật đánh giá hoặc so sánh mô hình phù hợp."
+        ],
+        "en": [
+         "Correct! Shadow testing provides a controlled way to compare the new model with the current production model using real operational requests while preserving the current model's live responses.",
+         "Correct! Canary testing evaluates a new model under limited production exposure and monitors metrics before a full rollout.",
+         "Incorrect! Training accuracy does not establish production performance or generalization. Evaluation on appropriate data and controlled deployment testing provide additional evidence.",
+         "Incorrect! Installability testing verifies installation, configuration, and uninstallation. It does not establish comparative predictive performance.",
+         "Incorrect! Rollback testing verifies recovery to a previously stable state. Comparing predictive accuracy requires appropriate model evaluation or comparison techniques."
+        ]
+       }
+      },
+      {
+       "id": "291",
+       "question": {
+        "vi": "Một yêu cầu phần mềm cho robot công nghiệp tự hành nêu:** \"Người vận hành phải có thể kích hoạt tắt khẩn cấp trong vòng 0.5 giây nếu robot vi phạm vùng an toàn của nó nhằm ngăn ngừa thương tích cho con người.\"** **Đặc tính chất lượng nào theo ISO/IEC 25059 mà yêu cầu này THỂ HIỆN TỐT NHẤT?**",
+        "en": "A software requirement for an autonomous industrial robot states:** \"An operator must be able to trigger an emergency shutdown within 0.5 seconds if the robot breaches its safety zone to prevent human injury.\"** **Which ISO/IEC 25059 quality characteristic does this requirement BEST represent?**"
+       },
+       "options": {
+        "vi": [
+         "A. Khả năng điều khiển của người dùng (user controllability) thuộc Interaction Capability",
+         "B. Khả năng can thiệp (intervenability) thuộc Security",
+         "C. Khả năng thích ứng chức năng (functional adaptability) thuộc Functional Suitability",
+         "D. Tính minh bạch (transparency) thuộc Quality in Use"
+        ],
+        "en": [
+         "A. User controllability under Interaction Capability",
+         "B. Intervenability under Security",
+         "C. Functional adaptability under Functional Suitability",
+         "D. Transparency under Quality in Use"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mặc dù *User controllability* cũng liên quan đến sự can thiệp của con người, nó thuộc *Interaction Capability* và đề cập đến việc điều khiển vận hành chung hoặc ghi đè các hành động bình thường của hệ thống, chứ không phải can thiệp khẩn cấp nhằm ngăn ngừa nguy hại vật lý sắp xảy ra.",
+         "Đúng! **Intervenability** được phân loại thuộc *Security* và đề cập cụ thể đến việc người vận hành can thiệp kịp thời để **ngăn ngừa thương tích hoặc nguy hại** (ví dụ: tắt một robot vi phạm vùng an toàn vật lý để tránh thương tích cho con người).",
+         "Sai! *Functional adaptability* liên quan đến việc hệ thống tự động cập nhật hành vi khi môi trường thay đổi, chứ không phải việc con người ghi đè khẩn cấp.",
+         "Sai! * * *Transparency* liên quan đến việc truyền đạt thông tin về hệ thống AI (ví dụ: nguồn gốc dữ liệu, phiên bản mô hình) cho các bên liên quan."
+        ],
+        "en": [
+         "Incorrect! While *User controllability* also involves human intervention, it falls under *Interaction Capability* and deals with general operational control or overriding normal system actions, rather than emergency intervention to prevent imminent physical harm/hazard",
+         "Correct! **Intervenability** is classified under *Security* and specifically addresses timely intervention by an operator to **prevent harm or hazard** (e.g., shutting down a robot breaching a physical safety zone to avoid human injury)",
+         "Incorrect! *Functional adaptability* relates to the system autonomously updating its behavior when the environment changes, not human emergency overrides.",
+         "Incorrect! * * *Transparency* concerns communicating information about the AI system (e.g., data provenance, model versions) to stakeholders."
+        ]
+       }
       }
      ]
     }
@@ -10198,6 +23519,1587 @@ window.ISTQB_DATA = {
          }
         }
        ]
+      }
+     ]
+    }
+   ],
+   "mockExams": [
+    {
+     "num": 1,
+     "title": {
+      "vi": "Đề 1",
+      "en": "Exam 1"
+     },
+     "questions": [
+      {
+       "id": "1",
+       "question": {
+        "vi": "Hãy ghép mỗi loại công nghệ AI (1-4) với mô tả ĐÚNG của nó (A-D):\n1. Symbolic AI\n2. Học máy cổ điển (Classical machine learning)\n3. Học sâu (Deep learning)\n4. AI tạo sinh (Generative AI)\n\nA. Sử dụng mạng nơ-ron để tự động học các đặc trưng từ dữ liệu.\nB. Sử dụng các hệ thống dựa trên luật để mô phỏng cách ra quyết định của con người.\nC. Sử dụng học sâu để tạo ra dữ liệu mới bằng cách học từ dữ liệu huấn luyện của nó.\nD. Sử dụng cách tiếp cận dựa trên dữ liệu, đòi hỏi phải lựa chọn đặc trưng (feature selection).",
+        "en": "Match each type of AI technology (1-4) with its CORRECT description (A-D):\n1. Symbolic AI\n2. Classical machine learning\n3. Deep learning\n4. Generative AI\n\nA. Uses neural networks to automatically learn features from data.\nB. Uses rule-based systems to mimic human decision-making.\nC. Uses deep learning to create new data by learning from its training data.\nD. Uses a data-driven approach that requires feature selection."
+       },
+       "options": {
+        "vi": [
+         "a) 1D, 2B, 3A, 4C",
+         "b) 1D, 2C, 3B, 4A",
+         "c) 1C, 2B, 3D, 4A",
+         "d) 1B, 2D, 3A, 4C"
+        ],
+        "en": [
+         "a) 1D, 2B, 3A, 4C",
+         "b) 1D, 2C, 3B, 4A",
+         "c) 1C, 2B, 3D, 4A",
+         "d) 1B, 2D, 3A, 4C"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Symbolic AI dựa trên luật (B), không phải D, và học máy cổ điển là cách tiếp cận dựa trên dữ liệu có lựa chọn đặc trưng (D), không phải B.",
+         "Sai! Học máy cổ điển là D, không phải C, và học sâu là A, không phải B.",
+         "Sai! Symbolic AI là B, không phải C, và học sâu là A, không phải D.",
+         "Đúng! Symbolic AI sử dụng hệ thống dựa trên luật để mô phỏng cách ra quyết định của con người, biểu diễn tri thức bằng các ký hiệu và luật logic (1B).\n Học máy cổ điển sử dụng cách tiếp cận dựa trên dữ liệu, đòi hỏi chuẩn bị dữ liệu, lựa chọn đặc trưng và huấn luyện mô hình (2D). \nHọc sâu sử dụng mạng nơ-ron (các cấu trúc học máy) để tự động học đặc trưng từ dữ liệu (3A). \nAI tạo sinh sử dụng các kỹ thuật học sâu để tạo ra dữ liệu mới bằng cách học và bắt chước các mẫu từ dữ liệu huấn luyện của nó (4C)."
+        ],
+        "en": [
+         "Incorrect! Symbolic AI is rule-based (B), not D, and classical ML is data-driven with feature selection (D), not B.",
+         "Incorrect! Classical ML is D, not C, and deep learning is A, not B.",
+         "Incorrect! Symbolic AI is B, not C, and deep learning is A, not D.",
+         "Correct! Symbolic AI uses a rule-based system to mimic human decision-making, representing knowledge using symbols and logical rules(1B).\n Classical machine learning uses a data-driven approach that requires data preparation, feature selection and model training (2D). \nDeep learning uses neural networks (machine learning structures) to automatically learn features from data (3A). \nGenerative AI uses deep learning techniques to create new data by learning and mimicking patterns from its training data (4C)."
+        ]
+       }
+      },
+      {
+       "id": "2",
+       "question": {
+        "vi": "Trong lĩnh vực mô hình ngôn ngữ lớn (LLM), phát biểu nào sau đây GIẢI THÍCH TỐT NHẤT tại sao giới hạn của cửa sổ ngữ cảnh (context window) ảnh hưởng đến khả năng xử lý văn bản của LLM?",
+        "en": "Consider the realm of Large Language Models (LLMs). Which of the following options BEST explains why context window limitations affect LLM’s text processing capabilities?"
+       },
+       "options": {
+        "vi": [
+         "a) Vì cửa sổ ngữ cảnh hạn chế các chuỗi xử lý theo thời gian, khiến LLM không thể duy trì tính nhất quán theo trình tự thời gian trong quá trình phân tích văn bản dài.",
+         "b) Vì cửa sổ ngữ cảnh ngăn cản khả năng đối chiếu chéo, hạn chế khả năng của LLM trong việc liên kết thông tin giữa nhiều nguồn tài liệu khác nhau cùng lúc.",
+         "c) Vì cửa sổ ngữ cảnh buộc LLM phải loại bỏ thông tin trước đó, trong khi thông tin này có thể chứa các chi tiết liên quan cần thiết để hiểu nội dung phía sau.",
+         "d) Vì cửa sổ ngữ cảnh giới hạn các mức độ phân tích cú pháp, ngăn LLM điều chỉnh giữa cách phân tích ở mức ký tự và cách phân tích ở mức tài liệu."
+        ],
+        "en": [
+         "a) Because context windows restrict temporal processing sequences, preventing LLMs from maintaining chronological consistency across extended text analysis.",
+         "b) Because context windows prevent cross-referencing capabilities, limiting LLMs’ ability to connect information across different document sources simultaneously.",
+         "c) Because context windows force LLMs to discard earlier information, which may contain relevant details needed for understanding later content.",
+         "d) Because context windows constrain parsing granularity levels, restricting LLMs from adjusting between character-level and document-level analysis approaches."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Cửa sổ ngữ cảnh giới hạn lượng văn bản có thể được xem xét cùng một lúc, chứ không kiểm soát trình tự thời gian.",
+         "Sai! Cửa sổ ngữ cảnh giới hạn phạm vi của đầu vào hiện tại, không phải việc đối chiếu chéo giữa các tài liệu.",
+         "Đúng! Khi văn bản vượt quá cửa sổ ngữ cảnh, mô hình không thể xem xét toàn bộ cùng một lúc và thực tế sẽ bỏ qua các token nằm ngoài cửa sổ.",
+         "Sai! Cửa sổ ngữ cảnh không quyết định mức độ phân tích cú pháp; nó chỉ giới hạn lượng văn bản được xử lý cùng một lúc."
+        ],
+        "en": [
+         "Incorrect! Context windows limit how much text can be considered at once, they do not control temporal sequencing.",
+         "Incorrect! Context windows limit the scope of the current input, not cross-document referencing.",
+         "Correct! When text exceeds the context window, the model cannot consider all of it at once and effectively drops tokens outside the window.",
+         "Incorrect! Context windows do not determine parsing granularity; they limit the amount of text processed at once."
+        ]
+       }
+      },
+      {
+       "id": "3",
+       "question": {
+        "vi": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT về tokenization (tách token) trong xử lý văn bản cho LLM?",
+        "en": "Which of the following statements BEST describes tokenization in processing text for LLMs?"
+       },
+       "options": {
+        "vi": [
+         "a) Tokenization chuyển đổi các token thành vector nhiều chiều để nắm bắt ý nghĩa của chúng.",
+         "b) Tokenization tạo ra các khối xây dựng được dùng để hiểu và tạo ra văn bản.",
+         "c) Tokenization tạo ra các phản hồi phù hợp với ngữ cảnh bằng mạng nơ-ron.",
+         "d) Tokenization dự đoán token tiếp theo trong một chuỗi dựa trên các mối quan hệ đã học."
+        ],
+        "en": [
+         "a) Tokenization converts tokens into high-dimensional vectors to capture their meaning.",
+         "b) Tokenization creates the building blocks used to understand and generate text.",
+         "c) Tokenization generates contextually appropriate responses using neural networks.",
+         "d) Tokenization predicts the next token in a sequence based on learned relationships."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô tả này là về embedding, không phải tokenization.",
+         "Đúng! Tokenization tách văn bản thành các đơn vị nhỏ hơn (token), là các khối xây dựng mà LLM dùng để hiểu và tạo ra văn bản.",
+         "Sai! Mô tả này là chức năng chung của LLM, không phải của tokenization.",
+         "Sai! Mô tả này là cách LLM tạo ra văn bản, không phải tokenization."
+        ],
+        "en": [
+         "Incorrect! This describes embeddings, not tokenization.",
+         "Correct! Tokenization splits text into smaller units (tokens) that are the building blocks LLMs use to understand and generate text.",
+         "Incorrect! This describes the general function of an LLM, not tokenization.",
+         "Incorrect! This describes how LLMs generate text, not tokenization."
+        ]
+       }
+      },
+      {
+       "id": "4",
+       "question": {
+        "vi": "Trong ngữ cảnh kiểm thử phần mềm, phát biểu nào trong số các phát biểu (i-v) dưới đây về LLM nền tảng (foundation), LLM được tinh chỉnh theo chỉ dẫn (instruction-tuned) và LLM suy luận (reasoning) là ĐÚNG?\n\ni. LLM nền tảng vượt trội trong việc tạo ca kiểm thử từ các yêu cầu cấp cao mà không cần đầu vào có cấu trúc.\nii. LLM suy luận vượt trội trong việc tạo kịch bản kiểm thử tuân thủ nghiêm ngặt các mẫu (template) đã được tổ chức định sẵn.\niii. LLM được tinh chỉnh theo chỉ dẫn vượt trội trong việc tự động ưu tiên thực thi kiểm thử dựa trên phản hồi của người dùng theo thời gian thực.\niv. LLM suy luận vượt trội trong việc tổng hợp dữ liệu từ các báo cáo khuyết tật để phát hiện xu hướng và ưu tiên nỗ lực kiểm thử.\nv. LLM được tinh chỉnh theo chỉ dẫn vượt trội trong việc tạo ca kiểm thử tuân thủ cú pháp Gherkin.",
+        "en": "In the context of software testing, which of the following statements (i-v) about foundation, instruction-tuned, and reasoning LLMs are CORRECT?\n\ni. Foundation LLMs excel at generating test cases from high-level requirements without structured input.\nii. Reasoning LLMs excel at creating test scripts that strictly follow predefined organizational templates.\niii. Instruction-tuned LLMs excel at autonomously prioritizing test execution based on real-time user feedback.\niv. Reasoning LLMs excel at synthesizing data from defect reports to detect trends and prioritize test efforts.\nv. Instruction-tuned LLMs excel at generating test cases that adhere to Gherkin language syntax."
+       },
+       "options": {
+        "vi": [
+         "a) i, ii và iii",
+         "b) ii, iii và iv",
+         "c) i, ii và v",
+         "d) iv và v"
+        ],
+        "en": [
+         "a) i, ii, and iii",
+         "b) ii, iii, and iv",
+         "c) i, ii, and v",
+         "d) iv, and v"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các phát biểu i, ii và iii đều không đúng.\n i. Không chính xác. Mặc dù LLM nền tảng có thể tạo ca kiểm thử, chúng không vốn dĩ 'vượt trội' trong tác vụ này nếu không có đầu vào có cấu trúc. Việc tạo ca kiểm thử mà không có đầu vào có cấu trúc làm sai lệch đánh giá về năng lực của chúng. \n ii. Không chính xác. Việc tạo kịch bản kiểm thử theo mẫu đòi hỏi thực thi các chỉ dẫn rõ ràng, đó là vai trò của LLM được tinh chỉnh theo chỉ dẫn, không phải LLM suy luận. LLM suy luận chuyên về suy diễn logic và giải quyết vấn đề, không phải tuân thủ mẫu cứng nhắc.\n iii. Không chính xác. LLM được tinh chỉnh theo chỉ dẫn được thiết kế để làm theo các prompt có cấu trúc, không phải để tự đưa ra quyết định. Việc ưu tiên kiểm thử dựa trên phản hồi đòi hỏi suy luận, vốn nằm ngoài phạm vi của chúng.",
+         "Sai! Các phát biểu ii và iii không đúng. \n ii. Không chính xác. Việc tạo kịch bản kiểm thử theo mẫu đòi hỏi thực thi các chỉ dẫn rõ ràng, đó là vai trò của LLM được tinh chỉnh theo chỉ dẫn, không phải LLM suy luận. LLM suy luận chuyên về suy diễn logic và giải quyết vấn đề, không phải tuân thủ mẫu cứng nhắc.\n iii. Không chính xác. LLM được tinh chỉnh theo chỉ dẫn được thiết kế để làm theo các prompt có cấu trúc, không phải để tự đưa ra quyết định. Việc ưu tiên kiểm thử dựa trên phản hồi đòi hỏi suy luận, vốn nằm ngoài phạm vi của chúng.",
+         "Sai! Các phát biểu i và ii không đúng. \n i. Không chính xác. Mặc dù LLM nền tảng có thể tạo ca kiểm thử, chúng không vốn dĩ 'vượt trội' trong tác vụ này nếu không có đầu vào có cấu trúc. Việc tạo ca kiểm thử mà không có đầu vào có cấu trúc làm sai lệch đánh giá về năng lực của chúng. \n ii. Không chính xác. Việc tạo kịch bản kiểm thử theo mẫu đòi hỏi thực thi các chỉ dẫn rõ ràng, đó là vai trò của LLM được tinh chỉnh theo chỉ dẫn, không phải LLM suy luận. LLM suy luận chuyên về suy diễn logic và giải quyết vấn đề, không phải tuân thủ mẫu cứng nhắc.",
+         "Đúng! iv. Đúng. LLM suy luận được thiết kế rõ ràng để tổng hợp nhiều nguồn dữ liệu và thực hiện suy diễn logic, giải quyết vấn đề và ra quyết định. Việc phát hiện xu hướng và ưu tiên nỗ lực kiểm thử phù hợp với vai trò của chúng trong phân tích theo ngữ cảnh và mô tả đã nêu.\n v. Đúng. LLM được tinh chỉnh theo chỉ dẫn được huấn luyện đặc biệt để làm theo chỉ dẫn, bao gồm tuân thủ định dạng, phong cách và quy tắc cú pháp được yêu cầu. Việc tạo ca kiểm thử phù hợp với cú pháp Gherkin là một tác vụ phù hợp tốt với năng lực của chúng."
+        ],
+        "en": [
+         "Incorrect! Statements i, ii and iii are all incorrect.\n i. Is not correct. While foundation LLMs can generate test cases, they do not inherently 'excel' at this task without structured input. Generating test cases without structured input misrepresents their capabilities. \n ii. Is not correct. Creating template-based test scripts requires executing explicit instructions, which is the role of instruction-tuned LLMs, not reasoning LLMs. Reasoning LLMs specialize in logical inference and problem-solving, not rigid template adherence.\n iii. Is not correct. Instruction-tuned LLMs are designed to follow structured prompts, not make autonomous decisions. Prioritizing tests based on feedback requires reasoning, which is beyond their scope.",
+         "Incorrect! Statements ii and iii are incorrect. \n ii. Is not correct. Creating template-based test scripts requires executing explicit instructions, which is the role of instruction-tuned LLMs, not reasoning LLMs. Reasoning LLMs specialize in logical inference and problem-solving, not rigid template adherence.\n iii. Is not correct. Instruction-tuned LLMs are designed to follow structured prompts, not make autonomous decisions. Prioritizing tests based on feedback requires reasoning, which is beyond their scope.",
+         "Incorrect! Statements i and ii are incorrect. \n i. Is not correct. While foundation LLMs can generate test cases, they do not inherently 'excel' at this task without structured input. Generating test cases without structured input misrepresents their capabilities. \n ii. Is not correct. Creating template-based test scripts requires executing explicit instructions, which is the role of instruction-tuned LLMs, not reasoning LLMs. Reasoning LLMs specialize in logical inference and problem-solving, not rigid template adherence.",
+         "Correct! iv. Is correct. Reasoning LLMs are explicitly designed for synthesizing multiple data sources and performing logical inference, problem-solving, and decision-making. Detecting trends and prioritizing test efforts aligns with their role in contextual analysis and the description provided.\n v.Is correct. Instruction-tuned LLMs are specifically trained to followinstructions, including adhering to requested formats, styles, and syntax rules. Generating test cases conforming to Gherkin language syntax, is a task well-suited to their capabilities."
+        ]
+       }
+      },
+      {
+       "id": "5",
+       "question": {
+        "vi": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT mối quan hệ giữa LLM đa phương thức (multimodal LLM) và mô hình ngôn ngữ-thị giác (vision-language model)?",
+        "en": "Which of the following statements BEST describes the relation between multimodal LLMs and vision-language models?"
+       },
+       "options": {
+        "vi": [
+         "a) LLM đa phương thức là một tập con của các mô hình ngôn ngữ-thị giác, được thiết kế để xử lý đầu vào đa dạng.",
+         "b) Mô hình ngôn ngữ-thị giác là một tập con của LLM đa phương thức, tập trung vào dữ liệu hình ảnh và văn bản.",
+         "c) Mô hình ngôn ngữ-thị giác không liên quan đến LLM đa phương thức và chỉ tập trung vào giao diện người dùng.",
+         "d) LLM đa phương thức và mô hình ngôn ngữ-thị giác là các thuật ngữ có thể thay thế cho nhau."
+        ],
+        "en": [
+         "a) Multimodal LLMs are a subset of vision-language models designed to handle diverse inputs.",
+         "b) Vision-language models are a subset of multimodal LLMs focusing on visual and textual data.",
+         "c) Vision-language models are unrelated to multimodal LLMs and focus only on the user interface.",
+         "d) Multimodal LLMs and vision-language models are interchangeable terms."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Điều ngược lại mới đúng: mô hình ngôn ngữ-thị giác là một tập con của LLM đa phương thức.",
+         "Đúng! Mô hình ngôn ngữ-thị giác tích hợp dữ liệu hình ảnh và văn bản, nên chúng là một tập con của LLM đa phương thức.",
+         "Sai! Mô hình ngôn ngữ-thị giác có liên quan chặt chẽ với LLM đa phương thức và bao quát cả dữ liệu hình ảnh lẫn văn bản.",
+         "Sai! Hai khái niệm này có phạm vi khác nhau và không thể thay thế cho nhau."
+        ],
+        "en": [
+         "Incorrect! It is the reverse: vision-language models are a subset of multimodal LLMs.",
+         "Correct! Vision-language models integrate visual and textual data, so they are a subset of multimodal LLMs.",
+         "Incorrect! Vision-language models are closely related to multimodal LLMs and cover both visual and textual data.",
+         "Incorrect! The two have distinct scopes and are not interchangeable."
+        ]
+       }
+      },
+      {
+       "id": "6",
+       "question": {
+        "vi": "Trong các phương án sau, HAI phương án nào thể hiện các năng lực chính của LLM trong các tác vụ kiểm thử?",
+        "en": "Which TWO of the following options represent key capabilities of LLMs in test tasks?"
+       },
+       "options": {
+        "vi": [
+         "a) Xác định các điểm mơ hồ và không nhất quán trong yêu cầu.",
+         "b) Tạo ra toàn bộ mã nguồn ứng dụng để triển khai.",
+         "c) Tự động thực thi tất cả các kịch bản kiểm thử mà không cần sự can thiệp của con người.",
+         "d) Thực hiện kiểm thử khám phá (exploratory testing) trên các ứng dụng phần mềm.",
+         "e) Tạo dữ liệu kiểm thử đa dạng với nhiều tổ hợp và giá trị biên khác nhau."
+        ],
+        "en": [
+         "a) Identifying ambiguities and inconsistencies in requirements.",
+         "b) Generating complete application code for deployment.",
+         "c) Automating the execution of all test scripts without human intervention.",
+         "d) Performing exploratory testing on software applications.",
+         "e) Creating diverse test data with various combinations and boundary values."
+        ]
+       },
+       "answers": [
+        0,
+        4
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! LLM có thể phân tích yêu cầu và xác định các điểm mơ hồ và không nhất quán.",
+         "Sai! Việc tạo toàn bộ mã nguồn ứng dụng không phải là năng lực chính của LLM trong các tác vụ kiểm thử.",
+         "Sai! LLM có thể hỗ trợ tự động hóa kiểm thử nhưng không thể thực thi hoặc tự động hóa hoàn toàn tất cả các kịch bản kiểm thử mà không có sự giám sát của con người.",
+         "Sai! Kiểm thử khám phá phụ thuộc vào sự sáng tạo, kinh nghiệm và khả năng ra quyết định của con người.",
+         "Đúng! LLM có thể tạo dữ liệu kiểm thử đa dạng, bao gồm các tổ hợp và giá trị biên."
+        ],
+        "en": [
+         "Correct! LLMs can analyze requirements and identify ambiguities and inconsistencies.",
+         "Incorrect! Generating complete application code is not a key LLM capability for test tasks.",
+         "Incorrect! LLMs can support test automation but do not fully execute or automate test scripts without human oversight.",
+         "Incorrect! Exploratory testing relies on human creativity, experience and decision-making.",
+         "Correct! LLMs can generate diverse test data, including combinations and boundary values."
+        ]
+       }
+      },
+      {
+       "id": "7",
+       "question": {
+        "vi": "Phát biểu nào sau đây GIẢI THÍCH TỐT NHẤT sự khác biệt giữa chatbot AI và các ứng dụng kiểm thử dựa trên LLM trong bối cảnh kiểm thử phần mềm?",
+        "en": "Which of the following statements BEST explains the difference between AI chatbots and LLM-powered testing applications in the context of software testing?"
+       },
+       "options": {
+        "vi": [
+         "a) Chatbot AI phù hợp hơn với các tác vụ kiểm thử cụ thể, trong khi các ứng dụng kiểm thử dựa trên LLM tập trung vào tương tác ad hoc.",
+         "b) Cả chatbot AI và ứng dụng kiểm thử dựa trên LLM đều được thiết kế để thực hiện các tác vụ giống hệt nhau mà không có sự khác biệt về cấu hình.",
+         "c) Ứng dụng kiểm thử dựa trên LLM dựa vào các prompt hội thoại, trong khi chatbot AI cần được tích hợp vào các công cụ và quy trình kiểm thử.",
+         "d) Chatbot AI cung cấp giao diện hội thoại cho các tác vụ kiểm thử ad hoc, trong khi ứng dụng kiểm thử dựa trên LLM cung cấp giải pháp được tùy chỉnh cho các tác vụ kiểm thử cụ thể."
+        ],
+        "en": [
+         "a) AI chatbots are more suited for specific test tasks, while LLM-powered testing applications focus on ad hoc interactions.",
+         "b) Both AI chatbots and LLM-powered testing applications are designed to perform identical tasks without any configuration differences.",
+         "c) LLM-powered testing applications rely on conversational prompts, while AI chatbots require integration into test tools and test processes.",
+         "d) AI chatbots offer conversational interfaces for ad hoc test tasks, while LLM-powered testing applications provide customized solutions for specific test tasks."
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Điều ngược lại mới đúng: chatbot phù hợp với tương tác ad hoc, còn ứng dụng kiểm thử phù hợp với các tác vụ cụ thể.",
+         "Sai! Chúng có mục đích khác nhau và khả năng cấu hình khác nhau.",
+         "Sai! Ứng dụng kiểm thử được tích hợp vào quy trình kiểm thử; chatbot được sử dụng thông qua các prompt hội thoại.",
+         "Đúng! Chatbot cung cấp giao diện hội thoại cho các tác vụ ad hoc, còn ứng dụng kiểm thử dựa trên LLM mang lại giải pháp được tùy chỉnh cho các nhu cầu cụ thể."
+        ],
+        "en": [
+         "Incorrect! It is the other way round: chatbots suit ad hoc interactions, while testing applications suit specific tasks.",
+         "Incorrect! They have distinct purposes and configurability.",
+         "Incorrect! Testing applications integrate into test processes; chatbots are used through conversational prompts.",
+         "Correct! Chatbots provide conversational interfaces for ad hoc tasks, while LLM-powered testing applications deliver customized solutions for specific needs."
+        ]
+       }
+      },
+      {
+       "id": "8",
+       "question": {
+        "vi": "Một tester đang xem xét một prompt có cấu trúc được dùng để nhận hỗ trợ từ LLM trong việc phân tích kiểm thử hiệu năng. Một thành phần của prompt này ghi: “Báo cáo kết quả từ các công cụ kiểm thử hiệu năng, nhật ký giám sát hệ thống trong thời gian sử dụng cao điểm, và các benchmark hiệu năng của ứng dụng từ các phiên bản trước”.\n\nMô tả này MOST LIKELY xuất hiện trong thành phần nào của cấu trúc prompt gồm sáu phần?",
+        "en": "A tester is examining a structured prompt used to obtain LLM assistance for performance test analysis. One of the components of this prompt reads: “Test reports from performance testing tools, system monitoring logs during peak usage periods, and application performance benchmarks from previous releases”.\n\nIn which component of the six-part prompt structure would this description MOST LIKELY appear?"
+       },
+       "options": {
+        "vi": [
+         "a) Ngữ cảnh (Context)",
+         "b) Dữ liệu đầu vào (Input data)",
+         "c) Ràng buộc (Constraints)",
+         "d) Định dạng đầu ra (Output format)"
+        ],
+        "en": [
+         "a) Context",
+         "b) Input data",
+         "c) Constraints",
+         "d) Output format"
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Ngữ cảnh cung cấp thông tin nền về hệ thống hoặc môi trường, không phải dữ liệu cụ thể cần phân tích.",
+         "Đúng! Mô tả này liệt kê các nguồn dữ liệu thực tế mà LLM sẽ xử lý.",
+         "Sai! Ràng buộc giới hạn cách thực hiện tác vụ; đoạn này liệt kê các nguồn dữ liệu.",
+         "Sai! Định dạng đầu ra mô tả cách trình bày kết quả, còn đoạn này không đề cập đến việc trình bày."
+        ],
+        "en": [
+         "Incorrect! Context gives background about the system or environment, not the specific data to analyze.",
+         "Correct! The description lists the actual data sources the LLM will process.",
+         "Incorrect! Constraints restrict how the task is performed; this lists data sources.",
+         "Incorrect! Output format describes how results should be presented, and this line does not mention presentation."
+        ]
+       }
+      },
+      {
+       "id": "9",
+       "question": {
+        "vi": "Một tester muốn LLM phân tích một đặc tả yêu cầu để tìm các khuyết tật tiềm ẩn. Trong prompt có cấu trúc mà tester đang dùng, có một dòng ghi: “Các khuyết tật tiềm ẩn phải được cung cấp dưới dạng bảng markdown với các cột sau: ID, tham chiếu yêu cầu, loại khuyết tật, mô tả, mức độ nghiêm trọng”.\n\nDòng này MOST LIKELY xuất hiện trong thành phần nào của cấu trúc prompt gồm sáu phần?",
+        "en": "A tester wants an LLM to analyze a requirements specification for potential defects. In the structured prompt the tester is using, one line reads: “The potential defects must be provided in a markdown table with the following columns: ID, requirement reference, defect type, description, severity”.\n\nIn which component of the six-part prompt structure would this line MOST LIKELY appear?"
+       },
+       "options": {
+        "vi": [
+         "a) Chỉ dẫn (Instructions)",
+         "b) Ràng buộc (Constraints)",
+         "c) Định dạng đầu ra (Output format)",
+         "d) Ngữ cảnh (Context)"
+        ],
+        "en": [
+         "a) Instructions",
+         "b) Constraints",
+         "c) Output format",
+         "d) Context"
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Chỉ dẫn nói tác vụ cần thực hiện là gì, còn dòng này nói kết quả cần được định dạng như thế nào.",
+         "Sai! Dòng này không hạn chế việc phân tích, mà chỉ định định dạng trình bày.",
+         "Đúng! Nó xác định cấu trúc đầu ra (bảng markdown và các cột của bảng).",
+         "Sai! Dòng này không cung cấp thông tin nền; nó liên quan đến định dạng đầu ra."
+        ],
+        "en": [
+         "Incorrect! Instructions say what task to perform, while this line says how to format the results.",
+         "Incorrect! The line does not restrict the analysis, it specifies the presentation format.",
+         "Correct! It specifies the output structure (markdown table and its columns).",
+         "Incorrect! It provides no background information; it is about formatting the output."
+        ]
+       }
+      },
+      {
+       "id": "10",
+       "question": {
+        "vi": "Phát biểu nào sau đây MÔ TẢ ĐÚNG NHẤT sự khác biệt giữa kỹ thuật prompt chaining (chuỗi prompt), few-shot prompting (prompt với ít ví dụ) và meta prompting?",
+        "en": "Which of the following BEST differentiates prompt chaining, few-shot prompting, and meta prompting techniques?"
+       },
+       "options": {
+        "vi": [
+         "a) Prompt chaining tập trung vào việc cung cấp ví dụ, few-shot prompting chia tác vụ thành các tác vụ con, và meta prompting tinh chỉnh prompt thủ công.",
+         "b) Few-shot prompting cung cấp hướng dẫn bằng ví dụ, prompt chaining chia tác vụ thành nhiều prompt, và meta prompting cho phép mô hình lặp lại việc tinh chỉnh chính các prompt của nó.",
+         "c) Meta prompting nhấn mạnh việc chia nhỏ tác vụ thành các bước, prompt chaining sử dụng ví dụ, và few-shot prompting tập trung vào tối ưu hóa prompt thủ công.",
+         "d) Prompt chaining cung cấp hướng dẫn không kèm ví dụ, few-shot cung cấp hướng dẫn có kèm ví dụ, và meta prompting dựa vào các prompt do tester định nghĩa."
+        ],
+        "en": [
+         "a) Prompt chaining focuses on providing examples, few-shot prompting breaks tasks into subtasks, and meta prompting refines prompts manually.",
+         "b) Few-shot prompting provides guidance with examples, prompt chaining breaks tasks into multiple prompts, and meta prompting allows the model to iteratively refine its own prompts.",
+         "c) Meta prompting emphasizes breaking down tasks into steps, prompt chaining uses examples, and few-shot prompting focuses on manual optimization of prompts.",
+         "d) Prompt chaining provides guidance without examples, few-shot provides guidance with examples, and meta prompting relies on tester-defined prompts."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các kỹ thuật bị hoán đổi: prompt chaining chia tác vụ thành các prompt, few-shot cung cấp ví dụ, còn meta prompting là việc tinh chỉnh do LLM thực hiện, không phải thủ công.",
+         "Đúng! Few-shot đưa ra ví dụ, prompt chaining phân rã tác vụ thành nhiều prompt, và meta prompting để mô hình tinh chỉnh các prompt của chính nó.",
+         "Sai! Mỗi kỹ thuật đều bị gán nhãn sai ở đây: meta prompting không phải là việc chia nhỏ các bước, và prompt chaining không dựa trên ví dụ.",
+         "Sai! Prompt chaining là phân rã theo từng bước, không phải hướng dẫn không kèm ví dụ, và meta prompting không chỉ dựa vào prompt do tester định nghĩa."
+        ],
+        "en": [
+         "Incorrect! The techniques are swapped: prompt chaining breaks tasks into prompts, few-shot provides examples, and meta prompting is LLM-driven refinement, not manual.",
+         "Correct! Few-shot gives examples, prompt chaining decomposes tasks into multiple prompts, and meta prompting has the model refine its own prompts.",
+         "Incorrect! Each technique is mislabeled here: meta prompting is not step-breaking, and prompt chaining is not example-based.",
+         "Incorrect! Prompt chaining is stepwise decomposition, not guidance without examples, and meta prompting is not tester-defined only."
+        ]
+       }
+      },
+      {
+       "id": "11",
+       "question": {
+        "vi": "Chức năng chính của system prompt (prompt hệ thống) trong các tương tác với LLM là gì?",
+        "en": "What is the primary function of a system prompt in interactions with LLMs?"
+       },
+       "options": {
+        "vi": [
+         "a) Cung cấp một khung hành vi cho LLM trong toàn bộ cuộc hội thoại.",
+         "b) Cung cấp các câu hỏi hoặc chỉ dẫn cụ thể từ người dùng cho LLM.",
+         "c) Điều chỉnh động theo từng tương tác của người dùng và thiết lập ngữ cảnh của cuộc hội thoại.",
+         "d) Bao gồm đầu vào hiển thị của người dùng và thiết lập các quy tắc cho cuộc hội thoại."
+        ],
+        "en": [
+         "a) To provide a framework for the LLM behavior for the entire conversation.",
+         "b) To provide specific questions or instructions from the user to the LLM.",
+         "c) To adjust dynamically with each user interaction and set the conversation's context.",
+         "d) To include visible input from the user and set rules for the conversation."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! System prompt được giữ nguyên trong suốt phiên làm việc và thiết lập khung cho cách LLM phản hồi.",
+         "Sai! Mô tả này là của user prompt, không phải system prompt.",
+         "Sai! System prompt không thay đổi động; nó được giữ nguyên.",
+         "Sai! System prompt là phần ẩn và không chứa đầu vào hiển thị của người dùng."
+        ],
+        "en": [
+         "Correct! The system prompt stays constant across the session and sets the framework for how the LLM responds.",
+         "Incorrect! This describes a user prompt, not a system prompt.",
+         "Incorrect! The system prompt does not change dynamically; it remains constant.",
+         "Incorrect! The system prompt is hidden and does not contain visible user input."
+        ]
+       }
+      },
+      {
+       "id": "12",
+       "question": {
+        "vi": "Bạn được giao áp dụng cách tiếp cận kiểm thử sau cho một tập yêu cầu ổn định của một dự án mới: sinh các điều kiện kiểm thử (test condition), ưu tiên chúng theo mức độ rủi ro, và xác định các khoảng trống về độ phủ (coverage gap). Các yêu cầu đã được xem xét kỹ lưỡng để tìm khuyết tật.\n\nĐể áp dụng hiệu quả Generative AI nhằm triển khai cách tiếp cận kiểm thử này bằng kỹ thuật prompt chaining, bạn nên thực hiện theo chuỗi các bước nào (i-v)?\n\ni. Gửi các yêu cầu cho LLM và yêu cầu nó tạo ra các điều kiện kiểm thử dựa trên các yêu cầu đó.\nii. Cung cấp các điều kiện kiểm thử cho LLM, đảm bảo nó hiểu ngữ cảnh để ưu tiên, và yêu cầu nó ưu tiên các điều kiện kiểm thử tương ứng.\niii. Cung cấp các điều kiện kiểm thử đã được ưu tiên cho LLM và yêu cầu nó phân tích để xác định xem tất cả các khía cạnh của yêu cầu đã được đề cập trong các điều kiện kiểm thử hay chưa.\niv. Gửi các yêu cầu cho LLM và yêu cầu nó tạo ra các điều kiện kiểm thử đã được ưu tiên, đề cập đến tất cả các khía cạnh của yêu cầu.\nv. Gửi các yêu cầu cho LLM và yêu cầu nó phát hiện các mâu thuẫn và điểm mơ hồ trong các yêu cầu đó.",
+        "en": "You are tasked with applying the following test approach to a set of stable requirements for a new project: generate test conditions, prioritize them based on risk level, and identify potential coverage gaps. The requirements have already been thoroughly reviewed for defects.\n\nWhich of the following sequences of steps (i-v) should you follow to effectively apply Generative AI to implement this test approach using a prompt chaining technique to implement this test approach?\n\ni. Submit the requirements to the LLM and prompt it to produce test conditions based on those requirements.\nii. Provide the test conditions to the LLM, ensuring it understands the context for prioritization, and prompt it to prioritize those test conditions accordingly.\niii. Provide the prioritized test conditions to the LLM and prompt it to analyze them to determine whether all aspects of the requirements are addressed in the test conditions.\niv. Submit the requirements to the LLM and prompt it to produce prioritized test conditions that address all aspects of the requirements.\nv. Submit the requirements to the LLM and prompt it to detect inconsistencies and ambiguities in those requirements."
+       },
+       "options": {
+        "vi": [
+         "a) i, ii và iii",
+         "b) iv và ii",
+         "c) i, iii và v",
+         "d) v và iv"
+        ],
+        "en": [
+         "a) i, ii, and iii",
+         "b) iv, and ii",
+         "c) i, iii, and v",
+         "d) v, and iv"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! \n i. Đúng vì nó đảm bảo quá trình bắt đầu bằng việc sinh các điều kiện kiểm thử từ yêu cầu, phù hợp với syllabus: phân tích kiểm thử với GenAI bao gồm việc sinh điều kiện kiểm thử dựa trên test basis, ví dụ như yêu cầu. \n ii. Đúng vì nó làm rõ nhu cầu về tiêu chí chấp nhận (điều kiện kiểm thử) để cải thiện đầu ra do LLM tạo ra, và tuân theo hướng dẫn của syllabus rằng LLM có thể ưu tiên các điều kiện kiểm thử theo mức độ rủi ro khi được cung cấp ngữ cảnh phù hợp. \n iii. Đúng vì nó hướng dẫn LLM thực hiện phân tích độ phủ để xác định xem tất cả các khía cạnh của yêu cầu có được bao phủ hay không, khớp với nội dung syllabus rằng LLM có thể phân tích độ phủ để xác định xem tất cả các khía cạnh của test basis đã được bao phủ hay chưa.",
+         "Sai! \n iv. Không đúng vì việc dựa vào đầu vào tối thiểu mà không có hướng dẫn không phù hợp với kỹ thuật prompt chaining và không đảm bảo hiệu quả. Phương án này cố gắng làm mọi thứ trong một bước thay vì chia nhỏ.",
+         "Sai! \n v. Không đúng vì việc xác định khuyết tật không phải là trọng tâm của mục tiêu kiểm thử là sinh các điều kiện kiểm thử đã được ưu tiên và xác định khoảng trống độ phủ. Kịch bản nêu rõ các yêu cầu đã ổn định và đã được xem xét kỹ lưỡng để tìm khuyết tật (thường bao gồm các điểm mơ hồ và mâu thuẫn).",
+         "Sai! iv. Không đúng vì việc dựa vào đầu vào tối thiểu mà không có hướng dẫn không phù hợp với kỹ thuật prompt chaining và không đảm bảo hiệu quả. Phương án này cố gắng làm mọi thứ trong một bước thay vì chia nhỏ. \n v. Không đúng vì việc xác định khuyết tật không phải là trọng tâm của mục tiêu kiểm thử là sinh các điều kiện kiểm thử đã được ưu tiên và xác định khoảng trống độ phủ. Kịch bản nêu rõ các yêu cầu đã ổn định và đã được xem xét kỹ lưỡng để tìm khuyết tật (thường bao gồm các điểm mơ hồ và mâu thuẫn)."
+        ],
+        "en": [
+         "Correct! \n i. Is correct because it ensures the process begins with generating test conditions from the requirements which aligns with the syllabus description that test analysis with GenAI involves generating test conditions based on the test basis, for example on requirements. \n ii. Is correct because it clarifies the need for acceptance criteria (test conditions) to improve LLM-generated outputs and follows the syllabus guidance that LLMs can prioritize test conditions based on risk level when provided with proper context. \n iii. Is correct because it directs the LLM to perform coverage analysis, addressing all aspects of the requirements, which matches the syllabus statement that LLMs can perform coverage analysis to determine whether all aspects of the test basis are covered.",
+         "Incorrect! \n iv. Is not correct because relying on minimal input without guidance does not align with the prompt chaining technique or ensure effectiveness. This options attempts to do everything in one step rather than breaking it down.",
+         "Incorrect! \n v. Is not correct because defect identification is not central to the test objective of generating prioritized test conditions and identifying coverage gaps. The scenario specifically states the requirements are stable and already thoroughly reviewed for defects (which typically include ambiguities and inconsistencies).",
+         "Incorrect! iv. Is not correct because relying on minimal input without guidance does not align with the prompt chaining technique or ensure effectiveness. This options attempts to do everything in one step rather than breaking it down. \n v. Is not correct because defect identification is not central to the test objective of generating prioritized test conditions and identifying coverage gaps. The scenario specifically states the requirements are stable and already thoroughly reviewed for defects (which typically include ambiguities and inconsistencies)."
+        ]
+       }
+      },
+      {
+       "id": "13",
+       "question": {
+        "vi": "Hãy xét việc áp dụng kỹ thuật prompt có cấu trúc few-shot để sinh các ca kiểm thử theo kiểu Gherkin (tức là dựa trên kịch bản) cho user story và tiêu chí chấp nhận sau:\n- User story: “Với tư cách là người dùng, tôi muốn đặt lại mật khẩu để có thể lấy lại quyền truy cập vào tài khoản nếu tôi quên mật khẩu.”\n- Tiêu chí chấp nhận: “Khi người dùng gửi một địa chỉ email đã đăng ký thì họ sẽ nhận được email đặt lại mật khẩu.”\n\nBạn có thể dựa vào các ví dụ được định sẵn, bao gồm user story, tiêu chí chấp nhận và các ca kiểm thử theo Gherkin. Nhiệm vụ của bạn là tạo một prompt để hướng dẫn LLM sinh ra các ca kiểm thử chính xác, phù hợp với tiêu chí chấp nhận của user story trên.\n\nTrong các prompt sau, prompt nào PHÙ HỢP NHẤT với nhiệm vụ này?",
+        "en": "Consider applying the few-shot structured prompting technique to generate Gherkin-style test cases (i.e., scenario-based) for the following user story and acceptance criterion:\n- User story: “As a user, I want to reset my password so that I can regain access to my account if I forget it.”\n- Acceptance criterion: “When a user submits a registered email address then they receive a password reset email.”\n\nYou can rely on predefined examples that include user stories, acceptance criteria, and Gherkin-style test cases. Your task is to create a prompt to guide the LLM in generating accurate test cases aligned with the acceptance criterion for the user story above.\n\nWhich one of the following prompts is BEST suited to this task?"
+       },
+       "options": {
+        "vi": [
+         "a) Prompt A\nRole: Hãy đóng vai một test analyst.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh các ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận, sử dụng các ví dụ được định sẵn sau đây làm hướng dẫn: << predefined examples >>.\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Dựa trên các thực hành tốt nhất để tạo ca kiểm thử.\nOutput Format: Sinh các ca kiểm thử kèm theo kết quả mong đợi.",
+         "b) Prompt B\nRole: Hãy đóng vai một test analyst chuyên về các ca kiểm thử theo kiểu Gherkin.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh các ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận, sử dụng các ví dụ được định sẵn sau đây làm hướng dẫn: << predefined examples >>.\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Sử dụng cú pháp \"Given-When-Then\" và đảm bảo sự phù hợp với tiêu chí chấp nhận.\nOutput Format: Tuân thủ định dạng ca kiểm thử kiểu Gherkin đã cho.",
+         "c) Prompt C\nRole: Hãy đóng vai một test analyst.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh các ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận. Dựa trên các thực hành tốt nhất để tạo ca kiểm thử.\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Sử dụng cú pháp \"Given-When-Then\" và đảm bảo sự phù hợp với tiêu chí chấp nhận.\nOutput Format: Tuân thủ định dạng ca kiểm thử kiểu Gherkin đã cho.",
+         "d) Prompt D\nRole: Hãy đóng vai một test analyst.\nContext: Bạn đang kiểm thử chức năng đặt lại mật khẩu.\nInstruction: Sinh ít nhất hai ca kiểm thử theo kiểu Gherkin cho user story và tiêu chí chấp nhận. Tập trung vào các trường hợp biên (edge case).\nInput Data: <<< user story >>> và <<< acceptance criterion >>>.\nConstraints: Đảm bảo tất cả các ca kiểm thử tuân theo cú pháp \"Given-When-Then\".\nOutput Format: Tuân thủ định dạng ca kiểm thử kiểu Gherkin đã cho."
+        ],
+        "en": [
+         "a) Prompt A\nRole: Act as a test analyst.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion. using the following predefined examples as a guide: << predefined examples >>.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Rely on best practices to create test cases.\nOutput Format: Generate test cases with expected results.",
+         "b) Prompt B\nRole: Act as a test analyst specializing in Gherkin-style test cases.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion, using the following predefined examples as a guide: << predefined examples >>.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Use \"Given-When-Then\" syntax and ensure alignment with the acceptance criterion.\nOutput Format: Respect the given Gherkin-style test case format.",
+         "c) Prompt C\nRole: Act as a test analyst.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion. Rely on best practices to create test cases.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Use \"Given-When-Then\" syntax and ensure alignment with the acceptance criterion.\nOutput Format: Respect the given Gherkin-style test case format.",
+         "d) Prompt D\nRole: Act as a test analyst.\nContext: You are testing a password reset functionality.\nInstruction: Generate at least two Gherkin-style test cases for the user story and acceptance criterion. Focus on edge cases.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Ensure all test cases follow \"Given-When-Then\" syntax.\nOutput Format: Respect the given Gherkin-style test case format."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Prompt này sử dụng các ví dụ được định sẵn nhưng không yêu cầu cú pháp Given-When-Then và dựa vào các thực hành tốt nhất mơ hồ.",
+         "Đúng! Prompt này toàn diện: sử dụng các ví dụ được định sẵn để hướng dẫn theo few-shot, yêu cầu cú pháp Given-When-Then, và đảm bảo sự phù hợp với tiêu chí chấp nhận.",
+         "Sai! Prompt này không sử dụng các ví dụ được định sẵn, nên không phải là few-shot prompting.",
+         "Sai! Prompt này tập trung vào các trường hợp biên và bỏ qua việc bao phủ toàn diện cũng như việc sử dụng các ví dụ."
+        ],
+        "en": [
+         "Incorrect! It uses predefined examples but does not require Given-When-Then syntax and relies on vague best practices.",
+         "Correct! It is comprehensive: it uses the predefined examples for few-shot guidance, requires Given-When-Then syntax, and ensures alignment with the acceptance criterion.",
+         "Incorrect! It does not use the predefined examples, so it is not few-shot prompting.",
+         "Incorrect! It focuses on edge cases and drops comprehensive coverage and the use of examples."
+        ]
+       }
+      },
+      {
+       "id": "14",
+       "question": {
+        "vi": "Bạn được giao nhiệm vụ áp dụng prompt có cấu trúc để phân tích kết quả kiểm thử hồi quy (regression testing). Đây là bản nháp ban đầu của prompt:\nRole: Hãy đóng vai một test analyst.\nContext: Phân tích kết quả kiểm thử hồi quy thô từ một chu kỳ thực thi kiểm thử gần đây.\nInstruction: Xác định các điểm không khớp (discrepancy) trong kết quả kiểm thử.\nInput Data: Sử dụng tệp đính kèm chứa kết quả kiểm thử thô.\nConstraints: Sử dụng danh sách các bất thường đã biết để đối chiếu.\nOutput Format: Cung cấp danh sách các điểm không khớp dưới dạng bảng.\n\nBạn được yêu cầu cải thiện prompt này. Trong các cải tiến sau, cải tiến nào sẽ phù hợp NHẤT với các thực hành tốt nhất của prompt engineering có cấu trúc để phân tích toàn diện báo cáo kiểm thử hồi quy?",
+        "en": "You are tasked with applying structured prompting to analyze regression test results. Here is an initial draft of the prompt:\nRole: Act as a test analyst.\nContext: Analyze raw regression test results from a recent test execution cycle.\nInstruction: Identify discrepancies in the test results.\nInput Data: Use the attached file containing raw test results.\nConstraints: Use the known anomalies list for cross-checking.\nOutput Format: Provide a list of discrepancies using a table format.\n\nYou are asked to improve this prompt. Which of the following improvements would BEST align the prompt with structured prompt engineering best practices for comprehensive regression test report analysis?"
+       },
+       "options": {
+        "vi": [
+         "a) Thêm một bước để nhóm các vấn đề tương tự và đối chiếu các phát hiện với danh sách bất thường đã biết.",
+         "b) Quy định vai trò là một regression test analyst chuyên về thông tin có thể hành động (actionable insights).",
+         "c) Mở rộng chỉ dẫn để bao gồm việc tách kết quả mong đợi và kết quả thực tế, nhóm các vấn đề, và làm nổi bật các điểm không khớp.",
+         "d) Đưa vào tham chiếu đến các nguyên tắc kiểm thử hồi quy như \"Given-When-Then\" trong phần ràng buộc."
+        ],
+        "en": [
+         "a) Add a step to cluster similar issues and cross-check findings against the known anomalies list.",
+         "b) Specify that the role is a regression test analyst specializing in actionable insights.",
+         "c) Expand the instruction to include separating expected results and actual results, clustering issues, and highlighting discrepancies.",
+         "d) Include references to regression testing principles such as \"Given-When-Then\" in the constraints."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Phương án này đề cập đến việc nhóm và đối chiếu nhưng bỏ sót các bước quan trọng khác như tách kết quả mong đợi và kết quả thực tế.",
+         "Sai! Phương án này làm rõ vai trò nhưng không mở rộng các chỉ dẫn hay các bước có cấu trúc.",
+         "Đúng! Phương án này mở rộng chỉ dẫn với đầy đủ các bước phân tích quan trọng: tách kết quả mong đợi và kết quả thực tế, nhóm các vấn đề, và làm nổi bật các điểm không khớp.",
+         "Sai! Phương án này thêm các ràng buộc không liên quan đến việc phân tích kiểm thử hồi quy."
+        ],
+        "en": [
+         "Incorrect! It covers clustering and cross-checking but misses other critical steps such as separating expected and actual results.",
+         "Incorrect! It improves role clarity but does not expand the instructions or structured steps.",
+         "Correct! It expands the instruction with all critical analysis steps: separating expected and actual results, clustering issues, and highlighting discrepancies.",
+         "Incorrect! It adds constraints that are irrelevant to the regression analysis task."
+        ]
+       }
+      },
+      {
+       "id": "15",
+       "question": {
+        "vi": "Bạn đang sử dụng LLM để hỗ trợ chuẩn bị các số liệu kiểm thử có thể hành động (actionable test metrics) từ dữ liệu thô. Các số liệu bao gồm tiến độ kiểm thử, xu hướng khuyết tật và độ phủ, được hiển thị bằng đồ thị và giải thích bằng văn bản. Mục tiêu của bạn là cải thiện quy trình kiểm thử để đảm bảo các số liệu được tạo ra chính xác, có thể hành động và dễ diễn giải đối với các bên liên quan.\n\nDưới đây là bản nháp ban đầu của prompt dùng để chỉ dẫn AI:\nRole: Hãy đóng vai một test manager.\nContext: Bạn được cung cấp dữ liệu thô từ các công cụ kiểm thử.\nInstruction: Sinh các số liệu tiến độ kiểm thử, số liệu xu hướng khuyết tật và số liệu độ phủ từ dữ liệu thô.\nInput Data: Sử dụng tệp đính kèm chứa kết quả kiểm thử thô.\nConstraints: Đảm bảo đầu ra ngắn gọn và dễ hiểu.\nOutput Format: Hiển thị các số liệu trên một dashboard.\n\nBạn được yêu cầu cải thiện prompt này. Trong các cải tiến sau, cải tiến nào sẽ nâng cao TỐT NHẤT khả năng của LLM trong việc tạo ra các số liệu chính xác và có thể hành động?",
+        "en": "You are using an LLM to assist in preparing actionable test metrics from raw data. The metrics include test progress, defect trends, and coverage, which are graphically displayed and explained with text. Your goal is to improve the test process to ensure the generated metrics are accurate, actionable, and easily interpretable by stakeholders.\n\nHere is an initial draft of a prompt used to instruct the AI:\nRole: Act as a test manager.\nContext: You are provided with raw data from test tools.\nInstruction: Generate test progress metrics, defect trend metrics, and coverage metrics from the raw data.\nInput Data: Use the attached file containing raw test results.\nConstraints: Ensure that the output is concise and understandable.\nOutput Format: Display metrics on a dashboard.\n\nYou are asked to improve this prompt. Which of the following improvements would BEST enhance the LLM’s ability to produce accurate and actionable metrics?"
+       },
+       "options": {
+        "vi": [
+         "a) Quy định vai trò là một test manager tập trung vào thông tin có thể hành động và hỗ trợ ra quyết định, đảm bảo phân tích toàn diện dữ liệu kiểm thử.",
+         "b) Thêm một chỉ dẫn để đưa vào các số liệu được tạo ra những rủi ro tiềm ẩn được xác định từ các xu hướng, cùng với đánh giá tác động và mức độ ưu tiên của chúng.",
+         "c) Mở rộng định dạng đầu ra để bao gồm một bản tóm tắt bằng ngôn ngữ đơn giản, diễn giải các số liệu và nêu các bước tiếp theo cho các bên liên quan.",
+         "d) Nhấn mạnh ràng buộc rằng đầu ra cũng phải dễ diễn giải đối với các bên liên quan, sử dụng ngôn ngữ rõ ràng và tránh thuật ngữ chuyên môn trong toàn bộ phản hồi."
+        ],
+        "en": [
+         "a) Specify that the role is a test manager focusing on actionable insights and decision support, ensuring comprehensive analysis of test data.",
+         "b) Add an instruction to include potential risks identified from the trends in the generated metrics, along with their impact assessment and priority levels.",
+         "c) Expand the output format to include a plain-language summary that interprets the metrics and outlines next steps for stakeholders.",
+         "d) Emphasize constraints that the output is also easily interpretable by stakeholders, using clear language and avoiding technical jargon throughout the response."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Làm rõ vai trò không bổ sung một chỉ dẫn cụ thể nào giúp cải thiện độ chính xác hoặc khả năng diễn giải.",
+         "Sai! Phân tích rủi ro có thể làm phân tán sự chú ý khỏi các số liệu cốt lõi và không giúp kết quả dễ hiểu đối với các bên liên quan.",
+         "Đúng! Bản tóm tắt bằng ngôn ngữ đơn giản diễn giải các số liệu và nêu các bước tiếp theo, trực tiếp hỗ trợ sự hiểu biết và khả năng hành động của các bên liên quan.",
+         "Sai! Phương án này nhắc lại một ràng buộc đã có mà không đưa ra hướng dẫn cụ thể về cách đạt được khả năng diễn giải."
+        ],
+        "en": [
+         "Incorrect! Clarifying the role does not add a concrete instruction that improves accuracy or interpretability.",
+         "Incorrect! A risk analysis could distract from the core metrics and does not make results clear to stakeholders.",
+         "Correct! A plain-language summary that interprets the metrics and outlines next steps directly supports stakeholder understanding and actionability.",
+         "Incorrect! It restates an existing constraint without specific guidance on how to achieve interpretability."
+        ]
+       }
+      },
+      {
+       "id": "16",
+       "question": {
+        "vi": "Mục tiêu của bạn là tạo các ca kiểm thử cho một hệ thống dựa trên AI, hệ thống này gặp vấn đề test oracle khiến bạn không thể xác định kết quả mong đợi. Bạn chỉ có thể dựa vào một vài ca kiểm thử hiện có đã biết kết quả mong đợi. Thông qua phân tích phù hợp, bạn đã xác định được một tập các quy tắc biến đổi được định nghĩa rõ ràng, mô tả cách thay đổi đầu vào ảnh hưởng đến kết quả mong đợi. Các quy tắc này có thể được áp dụng cho tất cả các ca kiểm thử hiện có. Bạn quyết định dựa vào Generative AI, cung cấp cho một LLM các thông tin sau: các ca kiểm thử hiện có cùng đầu vào và kết quả mong đợi, mô tả rõ ràng về các quy tắc biến đổi, và hướng dẫn sinh thêm ca kiểm thử bằng cách áp dụng chính xác các quy tắc này cho các ca kiểm thử hiện có liên quan. Với các thông tin đã nêu, LLM đã chọn có thể trực tiếp sinh thêm các ca kiểm thử phù hợp với kỳ vọng của bạn.\n\nTrong các kỹ thuật prompting sau, kỹ thuật nào PHÙ HỢP NHẤT để đạt mục tiêu trong kịch bản này?",
+        "en": "Your goal is to create test cases for an AI-based system that suffers from the test oracle problem, preventing you from determining expected results. You can only count on a few existing test cases with known expected results. Through appropriate analysis, you have identified a set of well-defined transformation rules that specify how changes to inputs affect expected results. These rules can be applied to all existing test cases. You have decided to rely on Generative AI, providing a given LLM with the following information: the existing test cases with their inputs and expected results, a clear description of the transformation rules, and guidelines for generating additional test cases by precisely applying these rules to the relevant existing test cases. With the specified information, the chosen LLM can directly generate additional test cases in line with your expectations.\n\nWhich of the following prompting techniques is BEST suited to achieve your goal in this scenario?"
+       },
+       "options": {
+        "vi": [
+         "a) Few-shot prompting",
+         "b) Prompt chaining",
+         "c) Meta prompting",
+         "d) Zero-shot prompting"
+        ],
+        "en": [
+         "a) Few-shot prompting",
+         "b) Prompt chaining",
+         "c) Meta prompting",
+         "d) Zero-shot prompting"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Các ca kiểm thử hiện có cùng kết quả mong đợi đóng vai trò là ví dụ, cho LLM thấy cách áp dụng các quy tắc biến đổi để sinh ca kiểm thử mới.",
+         "Sai! Prompt chaining có thể hoạt động nhưng sẽ làm phức tạp hóa một tác vụ đơn giản một cách không cần thiết.",
+         "Sai! Meta prompting có thể hoạt động nhưng không trực tiếp và cụ thể bằng few-shot cho tác vụ này.",
+         "Sai! Zero-shot sẽ không sử dụng các ca kiểm thử hiện có làm ví dụ, nên sẽ kém hiệu quả hơn."
+        ],
+        "en": [
+         "Correct! The existing test cases with expected results act as examples that show the LLM how to apply the transformation rules to generate new test cases.",
+         "Incorrect! Prompt chaining could work but would unnecessarily complicate this straightforward task.",
+         "Incorrect! Meta prompting could work but is not as direct and specific as few-shot for this task.",
+         "Incorrect! Zero-shot would not use the existing test cases as examples, so it would be less effective."
+        ]
+       }
+      },
+      {
+       "id": "17",
+       "question": {
+        "vi": "Bạn đang sử dụng Generative AI để hỗ trợ kiểm thử một ứng dụng phần mềm giải trí. Mô hình Generative AI sinh ra các ca kiểm thử cho các kịch bản tương tác người dùng, kịch bản kiểm thử cho các tương tác API, và dữ liệu kiểm thử tổng hợp để xử lý các trường hợp biên.\n\nĐể đánh giá hiệu quả hoạt động của mô hình Generative AI một cách hiệu quả và để tinh chỉnh prompt, tổ hợp số liệu và hành động nào sau đây đảm bảo tốt NHẤT việc đánh giá toàn diện và cải thiện?",
+        "en": "You are leveraging Generative AI to assist in testing an entertainment software application. The Generative AI model generates test cases for user interaction scenarios, test scripts for API interactions, and synthetic test data to address edge cases.\n\nTo effectively evaluate the Generative AI model’s performance and to refine prompts, which combination of metrics and actions BEST ensures comprehensive assessment and improvement?"
+       },
+       "options": {
+        "vi": [
+         "a) Đánh giá tính đa dạng của các ca kiểm thử để đảm bảo các kịch bản đầu vào đa dạng, và sử dụng tỷ lệ thành công khi thực thi kiểm thử để xác nhận chức năng của các kịch bản kiểm thử API đã sinh.",
+         "b) Áp dụng số liệu độ chính xác và độ đầy đủ để kiểm tra các ca kiểm thử theo yêu cầu của ứng dụng giải trí, và dựa vào hiệu quả thời gian để so sánh các kịch bản kiểm thử do AI sinh với nỗ lực kiểm thử thủ công.",
+         "c) Tập trung vào độ chính xác (precision) để đảm bảo dữ liệu kiểm thử được sinh đáp ứng các tiêu chuẩn tuân thủ của ứng dụng giải trí, trong khi mức độ phù hợp ngữ cảnh và tỷ lệ thành công khi thực thi kiểm thử đánh giá sự phù hợp và khả năng sử dụng của các kịch bản kiểm thử.",
+         "d) Ưu tiên tính liên quan và mức độ phù hợp ngữ cảnh cho mọi đầu ra để duy trì tính nhất quán với yêu cầu của ứng dụng giải trí, và bổ sung số liệu đa dạng để mở rộng độ phủ các trường hợp biên."
+        ],
+        "en": [
+         "a) Evaluate the diversity of test cases to ensure varied input scenarios and use test execution success rate to validate the functionality of generated API test scripts.",
+         "b) Apply accuracy and completeness metrics to validate test cases against entertainment software requirements and rely on time efficiency to compare AI-generated test scripts with manual test efforts.",
+         "c) Focus on precision to ensure generated test data meets entertainment software compliance standards, while contextual fit and test execution success rate assesses the alignment and usability of test scripts.",
+         "d) Prioritize relevance and contextual fit for all outputs to maintain consistency with entertainment software requirements and include diversity metrics to expand edge case coverage."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Tính đa dạng bao phủ các kịch bản khác nhau và trường hợp biên, còn tỷ lệ thành công khi thực thi kiểm thử đánh giá độ tin cậy của các kịch bản kiểm thử API.",
+         "Sai! Hiệu quả thời gian riêng lẻ không đánh giá được độ phủ hay độ tin cậy khi thực thi.",
+         "Sai! Độ chính xác và mức độ phù hợp ngữ cảnh không giải quyết được tính đa dạng hay đánh giá đầy đủ việc thực thi kịch bản kiểm thử API.",
+         "Sai! Nếu không có tỷ lệ thành công khi thực thi hoặc độ chính xác, các khía cạnh quan trọng của việc đánh giá sẽ bị bỏ sót."
+        ],
+        "en": [
+         "Correct! Diversity covers varied scenarios and edge cases, and test execution success rate evaluates the reliability of the API test scripts.",
+         "Incorrect! Time efficiency alone does not evaluate coverage or execution reliability.",
+         "Incorrect! Precision and contextual fit do not address diversity or thoroughly evaluate API test script execution.",
+         "Incorrect! Without execution success rate or accuracy, critical aspects of the evaluation are missed."
+        ]
+       }
+      },
+      {
+       "id": "18",
+       "question": {
+        "vi": "Kỹ thuật nào sau đây để đánh giá và tinh chỉnh prompt lặp đi lặp lại là PHÙ HỢP NHẤT để xác định lý do LLM liên tục sinh ra các ca kiểm thử có kết quả mong đợi sai, mâu thuẫn với yêu cầu đầu vào, từ đó cung cấp thông tin để tối ưu prompt và ngăn các lỗi tương tự?",
+        "en": "Which of the following techniques for evaluating and iteratively refining prompts is BEST suited for determining why an LLM consistently generates test cases with wrong expected results that contradict the input requirements, thereby providing insights to optimize the prompt and prevent similar errors?"
+       },
+       "options": {
+        "vi": [
+         "a) Phân tích đầu ra (Output analysis)",
+         "b) Kiểm thử A/B các prompt",
+         "c) Điều chỉnh độ dài và mức độ cụ thể của prompt",
+         "d) Tích hợp phản hồi của người dùng"
+        ],
+        "en": [
+         "a) Output analysis",
+         "b) A/B testing of prompts",
+         "c) Adjusting prompt length and specificity",
+         "d) Integrating user feedback"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Phân tích đầu ra xem xét các kết quả để tìm sai sót và không nhất quán, từ đó cho thấy lý do prompt đã dẫn LLM đi sai.",
+         "Sai! Kiểm thử A/B so sánh các phiên bản prompt; nó không chẩn đoán nguyên nhân gây ra kết quả mong đợi sai.",
+         "Sai! Thay đổi độ dài và mức độ cụ thể có thể cải thiện phản hồi nhưng không trực tiếp giải quyết nguyên nhân gây ra kết quả mong đợi sai.",
+         "Sai! Phản hồi của người dùng hỗ trợ tính hữu ích và độ rõ ràng nhưng không trực tiếp giải quyết nguyên nhân gây ra kết quả mong đợi sai."
+        ],
+        "en": [
+         "Correct! Output analysis examines outputs for inaccuracies and inconsistencies, revealing why the prompt misled the LLM.",
+         "Incorrect! A/B testing compares prompt versions; it does not diagnose the cause of wrong expected results.",
+         "Incorrect! Changing length and specificity can improve responses but does not directly address the cause of wrong expected results.",
+         "Incorrect! User feedback helps with usefulness and clarity but does not directly address the cause of wrong expected results."
+        ]
+       }
+      },
+      {
+       "id": "19",
+       "question": {
+        "vi": "Hallucination (ảo giác) trong ngữ cảnh đầu ra của LLM là gì?",
+        "en": "What is a hallucination in the context of LLM outputs?"
+       },
+       "options": {
+        "vi": [
+         "a) Một lỗi logic khi LLM không thực hiện chính xác quy trình suy luận nhiều bước.",
+         "b) Một thiên lệch (bias) trong đầu ra của LLM do dữ liệu huấn luyện ưu ái một số quan điểm nhất định.",
+         "c) Việc LLM tạo ra đầu ra không liên quan hoặc sai sự thật cho một tác vụ nhất định.",
+         "d) Hạn chế của LLM trong việc hiểu các quan điểm không phải tiếng Anh trong các tác vụ sinh kiểm thử."
+        ],
+        "en": [
+         "a) A logical error where the LLM fails to follow a multi-step reasoning process accurately.",
+         "b) A bias in the LLM output caused by the training data favoring certain perspectives.",
+         "c) A generation of irrelevant or factually incorrect output by the LLM for a given task.",
+         "d) A limitation of the LLM to understand non-English perspectives in test generation tasks."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Mô tả này là về lỗi suy luận, không phải hallucination.",
+         "Sai! Mô tả này là về bias (thiên lệch), không phải hallucination.",
+         "Đúng! Hallucination là đầu ra sai sự thật hoặc không liên quan đến tác vụ đã cho.",
+         "Sai! Mô tả này là về thiên lệch do đại diện chưa đầy đủ trong dữ liệu huấn luyện, không phải hallucination."
+        ],
+        "en": [
+         "Incorrect! This describes reasoning errors, not hallucinations.",
+         "Incorrect! This describes bias, not hallucinations.",
+         "Correct! A hallucination is output that is factually incorrect or irrelevant to the given task.",
+         "Incorrect! This describes bias from underrepresentation in training data, not hallucinations."
+        ]
+       }
+      },
+      {
+       "id": "20",
+       "question": {
+        "vi": "Bạn đang sử dụng Generative AI để tạo ca kiểm thử cho một ứng dụng thương mại điện tử (e-shop). Các tính năng sau đã được nêu rõ trong bản tóm tắt dự án:\n• quản lý giỏ hàng\n• áp dụng mã giảm giá\n• sinh email xác nhận đơn hàng\n\nDựa trên các thông tin này, ca kiểm thử nào sau đây do AI sinh ra CÓ KHẢ NĂNG CAO NHẤT là một hallucination?",
+        "en": "You are using Generative AI to create test cases for an e-commerce (e-shop) application. The following features have been explicitly mentioned in the project briefing:\n• cart management\n• discount code application\n• order confirmation email generation\n\nBased on these details, which of the following AI-generated test cases MOST LIKELY represents a hallucination?"
+       },
+       "options": {
+        "vi": [
+         "a) Kiểm tra rằng người dùng có thể thêm nhiều sản phẩm vào giỏ hàng và tiến hành thanh toán.",
+         "b) Kiểm tra rằng người dùng không thể áp dụng mã giảm giá đã hết hạn trong quá trình thanh toán.",
+         "c) Kiểm tra rằng người dùng nhận được email xác nhận sau khi đặt hàng thành công.",
+         "d) Kiểm tra rằng người dùng có thể tạo danh sách yêu thích (wishlist) để lưu các sản phẩm yêu thích xem sau."
+        ],
+        "en": [
+         "a) Verify that a user can add multiple items to their cart and proceed to checkout.",
+         "b) Verify that a user cannot apply an expired discount code during checkout.",
+         "c) Verify that a user receives a confirmation email after successfully placing an order.",
+         "d) Verify that a user can create a wishlist to save favorite items for later."
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Quản lý giỏ hàng được nêu rõ trong bản tóm tắt, nên ca kiểm thử này có liên quan.",
+         "Sai! Áp dụng mã giảm giá được nêu rõ trong bản tóm tắt, nên ca kiểm thử này có liên quan.",
+         "Sai! Email xác nhận đơn hàng được nêu rõ trong bản tóm tắt, nên ca kiểm thử này hợp lệ.",
+         "Đúng! Wishlist không được đề cập trong bản tóm tắt dự án, nên đây là ca kiểm thử có khả năng bị hallucination cao nhất."
+        ],
+        "en": [
+         "Incorrect! Cart management is explicitly mentioned in the briefing, so this test case is relevant.",
+         "Incorrect! Discount code application is explicitly mentioned in the briefing, so this test case is relevant.",
+         "Incorrect! Order confirmation emails are explicitly mentioned in the briefing, so this test case is valid.",
+         "Correct! Wishlists are not mentioned in the project briefing, making this the most likely hallucinated test case."
+        ]
+       }
+      },
+      {
+       "id": "21",
+       "question": {
+        "vi": "Trong các lợi ích sau, lợi ích nào GẮN TRỰC TIẾP NHẤT với việc sử dụng định dạng dữ liệu đầu vào rõ ràng và có cấu trúc khi làm việc với LLM cho các tác vụ kiểm thử?",
+        "en": "Which of the following options refers to a benefit that is MOST directly associated with using clear and structured input data formats when working with LLMs for test tasks?"
+       },
+       "options": {
+        "vi": [
+         "a) Giúp giảm công sức tinh chỉnh LLM cho các tác vụ kiểm thử.",
+         "b) Giúp LLM tạo ra đầu ra ít mơ hồ hơn cho các tác vụ kiểm thử.",
+         "c) Giúp LLM tạo ra đầu ra phù hợp hơn với ngữ cảnh cho các tác vụ kiểm thử.",
+         "d) Giúp LLM tạo ra đầu ra sáng tạo hơn cho các tác vụ kiểm thử."
+        ],
+        "en": [
+         "a) Helps reduce the effort to fine-tune the LLMs for test tasks.",
+         "b) Helps LLMs generate less ambiguous outputs for test tasks.",
+         "c) Helps LLMs generate more context-relevant outputs for test tasks.",
+         "d) Helps LLMs generate more creative outputs for test tasks."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Công sức tinh chỉnh phụ thuộc vào việc huấn luyện trên một tập dữ liệu có mục tiêu, chứ không phụ thuộc vào độ rõ ràng của định dạng đầu vào.",
+         "Đúng! Đầu vào rõ ràng, có cấu trúc giúp giảm hiểu lầm, từ đó giảm sự mơ hồ trong đầu ra.",
+         "Sai! Mức độ phù hợp với ngữ cảnh chủ yếu phụ thuộc vào việc cung cấp đúng ngữ cảnh, chứ không phụ thuộc vào định dạng đầu vào.",
+         "Sai! Định dạng có cấu trúc không làm tăng tính sáng tạo; chúng yêu cầu đầu ra tuân thủ đúng định dạng."
+        ],
+        "en": [
+         "Incorrect! Fine-tuning effort depends on training on a targeted dataset, not on the clarity of input formats.",
+         "Correct! Clear, structured input minimizes misunderstandings, which reduces ambiguity in outputs.",
+         "Incorrect! Context relevance depends mainly on providing the right context, not on the input format.",
+         "Incorrect! Structured formats do not increase creativity; they require outputs that adhere to the format."
+        ]
+       }
+      },
+      {
+       "id": "22",
+       "question": {
+        "vi": "Chiến lược nào có thể giúp giảm sự biến động trong đầu ra của LLM bằng cách thu hẹp phân phối xác suất trong quá trình suy luận (inference)?",
+        "en": "Which strategy can help reduce variability in LLM outputs by narrowing the probability distribution during inference?"
+       },
+       "options": {
+        "vi": [
+         "a) Tăng tốc độ học (learning rate).",
+         "b) Giảm giá trị tham số temperature.",
+         "c) Tăng giá trị random seed.",
+         "d) Giảm giá trị random seed."
+        ],
+        "en": [
+         "a) Increasing the learning rate.",
+         "b) Lowering the temperature setting.",
+         "c) Increasing the random seed.",
+         "d) Lowering the random seed."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Learning rate ảnh hưởng đến quá trình huấn luyện, không ảnh hưởng đến mức độ biến động của đầu ra trong quá trình suy luận.",
+         "Đúng! Temperature kiểm soát tính ngẫu nhiên bằng cách tác động lên phân phối xác suất trong quá trình suy luận; giảm temperature làm đầu ra nhất quán hơn.",
+         "Sai! Seed giúp tái lập kết quả nhưng tự nó không thu hẹp phân phối xác suất.",
+         "Sai! Random seed không thu hẹp phân phối xác suất dù giá trị là bao nhiêu; nó chỉ ảnh hưởng đến khả năng tái lập kết quả."
+        ],
+        "en": [
+         "Incorrect! The learning rate affects training, not output variability during inference.",
+         "Correct! Temperature controls randomness by acting on the probability distribution during inference; lowering it makes outputs more consistent.",
+         "Incorrect! A seed improves reproducibility but does not in itself narrow the probability distribution.",
+         "Incorrect! The random seed does not narrow the probability distribution, whatever its value; it only affects reproducibility."
+        ]
+       }
+      },
+      {
+       "id": "23",
+       "question": {
+        "vi": "Phát biểu nào về các mối quan ngại về quyền riêng tư dữ liệu liên quan đến việc sử dụng Generative AI trong kiểm thử phần mềm là KHÔNG ĐÚNG?",
+        "en": "Which of the following statements about data privacy concerns related to using Generative AI for software testing is INCORRECT?"
+       },
+       "options": {
+        "vi": [
+         "a) Generative AI có thể vô tình làm lộ dữ liệu nhạy cảm qua đầu ra của nó.",
+         "b) Các công cụ Generative AI có thể lưu trữ và xử lý dữ liệu nhạy cảm mà không có sự đồng ý rõ ràng của người dùng, dẫn đến lạm dụng.",
+         "c) Sử dụng các công cụ Generative AI mà không tuân thủ các quy định bảo vệ dữ liệu, chẳng hạn như General Data Protection Regulation (GDPR), có thể dẫn đến tranh chấp pháp lý.",
+         "d) Một LLM có khả năng làm lộ dữ liệu nhạy cảm thật nếu nó bị ảo giác (hallucination) khi tạo dữ liệu kiểm thử tổng hợp, bất kể dữ liệu nó được huấn luyện trên là gì."
+        ],
+        "en": [
+         "a) Generative AI can unintentionally expose sensitive data through its outputs.",
+         "b) Generative AI tools may store and process sensitive data without explicit user consent, leading to misuse.",
+         "c) Using Generative AI tools without adhering to data protection regulations, such as General Data Protection Regulation (GDPR), can lead to legal disputes.",
+         "d) An LLM is likely to expose real sensitive data if it hallucinates while generating synthetic test data, regardless of the data it was trained on."
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là một mối quan ngại hợp lệ về quyền riêng tư: đầu ra có thể vô tình tiết lộ thông tin nhạy cảm.",
+         "Sai! Đây là một mối quan ngại hợp lệ về việc lưu trữ và xử lý dữ liệu mà không có sự đồng ý.",
+         "Sai! Đây là một mối quan ngại hợp lệ: việc không tuân thủ các quy định như GDPR tạo ra rủi ro pháp lý.",
+         "Đúng! Đây chính là phát biểu không đúng. Ảo giác tạo ra dữ liệu tổng hợp; nó không làm lộ dữ liệu nhạy cảm thật trừ khi mô hình đã được huấn luyện trên dữ liệu đó."
+        ],
+        "en": [
+         "Incorrect! This is a valid privacy concern: outputs can reveal sensitive information accidentally.",
+         "Incorrect! This is a valid privacy concern about storage and processing without consent.",
+         "Incorrect! This is a valid privacy concern: non-compliance with regulations such as GDPR creates legal risk.",
+         "Correct! This statement is the incorrect one. A hallucination produces synthetic data; it does not expose real sensitive data unless the model was trained on it."
+        ]
+       }
+      },
+      {
+       "id": "24",
+       "question": {
+        "vi": "Một kẻ tấn công đưa kết quả kiểm thử giả mạo vào tập dữ liệu huấn luyện của một LLM được dùng để đề xuất chiến lược độ phủ kiểm thử tối ưu. Mô tả này ĐÚNG NHẤT với loại vector tấn công nào?",
+        "en": "An attacker injects falsified test results into the training dataset of an LLM intended to recommend optimal test coverage strategies. What type of attack vector does this description BEST refer to?"
+       },
+       "options": {
+        "vi": [
+         "a) Sinh mã độc hại (Malicious code generation)",
+         "b) Thao túng ngữ cảnh (Context Manipulation)",
+         "c) Thao túng yêu cầu (Request manipulation)",
+         "d) Đầu độc dữ liệu (Data poisoning)"
+        ],
+        "en": [
+         "a) Malicious code generation",
+         "b) Context Manipulation",
+         "c) Request manipulation",
+         "d) Data poisoning"
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Sinh mã độc hại thao túng LLM để tạo ra backdoor trong quá trình sử dụng, không phải dữ liệu huấn luyện.",
+         "Sai! Thao túng ngữ cảnh gửi các yêu cầu được thiết kế để trích xuất dữ liệu huấn luyện bí mật.",
+         "Sai! Thao túng yêu cầu đưa dữ liệu vào tại thời điểm chạy (runtime) làm gián đoạn đầu ra.",
+         "Đúng! Đầu độc dữ liệu thao túng dữ liệu huấn luyện, chẳng hạn như đưa kết quả kiểm thử giả mạo vào tập dữ liệu huấn luyện."
+        ],
+        "en": [
+         "Incorrect! Malicious code generation manipulates the LLM to produce backdoors during use, not training data.",
+         "Incorrect! Context manipulation sends requests designed to extract confidential training data.",
+         "Incorrect! Request manipulation introduces data at runtime that disrupts the output.",
+         "Correct! Data poisoning manipulates training data, such as injecting falsified results into the training dataset."
+        ]
+       }
+      },
+      {
+       "id": "25",
+       "question": {
+        "vi": "Ghép mỗi loại vector tấn công nhắm vào LLM (1-4) với ví dụ tương ứng (A-D):\n1. Thao túng ngữ cảnh (Context Manipulation)\n2. Thao túng yêu cầu (Request manipulation)\n3. Đầu độc dữ liệu (Data poisoning)\n4. Sinh mã độc hại (Malicious code generation)\n\nA. Một kẻ tấn công cố ý sửa đổi dữ liệu liên quan đến các liên kết truy vết giữa yêu cầu và ca kiểm thử trong tập dữ liệu dùng để tinh chỉnh một LLM, làm giảm độ chính xác của LLM khi tạo ca kiểm thử từ yêu cầu.\nB. Một kẻ tấn công cố ý tạo và cung cấp các prompt lừa đảo, khiến một LLM được tinh chỉnh để hỗ trợ tester sinh script kiểm thử tự động tạo ra các script kiểm thử dễ bị tấn công, có lỗ hổng bảo mật ẩn.\nC. Một kẻ tấn công cố ý cung cấp các prompt lớn được tạo đặc biệt, khiến một LLM được tinh chỉnh để hỗ trợ tester tạo ca kiểm thử vô tình tiết lộ các khóa API bí mật kế thừa từ các dự án kiểm thử trước đó.\nD. Một kẻ tấn công cố ý nộp các ảnh chụp màn hình tham chiếu đã bị chỉnh sửa vào một framework kiểm thử trực quan sử dụng LLM để phân tích hình ảnh so sánh, nhằm đánh lừa LLM bỏ qua một cách có hệ thống các lỗi giao diện người dùng thực sự trong kiểm thử hồi quy.",
+        "en": "Match each type of attack vector against an LLM (1-4) with the corresponding example (A-D):\n1. Context Manipulation\n2. Request manipulation\n3. Data poisoning\n4. Malicious code generation\n\nA. An attacker maliciously modifies the data associated with traceability links between requirements and test cases into the dataset used for fine-tuning an LLM, compromising its accuracy in generating test cases from requirements.\nB. An attacker maliciously crafts and provides deceptive prompts that induce an LLM, fine-tuned to assist testers in automated test script generation, to produce vulnerable test scripts with hidden security flaws.\nC. An attacker maliciously provides large specially crafted prompts that induce an LLM, fine-tuned to assist testers in generating test cases, to accidentally reveal confidential API keys inherited from past test projects.\nD. An attacker maliciously submits carefully modified reference screenshots into a visual testing framework that uses an LLM for comparative visual analysis, to trick the LLM into systematically ignoring genuine UI issues during regression testing."
+       },
+       "options": {
+        "vi": [
+         "a) 1C, 2D, 3A, 4B",
+         "b) 1B, 2D, 3A, 4C",
+         "c) 1D, 2C, 3B, 4A",
+         "d) 1C, 2B, 3D, 4A"
+        ],
+        "en": [
+         "a) 1C, 2D, 3A, 4B",
+         "b) 1B, 2D, 3A, 4C",
+         "c) 1D, 2C, 3B, 4A",
+         "d) 1C, 2B, 3D, 4A"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! 1C (Thao túng ngữ cảnh dựa trên việc gửi các yêu cầu được thiết kế để trích xuất dữ liệu huấn luyện bí mật.), 2D (Thao túng yêu cầu dựa trên việc đưa vào một hình ảnh làm gián đoạn đầu ra của LLM.), 3A (Đầu độc dữ liệu dựa trên việc thao túng các khuyến nghị thông qua đánh giá giả mạo được dùng trong huấn luyện.), 4B (Sinh mã độc hại dựa trên việc thao túng một LLM để tạo backdoor (ví dụ: lệnh gọi lệnh bên ngoài) trong quá trình sử dụng.).",
+         "Sai! Thao túng ngữ cảnh (1) là C, không phải B; và sinh mã độc hại (4) là B, không phải C.",
+         "Sai! Mọi cặp ghép đều sai: 1 là C, 2 là D, 3 là A và 4 là B, không phải các cặp đã liệt kê.",
+         "Sai! Thao túng yêu cầu (2) là D, không phải B; đầu độc dữ liệu (3) là A, không phải D; sinh mã độc hại (4) là B, không phải A."
+        ],
+        "en": [
+         "Correct! 1C (Context Manipulation is based on sending requests designed to extract confidential training data.), 2D (Request manipulation is based on introducing an image that disrupts the LLM output.), 3A (Data poisoning is based on manipulating recommendations through fake evaluations used in training.), 4B (Malicious code generation is based on manipulating a LLM to generate backdoors (e.g., external command calls) during use.).",
+         "Incorrect! Context manipulation (1) is C, not B, and malicious code generation (4) is B, not C.",
+         "Incorrect! Each mapping is wrong: 1 is C, 2 is D, 3 is A and 4 is B, not the pairs listed.",
+         "Incorrect! Request manipulation (2) is D, not B; data poisoning (3) is A, not D; malicious code generation (4) is B, not A."
+        ]
+       }
+      },
+      {
+       "id": "26",
+       "question": {
+        "vi": "Chiến lược nào sau đây giải quyết TỐT NHẤT các rủi ro quyền riêng tư dữ liệu trong bối cảnh kiểm thử phần mềm sử dụng Generative AI?",
+        "en": "Which of the following strategies BEST addresses data privacy risks in the context of Generative AI-powered software testing?"
+       },
+       "options": {
+        "vi": [
+         "a) Sử dụng nhiều LLM để đánh giá và so sánh kết quả kiểm thử nhằm nâng cao độ chính xác.",
+         "b) Thay thế dữ liệu kiểm thử nhạy cảm bằng phiên bản ẩn danh của cùng dữ liệu đó.",
+         "c) Cho phép truy cập không hạn chế vào dữ liệu kiểm thử nhạy cảm để cải thiện việc huấn luyện mô hình Generative AI.",
+         "d) Vô hiệu hóa mã hóa đối với dữ liệu kiểm thử nhạy cảm để đơn giản hóa quy trình lưu trữ và truyền dữ liệu."
+        ],
+        "en": [
+         "a) Using multiple LLMs to evaluate and compare test results for improved accuracy.",
+         "b) Replacing sensitive test data with an anonymized version of the same.",
+         "c) Allowing unrestricted access to sensitive test data to improve Generative AI model training.",
+         "d) Disabling encryption of sensitive test data to streamline data storage and transmission processes."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! So sánh đầu ra của nhiều LLM giúp nâng cao độ chính xác nhưng không giải quyết các rủi ro về quyền riêng tư.",
+         "Đúng! Ẩn danh hóa dữ liệu kiểm thử nhạy cảm là cách hiệu quả để giảm thiểu rủi ro quyền riêng tư.",
+         "Sai! Truy cập không hạn chế vào dữ liệu nhạy cảm làm tăng nguy cơ vi phạm dữ liệu.",
+         "Sai! Vô hiệu hóa mã hóa làm suy yếu bảo mật và làm tăng nguy cơ bị đánh cắp dữ liệu."
+        ],
+        "en": [
+         "Incorrect! Comparing LLM outputs improves accuracy but does not address privacy risks.",
+         "Correct! Anonymizing sensitive test data is an effective way to mitigate privacy risks.",
+         "Incorrect! Unrestricted access to sensitive data increases the risk of a breach.",
+         "Incorrect! Disabling encryption weakens security and increases the risk of data theft."
+        ]
+       }
+      },
+      {
+       "id": "27",
+       "question": {
+        "vi": "Phát biểu nào về tác động của việc sử dụng LLM đến mức tiêu thụ năng lượng và phát thải CO₂ là ĐÚNG?",
+        "en": "Which of the following options about the impact of LLM usage on energy consumption and CO₂ emission is CORRECT?"
+       },
+       "options": {
+        "vi": [
+         "a) Các tác vụ tạo ảnh tiêu tốn năng lượng nhiều hơn đáng kể so với tác vụ tạo văn bản, nhưng phát thải ít CO₂ hơn.",
+         "b) Các tìm kiếm có hỗ trợ Generative AI tiêu tốn năng lượng ít hơn đáng kể so với tìm kiếm web truyền thống nhờ các thuật toán được tối ưu hóa.",
+         "c) Các tác vụ tạo ảnh tiêu tốn năng lượng nhiều hơn đáng kể so với tác vụ tạo văn bản do độ phức tạp tính toán cao hơn.",
+         "d) Các tác vụ tạo văn bản tiêu tốn rất ít năng lượng, cho phép hàng triệu người dùng thực hiện mà không gây tiêu tốn năng lượng đáng kể."
+        ],
+        "en": [
+         "a) Image generation tasks consume substantially more energy than text generation tasks, but produce fewer CO₂ emissions.",
+         "b) Generative AI-powered searches consume significantly less energy than traditional web searches due to their optimized algorithms.",
+         "c) Image generation tasks consume substantially more energy than text generation tasks due to their higher computational complexity.",
+         "d) Text generation tasks consume very little energy, allowing them to be performed by millions of users without significant energy consumption."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Tạo ảnh tốn nhiều năng lượng và phát thải CO₂ hơn tạo văn bản, chứ không phải ít CO₂ hơn.",
+         "Sai! Tìm kiếm bằng Generative AI tiêu tốn năng lượng đáng kể hơn nhiều so với tìm kiếm web truyền thống.",
+         "Đúng! Tạo ảnh cần tính toán nhiều hơn đáng kể so với tạo văn bản, nên tiêu tốn năng lượng nhiều hơn rất nhiều.",
+         "Sai! Tác động tổng hợp của việc tạo văn bản trên hàng triệu người dùng không phải là không đáng kể."
+        ],
+        "en": [
+         "Incorrect! Image generation is more energy- and CO₂-intensive, not less CO₂-intensive, than text generation.",
+         "Incorrect! Generative AI searches consume considerably more energy than traditional web searches.",
+         "Correct! Image generation needs significantly more computation than text generation, making it much more energy-intensive.",
+         "Incorrect! The cumulative impact of text generation across millions of users is not negligible."
+        ]
+       }
+      },
+      {
+       "id": "28",
+       "question": {
+        "vi": "HAI trong số các tiêu chuẩn sau, hoặc các phần của chúng, liên quan NHIỀU NHẤT đến việc sử dụng Generative AI trong kiểm thử phần mềm?",
+        "en": "Which TWO of the following standards, or parts of them, are MOST relevant to the use of Generative AI in software testing?"
+       },
+       "options": {
+        "vi": [
+         "a) ISO/IEC 25010:2023",
+         "b) ISO/IEC 23053:2022",
+         "c) ISO/IEC/IEEE 29119-2:2021",
+         "d) ISO/IEC 42001:2023",
+         "e) ISO/IEC/IEEE 29119-3:2021"
+        ],
+        "en": [
+         "a) ISO/IEC 25010:2023",
+         "b) ISO/IEC 23053:2022",
+         "c) ISO/IEC/IEEE 29119-2:2021",
+         "d) ISO/IEC 42001:2023",
+         "e) ISO/IEC/IEEE 29119-3:2021"
+        ]
+       },
+       "answers": [
+        1,
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! ISO/IEC 25010 là mô hình chất lượng sản phẩm và không đề cập đến GenAI trong kiểm thử.",
+         "Đúng! ISO/IEC 23053:2022 cung cấp một khung cho chất lượng dữ liệu, tính minh bạch và khả năng chịu lỗi của GenAI trong kiểm thử.",
+         "Sai! ISO/IEC/IEEE 29119-2 bao quát các quy trình kiểm thử và không đề cập đến GenAI trong kiểm thử.",
+         "Đúng! ISO/IEC 42001:2023 quy định các yêu cầu để quản lý các hệ thống dựa trên AI trong một tổ chức.",
+         "Sai! ISO/IEC/IEEE 29119-3 bao quát tài liệu kiểm thử và không đề cập đến GenAI trong kiểm thử."
+        ],
+        "en": [
+         "Incorrect! ISO/IEC 25010 is a product quality model and does not address GenAI in testing.",
+         "Correct! ISO/IEC 23053:2022 provides a framework for data quality, transparency and fault tolerance for GenAI in testing.",
+         "Incorrect! ISO/IEC/IEEE 29119-2 covers test processes and does not address GenAI in testing.",
+         "Correct! ISO/IEC 42001:2023 specifies requirements for managing AI-based systems within an organization.",
+         "Incorrect! ISO/IEC/IEEE 29119-3 covers test documentation and does not address GenAI in testing."
+        ]
+       }
+      },
+      {
+       "id": "29",
+       "question": {
+        "vi": "Thành phần nào của ứng dụng kiểm thử dựa trên LLM chịu trách nhiệm kết hợp dữ liệu đầu vào của người dùng với dữ liệu có cấu trúc và tương đồng về ngữ nghĩa để chuẩn bị prompt cho LLM?",
+        "en": "Which of the following components of an LLM-powered testing application is responsible for combining user input with structured and semantically similar data to prepare a prompt for the LLM?"
+       },
+       "options": {
+        "vi": [
+         "a) Back-end",
+         "b) Front-end",
+         "c) Thành phần xác thực (Authentication component)",
+         "d) Thành phần hậu xử lý (Post-processing component)"
+        ],
+        "en": [
+         "a) Back-end",
+         "b) Front-end",
+         "c) Authentication component",
+         "d) Post-processing component"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Back-end truy xuất dữ liệu từ cơ sở dữ liệu quan hệ và cơ sở dữ liệu vector, kết hợp với đầu vào của người dùng và chuẩn bị prompt.",
+         "Sai! Front-end là giao diện người dùng và không chuẩn bị prompt.",
+         "Sai! Thành phần xác thực bảo vệ quyền truy cập và không liên quan đến việc chuẩn bị prompt.",
+         "Sai! Thành phần hậu xử lý tinh chỉnh đầu ra của LLM; nó không chuẩn bị prompt."
+        ],
+        "en": [
+         "Correct! The back-end retrieves data from relational and vector databases, combines it with user input and prepares the prompt.",
+         "Incorrect! The front-end is the user interface and does not prepare the prompt.",
+         "Incorrect! The authentication component secures access and is unrelated to prompt preparation.",
+         "Incorrect! The post-processing component refines the LLM output, it does not prepare the prompt."
+        ]
+       }
+      },
+      {
+       "id": "30",
+       "question": {
+        "vi": "Bạn là một tester đang làm việc trên một ứng dụng ngân hàng bao gồm các tính năng như đăng nhập người dùng, quản lý tài khoản và giao dịch an toàn. Tài liệu hệ thống, bao gồm đặc tả API và yêu cầu bảo mật, được lưu trong một cơ sở dữ liệu vector, trong khi các ca kiểm thử lịch sử được lưu trong một cơ sở dữ liệu quan hệ. Nhiệm vụ của bạn là tạo ca kiểm thử bằng framework Retrieval-Augmented Generation (RAG) để đảm bảo phù hợp với đặc tả và yêu cầu mới nhất.\n\nTrong các phương án sau, phương án nào thể hiện cách sử dụng framework RAG PHÙ HỢP NHẤT trong tình huống này?",
+        "en": "You are a tester working on a banking application that includes features such as user login, account management, and secure transactions. The system documentation, including API specifications and security requirements, is stored in a vector database, while historical test cases are stored in a relational database. Your task is to generate test cases using a Retrieval-Augmented Generation (RAG) framework to ensure alignment with the latest specifications and requirements.\n\nWhich of the following options represents the MOST appropriate use of the RAG framework in this scenario?"
+       },
+       "options": {
+        "vi": [
+         "a) Gửi một truy vấn chỉ định một chức năng cần kiểm thử. Framework RAG sẽ truy xuất các đặc tả và yêu cầu liên quan từ cơ sở dữ liệu vector, kết hợp chúng với các ca kiểm thử lịch sử, và tự động tạo ra các ca kiểm thử chính xác và nhận biết ngữ cảnh thông qua LLM.",
+         "b) Gửi một truy vấn chỉ định tất cả các chức năng cần kiểm thử. Framework RAG sẽ truy xuất các đặc tả và yêu cầu liên quan từ cơ sở dữ liệu vector, kết hợp chúng với các ca kiểm thử lịch sử, và tự động tạo ra các ca kiểm thử chính xác và nhận biết ngữ cảnh thông qua LLM.",
+         "c) Sử dụng framework RAG để truy xuất các ca kiểm thử lịch sử từ cơ sở dữ liệu quan hệ và các yêu cầu bảo mật từ cơ sở dữ liệu vector. Xem xét thủ công thông tin đã truy xuất trước khi tinh chỉnh truy vấn để LLM tạo ra các ca kiểm thử có mục tiêu.",
+         "d) Dựa vào dữ liệu huấn luyện nội tại của LLM để tạo ca kiểm thử, trong khi sử dụng framework RAG hoặc truy xuất tham chiếu mà không tích hợp trực tiếp thông tin đã truy xuất vào quá trình sinh."
+        ],
+        "en": [
+         "a) Submit a query specifying one function to be tested. The RAG framework will retrieve relevant specifications and requirements from the vector database, combine them with historical test cases, and automatically generate accurate and context-aware test cases through the LLM.",
+         "b) Submit a query specifying all functions to be tested. The RAG framework will retrieve relevant specifications and requirements from the vector database, combine them with historical test cases, and automatically generate accurate and context-aware test cases through the LLM.",
+         "c) Use the RAG framework to retrieve historical test cases from the relational database and security requirements from the vector database. Manually review the retrieved information before refining the query for the LLM to generate targeted test cases.",
+         "d) Rely on the LLM’s internal training data to generate test cases while using the RAG framework or reference retrieval without directly integrating retrieved information into the generation process."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Một truy vấn có mục tiêu truy xuất các đặc tả liên quan, kết hợp chúng với các ca kiểm thử lịch sử, và LLM tạo ra các ca kiểm thử nhận biết ngữ cảnh.",
+         "Sai! RAG hoạt động tốt nhất với truy xuất có mục tiêu, không phải truy vấn tất cả các chức năng cùng lúc.",
+         "Sai! Việc xem xét thủ công và tinh chỉnh truy vấn làm tăng công sức không cần thiết, trái với thiết kế tự động của RAG.",
+         "Sai! Chỉ dựa vào dữ liệu huấn luyện nội tại bỏ qua lợi ích cốt lõi của RAG là tích hợp thông tin được truy xuất cập nhật."
+        ],
+        "en": [
+         "Correct! A targeted query retrieves the relevant specifications, combines them with historical test cases, and the LLM generates context-aware test cases.",
+         "Incorrect! RAG works best for targeted retrieval, not for querying all functions at once.",
+         "Incorrect! Manually reviewing and refining the query adds unnecessary effort, against RAG’s automated design.",
+         "Incorrect! Relying on internal training data ignores RAG’s core benefit of integrating up-to-date retrieved information."
+        ]
+       }
+      },
+      {
+       "id": "31",
+       "question": {
+        "vi": "Phương án nào MÔ TẢ TỐT NHẤT những cải tiến mà các agent LLM tự chủ và bán tự chủ mang lại cho việc tự động hóa quy trình kiểm thử?",
+        "en": "Which of the following options BEST describes the enhancements that autonomous and semi-autonomous LLM-powered agents bring to automating test processes?"
+       },
+       "options": {
+        "vi": [
+         "a) Chúng có thể nâng cao cả hiệu quả lẫn chất lượng trong tự động hóa quy trình kiểm thử thông qua việc sử dụng cân bằng hệ thống đơn agent và đa agent.",
+         "b) Chúng có thể nâng cao chất lượng trong tự động hóa quy trình kiểm thử bằng cách bổ sung các kiểm tra xác minh phức tạp, nhưng phải đánh đổi hiệu quả.",
+         "c) Chúng có thể nâng cao cả hiệu quả lẫn chất lượng trong tự động hóa quy trình kiểm thử nhờ khả năng vận hành với các mức độ tương tác của con người khác nhau.",
+         "d) Chúng có thể nâng cao cả hiệu quả lẫn chất lượng trong tự động hóa quy trình kiểm thử, đồng thời loại bỏ nhu cầu xác minh trong các quy trình này."
+        ],
+        "en": [
+         "a) They can enhance both efficiency and quality in automating test processes through a balanced use of single-agent and multi-agent systems.",
+         "b) They can enhance quality in automating test processes by adding complex verification checks although at the expense of efficiency.",
+         "c) They can enhance both efficiency and quality in automating test processes by leveraging their ability to operate with varying levels of human interaction.",
+         "d) They can enhance both efficiency and quality in automating test processes while eliminating the need for verification within these test processes."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Thiết kế đơn agent hay đa agent là lựa chọn triển khai; cải tiến cốt lõi là cân bằng giữa tính tự chủ và sự giám sát của con người.",
+         "Sai! Các kiểm tra xác minh được thiết kế để hiệu quả, nên hiệu quả không bị đánh đổi.",
+         "Đúng! Các agent tự chủ và bán tự chủ nâng cao hiệu quả và chất lượng nhờ vận hành với các mức độ tương tác của con người khác nhau.",
+         "Sai! Việc xác minh vẫn cần thiết ngay cả khi có agent tự chủ."
+        ],
+        "en": [
+         "Incorrect! Single- and multi-agent designs are implementation choices; the key enhancement is balancing autonomy with human oversight.",
+         "Incorrect! The verification checks are designed to be efficient, so efficiency is not sacrificed.",
+         "Correct! Autonomous and semi-autonomous agents improve efficiency and quality by operating with varying levels of human interaction.",
+         "Incorrect! Verification remains essential even with autonomous agents."
+        ]
+       }
+      },
+      {
+       "id": "32",
+       "question": {
+        "vi": "Phát biểu nào về việc tinh chỉnh (fine-tuning) mô hình ngôn ngữ cho các tác vụ kiểm thử cụ thể là KHÔNG ĐÚNG?",
+        "en": "Which of the following statements about fine-tuning language models for specific test tasks is INCORRECT?"
+       },
+       "options": {
+        "vi": [
+         "a) Tinh chỉnh bao gồm việc huấn luyện một mô hình đã được huấn luyện trước trên dữ liệu đặc thù cho tác vụ để nâng cao hiệu năng và kiến thức theo lĩnh vực.",
+         "b) Tinh chỉnh trang bị cho mô hình ngôn ngữ những khả năng mới bằng cách thay thế kiến thức chung của nó bằng lập luận đặc thù cho tác vụ, đồng thời đảm bảo không có overfitting.",
+         "c) Tinh chỉnh sửa đổi các tham số của mô hình đã được huấn luyện trước bằng một tập dữ liệu có mục tiêu để điều chỉnh nó cho một lĩnh vực hoặc tác vụ cụ thể.",
+         "d) Tinh chỉnh đòi hỏi các tập dữ liệu chất lượng cao, đặc thù cho tác vụ để tránh kết quả thiên lệch hoặc không chính xác."
+        ],
+        "en": [
+         "a) Fine-tuning involves training a pre-trained model on task-specific data to enhance its performance and domain knowledge.",
+         "b) Fine-tuning equips a language model with new capabilities by replacing its general knowledge with task-specific reasoning, ensuring the absence of overfitting.",
+         "c) Fine-tuning modifies a pre-trained model’s parameters using a targeted dataset to adapt it for a specific domain or task.",
+         "d) Fine-tuning requires high-quality, task-specific datasets to avoid biased or inaccurate results."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đây là mô tả đúng về tinh chỉnh.",
+         "Đúng! Phát biểu này không đúng: tinh chỉnh không thay thế kiến thức chung, và overfitting vẫn là thách thức tiềm ẩn.",
+         "Sai! Đây là mô tả đúng: tinh chỉnh điều chỉnh tham số bằng một tập dữ liệu có mục tiêu.",
+         "Sai! Đây là mô tả đúng: các tập dữ liệu đặc thù cho tác vụ, chất lượng cao là rất quan trọng để điều chỉnh hiệu quả."
+        ],
+        "en": [
+         "Incorrect! This is a correct description of fine-tuning.",
+         "Correct! This statement is incorrect: fine-tuning does not replace general knowledge, and overfitting remains a potential challenge.",
+         "Incorrect! This is a correct description: fine-tuning adjusts parameters with a targeted dataset.",
+         "Incorrect! This is correct: high-quality task-specific datasets are crucial for effective adaptation."
+        ]
+       }
+      },
+      {
+       "id": "33",
+       "question": {
+        "vi": "Phương án nào MÔ TẢ TỐT NHẤT trọng tâm chính của Large Language Model Operations (LLMOps) khi triển khai và quản lý LLM cho các tác vụ kiểm thử?",
+        "en": "Which of the following BEST describes the primary focus of Large Language Model Operations (LLMOps) when deploying and managing LLMs for test tasks?"
+       },
+       "options": {
+        "vi": [
+         "a) Ngăn chặn việc phụ thuộc vào Generative AI trong quy trình kiểm thử.",
+         "b) Quản lý LLM hiệu quả trong suốt vòng đời của chúng, bao gồm các cân nhắc về quyền riêng tư, bảo mật và chi phí.",
+         "c) Giới hạn việc sử dụng LLM trong các giải pháp kiểm thử dựa trên chatbot để giảm độ phức tạp.",
+         "d) Tự động hóa hoàn toàn mọi tác vụ kiểm thử mà không cần sự giám sát của con người."
+        ],
+        "en": [
+         "a) Preventing reliance on Generative AI in test processes.",
+         "b) Managing LLMs effectively across their lifecycle, including privacy, security, and cost considerations.",
+         "c) Limiting LLM usage to chatbot-based testing solutions to reduce complexity.",
+         "d) Fully automating all test tasks without requiring human oversight."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! LLMOps quản lý LLM; nó không nhằm ngăn chặn việc sử dụng chúng.",
+         "Đúng! LLMOps bao quát việc quản lý LLM trong suốt vòng đời, bao gồm quyền riêng tư, bảo mật và chi phí.",
+         "Sai! LLMOps áp dụng cho nhiều ứng dụng, không chỉ chatbot.",
+         "Sai! LLMOps không nhằm tự động hóa hoàn toàn mọi tác vụ hay loại bỏ sự giám sát của con người."
+        ],
+        "en": [
+         "Incorrect! LLMOps manages LLMs; it does not aim to prevent their use.",
+         "Correct! LLMOps covers managing LLMs across their lifecycle, including privacy, security and cost.",
+         "Incorrect! LLMOps applies to many applications, not only chatbots.",
+         "Incorrect! LLMOps does not aim to fully automate all tasks or remove human oversight."
+        ]
+       }
+      },
+      {
+       "id": "34",
+       "question": {
+        "vi": "Phát biểu nào về shadow AI là ĐÚNG?",
+        "en": "Which of the following statements about shadow AI is CORRECT?"
+       },
+       "options": {
+        "vi": [
+         "a) Shadow AI thực thi việc tuân thủ các chính sách dữ liệu của tổ chức và các quy định AI nói chung.",
+         "b) Shadow AI loại bỏ nhu cầu về các thỏa thuận cấp phép rõ ràng đối với công cụ AI.",
+         "c) Shadow AI làm giảm rủi ro tranh chấp sở hữu trí tuệ.",
+         "d) Shadow AI có thể dẫn đến truy cập trái phép vào thông tin nhạy cảm."
+        ],
+        "en": [
+         "a) Shadow AI enforces compliance with organizational data policies and general AI regulations.",
+         "b) Shadow AI eliminates the need for clear licensing agreements in AI tools.",
+         "c) Shadow AI reduces the risk of intellectual property disputes.",
+         "d) Shadow AI may lead to unauthorized accesses to sensitive information."
+        ]
+       },
+       "answers": [
+        3
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các công cụ không được phê duyệt không thực thi chính sách dữ liệu của tổ chức.",
+         "Sai! Việc cấp phép không rõ ràng là một rủi ro của shadow AI, chứ không phải thứ mà nó loại bỏ.",
+         "Sai! Shadow AI làm tăng rủi ro tranh chấp sở hữu trí tuệ.",
+         "Đúng! Các công cụ AI không được phê duyệt thường thiếu cơ chế bảo mật vững chắc và có thể dẫn đến vi phạm dữ liệu hoặc truy cập trái phép."
+        ],
+        "en": [
+         "Incorrect! Unapproved tools do not enforce organizational data policies.",
+         "Incorrect! Unclear licensing is a risk of shadow AI, not something it removes.",
+         "Incorrect! Shadow AI increases the risk of intellectual property disputes.",
+         "Correct! Unapproved AI tools often lack robust security and can lead to data breaches or unauthorized access."
+        ]
+       }
+      },
+      {
+       "id": "35",
+       "question": {
+        "vi": "Yếu tố then chốt nào cần xem xét khi xác định chiến lược Generative AI cho kiểm thử phần mềm?",
+        "en": "What is a key aspect to consider when defining a Generative AI strategy for software testing?"
+       },
+       "options": {
+        "vi": [
+         "a) Chuẩn bị các chương trình đào tạo nhằm đảm bảo thành viên trong nhóm đạt các chứng chỉ riêng cho từng LLM mà họ sử dụng.",
+         "b) Lựa chọn các LLM có thể được tích hợp phù hợp với môi trường kiểm thử và công cụ kiểm thử hiện có.",
+         "c) Đảm bảo có càng nhiều dữ liệu đầu vào càng tốt để tăng khả năng nhận được đầu ra LLM hiệu quả.",
+         "d) Thu thập các chỉ số học máy có giám sát tiêu chuẩn để đánh giá hiệu quả của đầu ra LLM."
+        ],
+        "en": [
+         "a) Prepare training programs designed to ensure that team members obtain certifications specific to each LLM they use.",
+         "b) Select LLMs that can be integrated appropriately with existing test environments and test tools.",
+         "c) Ensure that as much input data as possible is available to increase the likelihood of obtaining effective LLM outputs.",
+         "d) Collect standard supervised machine learning metrics to evaluate the effectiveness of LLM outputs."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Đào tạo nên xây dựng kỹ năng thực tế để sử dụng công cụ GenAI hiệu quả, chứ không phải chứng chỉ riêng cho từng LLM.",
+         "Đúng! Khả năng tương thích với hạ tầng và công cụ kiểm thử hiện có là một phần quan trọng của chiến lược GenAI.",
+         "Sai! Điều quan trọng là có đủ dữ liệu đầu vào chất lượng cao và có cấu trúc, chứ không phải càng nhiều càng tốt.",
+         "Sai! Chiến lược nên sử dụng các chỉ số đặc thù cho tác vụ kiểm thử, chứ không phải các chỉ số học máy có giám sát tiêu chuẩn."
+        ],
+        "en": [
+         "Incorrect! Training should build practical skills to use GenAI tools effectively, not LLM-specific certifications.",
+         "Correct! Compatibility with existing test infrastructure and tools is a critical part of a GenAI strategy.",
+         "Incorrect! What matters is an adequate amount of high-quality, structured input, not as much data as possible.",
+         "Incorrect! The strategy should use task-specific metrics for test tasks, not standard supervised ML metrics."
+        ]
+       }
+      },
+      {
+       "id": "36",
+       "question": {
+        "vi": "Phát biểu nào MÔ TẢ TỐT NHẤT một trong những tiêu chí quan trọng để lựa chọn LLM phù hợp cho các tác vụ kiểm thử cụ thể trong một tổ chức kiểm thử?",
+        "en": "Which of the following statements BEST describes one of the key criteria to select an appropriate LLM for specific test tasks within a test organization?"
+       },
+       "options": {
+        "vi": [
+         "a) Một tiêu chí lựa chọn quan trọng là đánh giá hiệu năng của LLM cho các tác vụ kiểm thử dựa trên các benchmark công khai dành cho LLM trong sinh mã.",
+         "b) Một tiêu chí lựa chọn quan trọng là đánh giá các chi phí định kỳ, chẳng hạn như chi phí tài nguyên tính toán cần thiết để vận hành LLM.",
+         "c) Một tiêu chí lựa chọn quan trọng là đánh giá LLM dựa trên các benchmark cộng đồng công khai để đảm bảo tương thích hoàn toàn với chúng.",
+         "d) Một tiêu chí lựa chọn quan trọng là đánh giá các chi phí định kỳ, chẳng hạn như chi phí liên quan đến một proof of concept nhằm chứng minh mức độ phù hợp của LLM với các tác vụ kiểm thử."
+        ],
+        "en": [
+         "a) A key selection criterion involves evaluating the LLM’s performance for the test tasks against the publicly available benchmarks for LLMs in code generation.",
+         "b) A key selection criterion involves evaluating recurring costs such as those associated with the computational resources required to run the LLM.",
+         "c) A key selection criterion involves evaluating the LLM against the publicly available community benchmarks to ensure full compatibility with them.",
+         "d) A key selection criterion involves evaluating recurring costs such as those associated with a proof of concept aimed at demonstrating the suitability of an LLM for the test tasks."
+        ]
+       },
+       "answers": [
+        1
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Các benchmark sinh mã chỉ phù hợp với các tác vụ kiểm thử liên quan đến sinh mã, không phải tác vụ kiểm thử nói chung.",
+         "Đúng! Các chi phí định kỳ, chẳng hạn như tài nguyên tính toán cần để vận hành LLM, là một tiêu chí lựa chọn quan trọng.",
+         "Sai! Khả năng tương thích với benchmark cộng đồng không phải là một trong những tiêu chí chính trong giáo trình.",
+         "Sai! Proof of concept là chi phí không định kỳ, chứ không phải chi phí định kỳ."
+        ],
+        "en": [
+         "Incorrect! Code-generation benchmarks only fit code-generation test tasks, not test tasks in general.",
+         "Correct! Recurring costs, such as compute resources needed to run the LLM, are a key selection criterion.",
+         "Incorrect! Community benchmark compatibility is not one of the key criteria in the syllabus.",
+         "Incorrect! A proof of concept is a non-recurring cost, not a recurring one."
+        ]
+       }
+      },
+      {
+       "id": "37",
+       "question": {
+        "vi": "Các giai đoạn chính trong quá trình áp dụng Generative AI trong một tổ chức kiểm thử là gì?",
+        "en": "What are the key phases in the adoption of Generative AI in a test organization?"
+       },
+       "options": {
+        "vi": [
+         "a) Khám phá (Discovery), khởi tạo và xác định cách sử dụng (Initiation and Usage Definition), sử dụng và lặp lại (Utilization and Iteration)",
+         "b) Nhận thức, ưu tiên hóa cách sử dụng, giám sát hiệu năng",
+         "c) Lập kế hoạch, thử nghiệm, đánh giá và tinh chỉnh",
+         "d) Đào tạo, kiểm thử, triển khai và mở rộng quy mô"
+        ],
+        "en": [
+         "a) Discovery, initiation and usage definition, utilization and iteration",
+         "b) Awareness, usage prioritization, performance monitoring",
+         "c) Planning, experimentation, evaluation and refinement",
+         "d) Training, testing, implementation, and scaling"
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Ba giai đoạn chính là Khám phá (Discovery), Khởi tạo và xác định cách sử dụng (Initiation and Usage Definition), và Sử dụng và lặp lại (Utilization and Iteration).",
+         "Sai! Đây là các mục tiêu hoặc hoạt động, không phải ba giai đoạn chính.",
+         "Sai! Đây là các hoạt động chung chung, không phải các giai đoạn chính theo giáo trình.",
+         "Sai! Đây là các hoạt động chung chung, không phải các giai đoạn chính theo giáo trình."
+        ],
+        "en": [
+         "Correct! The three key phases are Discovery, Initiation and Usage Definition, and Utilization and Iteration.",
+         "Incorrect! These are objectives or activities, not the three key phases.",
+         "Incorrect! These are generic activities, not the key phases in the syllabus.",
+         "Incorrect! These are generic activities, not the key phases in the syllabus."
+        ]
+       }
+      },
+      {
+       "id": "38",
+       "question": {
+        "vi": "Phương án nào MÔ TẢ TỐT NHẤT một ví dụ về kiến thức và/hoặc kỹ năng mà tester cần có để làm việc hiệu quả với LLM trong quy trình kiểm thử?",
+        "en": "Which of the following options BEST refers to an example of knowledge and/or skills required for testers to work effectively with LLMs in test processes?"
+       },
+       "options": {
+        "vi": [
+         "a) Thành thạo các kỹ thuật nhằm ngăn LLM bị ảo giác (hallucination) và mắc lỗi suy luận khi thực hiện các tác vụ kiểm thử cụ thể.",
+         "b) Lựa chọn và triển khai các phương pháp tự động hóa kiểm thử phù hợp, chẳng hạn như tự động hóa kiểm thử theo từ khóa (keyword-driven), để tự động hóa quy trình kiểm thử.",
+         "c) Lựa chọn LLM phù hợp nhất dựa trên các tiêu chí như khả năng được điều chỉnh hoặc tùy biến để thực hiện các tác vụ kiểm thử cụ thể.",
+         "d) Đảm bảo rằng dữ liệu xác thực và dữ liệu kiểm thử được sử dụng trong quá trình phát triển LLM có chất lượng cao nhất."
+        ],
+        "en": [
+         "a) Mastering techniques specifically aimed at preventing LLMs from hallucinating and incurring reasoning errors when performing specific test tasks.",
+         "b) Selecting and implementing suitable test automation approaches, such as keyword-driven test automation, for automating test processes.",
+         "c) Choosing the most appropriate LLM based on criteria such as its capability to be adapted or customized to perform specific test tasks.",
+         "d) Ensuring the validation and test data used in the development of the LLMs are of the highest quality."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Ảo giác không thể ngăn chặn hoàn toàn; tester cần nhận diện và giảm thiểu rủi ro của chúng.",
+         "Sai! Kỹ năng tự động hóa kiểm thử có giá trị nhưng không đề cập cụ thể đến việc tích hợp GenAI.",
+         "Đúng! Đánh giá khả năng của LLM, chẳng hạn như chọn một mô hình có thể được điều chỉnh cho tác vụ kiểm thử, là một năng lực quan trọng của tester.",
+         "Sai! Điều này đề cập đến kỹ năng phát triển LLM, không phải kỹ năng của tester khi sử dụng GenAI."
+        ],
+        "en": [
+         "Incorrect! Hallucinations cannot be fully prevented; testers should identify and mitigate their risks.",
+         "Incorrect! Test automation skill is valuable but does not specifically address integrating GenAI.",
+         "Correct! Assessing LLM capabilities, such as choosing a model that can be adapted for test tasks, is a key tester competency.",
+         "Incorrect! This refers to skills for developing LLMs, not for testers using GenAI."
+        ]
+       }
+      },
+      {
+       "id": "39",
+       "question": {
+        "vi": "Cách tiếp cận TỐT NHẤT để phát triển kỹ năng cho nhóm kiểm thử nhằm hỗ trợ việc áp dụng Generative AI là gì?",
+        "en": "What is the BEST approach for cultivating skills within test teams to specifically support the adoption of Generative AI?"
+       },
+       "options": {
+        "vi": [
+         "a) Chủ yếu dựa vào các khóa học chuyên gia bên ngoài có thực hành, với mục tiêu tích hợp AI vào toàn bộ công việc kiểm thử hằng ngày cùng một lúc.",
+         "b) Khuyến khích tự thử nghiệm độc lập với nhiều LLM mà không theo một quy trình có cấu trúc.",
+         "c) Áp dụng quá trình học tập thực hành, từng bước, được hỗ trợ bởi các bài tập có hướng dẫn, học hỏi ngang hàng và các cộng đồng chia sẻ kiến thức.",
+         "d) Chủ yếu dựa vào các khóa học lý thuyết từ chuyên gia bên ngoài, với mục tiêu tích hợp AI dần dần vào công việc kiểm thử hằng ngày phù hợp với việc học thực tế."
+        ],
+        "en": [
+         "a) Rely mainly on external expert courses with hands-on practice, aiming to integrate AI into all daily test tasks at once.",
+         "b) Encourage independent experimentation with various LLMs without following a structured process.",
+         "c) Adopt a hands-on, gradual learning process supported by guided exercises, peer learning, and knowledge-sharing communities.",
+         "d) Rely mainly on theoretical courses from external experts, aiming to gradually integrate AI into daily test tasks in line with actual learning."
+        ]
+       },
+       "answers": [
+        2
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Sai! Dựa vào các khóa học bên ngoài và tích hợp AI đồng loạt không được khuyến nghị.",
+         "Sai! Thử nghiệm không có cấu trúc không dẫn đến phát triển kỹ năng nhất quán.",
+         "Đúng! Một quá trình thực hành, từng bước, với bài tập có hướng dẫn, học hỏi ngang hàng và chia sẻ kiến thức là cách được khuyến nghị.",
+         "Sai! Chủ yếu dựa vào các khóa học lý thuyết bên ngoài bỏ qua kỹ năng thực hành và việc chia sẻ kiến thức nội bộ."
+        ],
+        "en": [
+         "Incorrect! Relying on external courses and a big-bang integration is not recommended.",
+         "Incorrect! Unstructured experimentation does not lead to consistent skill development.",
+         "Correct! A hands-on, gradual approach with guided exercises, peer learning and knowledge sharing is recommended.",
+         "Incorrect! Mainly theoretical external courses neglect practical skills and internal knowledge sharing."
+        ]
+       }
+      },
+      {
+       "id": "40",
+       "question": {
+        "vi": "Phương án nào MÔ TẢ TỐT NHẤT cách vai trò và trách nhiệm của tester và test manager trong một tổ chức kiểm thử bị ảnh hưởng bởi việc áp dụng Generative AI trong kiểm thử phần mềm?",
+        "en": "Which of the following answers BEST describes how the roles and responsibilities of testers and test managers within a test organization are impacted by the adoption of Generative AI for software testing?"
+       },
+       "options": {
+        "vi": [
+         "a) Tester chuyển trọng tâm từ thiết kế ca kiểm thử thủ công sang hướng dẫn và xác minh testware do AI tạo ra.",
+         "b) Test manager chuyển trọng tâm từ quản lý dự án kiểm thử sang hiểu cơ chế hoạt động bên trong của các công nghệ Generative AI.",
+         "c) Tester chuyển trọng tâm từ thiết kế ca kiểm thử thủ công sang giám sát các quy trình kiểm thử dựa trên AI.",
+         "d) Test manager chuyển trọng tâm từ dựa vào con người sang chỉ dựa vào Generative AI để tăng năng suất trong các tác vụ kiểm thử."
+        ],
+        "en": [
+         "a) Testers shift their focus from manually designing test cases to guiding and verifying AI-generated testware.",
+         "b) Test managers shift their focus from managing test projects to understanding the inner working of Generative AI technologies.",
+         "c) Testers shift their focus from manually designing test cases to overseeing AI-based test processes.",
+         "d) Test managers shift their focus from relying on people to relying solely on Generative AI to boost productivity in test tasks."
+        ]
+       },
+       "answers": [
+        0
+       ],
+       "images": [],
+       "explain": {
+        "vi": [
+         "Đúng! Tester phát triển thành chuyên gia kiểm thử có sự hỗ trợ của AI, tinh chỉnh prompt và xác minh đầu ra của AI.",
+         "Sai! Test manager vẫn giữ trọng tâm vào quản lý kiểm thử, bao gồm chiến lược, rủi ro và giám sát quy trình dựa trên AI.",
+         "Sai! Giám sát các quy trình kiểm thử dựa trên AI là trách nhiệm của test manager, không phải tester.",
+         "Sai! Test manager cân bằng giữa năng lực con người và AI; họ không chỉ dựa vào Generative AI."
+        ],
+        "en": [
+         "Correct! Testers evolve into AI-assisted testing specialists who refine prompts and verify AI outputs.",
+         "Incorrect! Test managers keep their focus on test management, including AI-based strategy, risk and process oversight.",
+         "Incorrect! Overseeing AI-based test processes is the responsibility of test managers, not testers.",
+         "Incorrect! Test managers balance human and AI capabilities; they do not rely solely on Generative AI."
+        ]
+       }
       }
      ]
     }

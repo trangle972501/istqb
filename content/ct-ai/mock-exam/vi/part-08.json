@@ -1,0 +1,199 @@
+[
+  {
+    "id": "281",
+    "question": "Một mô hình mới phải được cài đặt trên một thiết bị biên (edge) được hỗ trợ. Nhóm cần xác minh rằng các script cài đặt chạy đúng, driver GPU cần thiết có sẵn, các phụ thuộc tương thích với nhau, và mô hình sau đó có thể được gỡ cài đặt. Cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử khả năng cài đặt (installability testing).",
+      "B. Kiểm thử canary (canary testing).",
+      "C. Kiểm thử A/B (A/B testing).",
+      "D. Kiểm thử biến hình (metamorphic testing)."
+    ],
+    "explaination": {
+      "A. Kiểm thử khả năng cài đặt (installability testing).": "Đúng! Kiểm thử khả năng cài đặt xác minh việc cài đặt, cấu hình và gỡ cài đặt thành công trên các môi trường được hỗ trợ. Nội dung này bao gồm kiểm tra các phụ thuộc, khả năng tương thích framework và các script cài đặt.",
+      "B. Kiểm thử canary (canary testing).": "Sai! Kiểm thử canary phát hành một mô hình đã cập nhật cho một tập con nhỏ lưu lượng production và theo dõi các chỉ số trước khi triển khai rộng hơn.",
+      "C. Kiểm thử A/B (A/B testing).": "Sai! Kiểm thử A/B so sánh hai biến thể theo các chỉ số đã định trước và phân tích thống kê phù hợp. Nó không trực tiếp kiểm chứng các script cài đặt hoặc phụ thuộc.",
+      "D. Kiểm thử biến hình (metamorphic testing).": "Sai! Kiểm thử biến hình kiểm tra các quan hệ kỳ vọng giữa đầu ra của những đầu vào kiểm thử có liên quan. Nó không trực tiếp kiểm chứng việc cài đặt và gỡ cài đặt."
+    },
+    "src": "2bd3f38b689514af"
+  },
+  {
+    "id": "282",
+    "question": "Việc triển khai mô hình thất bại sau khi một phiên bản mới gây ra độ trễ (latency) không chấp nhận được. Nhóm muốn xác minh rằng hệ thống có thể khôi phục phiên bản ổn định trước đó và, nếu cần, khôi phục cả pipeline dữ liệu liên quan. Cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử rollback (rollback testing).",
+      "B. Chỉ kiểm thử khả năng cài đặt (installability testing).",
+      "C. Kiểm thử đa thiết bị (cross-device testing).",
+      "D. Kiểm thử tính đúng đắn của nhãn (label correctness testing)."
+    ],
+    "explaination": {
+      "A. Kiểm thử rollback (rollback testing).": "Đúng! Kiểm thử rollback xác minh rằng hệ thống có thể quay về trạng thái ổn định trước đó sau một lần triển khai bị suy giảm hoặc thất bại. Nó có thể bao gồm chỉ mô hình hoặc toàn bộ hệ thống, kể cả pipeline dữ liệu. Syllabus nêu rằng khả năng rollback phải được kiểm thử trước khi triển khai.",
+      "B. Chỉ kiểm thử khả năng cài đặt (installability testing).": "Sai! Kiểm thử khả năng cài đặt xác minh việc cài đặt, cấu hình và gỡ cài đặt. Bản thân nó không chứng minh được rằng hệ thống có thể khôi phục về phiên bản ổn định trước đó.",
+      "C. Kiểm thử đa thiết bị (cross-device testing).": "Sai! Kiểm thử đa thiết bị kiểm tra hoạt động đúng trên các mục tiêu triển khai được hỗ trợ. Nó không trực tiếp xác minh khả năng khôi phục sau một lần triển khai thất bại.",
+      "D. Kiểm thử tính đúng đắn của nhãn (label correctness testing).": "Sai! Kiểm thử tính đúng đắn của nhãn đánh giá độ chính xác và tính nhất quán của nhãn trong tập dữ liệu. Nó không xác minh khả năng rollback."
+    },
+    "src": "8cb41361066f1a06"
+  },
+  {
+    "id": "283",
+    "question": "Một công ty muốn triển khai mô hình ML mới lên production nhưng vẫn giới hạn tác động của các lỗi tiềm ẩn. Công ty chuyển 5% lưu lượng production sang mô hình mới, theo dõi độ trễ, độ chính xác và tỷ lệ lỗi, và mở rộng việc triển khai nếu kết quả chấp nhận được. Đây là cách tiếp cận kiểm thử triển khai nào?",
+    "options": [
+      "A. Kiểm thử canary (canary testing).",
+      "B. Kiểm thử shadow (shadow testing).",
+      "C. Kiểm thử back-to-back (back-to-back testing).",
+      "D. Kiểm thử khả năng cài đặt (installability testing)."
+    ],
+    "explaination": {
+      "A. Kiểm thử canary (canary testing).": "Đúng! Kiểm thử canary phát hành một mô hình đã cập nhật cho một tập con nhỏ lưu lượng production, chẳng hạn 5% người dùng, và theo dõi các chỉ số thời gian thực để phát hiện hồi quy trước khi triển khai đầy đủ.",
+      "B. Kiểm thử shadow (shadow testing).": "Sai! Kiểm thử shadow gửi cùng các yêu cầu đến mô hình mới và mô hình production hiện tại song song, nhưng phản hồi của mô hình mới không ảnh hưởng đến phản hồi thực tế. Kịch bản đề bài định tuyến trực tiếp lưu lượng production thật đến mô hình mới.",
+      "C. Kiểm thử back-to-back (back-to-back testing).": "Sai! Kiểm thử back-to-back so sánh đầu ra từ hai phiên bản hoặc hai cách triển khai với cùng (hoặc tương đương) đầu vào để phát hiện lỗi. Bản thân nó không bao hàm việc chuyển dần một tỷ lệ nhỏ lưu lượng production thật sang mô hình mới.",
+      "D. Kiểm thử khả năng cài đặt (installability testing).": "Sai! Kiểm thử khả năng cài đặt xác minh việc cài đặt, cấu hình và gỡ cài đặt thành công trên các môi trường được hỗ trợ."
+    },
+    "src": "55cd7da24342b2a0"
+  },
+  {
+    "id": "284",
+    "question": "Một mô hình phát hiện gian lận mới cần được đánh giá bằng các yêu cầu production thật trước khi được phép ảnh hưởng đến giao dịch của khách hàng. Mô hình production hiện tại vẫn quyết định phản hồi thực tế. Cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử shadow (shadow testing).",
+      "B. Kiểm thử canary (canary testing).",
+      "C. Kiểm thử rollback (rollback testing).",
+      "D. Kiểm thử khả năng cài đặt (installability testing)."
+    ],
+    "explaination": {
+      "A. Kiểm thử shadow (shadow testing).": "Đúng! Kiểm thử shadow chạy mô hình mới song song với mô hình production hiện tại, gửi cùng các yêu cầu đến cả hai mà không cho phép mô hình mới ảnh hưởng đến phản hồi thực tế. Điều này cho phép so sánh dựa trên dữ liệu vận hành thật trong khi giới hạn rủi ro triển khai.",
+      "B. Kiểm thử canary (canary testing).": "Sai! Kiểm thử canary cho phép một mô hình đã cập nhật xử lý một tập con nhỏ lưu lượng production thật. Trong kịch bản nêu trên, mô hình hiện tại phải tiếp tục quyết định phản hồi thực tế.",
+      "C. Kiểm thử rollback (rollback testing).": "Sai! Kiểm thử rollback xác minh khả năng khôi phục về trạng thái ổn định trước đó sau một lần triển khai thất bại hoặc bị suy giảm.",
+      "D. Kiểm thử khả năng cài đặt (installability testing).": "Sai! Kiểm thử khả năng cài đặt xác minh rằng hệ thống ML có thể được cài đặt, cấu hình và gỡ cài đặt trên các môi trường được hỗ trợ."
+    },
+    "src": "17a9999e8794e161"
+  },
+  {
+    "id": "285",
+    "question": "Những phát biểu nào phân biệt đúng giữa kiểm thử shadow và kiểm thử canary? (Chọn BA đáp án.)",
+    "options": [
+      "A. Kiểm thử shadow chạy mô hình mới song song với mô hình production hiện tại, sử dụng cùng các yêu cầu.",
+      "B. Trong kiểm thử shadow, phản hồi của mô hình mới không ảnh hưởng đến phản hồi thực tế.",
+      "C. Kiểm thử canary phát hành một mô hình đã cập nhật cho một tập con nhỏ lưu lượng production và theo dõi hành vi của nó.",
+      "D. Kiểm thử shadow và kiểm thử canary luôn định tuyến cùng một tỷ lệ người dùng đến mô hình mới.",
+      "E. Kiểm thử canary yêu cầu mô hình mới phải hoàn toàn tách biệt khỏi mọi yêu cầu production."
+    ],
+    "explaination": {
+      "A. Kiểm thử shadow chạy mô hình mới song song với mô hình production hiện tại, sử dụng cùng các yêu cầu.": "Đúng! Đặc trưng quyết định của kiểm thử shadow là cả hai mô hình cùng nhận các yêu cầu giống nhau theo thời gian thực, song song với nhau.",
+      "B. Trong kiểm thử shadow, phản hồi của mô hình mới không ảnh hưởng đến phản hồi thực tế.": "Đúng! Mô hình production hiện tại tiếp tục quyết định phản hồi thực tế, nhờ đó mô hình mới có thể được đánh giá mà không ảnh hưởng trực tiếp đến người dùng.",
+      "C. Kiểm thử canary phát hành một mô hình đã cập nhật cho một tập con nhỏ lưu lượng production và theo dõi hành vi của nó.": "Đúng! Kiểm thử canary giới hạn mức độ tiếp xúc ban đầu của một lần triển khai mới và sử dụng các chỉ số được theo dõi để phát hiện hồi quy trước khi mở rộng ra diện rộng hơn.",
+      "D. Kiểm thử shadow và kiểm thử canary luôn định tuyến cùng một tỷ lệ người dùng đến mô hình mới.": "Sai! Kiểm thử shadow sao chép yêu cầu đến mô hình mới mà không cho phép đầu ra của nó ảnh hưởng đến phản hồi thực tế. Kiểm thử canary định tuyến một tập con lưu lượng production thật đến phiên bản mới. Cách xử lý lưu lượng của hai loại này khác nhau.",
+      "E. Kiểm thử canary yêu cầu mô hình mới phải hoàn toàn tách biệt khỏi mọi yêu cầu production.": "Sai! Kiểm thử canary chính là đưa mô hình mới tiếp xúc với một tập con nhỏ lưu lượng production. Việc một mô hình nhận các yêu cầu được sao chép mà không ảnh hưởng đến phản hồi thực tế là đặc trưng của kiểm thử shadow."
+    },
+    "src": "691edc9c2cbcacb4"
+  },
+  {
+    "id": "286",
+    "question": "Một dịch vụ ML đã triển khai cung cấp API cho các ứng dụng bên ngoài. Nhóm muốn xác minh rằng dịch vụ xử lý đúng các yêu cầu hợp lệ và không hợp lệ, trả về đầu ra và thông báo lỗi phù hợp, và tích hợp đúng với các luồng dữ liệu đầu vào (upstream). Cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử API (API testing).",
+      "B. Kiểm thử chuyển đổi mô hình (model conversion testing).",
+      "C. Kiểm thử đa thiết bị (cross-device testing).",
+      "D. Kiểm thử rollback (rollback testing)."
+    ],
+    "explaination": {
+      "A. Kiểm thử API (API testing).": "Đúng! Syllabus nêu rằng kiểm thử API xác minh các giao diện được định nghĩa rõ ràng, tuân thủ tiêu chuẩn, đồng thời kiểm tra cách xử lý đầu vào và đầu ra, thông báo lỗi, cũng như luồng tích hợp với các hệ thống bên ngoài.",
+      "B. Kiểm thử chuyển đổi mô hình (model conversion testing).": "Sai! Kiểm thử chuyển đổi mô hình kiểm tra xem mô hình sau chuyển đổi có giữ được độ chính xác dự đoán, hành vi nhất quán và hiệu quả vận hành chấp nhận được hay không.",
+      "C. Kiểm thử đa thiết bị (cross-device testing).": "Sai! Kiểm thử đa thiết bị xác minh hoạt động đúng trên các mục tiêu triển khai được hỗ trợ, chẳng hạn thiết bị di động, thiết bị biên và máy chủ đám mây.",
+      "D. Kiểm thử rollback (rollback testing).": "Sai! Kiểm thử rollback xác minh khả năng khôi phục trạng thái ổn định trước đó của hệ thống sau một lần triển khai thất bại hoặc bị suy giảm."
+    },
+    "src": "c471c8fda6187f6a"
+  },
+  {
+    "id": "287",
+    "question": "Cách tiếp cận kiểm thử triển khai nào PHÙ HỢP NHẤT cho từng rủi ro sau đây? (Chọn BỐN đáp án.)",
+    "options": [
+      "A. Mô hình không thể cài đặt vì thiếu một phụ thuộc bắt buộc — kiểm thử khả năng cài đặt (installability testing).",
+      "B. Hệ thống không thể khôi phục phiên bản ổn định sau một lần triển khai thất bại — kiểm thử rollback (rollback testing).",
+      "C. Một mô hình đã chuyển đổi có độ trễ suy luận (inference latency) không chấp nhận được — kiểm thử chuyển đổi mô hình (model conversion testing).",
+      "D. Một mô hình mới phải được đánh giá trên các yêu cầu production thật mà không ảnh hưởng đến phản hồi thực tế — kiểm thử shadow (shadow testing).",
+      "E. Mô hình mới nên nhận một tỷ lệ nhỏ lưu lượng thật trước khi triển khai đầy đủ — kiểm thử rollback (rollback testing).",
+      "F. Mô hình hoạt động sai trên các thiết bị di động được hỗ trợ — kiểm thử tính đúng đắn của nhãn (label correctness testing)."
+    ],
+    "explaination": {
+      "A. Mô hình không thể cài đặt vì thiếu một phụ thuộc bắt buộc — kiểm thử khả năng cài đặt (installability testing).": "Đúng! Kiểm thử khả năng cài đặt kiểm tra các script cài đặt, phụ thuộc, khả năng tương thích framework, cấu hình, cũng như việc cài đặt và gỡ cài đặt thành công.",
+      "B. Hệ thống không thể khôi phục phiên bản ổn định sau một lần triển khai thất bại — kiểm thử rollback (rollback testing).": "Đúng! Kiểm thử rollback xác minh khả năng khôi phục về trạng thái ổn định và vận hành được trước đó sau một lần triển khai thất bại hoặc bị suy giảm.",
+      "C. Một mô hình đã chuyển đổi có độ trễ suy luận (inference latency) không chấp nhận được — kiểm thử chuyển đổi mô hình (model conversion testing).": "Đúng! Kiểm thử chuyển đổi mô hình kiểm tra xem việc chuyển đổi có giữ được hiệu quả vận hành, bao gồm tốc độ suy luận và mức sử dụng bộ nhớ, cũng như độ chính xác và hành vi chấp nhận được hay không.",
+      "D. Một mô hình mới phải được đánh giá trên các yêu cầu production thật mà không ảnh hưởng đến phản hồi thực tế — kiểm thử shadow (shadow testing).": "Đúng! Kiểm thử shadow gửi cùng các yêu cầu thật đến cả mô hình hiện tại và mô hình mới, đồng thời giữ cho đầu ra của mô hình mới không ảnh hưởng đến phản hồi thực tế.",
+      "E. Mô hình mới nên nhận một tỷ lệ nhỏ lưu lượng thật trước khi triển khai đầy đủ — kiểm thử rollback (rollback testing).": "Sai! Kịch bản này mô tả kiểm thử canary. Kiểm thử canary đưa một tập con nhỏ lưu lượng production đến mô hình mới và theo dõi hành vi của nó trước khi mở rộng việc triển khai.",
+      "F. Mô hình hoạt động sai trên các thiết bị di động được hỗ trợ — kiểm thử tính đúng đắn của nhãn (label correctness testing).": "Sai! Kiểm thử đa thiết bị là cách tiếp cận phù hợp để xác minh hành vi của mô hình trên các thiết bị được hỗ trợ. Kiểm thử tính đúng đắn của nhãn đánh giá độ chính xác và tính nhất quán của nhãn trong tập dữ liệu."
+    },
+    "src": "5a914fbe5e614448"
+  },
+  {
+    "id": "288",
+    "question": "Một mô hình ML mới đã được triển khai, nhưng nhóm lo ngại nó có thể không cải thiện so với mô hình production hiện tại. Nhóm muốn đánh giá mô hình mới bằng các yêu cầu vận hành thật trước khi quyết định có thay thế mô hình hiện tại hay không. Cách tiếp cận nào PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử shadow (shadow testing).",
+      "B. Kiểm thử ràng buộc tập dữ liệu (dataset constraint testing).",
+      "C. Kiểm thử tính đúng đắn của nhãn (label correctness testing).",
+      "D. Chỉ kiểm thử khả năng cài đặt (installability testing)."
+    ],
+    "explaination": {
+      "A. Kiểm thử shadow (shadow testing).": "Đúng! Syllabus xác định kiểm thử shadow là biện pháp giảm thiểu rủi ro mô hình được triển khai không mang lại cải thiện so với mô hình hiện tại. Nó cho phép so sánh mô hình mới với mô hình production hiện tại bằng các yêu cầu thật mà không ảnh hưởng đến phản hồi thực tế.",
+      "B. Kiểm thử ràng buộc tập dữ liệu (dataset constraint testing).": "Sai! Kiểm thử ràng buộc tập dữ liệu xác minh dữ liệu thoả mãn các quy tắc định trước, chẳng hạn kiểu dữ liệu hợp lệ, miền giá trị và tính duy nhất. Nó không trực tiếp so sánh mô hình đã triển khai với mô hình production hiện tại.",
+      "C. Kiểm thử tính đúng đắn của nhãn (label correctness testing).": "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra xem các nhãn có chính xác và nhất quán hay không. Nó không trực tiếp đánh giá việc mô hình mới đã triển khai có cải thiện so với mô hình hiện tại hay không.",
+      "D. Chỉ kiểm thử khả năng cài đặt (installability testing).": "Sai! Kiểm thử khả năng cài đặt kiểm tra xem mô hình có thể được cài đặt, cấu hình và gỡ cài đặt hay không. Việc cài đặt thành công không chứng minh được rằng mô hình mới tốt hơn mô hình hiện tại."
+    },
+    "src": "0bda005bca953108"
+  },
+  {
+    "id": "289",
+    "question": "Một nhóm triển khai hệ thống ML lên một môi trường đám mây mới. Các dự đoán của mô hình phần lớn không thay đổi, nhưng môi trường mới làm tăng mức sử dụng bộ nhớ và độ trễ suy luận. Những phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Kiểm thử triển khai cần xác minh rằng hệ thống hoạt động đúng và tin cậy trong môi trường mục tiêu.",
+      "B. Kiểm thử chuyển đổi mô hình có thể liên quan nếu mô hình đã được chuyển sang một định dạng dành cho môi trường mới.",
+      "C. Độ chính xác dự đoán là thuộc tính duy nhất cần kiểm tra trong quá trình triển khai.",
+      "D. Kiểm thử đa thiết bị không liên quan bất cứ khi nào hệ thống được triển khai lên môi trường đám mây.",
+      "E. Cài đặt thành công chứng minh rằng độ trễ suy luận và mức sử dụng bộ nhớ là chấp nhận được."
+    ],
+    "explaination": {
+      "A. Kiểm thử triển khai cần xác minh rằng hệ thống hoạt động đúng và tin cậy trong môi trường mục tiêu.": "Đúng! Kiểm thử triển khai đánh giá xem hệ thống ML có hoạt động đúng và tin cậy trong môi trường dự kiến hay không. Điều này bao gồm việc điều tra các vấn đề vận hành liên quan.",
+      "B. Kiểm thử chuyển đổi mô hình có thể liên quan nếu mô hình đã được chuyển sang một định dạng dành cho môi trường mới.": "Đúng! Nếu đã có chuyển đổi, kiểm thử chuyển đổi mô hình có thể đánh giá xem mô hình sau chuyển đổi có giữ được độ chính xác dự đoán, hành vi và hiệu quả chấp nhận được hay không, bao gồm tốc độ suy luận và mức sử dụng bộ nhớ.",
+      "C. Độ chính xác dự đoán là thuộc tính duy nhất cần kiểm tra trong quá trình triển khai.": "Sai! Chất lượng triển khai không chỉ gồm độ chính xác dự đoán. Các khía cạnh liên quan bao gồm khả năng tương thích, độ tin cậy, hiệu quả vận hành, giao diện và hành vi đúng trong môi trường mục tiêu.",
+      "D. Kiểm thử đa thiết bị không liên quan bất cứ khi nào hệ thống được triển khai lên môi trường đám mây.": "Sai! Kiểm thử đa thiết bị áp dụng cho dải mục tiêu triển khai dự kiến, bao gồm máy chủ đám mây. Nó có liên quan bất cứ khi nào hệ thống phải hoạt động trên nhiều loại mục tiêu được hỗ trợ.",
+      "E. Cài đặt thành công chứng minh rằng độ trễ suy luận và mức sử dụng bộ nhớ là chấp nhận được.": "Sai! Cài đặt thành công không đảm bảo hiệu năng chấp nhận được. Độ trễ và mức sử dụng bộ nhớ cần được đánh giá hiệu năng phù hợp."
+    },
+    "src": "ef5886f369398d47"
+  },
+  {
+    "id": "290",
+    "question": "Một nhà phát triển mô hình báo cáo rằng mô hình mới đạt độ chính xác cao hơn mô hình hiện tại trong quá trình huấn luyện. Trước khi thay thế mô hình production hiện tại, nhóm muốn có bằng chứng rằng mô hình mới có lợi trong điều kiện vận hành thực tế. Những phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Kiểm thử shadow có thể so sánh mô hình mới và mô hình hiện tại bằng các yêu cầu thật mà không ảnh hưởng đến phản hồi thực tế.",
+      "B. Kiểm thử canary có thể đưa một tập con nhỏ lưu lượng production đến mô hình mới trong khi theo dõi hành vi của nó.",
+      "C. Chỉ riêng độ chính xác khi huấn luyện cao hơn đã chứng minh rằng mô hình mới sẽ cải thiện kết quả production.",
+      "D. Chỉ riêng kiểm thử khả năng cài đặt đã xác lập rằng mô hình mới tốt hơn mô hình hiện tại.",
+      "E. Kiểm thử rollback xác định mô hình nào có độ chính xác dự đoán cao nhất."
+    ],
+    "explaination": {
+      "A. Kiểm thử shadow có thể so sánh mô hình mới và mô hình hiện tại bằng các yêu cầu thật mà không ảnh hưởng đến phản hồi thực tế.": "Đúng! Kiểm thử shadow cung cấp một cách có kiểm soát để so sánh mô hình mới với mô hình production hiện tại bằng các yêu cầu vận hành thật, đồng thời giữ nguyên phản hồi thực tế của mô hình hiện tại.",
+      "B. Kiểm thử canary có thể đưa một tập con nhỏ lưu lượng production đến mô hình mới trong khi theo dõi hành vi của nó.": "Đúng! Kiểm thử canary đánh giá mô hình mới trong điều kiện tiếp xúc production giới hạn và theo dõi các chỉ số trước khi triển khai đầy đủ.",
+      "C. Chỉ riêng độ chính xác khi huấn luyện cao hơn đã chứng minh rằng mô hình mới sẽ cải thiện kết quả production.": "Sai! Độ chính xác khi huấn luyện không xác lập hiệu năng production hay khả năng tổng quát hóa. Cần thêm bằng chứng từ đánh giá trên dữ liệu phù hợp và kiểm thử triển khai có kiểm soát.",
+      "D. Chỉ riêng kiểm thử khả năng cài đặt đã xác lập rằng mô hình mới tốt hơn mô hình hiện tại.": "Sai! Kiểm thử khả năng cài đặt xác minh việc cài đặt, cấu hình và gỡ cài đặt. Nó không xác lập hiệu năng dự đoán so sánh giữa các mô hình.",
+      "E. Kiểm thử rollback xác định mô hình nào có độ chính xác dự đoán cao nhất.": "Sai! Kiểm thử rollback xác minh khả năng khôi phục về trạng thái ổn định trước đó. Việc so sánh độ chính xác dự đoán đòi hỏi các kỹ thuật đánh giá hoặc so sánh mô hình phù hợp."
+    },
+    "src": "001098928ef9c1ba"
+  },
+  {
+    "id": "291",
+    "question": "Một yêu cầu phần mềm cho robot công nghiệp tự hành nêu:** \"Người vận hành phải có thể kích hoạt tắt khẩn cấp trong vòng 0.5 giây nếu robot vi phạm vùng an toàn của nó nhằm ngăn ngừa thương tích cho con người.\"** **Đặc tính chất lượng nào theo ISO/IEC 25059 mà yêu cầu này THỂ HIỆN TỐT NHẤT?**",
+    "options": [
+      "A. Khả năng điều khiển của người dùng (user controllability) thuộc Interaction Capability",
+      "B. Khả năng can thiệp (intervenability) thuộc Security",
+      "C. Khả năng thích ứng chức năng (functional adaptability) thuộc Functional Suitability",
+      "D. Tính minh bạch (transparency) thuộc Quality in Use"
+    ],
+    "explaination": {
+      "A. Khả năng điều khiển của người dùng (user controllability) thuộc Interaction Capability": "Sai! Mặc dù *User controllability* cũng liên quan đến sự can thiệp của con người, nó thuộc *Interaction Capability* và đề cập đến việc điều khiển vận hành chung hoặc ghi đè các hành động bình thường của hệ thống, chứ không phải can thiệp khẩn cấp nhằm ngăn ngừa nguy hại vật lý sắp xảy ra.",
+      "B. Khả năng can thiệp (intervenability) thuộc Security": "Đúng! **Intervenability** được phân loại thuộc *Security* và đề cập cụ thể đến việc người vận hành can thiệp kịp thời để **ngăn ngừa thương tích hoặc nguy hại** (ví dụ: tắt một robot vi phạm vùng an toàn vật lý để tránh thương tích cho con người).",
+      "C. Khả năng thích ứng chức năng (functional adaptability) thuộc Functional Suitability": "Sai! *Functional adaptability* liên quan đến việc hệ thống tự động cập nhật hành vi khi môi trường thay đổi, chứ không phải việc con người ghi đè khẩn cấp.",
+      "D. Tính minh bạch (transparency) thuộc Quality in Use": "Sai! * * *Transparency* liên quan đến việc truyền đạt thông tin về hệ thống AI (ví dụ: nguồn gốc dữ liệu, phiên bản mô hình) cho các bên liên quan."
+    },
+    "src": "d37bcafa25e2729f"
+  }
+]

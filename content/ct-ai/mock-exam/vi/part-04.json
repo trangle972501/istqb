@@ -1,0 +1,682 @@
+[
+  {
+    "id": "121",
+    "question": "Một hệ thống phần mềm thông thường tính phí vận chuyển bằng các quy tắc nghiệp vụ được định sẵn. Hệ thống này thể hiện đặc điểm nào?",
+    "options": [
+      "1. Nhận dạng mẫu",
+      "2. Suy luận thống kê",
+      "3. Xử lý dựa trên quy tắc tường minh",
+      "4. Tự học"
+    ],
+    "explaination": {
+      "1. Nhận dạng mẫu": "Sai! Nhận dạng mẫu là đặc trưng của các hệ thống AI/ML.",
+      "2. Suy luận thống kê": "Sai! Suy luận thống kê áp dụng cho các mô hình xác suất.",
+      "3. Xử lý dựa trên quy tắc tường minh": "Đúng! Các quy tắc nghiệp vụ được định sẵn và được phần mềm thực thi chính là xử lý dựa trên quy tắc tường minh.",
+      "4. Tự học": "Sai! Tự học áp dụng cho các hệ thống AI có khả năng cập nhật từ dữ liệu."
+    },
+    "src": "d12f77939d86a830"
+  },
+  {
+    "id": "122",
+    "question": "Một mô hình AI được huấn luyện bằng hàng nghìn email của khách hàng để phân loại thư thành “spam” hoặc “không phải spam”. Nguồn chính quyết định hành vi của mô hình là gì?",
+    "options": [
+      "1. Các câu lệnh if-then-else do lập trình viên tạo ra",
+      "2. Các mẫu học được từ dữ liệu huấn luyện",
+      "3. Logic nghiệp vụ được mã hóa cứng",
+      "4. Ca kiểm thử hồi quy"
+    ],
+    "explaination": {
+      "1. Các câu lệnh if-then-else do lập trình viên tạo ra": "Sai! Trong cách tiếp cận học máy, lập trình viên không viết các quy tắc spam thủ công.",
+      "2. Các mẫu học được từ dữ liệu huấn luyện": "Đúng! Mô hình học máy có được hành vi phân loại bằng cách trích xuất các mẫu thống kê từ tập dữ liệu email huấn luyện.",
+      "3. Logic nghiệp vụ được mã hóa cứng": "Sai! Đây là mô tả của lập trình thông thường.",
+      "4. Ca kiểm thử hồi quy": "Sai! Ca kiểm thử dùng để xác minh hành vi, chúng không tạo ra hành vi."
+    },
+    "src": "b401a3d26bd827b5"
+  },
+  {
+    "id": "123",
+    "question": "Phát biểu nào về hệ thống dựa trên AI là ĐÚNG?",
+    "options": [
+      "1. Chúng luôn cho ra kết quả giống hệt nhau với cùng đầu vào.",
+      "2. Chúng hoàn toàn dựa vào các quy tắc quyết định được viết tay.",
+      "3. Chúng thường sử dụng suy luận xác suất.",
+      "4. Chúng không thể được kiểm thử."
+    ],
+    "explaination": {
+      "1. Chúng luôn cho ra kết quả giống hệt nhau với cùng đầu vào.": "Sai! Một số mô hình AI có yếu tố ngẫu nhiên hoặc chấm điểm theo xác suất.",
+      "2. Chúng hoàn toàn dựa vào các quy tắc quyết định được viết tay.": "Sai! Chúng học từ dữ liệu.",
+      "3. Chúng thường sử dụng suy luận xác suất.": "Đúng! Các mô hình AI thường đánh giá đầu vào và gán xác suất cho các kết quả khác nhau.",
+      "4. Chúng không thể được kiểm thử.": "Sai! Chúng có thể và cần được kiểm thử bằng các phương pháp đảm bảo chất lượng AI chuyên biệt."
+    },
+    "src": "6ff985506df54b3e"
+  },
+  {
+    "id": "124",
+    "question": "Một tester nhận thấy rất khó hiểu được mô hình AI đã đi đến quyết định như thế nào. Đây là thách thức AI nào?",
+    "options": [
+      "1. Khả năng mở rộng",
+      "2. Khả năng giải thích",
+      "3. Khả năng bảo trì",
+      "4. Khả năng di chuyển"
+    ],
+    "explaination": {
+      "1. Khả năng mở rộng": "Sai! Liên quan đến khả năng xử lý khối lượng công việc ngày càng tăng.",
+      "2. Khả năng giải thích": "Đúng! Khó khăn trong việc truy vết hoặc diễn giải cách mô hình AI đưa ra một đầu ra cụ thể chính là thách thức cốt lõi của khả năng giải thích (vấn đề hộp đen).",
+      "3. Khả năng bảo trì": "Sai! Liên quan đến mức độ dễ sửa đổi mã nguồn.",
+      "4. Khả năng di chuyển": "Sai! Liên quan đến khả năng chạy trên nhiều môi trường khác nhau."
+    },
+    "src": "e73e1a953847ec47"
+  },
+  {
+    "id": "125",
+    "question": "Tại sao các hệ thống AI thường được mô tả là “hộp đen”?",
+    "options": [
+      "1. Mã nguồn của chúng bị mã hóa.",
+      "2. Kết quả đầu ra của chúng bị ẩn đối với người dùng.",
+      "3. Quá trình ra quyết định bên trong của chúng có thể khó hiểu.",
+      "4. Chúng chỉ có thể chạy trên phần cứng chuyên dụng."
+    ],
+    "explaination": {
+      "1. Mã nguồn của chúng bị mã hóa.": "Sai! Mã hóa không liên quan đến khái niệm hộp đen.",
+      "2. Kết quả đầu ra của chúng bị ẩn đối với người dùng.": "Sai! Kết quả đầu ra được trình bày cho người dùng.",
+      "3. Quá trình ra quyết định bên trong của chúng có thể khó hiểu.": "Đúng! Sự phức tạp của các trọng số bên trong và các phép biến đổi đặc trưng khiến đường suy luận trở nên không minh bạch (hộp đen).",
+      "4. Chúng chỉ có thể chạy trên phần cứng chuyên dụng.": "Sai! Không đúng; chúng có thể chạy trên CPU/GPU thông thường."
+    },
+    "src": "4da7baa60a003141"
+  },
+  {
+    "id": "126",
+    "question": "Đặc điểm nào gắn liền nhất với hệ thống thông thường?",
+    "options": [
+      "1. Khả năng thích ứng",
+      "2. Học từ kinh nghiệm",
+      "3. Hành vi xác định (deterministic)",
+      "4. Cải thiện mô hình liên tục"
+    ],
+    "explaination": {
+      "1. Khả năng thích ứng": "Sai! Đây là đặc điểm đặc trưng hơn của hệ thống AI.",
+      "2. Học từ kinh nghiệm": "Sai! Là đặc điểm của học máy.",
+      "3. Hành vi xác định (deterministic)": "Đúng! Hệ thống thông thường thực thi mã cố định theo cách xác định.",
+      "4. Cải thiện mô hình liên tục": "Sai! Cần quy trình huấn luyện lại và đường ống học máy."
+    },
+    "src": "94193410bf0dadaf"
+  },
+  {
+    "id": "127",
+    "question": "Một tổ chức muốn có hệ thống có thể cải thiện độ chính xác phát hiện gian lận khi có thêm giao dịch mới. Đặc điểm AI nào đáp ứng yêu cầu này?",
+    "options": [
+      "1. Tính minh bạch",
+      "2. Khả năng thích ứng",
+      "3. Tính xác định (determinism)",
+      "4. Quy tắc tĩnh"
+    ],
+    "explaination": {
+      "1. Tính minh bạch": "Sai! Tính minh bạch liên quan đến khả năng giải thích.",
+      "2. Khả năng thích ứng": "Đúng! Khả năng thích ứng cho phép hệ thống cập nhật kiến thức và cải thiện hiệu năng khi dữ liệu giao dịch mới xuất hiện.",
+      "3. Tính xác định (determinism)": "Sai! Tính xác định giữ hành vi cố định.",
+      "4. Quy tắc tĩnh": "Sai! Quy tắc tĩnh không thể thích ứng nếu không viết lại thủ công."
+    },
+    "src": "087fb004512ce1f7"
+  },
+  {
+    "id": "128",
+    "question": "Phát biểu nào mô tả đúng nhất hành vi xác định (deterministic)?",
+    "options": [
+      "1. Kết quả dựa trên xác suất.",
+      "2. Kết quả thay đổi mỗi lần hệ thống chạy.",
+      "3. Cùng một đầu vào luôn cho ra cùng một đầu ra.",
+      "4. Hệ thống liên tục học hỏi."
+    ],
+    "explaination": {
+      "1. Kết quả dựa trên xác suất.": "Sai! Mô tả các hệ thống xác suất.",
+      "2. Kết quả thay đổi mỗi lần hệ thống chạy.": "Sai! Mô tả hành vi không xác định.",
+      "3. Cùng một đầu vào luôn cho ra cùng một đầu ra.": "Đúng! Tính xác định đảm bảo đầu ra nhất quán, lặp lại được với mọi đầu vào.",
+      "4. Hệ thống liên tục học hỏi.": "Sai! Mô tả các hệ thống AI tự học."
+    },
+    "src": "ff741227f8241de3"
+  },
+  {
+    "id": "129",
+    "question": "Ứng dụng nào sau đây CÓ KHẢ NĂNG CAO là một hệ thống dựa trên AI?",
+    "options": [
+      "1. Máy tính thuế sử dụng mức thuế định sẵn",
+      "2. Ứng dụng chuyển đổi đơn vị",
+      "3. Hệ thống nhận diện khuôn mặt",
+      "4. Chương trình tính lãi suất"
+    ],
+    "explaination": {
+      "1. Máy tính thuế sử dụng mức thuế định sẵn": "Sai! Đây là chương trình thông thường dựa trên quy tắc.",
+      "2. Ứng dụng chuyển đổi đơn vị": "Sai! Đây là công thức toán học mang tính xác định.",
+      "3. Hệ thống nhận diện khuôn mặt": "Đúng! Sử dụng các mô hình học máy và thị giác máy tính để nhận diện đặc điểm khuôn mặt.",
+      "4. Chương trình tính lãi suất": "Sai! Sử dụng các công thức tài chính cố định."
+    },
+    "src": "639132a937978936"
+  },
+  {
+    "id": "130",
+    "question": "Loại AI nào bao gồm tất cả các hệ thống AI hiện đang được triển khai trong các ứng dụng thực tế?",
+    "options": [
+      "1. AI tổng quát (General AI)",
+      "2. Siêu AI (Super AI)",
+      "3. AI hẹp (Narrow AI)",
+      "4. Siêu trí tuệ nhân tạo (Artificial Superintelligence)"
+    ],
+    "explaination": {
+      "1. AI tổng quát (General AI)": "Sai! AI tổng quát (AGI) chưa tồn tại trong các triển khai thực tế.",
+      "2. Siêu AI (Super AI)": "Sai! Siêu AI là một phân loại giả định trong tương lai và hiện chưa được triển khai.",
+      "3. AI hẹp (Narrow AI)": "Đúng! Tất cả các hệ thống AI được triển khai trong thực tế hiện nay đều thuộc AI hẹp (Narrow AI, hay Weak AI), vì chúng được thiết kế để thực hiện các tác vụ cụ thể, có giới hạn.",
+      "4. Siêu trí tuệ nhân tạo (Artificial Superintelligence)": "Sai! Siêu trí tuệ nhân tạo (ASI) mang tính lý thuyết và vượt xa công nghệ hiện tại."
+    },
+    "src": "3519e9a67fa43c19"
+  },
+  {
+    "id": "131",
+    "question": "Điều gì phân biệt AI tổng quát (General AI) với AI hẹp (Narrow AI)?",
+    "options": [
+      "1. Cần nhiều dữ liệu huấn luyện hơn.",
+      "2. Chỉ có thể thực hiện một tác vụ.",
+      "3. Có thể áp dụng kiến thức trên nhiều lĩnh vực mà không cần huấn luyện lại riêng cho từng tác vụ.",
+      "4. Luôn có kết nối internet."
+    ],
+    "explaination": {
+      "1. Cần nhiều dữ liệu huấn luyện hơn.": "Sai! Khối lượng dữ liệu huấn luyện không định nghĩa sự khác biệt về kiến trúc của AI tổng quát.",
+      "2. Chỉ có thể thực hiện một tác vụ.": "Sai! Thực hiện một tác vụ đơn lẻ hoặc chuyên biệt là đặc trưng của AI hẹp.",
+      "3. Có thể áp dụng kiến thức trên nhiều lĩnh vực mà không cần huấn luyện lại riêng cho từng tác vụ.": "Đúng! AI tổng quát (AGI) có khả năng khái quát hóa giống con người, áp dụng hiểu biết và học tập trên nhiều lĩnh vực khác nhau mà không cần huấn luyện riêng cho từng tác vụ mới.",
+      "4. Luôn có kết nối internet.": "Sai! Kết nối internet không liên quan đến cách phân loại trí tuệ của AI."
+    },
+    "src": "3501e04ff36c39ab"
+  },
+  {
+    "id": "132",
+    "question": "Phát biểu nào về AI tiên phong (Frontier AI) là đúng?",
+    "options": [
+      "1. Đây là một dạng của Siêu AI.",
+      "2. Nó vượt qua trí tuệ con người.",
+      "3. Đây là dạng tiên tiến nhất của AI hẹp.",
+      "4. Nó sở hữu trí tuệ tổng quát."
+    ],
+    "explaination": {
+      "1. Đây là một dạng của Siêu AI.": "Sai! Frontier AI đề cập đến các mô hình nền tảng có năng lực cao, vẫn được xếp vào AI hẹp.",
+      "2. Nó vượt qua trí tuệ con người.": "Sai! Chúng vượt trội ở các tác vụ cụ thể nhưng không có trí tuệ siêu việt trên mọi lĩnh vực.",
+      "3. Đây là dạng tiên tiến nhất của AI hẹp.": "Đúng! Frontier AI đại diện cho các mô hình nền tảng hiện đại nhất, có tính linh hoạt cao và vẫn nằm trong phạm vi rộng hơn của AI hẹp.",
+      "4. Nó sở hữu trí tuệ tổng quát.": "Sai! Chúng không sở hữu trí tuệ tổng quát thực sự (AGI)."
+    },
+    "src": "fe5a130f168340d9"
+  },
+  {
+    "id": "133",
+    "question": "Theo đề cương (syllabus), phát biểu nào về AI tổng quát là đúng?",
+    "options": [
+      "1. Đã có một số hệ thống AI tổng quát được triển khai.",
+      "2. AI tổng quát đồng nghĩa với AI tiên phong.",
+      "3. Hiện chưa có hệ thống AI nào sở hữu trí tuệ tổng quát.",
+      "4. AI tổng quát vượt qua trí tuệ con người."
+    ],
+    "explaination": {
+      "1. Đã có một số hệ thống AI tổng quát được triển khai.": "Sai! Chưa có hệ thống AGI nào được triển khai.",
+      "2. AI tổng quát đồng nghĩa với AI tiên phong.": "Sai! Frontier AI đề cập đến các mô hình nền tảng tiên tiến (vẫn là AI hẹp), trong khi AI tổng quát là khái niệm giả định.",
+      "3. Hiện chưa có hệ thống AI nào sở hữu trí tuệ tổng quát.": "Đúng! Theo các đề cương kiểm thử và chứng nhận AI tiêu chuẩn, trí tuệ tổng quát thực sự (AGI) vẫn chưa đạt được.",
+      "4. AI tổng quát vượt qua trí tuệ con người.": "Sai! Vượt qua trí tuệ con người trên mọi lĩnh vực là mô tả của Siêu AI, còn AGI có tính linh hoạt ngang mức con người."
+    },
+    "src": "710b174187d42903"
+  },
+  {
+    "id": "134",
+    "question": "“Điểm kỳ dị công nghệ” (technological singularity) có nghĩa là gì?",
+    "options": [
+      "1. Thời điểm AI mất kết nối internet.",
+      "2. Quá trình chuyển đổi từ AI hẹp sang AI tổng quát.",
+      "3. Quá trình chuyển đổi từ AI tổng quát sang Siêu AI.",
+      "4. Việc học sâu thay thế học máy."
+    ],
+    "explaination": {
+      "1. Thời điểm AI mất kết nối internet.": "Sai! Không liên quan đến kết nối.",
+      "2. Quá trình chuyển đổi từ AI hẹp sang AI tổng quát.": "Sai! Mô tả việc đạt được AGI.",
+      "3. Quá trình chuyển đổi từ AI tổng quát sang Siêu AI.": "Đúng! Điểm kỳ dị công nghệ (hay sự bùng nổ trí tuệ) là thời điểm giả định mà các hệ thống Siêu AI tự cải thiện đệ quy, vượt trội trí tuệ con người một cách nhanh chóng và không kiểm soát được.",
+      "4. Việc học sâu thay thế học máy.": "Sai! Không liên quan đến sự thay đổi thuật toán."
+    },
+    "src": "1716871ca8273e1d"
+  },
+  {
+    "id": "135",
+    "question": "Loại AI nào được đặc trưng bởi khả năng tự cải thiện liên tục mà không cần sự can thiệp của con người?",
+    "options": [
+      "1. AI hẹp",
+      "2. AI tiên phong",
+      "3. AI tổng quát",
+      "4. Siêu AI"
+    ],
+    "explaination": {
+      "1. AI hẹp": "Sai! AI hẹp cần con người huấn luyện lại, chọn lọc dữ liệu và can thiệp.",
+      "2. AI tiên phong": "Sai! Frontier AI cần cập nhật và tinh chỉnh do con người thực hiện.",
+      "3. AI tổng quát": "Sai! Dù AGI có thể học, khái niệm tự cải thiện đệ quy vượt ngoài giới hạn con người là đặc trưng của Siêu AI.",
+      "4. Siêu AI": "Đúng! Siêu AI (Artificial Superintelligence) được giả định sở hữu khả năng tự cải thiện đệ quy, tự phát triển vượt ngoài tầm kiểm soát của con người."
+    },
+    "src": "8784579316a39675"
+  },
+  {
+    "id": "136",
+    "question": "Phương pháp học máy nào sử dụng dữ liệu có nhãn để huấn luyện?",
+    "options": [
+      "1. Học tăng cường",
+      "2. Học không giám sát",
+      "3. Học có giám sát",
+      "4. Học mờ (Fuzzy Learning)"
+    ],
+    "explaination": {
+      "1. Học tăng cường": "Sai! Học tăng cường dựa trên phần thưởng và hình phạt từ môi trường, không dựa trên tập dữ liệu có nhãn.",
+      "2. Học không giám sát": "Sai! Học không giám sát làm việc với dữ liệu không có nhãn để khám phá các mẫu hoặc cụm ẩn.",
+      "3. Học có giám sát": "Đúng! Học có giám sát huấn luyện thuật toán bằng cách ghép các đặc trưng đầu vào với nhãn mục tiêu chính xác (ground truth).",
+      "4. Học mờ (Fuzzy Learning)": "Sai! Không phải là một paradigm huấn luyện học máy cốt lõi phổ biến."
+    },
+    "src": "04cfbd168397eb58"
+  },
+  {
+    "id": "137",
+    "question": "Một mô hình học máy nhóm khách hàng thành các phân khúc tương tự nhau mà không có nhãn định sẵn. Phương pháp học nào đang được sử dụng?",
+    "options": [
+      "1. Học có giám sát",
+      "2. Học tăng cường",
+      "3. Học sâu",
+      "4. Học không giám sát"
+    ],
+    "explaination": {
+      "1. Học có giám sát": "Sai! Cần có nhãn sẵn để huấn luyện.",
+      "2. Học tăng cường": "Sai! Dựa trên thử-sai thông qua tương tác với môi trường.",
+      "3. Học sâu": "Sai! Học sâu có thể là học có giám sát, không giám sát hoặc tăng cường; việc nhóm dữ liệu không có nhãn mô tả học không giám sát.",
+      "4. Học không giám sát": "Đúng! Các thuật toán phân cụm nhóm dữ liệu không có nhãn dựa trên những điểm tương đồng tiềm ẩn."
+    },
+    "src": "663377730f83b214"
+  },
+  {
+    "id": "138",
+    "question": "Paradigm học nào sử dụng phần thưởng và hình phạt để cải thiện hành vi?",
+    "options": [
+      "1. Học có giám sát",
+      "2. Học tăng cường",
+      "3. Học không giám sát",
+      "4. Học Bayes"
+    ],
+    "explaination": {
+      "1. Học có giám sát": "Sai! Phương pháp này sử dụng nhãn mục tiêu rõ ràng.",
+      "2. Học tăng cường": "Đúng! Tác nhân học cách đưa ra quyết định bằng cách nhận phần thưởng hoặc hình phạt dựa trên hành động của mình trong môi trường.",
+      "3. Học không giám sát": "Sai! Phương pháp này tìm kiếm cấu trúc trong dữ liệu không có nhãn.",
+      "4. Học Bayes": "Sai! Phương pháp này dựa trên xác suất và định lý Bayes."
+    },
+    "src": "83b49f853a72d4ae"
+  },
+  {
+    "id": "139",
+    "question": "Kiến trúc mạng nơ-ron nào phù hợp nhất cho nhận dạng hình ảnh?",
+    "options": [
+      "1. Transformer",
+      "2. RNN",
+      "3. CNN",
+      "4. SVM"
+    ],
+    "explaination": {
+      "1. Transformer": "Sai! Transformer chủ yếu được thiết kế cho dữ liệu tuần tự như văn bản (dù đã có vision transformer, CNN vẫn là nền tảng cổ điển).",
+      "2. RNN": "Sai! RNN được thiết kế cho dữ liệu tuần tự như chuỗi thời gian hoặc văn bản.",
+      "3. CNN": "Đúng! Mạng nơ-ron tích chập (CNN) được cấu trúc đặc biệt với các bộ lọc không gian, tối ưu cho việc xử lý dữ liệu dạng lưới như hình ảnh.",
+      "4. SVM": "Sai! Máy vectơ hỗ trợ (SVM) là bộ phân loại học máy truyền thống, không phải kiến trúc mạng nơ-ron."
+    },
+    "src": "a42c2d17c21911c2"
+  },
+  {
+    "id": "140",
+    "question": "Mối quan hệ giữa AI, ML và DL là gì?",
+    "options": [
+      "1. DL chứa ML, và ML chứa AI",
+      "2. AI chứa DL, và DL chứa ML",
+      "3. AI chứa ML, và ML chứa DL",
+      "4. ML chứa AI, và AI chứa DL"
+    ],
+    "explaination": {
+      "1. DL chứa ML, và ML chứa AI": "Sai! Chiều bao hàm bị đảo ngược.",
+      "2. AI chứa DL, và DL chứa ML": "Sai! Học sâu là một tập con chuyên biệt của học máy.",
+      "3. AI chứa ML, và ML chứa DL": "Đúng! Trí tuệ nhân tạo là lĩnh vực bao trùm, học máy là tập con của AI, còn học sâu là tập con chuyên biệt của học máy sử dụng mạng nơ-ron nhiều lớp.",
+      "4. ML chứa AI, và AI chứa DL": "Sai! AI bao hàm ML, không phải ngược lại."
+    },
+    "src": "815f1466a6d0ec3c"
+  },
+  {
+    "id": "141",
+    "question": "Công nghệ nào là nền tảng chính của các mô hình ngôn ngữ lớn (LLM) hiện đại?",
+    "options": [
+      "1. Random Forest",
+      "2. Mô hình Bayes",
+      "3. Cây quyết định",
+      "4. Transformer"
+    ],
+    "explaination": {
+      "1. Random Forest": "Sai! Đây là phương pháp tập hợp dựa trên cây, không phải nền tảng của LLM hiện đại.",
+      "2. Mô hình Bayes": "Sai! Đây là các mô hình thống kê dùng để ước lượng xác suất.",
+      "3. Cây quyết định": "Sai! Đây là mô hình cổ điển cho dữ liệu dạng bảng.",
+      "4. Transformer": "Đúng! Kiến trúc Transformer (sử dụng cơ chế tự chú ý - self-attention) là nền tảng cốt lõi của các mô hình ngôn ngữ lớn hiện đại như GPT."
+    },
+    "src": "ec01cb31419dc94d"
+  },
+  {
+    "id": "142",
+    "question": "Công nghệ AI nào chủ yếu liên quan đến phân tích cảm xúc và dịch máy?",
+    "options": [
+      "1. NLP",
+      "2. Thị giác máy tính",
+      "3. Logic mờ",
+      "4. Random Forest"
+    ],
+    "explaination": {
+      "1. NLP": "Đúng! Xử lý ngôn ngữ tự nhiên (NLP) xử lý văn bản và giọng nói, bao gồm các tác vụ như phân tích cảm xúc và dịch máy.",
+      "2. Thị giác máy tính": "Sai! Lĩnh vực này xử lý hình ảnh và video.",
+      "3. Logic mờ": "Sai! Logic mờ xử lý suy luận với mức độ đúng thay vì chỉ đúng/sai tuyệt đối.",
+      "4. Random Forest": "Sai! Đây là một thuật toán học máy, không phải lĩnh vực công nghệ cốt lõi như NLP."
+    },
+    "src": "7fd51cedd3e74588"
+  },
+  {
+    "id": "143",
+    "question": "Đặc điểm chính của AI tác tử (Agentic AI) là gì?",
+    "options": [
+      "1. Chỉ phân loại dữ liệu.",
+      "2. Chỉ sinh văn bản.",
+      "3. Lập kế hoạch, suy luận và hành động tự chủ để đạt mục tiêu.",
+      "4. Thay thế học tăng cường."
+    ],
+    "explaination": {
+      "1. Chỉ phân loại dữ liệu.": "Sai! Quá hẹp; các hệ thống agentic thực hiện các quy trình làm việc phức tạp.",
+      "2. Chỉ sinh văn bản.": "Sai! Chúng vượt xa việc sinh văn bản đơn giản.",
+      "3. Lập kế hoạch, suy luận và hành động tự chủ để đạt mục tiêu.": "Đúng! Hệ thống AI agentic có khả năng tự chủ suy luận, chia nhỏ kế hoạch nhiều bước, sử dụng công cụ và thực thi hành động nhằm đạt mục tiêu cụ thể.",
+      "4. Thay thế học tăng cường.": "Sai! Các hệ thống agentic thường tận dụng hoặc xây dựng trên các nguyên lý học tăng cường."
+    },
+    "src": "4556e9615e6f2107"
+  },
+  {
+    "id": "144",
+    "question": "Công nghệ nào sử dụng hai mạng nơ-ron cạnh tranh với nhau để sinh dữ liệu tổng hợp chân thực?",
+    "options": [
+      "1. Transformer",
+      "2. Mô hình khuếch tán (Diffusion Model)",
+      "3. GAN",
+      "4. Random Forest"
+    ],
+    "explaination": {
+      "1. Transformer": "Sai! Transformer sử dụng cơ chế chú ý để mô hình hóa chuỗi.",
+      "2. Mô hình khuếch tán (Diffusion Model)": "Sai! Mô hình này sinh dữ liệu bằng cách loại bỏ nhiễu lặp đi lặp lại.",
+      "3. GAN": "Đúng! Mạng đối sinh (GAN) gồm một mạng sinh (generator) và một mạng phân biệt (discriminator) cạnh tranh với nhau để tạo ra dữ liệu tổng hợp chân thực.",
+      "4. Random Forest": "Sai! Đây là phương pháp tập hợp dựa trên cây."
+    },
+    "src": "52e5c7e360b3e760"
+  },
+  {
+    "id": "145",
+    "question": "Mô hình khuếch tán (diffusion model) tạo ra nội dung chất lượng cao bằng cách nào?",
+    "options": [
+      "1. Áp dụng thuật toán phân cụm",
+      "2. Thêm nhiễu vào dữ liệu rồi loại bỏ nhiễu",
+      "3. Sử dụng suy luận dựa trên quy tắc",
+      "4. Sử dụng học tăng cường"
+    ],
+    "explaination": {
+      "1. Áp dụng thuật toán phân cụm": "Sai! Phân cụm dùng để nhóm dữ liệu không giám sát.",
+      "2. Thêm nhiễu vào dữ liệu rồi loại bỏ nhiễu": "Đúng! Mô hình khuếch tán học cách khử nhiễu lặp đi lặp lại, biến nhiễu Gauss ngẫu nhiên thành hình ảnh hoặc nội dung có cấu trúc, chất lượng cao.",
+      "3. Sử dụng suy luận dựa trên quy tắc": "Sai! Đây là các mô hình sinh học sâu mang tính xác suất.",
+      "4. Sử dụng học tăng cường": "Sai! Chúng được huấn luyện thông qua quá trình khuếch tán, dù RLHF có thể được áp dụng sau đó."
+    },
+    "src": "1bd8d380bbeb85f5"
+  },
+  {
+    "id": "146",
+    "question": "Cơ chế nào là trung tâm của các mô hình Transformer?",
+    "options": [
+      "1. Phân cụm",
+      "2. Tăng cường gradient (Gradient Boosting)",
+      "3. Cơ chế tự chú ý (Self-Attention)",
+      "4. Quy tắc quyết định"
+    ],
+    "explaination": {
+      "1. Phân cụm": "Sai! Là phương pháp phân vùng không giám sát.",
+      "2. Tăng cường gradient (Gradient Boosting)": "Sai! Là phương pháp tập hợp dựa trên cây.",
+      "3. Cơ chế tự chú ý (Self-Attention)": "Đúng! Cơ chế tự chú ý cho phép mô hình Transformer đánh giá mức độ quan trọng của các từ/token khác nhau trong một chuỗi, bất kể khoảng cách vị trí giữa chúng.",
+      "4. Quy tắc quyết định": "Sai! Hệ thống dựa trên quy tắc là hệ thống thông thường."
+    },
+    "src": "5b853f8be54b8e0d"
+  },
+  {
+    "id": "147",
+    "question": "Phát biểu nào về AI tạo sinh (Generative AI) là ĐÚNG?",
+    "options": [
+      "1. Chỉ giới hạn ở các tác vụ phân loại.",
+      "2. Có thể tạo nội dung mới như văn bản, hình ảnh và âm thanh.",
+      "3. Chỉ hoạt động với dữ liệu có cấu trúc.",
+      "4. Hoàn toàn dựa trên học tăng cường."
+    ],
+    "explaination": {
+      "1. Chỉ giới hạn ở các tác vụ phân loại.": "Sai! Phân loại là AI dự đoán; GenAI tạo ra đầu ra mới.",
+      "2. Có thể tạo nội dung mới như văn bản, hình ảnh và âm thanh.": "Đúng! Các mô hình AI tạo sinh được thiết kế để tổng hợp nội dung hoàn toàn mới ở nhiều dạng thức như văn bản, hình ảnh, video và âm thanh.",
+      "3. Chỉ hoạt động với dữ liệu có cấu trúc.": "Sai! Chúng chủ yếu xử lý dữ liệu phi cấu trúc (văn bản, điểm ảnh, dạng sóng âm thanh).",
+      "4. Hoàn toàn dựa trên học tăng cường.": "Sai! Chúng chủ yếu được huấn luyện bằng học tự giám sát trước, sau đó tinh chỉnh."
+    },
+    "src": "b631b7b40b322a2b"
+  },
+  {
+    "id": "148",
+    "question": "Mô hình nền tảng (foundation model) thường được sử dụng để làm gì?",
+    "options": [
+      "1. Được triển khai trực tiếp mà không cần chỉnh sửa.",
+      "2. Được tinh chỉnh cho các ứng dụng cụ thể.",
+      "3. Thay thế tất cả các mô hình học máy.",
+      "4. Chỉ hỗ trợ sinh hình ảnh."
+    ],
+    "explaination": {
+      "1. Được triển khai trực tiếp mà không cần chỉnh sửa.": "Sai! Dù việc dùng trực tiếp qua prompt (zero-shot) khá phổ biến, chúng thường được điều chỉnh hoặc tinh chỉnh thêm.",
+      "2. Được tinh chỉnh cho các ứng dụng cụ thể.": "Đúng! Mô hình nền tảng là các mô hình cơ sở được huấn luyện sẵn trên quy mô lớn, sau đó được tinh chỉnh hoặc điều chỉnh cho các tác vụ đặc thù ở giai đoạn sau.",
+      "3. Thay thế tất cả các mô hình học máy.": "Sai! Chúng không thể thay thế mọi mô hình học máy chuyên biệt.",
+      "4. Chỉ hỗ trợ sinh hình ảnh.": "Sai! Chúng hỗ trợ văn bản, đầu vào đa phương thức, mã nguồn và nhiều loại khác."
+    },
+    "src": "8fd5f730f6f14a42"
+  },
+  {
+    "id": "149",
+    "question": "Mối lo ngại nào liên quan trực tiếp đến tác động môi trường của GenAI?",
+    "options": [
+      "1. Quá khớp (overfitting)",
+      "2. Gán nhãn dữ liệu",
+      "3. Dấu chân carbon",
+      "4. Lỗi phân cụm"
+    ],
+    "explaination": {
+      "1. Quá khớp (overfitting)": "Sai! Đây là vấn đề về khả năng tổng quát hóa của mô hình, không phải vấn đề môi trường.",
+      "2. Gán nhãn dữ liệu": "Sai! Đây là mối quan tâm về chi phí và công sức chuẩn bị dữ liệu.",
+      "3. Dấu chân carbon": "Đúng! Việc huấn luyện và vận hành các mô hình nền tảng AI tạo sinh quy mô lớn tiêu tốn lượng điện năng khổng lồ, tạo ra dấu chân carbon đáng kể.",
+      "4. Lỗi phân cụm": "Sai! Đây là vấn đề về chỉ số đánh giá của học không giám sát."
+    },
+    "src": "2e61c51546754336"
+  },
+  {
+    "id": "150",
+    "question": "Một mô hình có thể xử lý văn bản, hình ảnh và âm thanh như cả đầu vào và đầu ra. Theo đề cương, mô hình này được mô tả đúng nhất là:",
+    "options": [
+      "1. Có giám sát",
+      "2. Đa phương thức (Multimodal)",
+      "3. Dựa trên quy tắc",
+      "4. Bayes"
+    ],
+    "explaination": {
+      "1. Có giám sát": "Sai! Đề cập đến phương pháp huấn luyện có nhãn.",
+      "2. Đa phương thức (Multimodal)": "Đúng! Mô hình AI đa phương thức có khả năng xử lý, tích hợp và sinh ra nhiều loại dữ liệu hoặc phương thức khác nhau (văn bản, hình ảnh, âm thanh).",
+      "3. Dựa trên quy tắc": "Sai! Là logic lập trình truyền thống.",
+      "4. Bayes": "Sai! Là mô hình toán học xác suất."
+    },
+    "src": "095353bc57b0e49b"
+  },
+  {
+    "id": "151",
+    "question": "Đặc điểm phần cứng nào đặc biệt có lợi cho việc huấn luyện mô hình học máy?",
+    "options": [
+      "1. Chỉ tốc độ xung nhịp cao",
+      "2. Xử lý song song quy mô lớn",
+      "3. Lưu trữ cơ học",
+      "4. Thực thi trên một nhân"
+    ],
+    "explaination": {
+      "1. Chỉ tốc độ xung nhịp cao": "Sai! Tốc độ xung nhịp của một nhân ít quan trọng hơn khả năng song song đối với các phép toán ma trận.",
+      "2. Xử lý song song quy mô lớn": "Đúng! Huấn luyện mạng nơ-ron bao gồm rất nhiều phép nhân ma trận, được tăng tốc hiệu quả nhờ kiến trúc xử lý song song quy mô lớn (như GPU/TPU).",
+      "3. Lưu trữ cơ học": "Sai! Là điểm nghẽn chậm; huấn luyện hiện đại cần SSD/RAM tốc độ cao.",
+      "4. Thực thi trên một nhân": "Sai! Kém hiệu quả đối với khối lượng công việc học sâu."
+    },
+    "src": "792ee73d926f4ecf"
+  },
+  {
+    "id": "152",
+    "question": "Tại sao GPU thường vượt trội hơn CPU trong các ứng dụng học máy?",
+    "options": [
+      "1. GPU sử dụng ít bộ nhớ hơn",
+      "2. GPU có tốc độ xung nhịp cao hơn",
+      "3. GPU chứa hàng nghìn nhân được tối ưu cho xử lý song song",
+      "4. GPU chỉ hỗ trợ số học độ chính xác thấp"
+    ],
+    "explaination": {
+      "1. GPU sử dụng ít bộ nhớ hơn": "Sai! GPU thường quản lý các nhóm VRAM lớn.",
+      "2. GPU có tốc độ xung nhịp cao hơn": "Sai! CPU thường có tốc độ xung nhịp trên mỗi nhân cao hơn.",
+      "3. GPU chứa hàng nghìn nhân được tối ưu cho xử lý song song": "Đúng! GPU có hàng nghìn nhân nhỏ hơn, được thiết kế để thực thi đồng thời các phép toán tensor và ma trận song song.",
+      "4. GPU chỉ hỗ trợ số học độ chính xác thấp": "Sai! GPU cũng hỗ trợ số học độ chính xác cao (số thực dấu phẩy động)."
+    },
+    "src": "831b3c93429164a4"
+  },
+  {
+    "id": "153",
+    "question": "Mục đích chính của lượng tử hóa (quantization) trong phần cứng học máy là gì?",
+    "options": [
+      "1. Tăng độ phức tạp của mô hình",
+      "2. Cải thiện bảo mật mạng",
+      "3. Giảm độ chính xác tính toán để tăng hiệu quả",
+      "4. Tăng kích thước tập dữ liệu huấn luyện"
+    ],
+    "explaination": {
+      "1. Tăng độ phức tạp của mô hình": "Sai! Lượng tử hóa làm giảm dung lượng của mô hình.",
+      "2. Cải thiện bảo mật mạng": "Sai! Đây không phải cơ chế bảo mật.",
+      "3. Giảm độ chính xác tính toán để tăng hiệu quả": "Đúng! Lượng tử hóa chuyển trọng số từ độ chính xác cao (ví dụ FP32) sang độ chính xác thấp hơn (ví dụ INT8/INT4), giảm yêu cầu băng thông bộ nhớ và tăng tốc độ suy luận.",
+      "4. Tăng kích thước tập dữ liệu huấn luyện": "Sai! Không liên quan đến khối lượng dữ liệu."
+    },
+    "src": "db562f276f4f50f2"
+  },
+  {
+    "id": "154",
+    "question": "Theo đề cương, phần cứng AI chuyên dụng như ASIC đặc biệt phù hợp với:",
+    "options": [
+      "1. Xử lý bảng tính",
+      "2. Điện toán biên (edge computing)",
+      "3. Chuẩn hóa cơ sở dữ liệu",
+      "4. Kiểm thử phần mềm thủ công"
+    ],
+    "explaination": {
+      "1. Xử lý bảng tính": "Sai! Được xử lý bởi các CPU đa dụng thông thường.",
+      "2. Điện toán biên (edge computing)": "Đúng! Các mạch tích hợp chuyên dụng (ASIC) và đơn vị xử lý nơ-ron chuyên biệt mang lại hiệu suất năng lượng cao, đáp ứng yêu cầu triển khai mô hình AI trên thiết bị biên.",
+      "3. Chuẩn hóa cơ sở dữ liệu": "Sai! Là tác vụ của cơ sở dữ liệu quan hệ.",
+      "4. Kiểm thử phần mềm thủ công": "Sai! Được thực hiện bởi con người."
+    },
+    "src": "49f3cc0bb30d7d93"
+  },
+  {
+    "id": "155",
+    "question": "Phát biểu nào về huấn luyện và suy luận (inference) là ĐÚNG?",
+    "options": [
+      "1. Chúng luôn yêu cầu phần cứng giống nhau.",
+      "2. Suy luận thường cần nhiều sức tính toán hơn huấn luyện.",
+      "3. Huấn luyện có thể thực hiện trên đám mây, trong khi suy luận có thể chạy trên thiết bị cấu hình thấp hơn.",
+      "4. Suy luận chỉ có thể thực hiện trên GPU."
+    ],
+    "explaination": {
+      "1. Chúng luôn yêu cầu phần cứng giống nhau.": "Sai! Huấn luyện cần cụm máy chủ mạnh, trong khi suy luận có thể chạy trên điện thoại thông minh.",
+      "2. Suy luận thường cần nhiều sức tính toán hơn huấn luyện.": "Sai! Huấn luyện tốn kém tính toán hơn nhiều.",
+      "3. Huấn luyện có thể thực hiện trên đám mây, trong khi suy luận có thể chạy trên thiết bị cấu hình thấp hơn.": "Đúng! Huấn luyện đòi hỏi tài nguyên tính toán lớn, thường được đặt trên đám mây, trong khi suy luận thường có thể được tối ưu để chạy trên phần cứng nhẹ hơn hoặc thiết bị biên.",
+      "4. Suy luận chỉ có thể thực hiện trên GPU.": "Sai!"
+    },
+    "src": "4ca987c515a20021"
+  },
+  {
+    "id": "156",
+    "question": "Điều gì phân biệt bộ xử lý neuromorphic với bộ xử lý truyền thống?",
+    "options": [
+      "1. Chúng sử dụng tần số xung nhịp cao hơn.",
+      "2. Chúng dựa trên kiến trúc lấy cảm hứng từ não bộ thay vì kiến trúc von Neumann truyền thống.",
+      "3. Chúng chỉ hỗ trợ xử lý hình ảnh.",
+      "4. Chúng không thể sử dụng cho các ứng dụng AI."
+    ],
+    "explaination": {
+      "1. Chúng sử dụng tần số xung nhịp cao hơn.": "Sai! Tốc độ xung nhịp không phải đặc điểm định nghĩa của chúng.",
+      "2. Chúng dựa trên kiến trúc lấy cảm hứng từ não bộ thay vì kiến trúc von Neumann truyền thống.": "Đúng! Chip neuromorphic mô phỏng não sinh học (mạng nơ-ron xung) để xử lý thông tin không đồng bộ và hiệu quả, khác với kiến trúc von Neumann tiêu chuẩn.",
+      "3. Chúng chỉ hỗ trợ xử lý hình ảnh.": "Sai! Chúng xử lý được các phép tính mạng nơ-ron nói chung.",
+      "4. Chúng không thể sử dụng cho các ứng dụng AI.": "Sai!"
+    },
+    "src": "2a71c848eda05770"
+  },
+  {
+    "id": "157",
+    "question": "Lợi thế phổ biến khi lấy giải pháp AI từ nhà cung cấp bên thứ ba là gì?",
+    "options": [
+      "1. Tùy biến không giới hạn",
+      "2. Triển khai nhanh hơn và rút ngắn thời gian đưa ra thị trường",
+      "3. Loại bỏ hoàn toàn mọi lo ngại về bảo mật",
+      "4. Không cần bảo trì mô hình"
+    ],
+    "explaination": {
+      "1. Tùy biến không giới hạn": "Sai! Giải pháp của bên thứ ba thường cho phép tùy biến hạn chế hơn so với tự xây dựng từ đầu.",
+      "2. Triển khai nhanh hơn và rút ngắn thời gian đưa ra thị trường": "Đúng! Sử dụng các giải pháp AI dựng sẵn hoặc API của bên thứ ba giúp giảm đáng kể thời gian phát triển và rút ngắn thời gian đưa ra thị trường.",
+      "3. Loại bỏ hoàn toàn mọi lo ngại về bảo mật": "Sai! Rủi ro bảo mật vẫn tồn tại và cần được quản lý khi tích hợp với nhà cung cấp bên ngoài.",
+      "4. Không cần bảo trì mô hình": "Sai! Vẫn cần giám sát liên tục, bảo trì tích hợp và cập nhật từ nhà cung cấp."
+    },
+    "src": "73f1cfb4100cb1ad"
+  },
+  {
+    "id": "158",
+    "question": "Phát biểu nào về phát triển cục bộ (local development) là ĐÚNG?",
+    "options": [
+      "1. Luôn yêu cầu hạ tầng đám mây.",
+      "2. Mang lại khả năng kiểm soát trực tiếp và quyền riêng tư.",
+      "3. Chỉ phù hợp với các mô hình ngôn ngữ lớn.",
+      "4. Loại bỏ chi phí phần cứng."
+    ],
+    "explaination": {
+      "1. Luôn yêu cầu hạ tầng đám mây.": "Sai! Phát triển cục bộ chạy trên phần cứng tại chỗ (on-premise).",
+      "2. Mang lại khả năng kiểm soát trực tiếp và quyền riêng tư.": "Đúng! Phát triển cục bộ trên phần cứng nội bộ giúp kiểm soát tối đa môi trường, quyền riêng tư dữ liệu và tuân thủ các yêu cầu bảo mật.",
+      "3. Chỉ phù hợp với các mô hình ngôn ngữ lớn.": "Sai! Phát triển cục bộ phù hợp với mô hình mọi kích thước, từ bộ phân loại nhỏ đến mạng lớn.",
+      "4. Loại bỏ chi phí phần cứng.": "Sai! Phát triển cục bộ đòi hỏi mua sắm và bảo trì phần cứng nội bộ."
+    },
+    "src": "97135b4ce7e2e76c"
+  },
+  {
+    "id": "159",
+    "question": "Đặc điểm chính của phát triển trên đám mây công cộng (public cloud) là gì?",
+    "options": [
+      "1. Năng lực hạ tầng cố định",
+      "2. Bắt buộc phải sở hữu phần cứng",
+      "3. Tính giá theo mức sử dụng (pay-as-you-go) và khả năng mở rộng",
+      "4. Không hỗ trợ khối lượng công việc AI"
+    ],
+    "explaination": {
+      "1. Năng lực hạ tầng cố định": "Sai! Đám mây công cộng cung cấp khả năng mở rộng linh hoạt.",
+      "2. Bắt buộc phải sở hữu phần cứng": "Sai! Nhà cung cấp đám mây sở hữu phần cứng vật lý.",
+      "3. Tính giá theo mức sử dụng (pay-as-you-go) và khả năng mở rộng": "Đúng! Nền tảng đám mây công cộng cung cấp tài nguyên tính toán linh hoạt, có khả năng mở rộng với mô hình giá theo nhu cầu sử dụng (pay-as-you-go).",
+      "4. Không hỗ trợ khối lượng công việc AI": "Sai! Đám mây công cộng cung cấp các instance GPU/TPU chuyên dụng cho AI."
+    },
+    "src": "696c45f5a7f135c9"
+  },
+  {
+    "id": "160",
+    "question": "Lựa chọn lưu trữ nào thường cung cấp bảo mật nâng cao và khả năng tùy biến cao hơn với chi phí cao hơn?",
+    "options": [
+      "1. Đám mây công cộng",
+      "2. Lưu trữ cục bộ",
+      "3. Đám mây riêng (private cloud)",
+      "4. AIaaS"
+    ],
+    "explaination": {
+      "1. Đám mây công cộng": "Sai! Hạ tầng dùng chung với mức bảo mật cơ bản thấp hơn so với môi trường riêng.",
+      "2. Lưu trữ cục bộ": "Sai! Lưu trữ cục bộ có chi phí đầu tư lớn, nhưng đám mây riêng đặc biệt kết hợp khả năng mở rộng của đám mây với bảo mật doanh nghiệp chuyên dụng.",
+      "3. Đám mây riêng (private cloud)": "Đúng! Môi trường đám mây riêng cung cấp hạ tầng chuyên dụng, các kiểm soát bảo mật nâng cao và khả năng tùy biến cao, thường với chi phí cao hơn đám mây công cộng.",
+      "4. AIaaS": "Sai! AI as a Service thường được lưu trữ trên hạ tầng công cộng/dùng chung."
+    },
+    "src": "8c23df2b1d7d7c74"
+  }
+]

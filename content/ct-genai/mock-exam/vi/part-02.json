@@ -1,0 +1,344 @@
+[
+  {
+    "id": "21",
+    "question": "Trong các lợi ích sau, lợi ích nào GẮN TRỰC TIẾP NHẤT với việc sử dụng định dạng dữ liệu đầu vào rõ ràng và có cấu trúc khi làm việc với LLM cho các tác vụ kiểm thử?",
+    "options": [
+      "a) Giúp giảm công sức tinh chỉnh LLM cho các tác vụ kiểm thử.",
+      "b) Giúp LLM tạo ra đầu ra ít mơ hồ hơn cho các tác vụ kiểm thử.",
+      "c) Giúp LLM tạo ra đầu ra phù hợp hơn với ngữ cảnh cho các tác vụ kiểm thử.",
+      "d) Giúp LLM tạo ra đầu ra sáng tạo hơn cho các tác vụ kiểm thử."
+    ],
+    "explaination": {
+      "a) Giúp giảm công sức tinh chỉnh LLM cho các tác vụ kiểm thử.": "Sai! Công sức tinh chỉnh phụ thuộc vào việc huấn luyện trên một tập dữ liệu có mục tiêu, chứ không phụ thuộc vào độ rõ ràng của định dạng đầu vào.",
+      "b) Giúp LLM tạo ra đầu ra ít mơ hồ hơn cho các tác vụ kiểm thử.": "Đúng! Đầu vào rõ ràng, có cấu trúc giúp giảm hiểu lầm, từ đó giảm sự mơ hồ trong đầu ra.",
+      "c) Giúp LLM tạo ra đầu ra phù hợp hơn với ngữ cảnh cho các tác vụ kiểm thử.": "Sai! Mức độ phù hợp với ngữ cảnh chủ yếu phụ thuộc vào việc cung cấp đúng ngữ cảnh, chứ không phụ thuộc vào định dạng đầu vào.",
+      "d) Giúp LLM tạo ra đầu ra sáng tạo hơn cho các tác vụ kiểm thử.": "Sai! Định dạng có cấu trúc không làm tăng tính sáng tạo; chúng yêu cầu đầu ra tuân thủ đúng định dạng."
+    },
+    "src": "6385714e00ca1279"
+  },
+  {
+    "id": "22",
+    "question": "Chiến lược nào có thể giúp giảm sự biến động trong đầu ra của LLM bằng cách thu hẹp phân phối xác suất trong quá trình suy luận (inference)?",
+    "options": [
+      "a) Tăng tốc độ học (learning rate).",
+      "b) Giảm giá trị tham số temperature.",
+      "c) Tăng giá trị random seed.",
+      "d) Giảm giá trị random seed."
+    ],
+    "explaination": {
+      "a) Tăng tốc độ học (learning rate).": "Sai! Learning rate ảnh hưởng đến quá trình huấn luyện, không ảnh hưởng đến mức độ biến động của đầu ra trong quá trình suy luận.",
+      "b) Giảm giá trị tham số temperature.": "Đúng! Temperature kiểm soát tính ngẫu nhiên bằng cách tác động lên phân phối xác suất trong quá trình suy luận; giảm temperature làm đầu ra nhất quán hơn.",
+      "c) Tăng giá trị random seed.": "Sai! Seed giúp tái lập kết quả nhưng tự nó không thu hẹp phân phối xác suất.",
+      "d) Giảm giá trị random seed.": "Sai! Random seed không thu hẹp phân phối xác suất dù giá trị là bao nhiêu; nó chỉ ảnh hưởng đến khả năng tái lập kết quả."
+    },
+    "src": "e80cd9883ede9166"
+  },
+  {
+    "id": "23",
+    "question": "Phát biểu nào về các mối quan ngại về quyền riêng tư dữ liệu liên quan đến việc sử dụng Generative AI trong kiểm thử phần mềm là KHÔNG ĐÚNG?",
+    "options": [
+      "a) Generative AI có thể vô tình làm lộ dữ liệu nhạy cảm qua đầu ra của nó.",
+      "b) Các công cụ Generative AI có thể lưu trữ và xử lý dữ liệu nhạy cảm mà không có sự đồng ý rõ ràng của người dùng, dẫn đến lạm dụng.",
+      "c) Sử dụng các công cụ Generative AI mà không tuân thủ các quy định bảo vệ dữ liệu, chẳng hạn như General Data Protection Regulation (GDPR), có thể dẫn đến tranh chấp pháp lý.",
+      "d) Một LLM có khả năng làm lộ dữ liệu nhạy cảm thật nếu nó bị ảo giác (hallucination) khi tạo dữ liệu kiểm thử tổng hợp, bất kể dữ liệu nó được huấn luyện trên là gì."
+    ],
+    "explaination": {
+      "a) Generative AI có thể vô tình làm lộ dữ liệu nhạy cảm qua đầu ra của nó.": "Sai! Đây là một mối quan ngại hợp lệ về quyền riêng tư: đầu ra có thể vô tình tiết lộ thông tin nhạy cảm.",
+      "b) Các công cụ Generative AI có thể lưu trữ và xử lý dữ liệu nhạy cảm mà không có sự đồng ý rõ ràng của người dùng, dẫn đến lạm dụng.": "Sai! Đây là một mối quan ngại hợp lệ về việc lưu trữ và xử lý dữ liệu mà không có sự đồng ý.",
+      "c) Sử dụng các công cụ Generative AI mà không tuân thủ các quy định bảo vệ dữ liệu, chẳng hạn như General Data Protection Regulation (GDPR), có thể dẫn đến tranh chấp pháp lý.": "Sai! Đây là một mối quan ngại hợp lệ: việc không tuân thủ các quy định như GDPR tạo ra rủi ro pháp lý.",
+      "d) Một LLM có khả năng làm lộ dữ liệu nhạy cảm thật nếu nó bị ảo giác (hallucination) khi tạo dữ liệu kiểm thử tổng hợp, bất kể dữ liệu nó được huấn luyện trên là gì.": "Đúng! Đây chính là phát biểu không đúng. Ảo giác tạo ra dữ liệu tổng hợp; nó không làm lộ dữ liệu nhạy cảm thật trừ khi mô hình đã được huấn luyện trên dữ liệu đó."
+    },
+    "src": "58efa8c70960e8ba"
+  },
+  {
+    "id": "24",
+    "question": "Một kẻ tấn công đưa kết quả kiểm thử giả mạo vào tập dữ liệu huấn luyện của một LLM được dùng để đề xuất chiến lược độ phủ kiểm thử tối ưu. Mô tả này ĐÚNG NHẤT với loại vector tấn công nào?",
+    "options": [
+      "a) Sinh mã độc hại (Malicious code generation)",
+      "b) Thao túng ngữ cảnh (Context Manipulation)",
+      "c) Thao túng yêu cầu (Request manipulation)",
+      "d) Đầu độc dữ liệu (Data poisoning)"
+    ],
+    "explaination": {
+      "a) Sinh mã độc hại (Malicious code generation)": "Sai! Sinh mã độc hại thao túng LLM để tạo ra backdoor trong quá trình sử dụng, không phải dữ liệu huấn luyện.",
+      "b) Thao túng ngữ cảnh (Context Manipulation)": "Sai! Thao túng ngữ cảnh gửi các yêu cầu được thiết kế để trích xuất dữ liệu huấn luyện bí mật.",
+      "c) Thao túng yêu cầu (Request manipulation)": "Sai! Thao túng yêu cầu đưa dữ liệu vào tại thời điểm chạy (runtime) làm gián đoạn đầu ra.",
+      "d) Đầu độc dữ liệu (Data poisoning)": "Đúng! Đầu độc dữ liệu thao túng dữ liệu huấn luyện, chẳng hạn như đưa kết quả kiểm thử giả mạo vào tập dữ liệu huấn luyện."
+    },
+    "src": "2205b633faf54523"
+  },
+  {
+    "id": "25",
+    "question": "Ghép mỗi loại vector tấn công nhắm vào LLM (1-4) với ví dụ tương ứng (A-D):\n1. Thao túng ngữ cảnh (Context Manipulation)\n2. Thao túng yêu cầu (Request manipulation)\n3. Đầu độc dữ liệu (Data poisoning)\n4. Sinh mã độc hại (Malicious code generation)\n\nA. Một kẻ tấn công cố ý sửa đổi dữ liệu liên quan đến các liên kết truy vết giữa yêu cầu và ca kiểm thử trong tập dữ liệu dùng để tinh chỉnh một LLM, làm giảm độ chính xác của LLM khi tạo ca kiểm thử từ yêu cầu.\nB. Một kẻ tấn công cố ý tạo và cung cấp các prompt lừa đảo, khiến một LLM được tinh chỉnh để hỗ trợ tester sinh script kiểm thử tự động tạo ra các script kiểm thử dễ bị tấn công, có lỗ hổng bảo mật ẩn.\nC. Một kẻ tấn công cố ý cung cấp các prompt lớn được tạo đặc biệt, khiến một LLM được tinh chỉnh để hỗ trợ tester tạo ca kiểm thử vô tình tiết lộ các khóa API bí mật kế thừa từ các dự án kiểm thử trước đó.\nD. Một kẻ tấn công cố ý nộp các ảnh chụp màn hình tham chiếu đã bị chỉnh sửa vào một framework kiểm thử trực quan sử dụng LLM để phân tích hình ảnh so sánh, nhằm đánh lừa LLM bỏ qua một cách có hệ thống các lỗi giao diện người dùng thực sự trong kiểm thử hồi quy.",
+    "options": [
+      "a) 1C, 2D, 3A, 4B",
+      "b) 1B, 2D, 3A, 4C",
+      "c) 1D, 2C, 3B, 4A",
+      "d) 1C, 2B, 3D, 4A"
+    ],
+    "explaination": {
+      "a) 1C, 2D, 3A, 4B": "Đúng! 1C (Thao túng ngữ cảnh dựa trên việc gửi các yêu cầu được thiết kế để trích xuất dữ liệu huấn luyện bí mật.), 2D (Thao túng yêu cầu dựa trên việc đưa vào một hình ảnh làm gián đoạn đầu ra của LLM.), 3A (Đầu độc dữ liệu dựa trên việc thao túng các khuyến nghị thông qua đánh giá giả mạo được dùng trong huấn luyện.), 4B (Sinh mã độc hại dựa trên việc thao túng một LLM để tạo backdoor (ví dụ: lệnh gọi lệnh bên ngoài) trong quá trình sử dụng.).",
+      "b) 1B, 2D, 3A, 4C": "Sai! Thao túng ngữ cảnh (1) là C, không phải B; và sinh mã độc hại (4) là B, không phải C.",
+      "c) 1D, 2C, 3B, 4A": "Sai! Mọi cặp ghép đều sai: 1 là C, 2 là D, 3 là A và 4 là B, không phải các cặp đã liệt kê.",
+      "d) 1C, 2B, 3D, 4A": "Sai! Thao túng yêu cầu (2) là D, không phải B; đầu độc dữ liệu (3) là A, không phải D; sinh mã độc hại (4) là B, không phải A."
+    },
+    "src": "9bafe79a306464e5"
+  },
+  {
+    "id": "26",
+    "question": "Chiến lược nào sau đây giải quyết TỐT NHẤT các rủi ro quyền riêng tư dữ liệu trong bối cảnh kiểm thử phần mềm sử dụng Generative AI?",
+    "options": [
+      "a) Sử dụng nhiều LLM để đánh giá và so sánh kết quả kiểm thử nhằm nâng cao độ chính xác.",
+      "b) Thay thế dữ liệu kiểm thử nhạy cảm bằng phiên bản ẩn danh của cùng dữ liệu đó.",
+      "c) Cho phép truy cập không hạn chế vào dữ liệu kiểm thử nhạy cảm để cải thiện việc huấn luyện mô hình Generative AI.",
+      "d) Vô hiệu hóa mã hóa đối với dữ liệu kiểm thử nhạy cảm để đơn giản hóa quy trình lưu trữ và truyền dữ liệu."
+    ],
+    "explaination": {
+      "a) Sử dụng nhiều LLM để đánh giá và so sánh kết quả kiểm thử nhằm nâng cao độ chính xác.": "Sai! So sánh đầu ra của nhiều LLM giúp nâng cao độ chính xác nhưng không giải quyết các rủi ro về quyền riêng tư.",
+      "b) Thay thế dữ liệu kiểm thử nhạy cảm bằng phiên bản ẩn danh của cùng dữ liệu đó.": "Đúng! Ẩn danh hóa dữ liệu kiểm thử nhạy cảm là cách hiệu quả để giảm thiểu rủi ro quyền riêng tư.",
+      "c) Cho phép truy cập không hạn chế vào dữ liệu kiểm thử nhạy cảm để cải thiện việc huấn luyện mô hình Generative AI.": "Sai! Truy cập không hạn chế vào dữ liệu nhạy cảm làm tăng nguy cơ vi phạm dữ liệu.",
+      "d) Vô hiệu hóa mã hóa đối với dữ liệu kiểm thử nhạy cảm để đơn giản hóa quy trình lưu trữ và truyền dữ liệu.": "Sai! Vô hiệu hóa mã hóa làm suy yếu bảo mật và làm tăng nguy cơ bị đánh cắp dữ liệu."
+    },
+    "src": "674da5c1f4727137"
+  },
+  {
+    "id": "27",
+    "question": "Phát biểu nào về tác động của việc sử dụng LLM đến mức tiêu thụ năng lượng và phát thải CO₂ là ĐÚNG?",
+    "options": [
+      "a) Các tác vụ tạo ảnh tiêu tốn năng lượng nhiều hơn đáng kể so với tác vụ tạo văn bản, nhưng phát thải ít CO₂ hơn.",
+      "b) Các tìm kiếm có hỗ trợ Generative AI tiêu tốn năng lượng ít hơn đáng kể so với tìm kiếm web truyền thống nhờ các thuật toán được tối ưu hóa.",
+      "c) Các tác vụ tạo ảnh tiêu tốn năng lượng nhiều hơn đáng kể so với tác vụ tạo văn bản do độ phức tạp tính toán cao hơn.",
+      "d) Các tác vụ tạo văn bản tiêu tốn rất ít năng lượng, cho phép hàng triệu người dùng thực hiện mà không gây tiêu tốn năng lượng đáng kể."
+    ],
+    "explaination": {
+      "a) Các tác vụ tạo ảnh tiêu tốn năng lượng nhiều hơn đáng kể so với tác vụ tạo văn bản, nhưng phát thải ít CO₂ hơn.": "Sai! Tạo ảnh tốn nhiều năng lượng và phát thải CO₂ hơn tạo văn bản, chứ không phải ít CO₂ hơn.",
+      "b) Các tìm kiếm có hỗ trợ Generative AI tiêu tốn năng lượng ít hơn đáng kể so với tìm kiếm web truyền thống nhờ các thuật toán được tối ưu hóa.": "Sai! Tìm kiếm bằng Generative AI tiêu tốn năng lượng đáng kể hơn nhiều so với tìm kiếm web truyền thống.",
+      "c) Các tác vụ tạo ảnh tiêu tốn năng lượng nhiều hơn đáng kể so với tác vụ tạo văn bản do độ phức tạp tính toán cao hơn.": "Đúng! Tạo ảnh cần tính toán nhiều hơn đáng kể so với tạo văn bản, nên tiêu tốn năng lượng nhiều hơn rất nhiều.",
+      "d) Các tác vụ tạo văn bản tiêu tốn rất ít năng lượng, cho phép hàng triệu người dùng thực hiện mà không gây tiêu tốn năng lượng đáng kể.": "Sai! Tác động tổng hợp của việc tạo văn bản trên hàng triệu người dùng không phải là không đáng kể."
+    },
+    "src": "66745a1e07f44c04"
+  },
+  {
+    "id": "28",
+    "question": "HAI trong số các tiêu chuẩn sau, hoặc các phần của chúng, liên quan NHIỀU NHẤT đến việc sử dụng Generative AI trong kiểm thử phần mềm?",
+    "options": [
+      "a) ISO/IEC 25010:2023",
+      "b) ISO/IEC 23053:2022",
+      "c) ISO/IEC/IEEE 29119-2:2021",
+      "d) ISO/IEC 42001:2023",
+      "e) ISO/IEC/IEEE 29119-3:2021"
+    ],
+    "explaination": {
+      "a) ISO/IEC 25010:2023": "Sai! ISO/IEC 25010 là mô hình chất lượng sản phẩm và không đề cập đến GenAI trong kiểm thử.",
+      "b) ISO/IEC 23053:2022": "Đúng! ISO/IEC 23053:2022 cung cấp một khung cho chất lượng dữ liệu, tính minh bạch và khả năng chịu lỗi của GenAI trong kiểm thử.",
+      "c) ISO/IEC/IEEE 29119-2:2021": "Sai! ISO/IEC/IEEE 29119-2 bao quát các quy trình kiểm thử và không đề cập đến GenAI trong kiểm thử.",
+      "d) ISO/IEC 42001:2023": "Đúng! ISO/IEC 42001:2023 quy định các yêu cầu để quản lý các hệ thống dựa trên AI trong một tổ chức.",
+      "e) ISO/IEC/IEEE 29119-3:2021": "Sai! ISO/IEC/IEEE 29119-3 bao quát tài liệu kiểm thử và không đề cập đến GenAI trong kiểm thử."
+    },
+    "src": "a15faabe2a271a46"
+  },
+  {
+    "id": "29",
+    "question": "Thành phần nào của ứng dụng kiểm thử dựa trên LLM chịu trách nhiệm kết hợp dữ liệu đầu vào của người dùng với dữ liệu có cấu trúc và tương đồng về ngữ nghĩa để chuẩn bị prompt cho LLM?",
+    "options": [
+      "a) Back-end",
+      "b) Front-end",
+      "c) Thành phần xác thực (Authentication component)",
+      "d) Thành phần hậu xử lý (Post-processing component)"
+    ],
+    "explaination": {
+      "a) Back-end": "Đúng! Back-end truy xuất dữ liệu từ cơ sở dữ liệu quan hệ và cơ sở dữ liệu vector, kết hợp với đầu vào của người dùng và chuẩn bị prompt.",
+      "b) Front-end": "Sai! Front-end là giao diện người dùng và không chuẩn bị prompt.",
+      "c) Thành phần xác thực (Authentication component)": "Sai! Thành phần xác thực bảo vệ quyền truy cập và không liên quan đến việc chuẩn bị prompt.",
+      "d) Thành phần hậu xử lý (Post-processing component)": "Sai! Thành phần hậu xử lý tinh chỉnh đầu ra của LLM; nó không chuẩn bị prompt."
+    },
+    "src": "3417b7c5af1f6272"
+  },
+  {
+    "id": "30",
+    "question": "Bạn là một tester đang làm việc trên một ứng dụng ngân hàng bao gồm các tính năng như đăng nhập người dùng, quản lý tài khoản và giao dịch an toàn. Tài liệu hệ thống, bao gồm đặc tả API và yêu cầu bảo mật, được lưu trong một cơ sở dữ liệu vector, trong khi các ca kiểm thử lịch sử được lưu trong một cơ sở dữ liệu quan hệ. Nhiệm vụ của bạn là tạo ca kiểm thử bằng framework Retrieval-Augmented Generation (RAG) để đảm bảo phù hợp với đặc tả và yêu cầu mới nhất.\n\nTrong các phương án sau, phương án nào thể hiện cách sử dụng framework RAG PHÙ HỢP NHẤT trong tình huống này?",
+    "options": [
+      "a) Gửi một truy vấn chỉ định một chức năng cần kiểm thử. Framework RAG sẽ truy xuất các đặc tả và yêu cầu liên quan từ cơ sở dữ liệu vector, kết hợp chúng với các ca kiểm thử lịch sử, và tự động tạo ra các ca kiểm thử chính xác và nhận biết ngữ cảnh thông qua LLM.",
+      "b) Gửi một truy vấn chỉ định tất cả các chức năng cần kiểm thử. Framework RAG sẽ truy xuất các đặc tả và yêu cầu liên quan từ cơ sở dữ liệu vector, kết hợp chúng với các ca kiểm thử lịch sử, và tự động tạo ra các ca kiểm thử chính xác và nhận biết ngữ cảnh thông qua LLM.",
+      "c) Sử dụng framework RAG để truy xuất các ca kiểm thử lịch sử từ cơ sở dữ liệu quan hệ và các yêu cầu bảo mật từ cơ sở dữ liệu vector. Xem xét thủ công thông tin đã truy xuất trước khi tinh chỉnh truy vấn để LLM tạo ra các ca kiểm thử có mục tiêu.",
+      "d) Dựa vào dữ liệu huấn luyện nội tại của LLM để tạo ca kiểm thử, trong khi sử dụng framework RAG hoặc truy xuất tham chiếu mà không tích hợp trực tiếp thông tin đã truy xuất vào quá trình sinh."
+    ],
+    "explaination": {
+      "a) Gửi một truy vấn chỉ định một chức năng cần kiểm thử. Framework RAG sẽ truy xuất các đặc tả và yêu cầu liên quan từ cơ sở dữ liệu vector, kết hợp chúng với các ca kiểm thử lịch sử, và tự động tạo ra các ca kiểm thử chính xác và nhận biết ngữ cảnh thông qua LLM.": "Đúng! Một truy vấn có mục tiêu truy xuất các đặc tả liên quan, kết hợp chúng với các ca kiểm thử lịch sử, và LLM tạo ra các ca kiểm thử nhận biết ngữ cảnh.",
+      "b) Gửi một truy vấn chỉ định tất cả các chức năng cần kiểm thử. Framework RAG sẽ truy xuất các đặc tả và yêu cầu liên quan từ cơ sở dữ liệu vector, kết hợp chúng với các ca kiểm thử lịch sử, và tự động tạo ra các ca kiểm thử chính xác và nhận biết ngữ cảnh thông qua LLM.": "Sai! RAG hoạt động tốt nhất với truy xuất có mục tiêu, không phải truy vấn tất cả các chức năng cùng lúc.",
+      "c) Sử dụng framework RAG để truy xuất các ca kiểm thử lịch sử từ cơ sở dữ liệu quan hệ và các yêu cầu bảo mật từ cơ sở dữ liệu vector. Xem xét thủ công thông tin đã truy xuất trước khi tinh chỉnh truy vấn để LLM tạo ra các ca kiểm thử có mục tiêu.": "Sai! Việc xem xét thủ công và tinh chỉnh truy vấn làm tăng công sức không cần thiết, trái với thiết kế tự động của RAG.",
+      "d) Dựa vào dữ liệu huấn luyện nội tại của LLM để tạo ca kiểm thử, trong khi sử dụng framework RAG hoặc truy xuất tham chiếu mà không tích hợp trực tiếp thông tin đã truy xuất vào quá trình sinh.": "Sai! Chỉ dựa vào dữ liệu huấn luyện nội tại bỏ qua lợi ích cốt lõi của RAG là tích hợp thông tin được truy xuất cập nhật."
+    },
+    "src": "ab4e9229c46ed116"
+  },
+  {
+    "id": "31",
+    "question": "Phương án nào MÔ TẢ TỐT NHẤT những cải tiến mà các agent LLM tự chủ và bán tự chủ mang lại cho việc tự động hóa quy trình kiểm thử?",
+    "options": [
+      "a) Chúng có thể nâng cao cả hiệu quả lẫn chất lượng trong tự động hóa quy trình kiểm thử thông qua việc sử dụng cân bằng hệ thống đơn agent và đa agent.",
+      "b) Chúng có thể nâng cao chất lượng trong tự động hóa quy trình kiểm thử bằng cách bổ sung các kiểm tra xác minh phức tạp, nhưng phải đánh đổi hiệu quả.",
+      "c) Chúng có thể nâng cao cả hiệu quả lẫn chất lượng trong tự động hóa quy trình kiểm thử nhờ khả năng vận hành với các mức độ tương tác của con người khác nhau.",
+      "d) Chúng có thể nâng cao cả hiệu quả lẫn chất lượng trong tự động hóa quy trình kiểm thử, đồng thời loại bỏ nhu cầu xác minh trong các quy trình này."
+    ],
+    "explaination": {
+      "a) Chúng có thể nâng cao cả hiệu quả lẫn chất lượng trong tự động hóa quy trình kiểm thử thông qua việc sử dụng cân bằng hệ thống đơn agent và đa agent.": "Sai! Thiết kế đơn agent hay đa agent là lựa chọn triển khai; cải tiến cốt lõi là cân bằng giữa tính tự chủ và sự giám sát của con người.",
+      "b) Chúng có thể nâng cao chất lượng trong tự động hóa quy trình kiểm thử bằng cách bổ sung các kiểm tra xác minh phức tạp, nhưng phải đánh đổi hiệu quả.": "Sai! Các kiểm tra xác minh được thiết kế để hiệu quả, nên hiệu quả không bị đánh đổi.",
+      "c) Chúng có thể nâng cao cả hiệu quả lẫn chất lượng trong tự động hóa quy trình kiểm thử nhờ khả năng vận hành với các mức độ tương tác của con người khác nhau.": "Đúng! Các agent tự chủ và bán tự chủ nâng cao hiệu quả và chất lượng nhờ vận hành với các mức độ tương tác của con người khác nhau.",
+      "d) Chúng có thể nâng cao cả hiệu quả lẫn chất lượng trong tự động hóa quy trình kiểm thử, đồng thời loại bỏ nhu cầu xác minh trong các quy trình này.": "Sai! Việc xác minh vẫn cần thiết ngay cả khi có agent tự chủ."
+    },
+    "src": "c25f4b7ade41d23b"
+  },
+  {
+    "id": "32",
+    "question": "Phát biểu nào về việc tinh chỉnh (fine-tuning) mô hình ngôn ngữ cho các tác vụ kiểm thử cụ thể là KHÔNG ĐÚNG?",
+    "options": [
+      "a) Tinh chỉnh bao gồm việc huấn luyện một mô hình đã được huấn luyện trước trên dữ liệu đặc thù cho tác vụ để nâng cao hiệu năng và kiến thức theo lĩnh vực.",
+      "b) Tinh chỉnh trang bị cho mô hình ngôn ngữ những khả năng mới bằng cách thay thế kiến thức chung của nó bằng lập luận đặc thù cho tác vụ, đồng thời đảm bảo không có overfitting.",
+      "c) Tinh chỉnh sửa đổi các tham số của mô hình đã được huấn luyện trước bằng một tập dữ liệu có mục tiêu để điều chỉnh nó cho một lĩnh vực hoặc tác vụ cụ thể.",
+      "d) Tinh chỉnh đòi hỏi các tập dữ liệu chất lượng cao, đặc thù cho tác vụ để tránh kết quả thiên lệch hoặc không chính xác."
+    ],
+    "explaination": {
+      "a) Tinh chỉnh bao gồm việc huấn luyện một mô hình đã được huấn luyện trước trên dữ liệu đặc thù cho tác vụ để nâng cao hiệu năng và kiến thức theo lĩnh vực.": "Sai! Đây là mô tả đúng về tinh chỉnh.",
+      "b) Tinh chỉnh trang bị cho mô hình ngôn ngữ những khả năng mới bằng cách thay thế kiến thức chung của nó bằng lập luận đặc thù cho tác vụ, đồng thời đảm bảo không có overfitting.": "Đúng! Phát biểu này không đúng: tinh chỉnh không thay thế kiến thức chung, và overfitting vẫn là thách thức tiềm ẩn.",
+      "c) Tinh chỉnh sửa đổi các tham số của mô hình đã được huấn luyện trước bằng một tập dữ liệu có mục tiêu để điều chỉnh nó cho một lĩnh vực hoặc tác vụ cụ thể.": "Sai! Đây là mô tả đúng: tinh chỉnh điều chỉnh tham số bằng một tập dữ liệu có mục tiêu.",
+      "d) Tinh chỉnh đòi hỏi các tập dữ liệu chất lượng cao, đặc thù cho tác vụ để tránh kết quả thiên lệch hoặc không chính xác.": "Sai! Đây là mô tả đúng: các tập dữ liệu đặc thù cho tác vụ, chất lượng cao là rất quan trọng để điều chỉnh hiệu quả."
+    },
+    "src": "8b6b0d08139033bf"
+  },
+  {
+    "id": "33",
+    "question": "Phương án nào MÔ TẢ TỐT NHẤT trọng tâm chính của Large Language Model Operations (LLMOps) khi triển khai và quản lý LLM cho các tác vụ kiểm thử?",
+    "options": [
+      "a) Ngăn chặn việc phụ thuộc vào Generative AI trong quy trình kiểm thử.",
+      "b) Quản lý LLM hiệu quả trong suốt vòng đời của chúng, bao gồm các cân nhắc về quyền riêng tư, bảo mật và chi phí.",
+      "c) Giới hạn việc sử dụng LLM trong các giải pháp kiểm thử dựa trên chatbot để giảm độ phức tạp.",
+      "d) Tự động hóa hoàn toàn mọi tác vụ kiểm thử mà không cần sự giám sát của con người."
+    ],
+    "explaination": {
+      "a) Ngăn chặn việc phụ thuộc vào Generative AI trong quy trình kiểm thử.": "Sai! LLMOps quản lý LLM; nó không nhằm ngăn chặn việc sử dụng chúng.",
+      "b) Quản lý LLM hiệu quả trong suốt vòng đời của chúng, bao gồm các cân nhắc về quyền riêng tư, bảo mật và chi phí.": "Đúng! LLMOps bao quát việc quản lý LLM trong suốt vòng đời, bao gồm quyền riêng tư, bảo mật và chi phí.",
+      "c) Giới hạn việc sử dụng LLM trong các giải pháp kiểm thử dựa trên chatbot để giảm độ phức tạp.": "Sai! LLMOps áp dụng cho nhiều ứng dụng, không chỉ chatbot.",
+      "d) Tự động hóa hoàn toàn mọi tác vụ kiểm thử mà không cần sự giám sát của con người.": "Sai! LLMOps không nhằm tự động hóa hoàn toàn mọi tác vụ hay loại bỏ sự giám sát của con người."
+    },
+    "src": "6c4a2c02705d421c"
+  },
+  {
+    "id": "34",
+    "question": "Phát biểu nào về shadow AI là ĐÚNG?",
+    "options": [
+      "a) Shadow AI thực thi việc tuân thủ các chính sách dữ liệu của tổ chức và các quy định AI nói chung.",
+      "b) Shadow AI loại bỏ nhu cầu về các thỏa thuận cấp phép rõ ràng đối với công cụ AI.",
+      "c) Shadow AI làm giảm rủi ro tranh chấp sở hữu trí tuệ.",
+      "d) Shadow AI có thể dẫn đến truy cập trái phép vào thông tin nhạy cảm."
+    ],
+    "explaination": {
+      "a) Shadow AI thực thi việc tuân thủ các chính sách dữ liệu của tổ chức và các quy định AI nói chung.": "Sai! Các công cụ không được phê duyệt không thực thi chính sách dữ liệu của tổ chức.",
+      "b) Shadow AI loại bỏ nhu cầu về các thỏa thuận cấp phép rõ ràng đối với công cụ AI.": "Sai! Việc cấp phép không rõ ràng là một rủi ro của shadow AI, chứ không phải thứ mà nó loại bỏ.",
+      "c) Shadow AI làm giảm rủi ro tranh chấp sở hữu trí tuệ.": "Sai! Shadow AI làm tăng rủi ro tranh chấp sở hữu trí tuệ.",
+      "d) Shadow AI có thể dẫn đến truy cập trái phép vào thông tin nhạy cảm.": "Đúng! Các công cụ AI không được phê duyệt thường thiếu cơ chế bảo mật vững chắc và có thể dẫn đến vi phạm dữ liệu hoặc truy cập trái phép."
+    },
+    "src": "b4b2b4836bf4c359"
+  },
+  {
+    "id": "35",
+    "question": "Yếu tố then chốt nào cần xem xét khi xác định chiến lược Generative AI cho kiểm thử phần mềm?",
+    "options": [
+      "a) Chuẩn bị các chương trình đào tạo nhằm đảm bảo thành viên trong nhóm đạt các chứng chỉ riêng cho từng LLM mà họ sử dụng.",
+      "b) Lựa chọn các LLM có thể được tích hợp phù hợp với môi trường kiểm thử và công cụ kiểm thử hiện có.",
+      "c) Đảm bảo có càng nhiều dữ liệu đầu vào càng tốt để tăng khả năng nhận được đầu ra LLM hiệu quả.",
+      "d) Thu thập các chỉ số học máy có giám sát tiêu chuẩn để đánh giá hiệu quả của đầu ra LLM."
+    ],
+    "explaination": {
+      "a) Chuẩn bị các chương trình đào tạo nhằm đảm bảo thành viên trong nhóm đạt các chứng chỉ riêng cho từng LLM mà họ sử dụng.": "Sai! Đào tạo nên xây dựng kỹ năng thực tế để sử dụng công cụ GenAI hiệu quả, chứ không phải chứng chỉ riêng cho từng LLM.",
+      "b) Lựa chọn các LLM có thể được tích hợp phù hợp với môi trường kiểm thử và công cụ kiểm thử hiện có.": "Đúng! Khả năng tương thích với hạ tầng và công cụ kiểm thử hiện có là một phần quan trọng của chiến lược GenAI.",
+      "c) Đảm bảo có càng nhiều dữ liệu đầu vào càng tốt để tăng khả năng nhận được đầu ra LLM hiệu quả.": "Sai! Điều quan trọng là có đủ dữ liệu đầu vào chất lượng cao và có cấu trúc, chứ không phải càng nhiều càng tốt.",
+      "d) Thu thập các chỉ số học máy có giám sát tiêu chuẩn để đánh giá hiệu quả của đầu ra LLM.": "Sai! Chiến lược nên sử dụng các chỉ số đặc thù cho tác vụ kiểm thử, chứ không phải các chỉ số học máy có giám sát tiêu chuẩn."
+    },
+    "src": "3c6ce64d6e3990e1"
+  },
+  {
+    "id": "36",
+    "question": "Phát biểu nào MÔ TẢ TỐT NHẤT một trong những tiêu chí quan trọng để lựa chọn LLM phù hợp cho các tác vụ kiểm thử cụ thể trong một tổ chức kiểm thử?",
+    "options": [
+      "a) Một tiêu chí lựa chọn quan trọng là đánh giá hiệu năng của LLM cho các tác vụ kiểm thử dựa trên các benchmark công khai dành cho LLM trong sinh mã.",
+      "b) Một tiêu chí lựa chọn quan trọng là đánh giá các chi phí định kỳ, chẳng hạn như chi phí tài nguyên tính toán cần thiết để vận hành LLM.",
+      "c) Một tiêu chí lựa chọn quan trọng là đánh giá LLM dựa trên các benchmark cộng đồng công khai để đảm bảo tương thích hoàn toàn với chúng.",
+      "d) Một tiêu chí lựa chọn quan trọng là đánh giá các chi phí định kỳ, chẳng hạn như chi phí liên quan đến một proof of concept nhằm chứng minh mức độ phù hợp của LLM với các tác vụ kiểm thử."
+    ],
+    "explaination": {
+      "a) Một tiêu chí lựa chọn quan trọng là đánh giá hiệu năng của LLM cho các tác vụ kiểm thử dựa trên các benchmark công khai dành cho LLM trong sinh mã.": "Sai! Các benchmark sinh mã chỉ phù hợp với các tác vụ kiểm thử liên quan đến sinh mã, không phải tác vụ kiểm thử nói chung.",
+      "b) Một tiêu chí lựa chọn quan trọng là đánh giá các chi phí định kỳ, chẳng hạn như chi phí tài nguyên tính toán cần thiết để vận hành LLM.": "Đúng! Các chi phí định kỳ, chẳng hạn như tài nguyên tính toán cần để vận hành LLM, là một tiêu chí lựa chọn quan trọng.",
+      "c) Một tiêu chí lựa chọn quan trọng là đánh giá LLM dựa trên các benchmark cộng đồng công khai để đảm bảo tương thích hoàn toàn với chúng.": "Sai! Khả năng tương thích với benchmark cộng đồng không phải là một trong những tiêu chí chính trong giáo trình.",
+      "d) Một tiêu chí lựa chọn quan trọng là đánh giá các chi phí định kỳ, chẳng hạn như chi phí liên quan đến một proof of concept nhằm chứng minh mức độ phù hợp của LLM với các tác vụ kiểm thử.": "Sai! Proof of concept là chi phí không định kỳ, chứ không phải chi phí định kỳ."
+    },
+    "src": "38c2f2b053ab5ebe"
+  },
+  {
+    "id": "37",
+    "question": "Các giai đoạn chính trong quá trình áp dụng Generative AI trong một tổ chức kiểm thử là gì?",
+    "options": [
+      "a) Khám phá (Discovery), khởi tạo và xác định cách sử dụng (Initiation and Usage Definition), sử dụng và lặp lại (Utilization and Iteration)",
+      "b) Nhận thức, ưu tiên hóa cách sử dụng, giám sát hiệu năng",
+      "c) Lập kế hoạch, thử nghiệm, đánh giá và tinh chỉnh",
+      "d) Đào tạo, kiểm thử, triển khai và mở rộng quy mô"
+    ],
+    "explaination": {
+      "a) Khám phá (Discovery), khởi tạo và xác định cách sử dụng (Initiation and Usage Definition), sử dụng và lặp lại (Utilization and Iteration)": "Đúng! Ba giai đoạn chính là Khám phá (Discovery), Khởi tạo và xác định cách sử dụng (Initiation and Usage Definition), và Sử dụng và lặp lại (Utilization and Iteration).",
+      "b) Nhận thức, ưu tiên hóa cách sử dụng, giám sát hiệu năng": "Sai! Đây là các mục tiêu hoặc hoạt động, không phải ba giai đoạn chính.",
+      "c) Lập kế hoạch, thử nghiệm, đánh giá và tinh chỉnh": "Sai! Đây là các hoạt động chung chung, không phải các giai đoạn chính theo giáo trình.",
+      "d) Đào tạo, kiểm thử, triển khai và mở rộng quy mô": "Sai! Đây là các hoạt động chung chung, không phải các giai đoạn chính theo giáo trình."
+    },
+    "src": "07d5c3848359b77c"
+  },
+  {
+    "id": "38",
+    "question": "Phương án nào MÔ TẢ TỐT NHẤT một ví dụ về kiến thức và/hoặc kỹ năng mà tester cần có để làm việc hiệu quả với LLM trong quy trình kiểm thử?",
+    "options": [
+      "a) Thành thạo các kỹ thuật nhằm ngăn LLM bị ảo giác (hallucination) và mắc lỗi suy luận khi thực hiện các tác vụ kiểm thử cụ thể.",
+      "b) Lựa chọn và triển khai các phương pháp tự động hóa kiểm thử phù hợp, chẳng hạn như tự động hóa kiểm thử theo từ khóa (keyword-driven), để tự động hóa quy trình kiểm thử.",
+      "c) Lựa chọn LLM phù hợp nhất dựa trên các tiêu chí như khả năng được điều chỉnh hoặc tùy biến để thực hiện các tác vụ kiểm thử cụ thể.",
+      "d) Đảm bảo rằng dữ liệu xác thực và dữ liệu kiểm thử được sử dụng trong quá trình phát triển LLM có chất lượng cao nhất."
+    ],
+    "explaination": {
+      "a) Thành thạo các kỹ thuật nhằm ngăn LLM bị ảo giác (hallucination) và mắc lỗi suy luận khi thực hiện các tác vụ kiểm thử cụ thể.": "Sai! Ảo giác không thể ngăn chặn hoàn toàn; tester cần nhận diện và giảm thiểu rủi ro của chúng.",
+      "b) Lựa chọn và triển khai các phương pháp tự động hóa kiểm thử phù hợp, chẳng hạn như tự động hóa kiểm thử theo từ khóa (keyword-driven), để tự động hóa quy trình kiểm thử.": "Sai! Kỹ năng tự động hóa kiểm thử có giá trị nhưng không đề cập cụ thể đến việc tích hợp GenAI.",
+      "c) Lựa chọn LLM phù hợp nhất dựa trên các tiêu chí như khả năng được điều chỉnh hoặc tùy biến để thực hiện các tác vụ kiểm thử cụ thể.": "Đúng! Đánh giá khả năng của LLM, chẳng hạn như chọn một mô hình có thể được điều chỉnh cho tác vụ kiểm thử, là một năng lực quan trọng của tester.",
+      "d) Đảm bảo rằng dữ liệu xác thực và dữ liệu kiểm thử được sử dụng trong quá trình phát triển LLM có chất lượng cao nhất.": "Sai! Điều này đề cập đến kỹ năng phát triển LLM, không phải kỹ năng của tester khi sử dụng GenAI."
+    },
+    "src": "c87cf55af6866e78"
+  },
+  {
+    "id": "39",
+    "question": "Cách tiếp cận TỐT NHẤT để phát triển kỹ năng cho nhóm kiểm thử nhằm hỗ trợ việc áp dụng Generative AI là gì?",
+    "options": [
+      "a) Chủ yếu dựa vào các khóa học chuyên gia bên ngoài có thực hành, với mục tiêu tích hợp AI vào toàn bộ công việc kiểm thử hằng ngày cùng một lúc.",
+      "b) Khuyến khích tự thử nghiệm độc lập với nhiều LLM mà không theo một quy trình có cấu trúc.",
+      "c) Áp dụng quá trình học tập thực hành, từng bước, được hỗ trợ bởi các bài tập có hướng dẫn, học hỏi ngang hàng và các cộng đồng chia sẻ kiến thức.",
+      "d) Chủ yếu dựa vào các khóa học lý thuyết từ chuyên gia bên ngoài, với mục tiêu tích hợp AI dần dần vào công việc kiểm thử hằng ngày phù hợp với việc học thực tế."
+    ],
+    "explaination": {
+      "a) Chủ yếu dựa vào các khóa học chuyên gia bên ngoài có thực hành, với mục tiêu tích hợp AI vào toàn bộ công việc kiểm thử hằng ngày cùng một lúc.": "Sai! Dựa vào các khóa học bên ngoài và tích hợp AI đồng loạt không được khuyến nghị.",
+      "b) Khuyến khích tự thử nghiệm độc lập với nhiều LLM mà không theo một quy trình có cấu trúc.": "Sai! Thử nghiệm không có cấu trúc không dẫn đến phát triển kỹ năng nhất quán.",
+      "c) Áp dụng quá trình học tập thực hành, từng bước, được hỗ trợ bởi các bài tập có hướng dẫn, học hỏi ngang hàng và các cộng đồng chia sẻ kiến thức.": "Đúng! Một quá trình thực hành, từng bước, với bài tập có hướng dẫn, học hỏi ngang hàng và chia sẻ kiến thức là cách được khuyến nghị.",
+      "d) Chủ yếu dựa vào các khóa học lý thuyết từ chuyên gia bên ngoài, với mục tiêu tích hợp AI dần dần vào công việc kiểm thử hằng ngày phù hợp với việc học thực tế.": "Sai! Chủ yếu dựa vào các khóa học lý thuyết bên ngoài bỏ qua kỹ năng thực hành và việc chia sẻ kiến thức nội bộ."
+    },
+    "src": "4286cea7c3e03a62"
+  },
+  {
+    "id": "40",
+    "question": "Phương án nào MÔ TẢ TỐT NHẤT cách vai trò và trách nhiệm của tester và test manager trong một tổ chức kiểm thử bị ảnh hưởng bởi việc áp dụng Generative AI trong kiểm thử phần mềm?",
+    "options": [
+      "a) Tester chuyển trọng tâm từ thiết kế ca kiểm thử thủ công sang hướng dẫn và xác minh testware do AI tạo ra.",
+      "b) Test manager chuyển trọng tâm từ quản lý dự án kiểm thử sang hiểu cơ chế hoạt động bên trong của các công nghệ Generative AI.",
+      "c) Tester chuyển trọng tâm từ thiết kế ca kiểm thử thủ công sang giám sát các quy trình kiểm thử dựa trên AI.",
+      "d) Test manager chuyển trọng tâm từ dựa vào con người sang chỉ dựa vào Generative AI để tăng năng suất trong các tác vụ kiểm thử."
+    ],
+    "explaination": {
+      "a) Tester chuyển trọng tâm từ thiết kế ca kiểm thử thủ công sang hướng dẫn và xác minh testware do AI tạo ra.": "Đúng! Tester phát triển thành chuyên gia kiểm thử có sự hỗ trợ của AI, tinh chỉnh prompt và xác minh đầu ra của AI.",
+      "b) Test manager chuyển trọng tâm từ quản lý dự án kiểm thử sang hiểu cơ chế hoạt động bên trong của các công nghệ Generative AI.": "Sai! Test manager vẫn giữ trọng tâm vào quản lý kiểm thử, bao gồm chiến lược, rủi ro và giám sát quy trình dựa trên AI.",
+      "c) Tester chuyển trọng tâm từ thiết kế ca kiểm thử thủ công sang giám sát các quy trình kiểm thử dựa trên AI.": "Sai! Giám sát các quy trình kiểm thử dựa trên AI là trách nhiệm của test manager, không phải tester.",
+      "d) Test manager chuyển trọng tâm từ dựa vào con người sang chỉ dựa vào Generative AI để tăng năng suất trong các tác vụ kiểm thử.": "Sai! Test manager cân bằng giữa năng lực con người và AI; họ không chỉ dựa vào Generative AI."
+    },
+    "src": "3e0011b4fa90b71c"
+  }
+]

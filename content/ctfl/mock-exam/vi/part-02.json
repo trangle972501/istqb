@@ -1,0 +1,359 @@
+[
+  {
+    "id": "22",
+    "question": "Phương pháp ước lượng kiểm thử nào sau đây dựa trên số liệu từ dữ liệu lịch sử của các dự án tương tự?",
+    "options": [
+      "1. Dựa trên rủi ro",
+      "2. Dựa trên giá trị",
+      "3. Dựa trên chuyên gia",
+      "4. Dựa trên số liệu (Metrics-based)"
+    ],
+    "explaination": {
+      "1. Dựa trên rủi ro": "Sai!",
+      "2. Dựa trên giá trị": "Sai!",
+      "3. Dựa trên chuyên gia": "Sai! Dựa vào ý kiến chủ quan của chuyên gia.",
+      "4. Dựa trên số liệu (Metrics-based)": "Đúng! Ước lượng dựa trên số liệu tính nỗ lực kiểm thử từ các chỉ số lịch sử của dự án trước đó (ví dụ: số khuyết tật/KLOC, thời gian thực thi trung bình của một ca kiểm thử)."
+    },
+    "src": "9180d48d082b15f2"
+  },
+  {
+    "id": "23",
+    "question": "Tiêu chí sau đây phù hợp với mức kiểm thử nào?\n\"Không còn khuyết tật mức ưu tiên 1, 2 hoặc 3 nào ở trạng thái mở, và mọi khuyết tật mức ưu tiên 4 phải có phương án khắc phục tạm thời được ghi nhận đầy đủ và được phía nghiệp vụ chấp nhận.\"",
+    "options": [
+      "1. Tiêu chí thoát kiểm thử đơn vị",
+      "2. Tiêu chí vào kiểm thử tích hợp",
+      "3. Tiêu chí thoát kiểm thử tích hợp",
+      "4. Tiêu chí thoát kiểm thử hệ thống"
+    ],
+    "explaination": {
+      "1. Tiêu chí thoát kiểm thử đơn vị": "Sai!",
+      "2. Tiêu chí vào kiểm thử tích hợp": "Sai!",
+      "3. Tiêu chí thoát kiểm thử tích hợp": "Sai!",
+      "4. Tiêu chí thoát kiểm thử hệ thống": "Đúng! Tiêu chí thoát của kiểm thử hệ thống thường yêu cầu khắc phục các khuyết tật nghiêm trọng, còn các khuyết tật ưu tiên thấp đang mở phải có phương án khắc phục được phía nghiệp vụ chấp nhận."
+    },
+    "src": "eab754bc6117fdcc"
+  },
+  {
+    "id": "24",
+    "question": "Nếu bạn muốn theo dõi toàn bộ các thay đổi qua các phiên bản testware, bạn nên triển khai điều gì?",
+    "options": [
+      "1. Kiểm soát trình theo dõi (Tracker control)",
+      "2. Quản lý cấu hình (Configuration management)",
+      "3. Kiểm soát kiểm thử (Test control)",
+      "4. Báo cáo kiểm thử (Test reporting)"
+    ],
+    "explaination": {
+      "1. Kiểm soát trình theo dõi (Tracker control)": "Sai!",
+      "2. Quản lý cấu hình (Configuration management)": "Đúng! Quản lý cấu hình đảm bảo mọi thành phần của testware (script, kế hoạch kiểm thử, bộ dữ liệu) đều được gán phiên bản, có thể truy vết và được kiểm soát.",
+      "3. Kiểm soát kiểm thử (Test control)": "Sai!",
+      "4. Báo cáo kiểm thử (Test reporting)": "Sai!"
+    },
+    "src": "621409163c0b998e"
+  },
+  {
+    "id": "25",
+    "question": "Trong các phương án sau, đâu là một rủi ro dự án có thể đe dọa mục tiêu của dự án?",
+    "options": [
+      "1. Phần mềm không phát hiện được việc người dùng chọn một luồng công việc không hợp lệ",
+      "2. Quá trình chuyển đổi dữ liệu bị lỗi do định dạng dữ liệu không mong đợi",
+      "3. Môi trường kiểm thử chưa sẵn sàng đúng thời hạn",
+      "4. Phần mềm có một số vấn đề về khả năng sử dụng"
+    ],
+    "explaination": {
+      "1. Phần mềm không phát hiện được việc người dùng chọn một luồng công việc không hợp lệ": "Sai! Đây là rủi ro sản phẩm.",
+      "2. Quá trình chuyển đổi dữ liệu bị lỗi do định dạng dữ liệu không mong đợi": "Sai! Đây là rủi ro sản phẩm.",
+      "3. Môi trường kiểm thử chưa sẵn sàng đúng thời hạn": "Đúng! Môi trường không sẵn sàng là rủi ro dự án điển hình, ảnh hưởng trực tiếp đến tiến độ và nguồn lực bàn giao của dự án.",
+      "4. Phần mềm có một số vấn đề về khả năng sử dụng": "Sai! Đây là rủi ro sản phẩm."
+    },
+    "src": "750fe24bbe01ef5f"
+  },
+  {
+    "id": "26",
+    "question": "Cách tiếp cận kiểm thử dựa trên rủi ro có thể giúp xác định điều gì?",
+    "options": [
+      "1. Các mức quyền truy cập hệ thống cần cấp cho người kiểm thử",
+      "2. Các kỹ thuật kiểm thử phù hợp và trọng tâm để phân bổ nỗ lực kiểm thử",
+      "3. Vai trò của trưởng nhóm kiểm thử trong dự án",
+      "4. Trách nhiệm đối với các sự cố xảy ra trên môi trường production"
+    ],
+    "explaination": {
+      "1. Các mức quyền truy cập hệ thống cần cấp cho người kiểm thử": "Sai!",
+      "2. Các kỹ thuật kiểm thử phù hợp và trọng tâm để phân bổ nỗ lực kiểm thử": "Đúng! Kiểm thử dựa trên rủi ro ưu tiên các khu vực có rủi ro cao, từ đó định hướng nơi cần tập trung nỗ lực kiểm thử và kỹ thuật nào nên áp dụng.",
+      "3. Vai trò của trưởng nhóm kiểm thử trong dự án": "Sai!",
+      "4. Trách nhiệm đối với các sự cố xảy ra trên môi trường production": "Sai!"
+    },
+    "src": "a9abec625ccde0cd"
+  },
+  {
+    "id": "27",
+    "question": "Trong báo cáo sự cố (incident report), thuộc tính nào cho biết mức độ khẩn cấp hoặc mức độ ưu tiên kinh doanh của việc khắc phục khuyết tật?",
+    "options": [
+      "1. Mức độ nghiêm trọng (Severity)",
+      "2. Rủi ro (Risk)",
+      "3. Mức độ ưu tiên (Priority)",
+      "4. Tác động (Impact)"
+    ],
+    "explaination": {
+      "1. Mức độ nghiêm trọng (Severity)": "Sai! Thuộc tính này đo lường tác động kỹ thuật lên hành vi của hệ thống.",
+      "2. Rủi ro (Risk)": "Sai!",
+      "3. Mức độ ưu tiên (Priority)": "Đúng! Mức độ ưu tiên cho biết mức độ khẩn cấp cần khắc phục một sự cố hoặc khuyết tật.",
+      "4. Tác động (Impact)": "Sai!"
+    },
+    "src": "75f624ab6a178cc3"
+  },
+  {
+    "id": "28",
+    "question": "Công cụ nào sau đây phù hợp nhất để quản lý khuyết tật xuyên suốt vòng đời phần mềm?",
+    "options": [
+      "1. Công cụ quản lý cấu hình",
+      "2. Công cụ quản lý yêu cầu",
+      "3. Công cụ quản lý lỗi (Failure management tools)",
+      "4. Công cụ quản lý sự cố (Incident management tools)"
+    ],
+    "explaination": {
+      "1. Công cụ quản lý cấu hình": "Sai! Công cụ này dùng để quản lý phiên bản.",
+      "2. Công cụ quản lý yêu cầu": "Sai! Công cụ này dùng để quản lý yêu cầu.",
+      "3. Công cụ quản lý lỗi (Failure management tools)": "Sai!",
+      "4. Công cụ quản lý sự cố (Incident management tools)": "Đúng! Công cụ quản lý sự cố (hệ thống theo dõi khuyết tật) ghi nhận, theo dõi và quản lý các trạng thái trong vòng đời của khuyết tật."
+    },
+    "src": "813203e2bcea24af"
+  },
+  {
+    "id": "29",
+    "question": "Phát biểu nào sau đây TRÁI NGƯỢC với các nguyên tắc kiểm thử chuẩn của ISTQB?",
+    "options": [
+      "1. Kiểm thử có thể cho thấy khuyết tật đang tồn tại, nhưng không thể chứng minh rằng không còn khuyết tật nào.",
+      "2. Kiểm thử vét cạn là khả thi khi sử dụng phân tích rủi ro.",
+      "3. Để phát hiện khuyết tật sớm, các hoạt động kiểm thử cần bắt đầu càng sớm càng tốt trong vòng đời phát triển phần mềm.",
+      "4. Tìm và sửa khuyết tật sẽ không có ích nếu hệ thống được xây dựng không sử dụng được và không đáp ứng nhu cầu người dùng."
+    ],
+    "explaination": {
+      "1. Kiểm thử có thể cho thấy khuyết tật đang tồn tại, nhưng không thể chứng minh rằng không còn khuyết tật nào.": "Sai! Đây là nguyên tắc đúng.",
+      "2. Kiểm thử vét cạn là khả thi khi sử dụng phân tích rủi ro.": "Đúng (trái với nguyên tắc)! Nguyên tắc số 2 nêu rằng 'kiểm thử vét cạn là không khả thi', trừ các trường hợp rất đơn giản.",
+      "3. Để phát hiện khuyết tật sớm, các hoạt động kiểm thử cần bắt đầu càng sớm càng tốt trong vòng đời phát triển phần mềm.": "Sai! Đây là nguyên tắc đúng.",
+      "4. Tìm và sửa khuyết tật sẽ không có ích nếu hệ thống được xây dựng không sử dụng được và không đáp ứng nhu cầu người dùng.": "Sai! Đây là nguyên tắc đúng (ngộ nhận về việc không có lỗi)."
+    },
+    "src": "3d01dc37033f67e6"
+  },
+  {
+    "id": "30",
+    "question": "Nếu lặp đi lặp lại cùng một bộ ca kiểm thử, cuối cùng bộ ca đó sẽ không còn tìm thấy khuyết tật mới nào. Nguyên tắc kiểm thử nào mô tả hiện tượng này?",
+    "options": [
+      "1. Nghịch lý thuốc trừ sâu (Pesticide paradox)",
+      "2. Khuyết tật tập trung (Defect clustering)",
+      "3. Ngộ nhận không có lỗi (Absence-of-errors fallacy)",
+      "4. Kiểm thử sớm (Early testing)"
+    ],
+    "explaination": {
+      "1. Nghịch lý thuốc trừ sâu (Pesticide paradox)": "Đúng! Nghịch lý thuốc trừ sâu cho rằng việc lặp lại các ca kiểm thử giống nhau sẽ làm giảm dần khả năng phát hiện khuyết tật, do đó cần cập nhật ca kiểm thử định kỳ.",
+      "2. Khuyết tật tập trung (Defect clustering)": "Sai! Một số ít module chứa phần lớn khuyết tật.",
+      "3. Ngộ nhận không có lỗi (Absence-of-errors fallacy)": "Sai! Sản phẩm không sử dụng được dù không có khuyết tật nào.",
+      "4. Kiểm thử sớm (Early testing)": "Sai! Đây là việc kiểm thử sớm trong vòng đời."
+    },
+    "src": "8d56c5adb17ae4f3"
+  },
+  {
+    "id": "31",
+    "question": "Trong quy trình rà soát (review), ở hoạt động nào người rà soát đánh giá sản phẩm công việc và ghi nhận các khuyết tật tiềm ẩn, khuyến nghị và câu hỏi?",
+    "options": [
+      "1. Khắc phục và báo cáo",
+      "2. Rà soát cá nhân (Individual review)",
+      "3. Lập kế hoạch",
+      "4. Truyền đạt và phân tích vấn đề"
+    ],
+    "explaination": {
+      "1. Khắc phục và báo cáo": "Sai!",
+      "2. Rà soát cá nhân (Individual review)": "Đúng! Trong giai đoạn rà soát cá nhân (chuẩn bị cá nhân), người rà soát đọc sản phẩm công việc một cách độc lập để xác định và ghi lại các khuyết tật tiềm ẩn.",
+      "3. Lập kế hoạch": "Sai!",
+      "4. Truyền đạt và phân tích vấn đề": "Sai! Đây là giai đoạn họp và thảo luận."
+    },
+    "src": "6c63ce9df27c5424"
+  },
+  {
+    "id": "32",
+    "question": "Nếu bạn đang áp dụng kiểm thử dựa trên rủi ro, bạn đang sử dụng loại chiến lược/cách tiếp cận kiểm thử nào?",
+    "options": [
+      "1. Phân tích (Analytical)",
+      "2. Có phương pháp (Methodical)",
+      "3. Theo quy định (Regulatory)",
+      "4. Dựa trên mô hình (Model-based)"
+    ],
+    "explaination": {
+      "1. Phân tích (Analytical)": "Đúng! Kiểm thử dựa trên rủi ro là một chiến lược kiểm thử kiểu Analytical điển hình (kiểm thử dựa trên phân tích các yếu tố rủi ro).",
+      "2. Có phương pháp (Methodical)": "Sai! Cách này sử dụng các checklist hoặc danh sách lỗi có cấu trúc.",
+      "3. Theo quy định (Regulatory)": "Sai! Cách này được thúc đẩy bởi yêu cầu tuân thủ pháp lý.",
+      "4. Dựa trên mô hình (Model-based)": "Sai! Cách này sử dụng các mô hình hình thức như sơ đồ chuyển trạng thái."
+    },
+    "src": "b1f1444eb36fcc0f"
+  },
+  {
+    "id": "33",
+    "question": "Trong các loại rà soát chính thức hoặc không chính thức được ISTQB công nhận, đâu KHÔNG phải là một loại?",
+    "options": [
+      "1. Rà soát không chính thức (Informal review)",
+      "2. Đi qua (Walkthrough)",
+      "3. Thanh tra (Inspection)",
+      "4. Rà soát hồi quy (Regression review)"
+    ],
+    "explaination": {
+      "1. Rà soát không chính thức (Informal review)": "Sai! Đây là loại rà soát chuẩn.",
+      "2. Đi qua (Walkthrough)": "Sai! Đây là loại rà soát chuẩn.",
+      "3. Thanh tra (Inspection)": "Sai! Đây là loại rà soát chuẩn.",
+      "4. Rà soát hồi quy (Regression review)": "Đúng! 'Regression review' không phải là loại rà soát chuẩn trong ISTQB (các loại chuẩn gồm Informal, Walkthrough, Technical Review và Inspection)."
+    },
+    "src": "0b21da228dcf1af0"
+  },
+  {
+    "id": "34",
+    "question": "Một mục tiêu chính của kiểm thử trong các hoạt động Phát triển, Bảo trì và Vận hành phần mềm là gì?",
+    "options": [
+      "1. Kiểm thử có thể được sử dụng để đánh giá và đo lường mức chất lượng",
+      "2. Kiểm thử đảm bảo mã nguồn không có lỗi cú pháp",
+      "3. Kiểm thử trực tiếp sửa các khuyết tật trong mã nguồn",
+      "4. Kiểm thử chứng minh phần mềm hoàn toàn không có lỗi"
+    ],
+    "explaination": {
+      "1. Kiểm thử có thể được sử dụng để đánh giá và đo lường mức chất lượng": "Đúng! Một mục tiêu quan trọng của kiểm thử là đo lường chất lượng phần mềm và đánh giá mức độ sẵn sàng của hệ thống.",
+      "2. Kiểm thử đảm bảo mã nguồn không có lỗi cú pháp": "Sai!",
+      "3. Kiểm thử trực tiếp sửa các khuyết tật trong mã nguồn": "Sai! Gỡ lỗi (debugging) mới sửa khuyết tật; kiểm thử chỉ phát hiện ra chúng.",
+      "4. Kiểm thử chứng minh phần mềm hoàn toàn không có lỗi": "Sai! Kiểm thử cho thấy sự tồn tại của khuyết tật, không chứng minh được sự vắng mặt của khuyết tật."
+    },
+    "src": "c3fb42aa0bd6707a"
+  },
+  {
+    "id": "35",
+    "question": "Trong một buổi rà soát chính thức (formal review), phát biểu nào mô tả đúng vai trò của Người điều phối (Facilitator/Moderator)?",
+    "options": [
+      "1. Xác định các khuyết tật tiềm ẩn trong sản phẩm công việc được rà soát",
+      "2. Thực hiện các quyết định kiểm soát của quản lý",
+      "3. Hòa giải, đảm bảo cuộc họp hiệu quả và dẫn dắt các thảo luận rà soát",
+      "4. Sửa các khuyết tật trong sản phẩm công việc được rà soát"
+    ],
+    "explaination": {
+      "1. Xác định các khuyết tật tiềm ẩn trong sản phẩm công việc được rà soát": "Sai! Đây là vai trò của người rà soát.",
+      "2. Thực hiện các quyết định kiểm soát của quản lý": "Sai! Đây là vai trò của quản lý.",
+      "3. Hòa giải, đảm bảo cuộc họp hiệu quả và dẫn dắt các thảo luận rà soát": "Đúng! Người điều phối dẫn dắt cuộc họp rà soát, hòa giải các thảo luận và giữ cho cuộc họp đi đúng hướng.",
+      "4. Sửa các khuyết tật trong sản phẩm công việc được rà soát": "Sai! Đây là vai trò của tác giả."
+    },
+    "src": "10a1ee28f6236254"
+  },
+  {
+    "id": "36",
+    "question": "Phát biểu nào sau đây mô tả đúng việc áp dụng ca kiểm thử bằng bảng quyết định (decision table)?",
+    "options": [
+      "1. Đánh giá các tổ hợp của điều kiện boolean hoặc điều kiện rời rạc để xác định các quy tắc kết quả nghiệp vụ",
+      "2. Tính giá trị biên tuyến tính cho các số nguyên liên tục",
+      "3. Kiểm thử các đường thực thi câu lệnh trong mã nguồn",
+      "4. Đo độ trễ phản hồi của API"
+    ],
+    "explaination": {
+      "1. Đánh giá các tổ hợp của điều kiện boolean hoặc điều kiện rời rạc để xác định các quy tắc kết quả nghiệp vụ": "Đúng! Bảng quyết định ánh xạ có hệ thống các tổ hợp quy tắc của đầu vào rời rạc tới kết quả mong đợi.",
+      "2. Tính giá trị biên tuyến tính cho các số nguyên liên tục": "Sai! Đây là phân tích giá trị biên (Boundary Value Analysis).",
+      "3. Kiểm thử các đường thực thi câu lệnh trong mã nguồn": "Sai! Đây là kiểm thử hộp trắng (White-box).",
+      "4. Đo độ trễ phản hồi của API": "Sai! Đây là kiểm thử hiệu năng (Performance testing)."
+    },
+    "src": "a6373b36697f2bd9"
+  },
+  {
+    "id": "37",
+    "question": "Các chiến lược/cách tiếp cận kiểm thử nào tương ứng với các mô tả được đưa ra?\n- S: Các cách tiếp cận tuân thủ quy trình (tuân thủ tiêu chuẩn)\n- T: Các cách tiếp cận heuristic (thực thi đồng thời)\n- U: Các cách tiếp cận tham vấn (lắng nghe chuyên gia công nghệ)\n- V: Các cách tiếp cận né tránh hồi quy (tái sử dụng tài liệu kiểm thử)",
+    "options": [
+      "1. S -> Tuân thủ các tiêu chuẩn đặc thù của ngành; T -> Thực thi đồng thời; U -> Lắng nghe chuyên gia công nghệ; V -> Bao gồm việc tái sử dụng tài liệu kiểm thử hiện có",
+      "2. S -> Bao gồm việc tái sử dụng tài liệu kiểm thử hiện có; T -> Lắng nghe chuyên gia công nghệ",
+      "3. S -> Tuân thủ các tiêu chuẩn ngành; T -> Tái sử dụng tài liệu kiểm thử",
+      "4. S -> Thực thi đồng thời"
+    ],
+    "explaination": {
+      "1. S -> Tuân thủ các tiêu chuẩn đặc thù của ngành; T -> Thực thi đồng thời; U -> Lắng nghe chuyên gia công nghệ; V -> Bao gồm việc tái sử dụng tài liệu kiểm thử hiện có": "Đúng! Cách tiếp cận tuân thủ quy trình bám theo tiêu chuẩn; heuristic bao gồm kiểm thử khám phá (thực thi và đánh giá đồng thời); tham vấn dựa vào ý kiến chuyên gia; né tránh hồi quy tối đa hóa việc tái sử dụng tài liệu kiểm thử.",
+      "2. S -> Bao gồm việc tái sử dụng tài liệu kiểm thử hiện có; T -> Lắng nghe chuyên gia công nghệ": "Sai!",
+      "3. S -> Tuân thủ các tiêu chuẩn ngành; T -> Tái sử dụng tài liệu kiểm thử": "Sai!",
+      "4. S -> Thực thi đồng thời": "Sai!"
+    },
+    "src": "1d9a6b683d4bc204"
+  },
+  {
+    "id": "38",
+    "question": "Số lượng đường đi độc lập hoặc ca kiểm thử tối thiểu cần có để đạt 100% độ bao phủ câu lệnh trong một đồ thị luồng điều khiển chỉ chứa các đường đi tuyến tính là bao nhiêu?",
+    "options": [
+      "1. Một đường đi nếu tất cả câu lệnh nằm trên một chuỗi tuần tự",
+      "2. Tất cả các tổ hợp có thể có của các nhánh",
+      "3. Vô số đường đi",
+      "4. Không có đường đi nào"
+    ],
+    "explaination": {
+      "1. Một đường đi nếu tất cả câu lệnh nằm trên một chuỗi tuần tự": "Đúng! Độ bao phủ câu lệnh yêu cầu thực thi mỗi câu lệnh ít nhất một lần; nếu không có nhánh nào, một đường đi đã bao phủ 100%.",
+      "2. Tất cả các tổ hợp có thể có của các nhánh": "Sai! Cách này cần thiết cho độ bao phủ nhánh/đường đi.",
+      "3. Vô số đường đi": "Sai!",
+      "4. Không có đường đi nào": "Sai!"
+    },
+    "src": "2bbf439324fbbd8a"
+  },
+  {
+    "id": "39",
+    "question": "Công thức nào biểu diễn độ phức tạp chu trình (Cyclomatic Complexity) V(G), trong đó L = số cạnh, N = số nút, P = số đường đi độc lập?",
+    "options": [
+      "1. L - N + 2P",
+      "2. N - L + 2P",
+      "3. N - L + P",
+      "4. L - N + P"
+    ],
+    "explaination": {
+      "1. L - N + 2P": "Đúng! Công thức chuẩn của độ phức tạp chu trình là V(G) = E - N + 2P (số cạnh - số nút + 2 × P).",
+      "2. N - L + 2P": "Sai!",
+      "3. N - L + P": "Sai!",
+      "4. L - N + P": "Sai!"
+    },
+    "src": "fa4e4631c6864672"
+  },
+  {
+    "id": "40",
+    "question": "Cần bao nhiêu ca kiểm thử để đạt 100% độ bao phủ 1-switch từ trạng thái X4?",
+    "options": [
+      "a. 2",
+      "b. 3",
+      "c. 4",
+      "d. 5"
+    ],
+    "explaination": {
+      "a. 2": "Sai!",
+      "b. 3": "Sai!",
+      "c. 4": "Đúng! Độ bao phủ 1-switch yêu cầu thực thi tất cả các chuỗi hợp lệ gồm hai chuyển trạng thái liên tiếp (S1 -> S2 -> S3), thường mở rộng thành 4 ca kiểm thử tùy thuộc cấu trúc nhánh của cây trạng thái.",
+      "d. 5": "Sai!"
+    },
+    "src": "78cfabd9f2278be0"
+  },
+  {
+    "id": "41",
+    "question": "Cho bảng quyết định sau: Trong các ca kiểm thử và kết quả mong đợi sau đây, ca nào là HỢP LỆ?",
+    "options": [
+      "a. Người 23 tuổi, nhóm bảo hiểm A Premium, phí là 90 và mức khấu trừ (excess) là 2,500.",
+      "b. Người 51 tuổi, nhóm bảo hiểm C, phí là 70 và mức khấu trừ là 500.",
+      "c. Người 31 tuổi, nhóm bảo hiểm B, phí là 90 và mức khấu trừ là 2,500.",
+      "d. Người 43 tuổi, nhóm bảo hiểm C, phí là 70 và mức khấu trừ là 1,000."
+    ],
+    "explaination": {
+      "a. Người 23 tuổi, nhóm bảo hiểm A Premium, phí là 90 và mức khấu trừ (excess) là 2,500.": "Đúng!",
+      "b. Người 51 tuổi, nhóm bảo hiểm C, phí là 70 và mức khấu trừ là 500.": "Sai!",
+      "c. Người 31 tuổi, nhóm bảo hiểm B, phí là 90 và mức khấu trừ là 2,500.": "Sai",
+      "d. Người 43 tuổi, nhóm bảo hiểm C, phí là 70 và mức khấu trừ là 1,000.": "Sai!"
+    },
+    "src": "03dfdb6b60159bdf"
+  },
+  {
+    "id": "42",
+    "question": "Sơ đồ trên biểu diễn các đường đi sau trong mã nguồn: \n A.vwy \n B.vwz \n C.vxy \n D.vxz. \n Tổ hợp đường đi TỐI THIỂU nào cần thiết để đạt độ bao phủ câu lệnh (statement coverage) đầy đủ?",
+    "options": [
+      "a. A",
+      "b. ABD",
+      "c. ABCD",
+      "d. ACD"
+    ],
+    "explaination": {
+      "a. A": "Sai",
+      "b. ABD": "Đúng",
+      "c. ABCD": "Sai",
+      "d. ACD": "Sai"
+    },
+    "src": "38961027c07d1bee"
+  }
+]

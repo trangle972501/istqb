@@ -271,3 +271,80 @@ th { background: #f5f7fb; }
   .card { padding: 16px; }
   .chapter-panel { padding: 14px; }
 }
+
+/* ---- mock exam question layout ---- */
+.mock-q { padding: 18px; margin-bottom: 16px; }
+.mock-head { display: flex; gap: 12px; align-items: flex-start; }
+.mock-num {
+  flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--primary-soft); color: var(--primary); font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center; font-size: 14px;
+}
+.mock-qtext { white-space: pre-line; line-height: 1.55; font-size: 15.5px; padding-top: 3px; }
+.mock-hint { margin: 10px 0 0 42px; font-size: 13px; color: var(--muted); font-style: italic; }
+.mock-verdict { margin: 12px 0 0 42px; font-weight: 600; font-size: 14px; }
+.mock-verdict.ok { color: var(--done); }
+.mock-verdict.bad { color: var(--wrong); }
+.mock-opts { margin: 14px 0 0 42px; display: grid; gap: 10px; }
+.mock-row { display: grid; gap: 6px; }
+.mock-opt {
+  display: flex; align-items: center; gap: 12px; text-align: left; width: 100%;
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: #fff;
+  font: inherit; color: inherit; cursor: pointer;
+}
+.mock-opt:hover:not(:disabled) { border-color: var(--primary-2); }
+.mock-opt.chosen { border-color: var(--primary); background: var(--primary-soft); }
+.mock-opt.correct { border-color: var(--done); background: var(--done-soft); }
+.mock-opt.wrong { border-color: var(--wrong); background: var(--wrong-soft); }
+.mock-opt:disabled { cursor: default; }
+.mock-letter {
+  flex: 0 0 auto; width: 26px; height: 26px; border-radius: 6px; background: #eef2f8;
+  font-weight: 700; font-size: 13px; display: inline-flex; align-items: center; justify-content: center;
+}
+.mock-opt.correct .mock-letter { background: var(--done); color: #fff; }
+.mock-opt.wrong .mock-letter { background: var(--wrong); color: #fff; }
+.mock-text { flex: 1 1 auto; line-height: 1.45; }
+.mock-tag { flex: 0 0 auto; font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 999px; }
+.mock-tag.ok { background: var(--done-soft); color: var(--done); }
+.mock-tag.bad { background: var(--wrong-soft); color: var(--wrong); }
+.mock-opt-expl {
+  margin-left: 38px; font-size: 14px; line-height: 1.5; color: var(--muted);
+  border-left: 3px solid var(--line); padding: 4px 10px;
+}
+.mock-opt-expl.ok { border-left-color: var(--done); }
+.mock-opt-expl.bad { border-left-color: var(--wrong); }
+@media (max-width: 640px) {
+  .mock-hint, .mock-verdict, .mock-opts { margin-left: 0; }
+  .mock-opt-expl { margin-left: 8px; }
+}
+.mock-opt-expl p { margin: 0 0 6px; }
+.mock-opt-expl p:last-child { margin-bottom: 0; }
+.expl-list { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 6px; }
+.expl-list li { display: flex; gap: 8px; align-items: flex-start; }
+.expl-num { flex: 0 0 auto; font-weight: 700; color: var(--ink, #1f2a3d); min-width: 2.2em; }
+
+/* ---- mock exam summary ---- */
+.mock-summary { border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin: 16px 0 22px; background: #fff; }
+.mock-summary.pass { border-color: var(--done); background: var(--done-soft); }
+.mock-summary.fail { border-color: var(--wrong); background: var(--wrong-soft); }
+.mock-summary h2 { margin: 0 0 12px; }
+.mock-stats { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.mock-stat { flex: 1 1 120px; background: #fff; border-radius: 10px; padding: 12px; text-align: center; }
+.mock-stat-n { display: block; font-size: 26px; font-weight: 700; }
+.mock-stat-l { display: block; font-size: 13px; color: var(--muted); }
+.mock-verdict-line { margin: 0 0 12px; }
+.mock-wrong-list { margin-bottom: 14px; line-height: 2; }
+.mock-jump {
+  border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 2px 9px;
+  font: inherit; font-weight: 600; cursor: pointer; color: var(--wrong);
+}
+.mock-jump:hover { border-color: var(--wrong); }
+
+/* ---- mock exam images (placed under the question stem) ---- */
+.mock-figure {
+  margin: 14px 0 0 42px; padding: 10px; background: #fff; border: 1px solid var(--line);
+  border-radius: 10px; text-align: center;
+}
+.mock-figure img { display: block; max-width: 100%; max-height: 460px; height: auto; margin: 0 auto; }
+.mock-qtext strong { font-weight: 700; }
+@media (max-width: 640px) { .mock-figure { margin-left: 0; } }

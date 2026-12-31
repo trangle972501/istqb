@@ -14,6 +14,14 @@
     vi: {
       brand: 'ISTQB Interactive Learning Lab',
       nav_courses: 'Khóa học', nav_labs: 'Labs', nav_progress: 'Tiến độ',
+      mock: 'Mock exam', mock_intro: 'Đề thi thử. Mỗi đề gồm 40 câu; có câu chọn một đáp án, có câu chọn nhiều đáp án đúng.',
+      mock_exam: 'Đề', mock_questions: 'câu', mock_start: 'Làm đề', mock_best: 'Điểm cao nhất', mock_none: 'Chưa làm',
+      mock_select_all: 'Chọn tất cả đáp án đúng', mock_submit: 'Nộp bài', mock_answer_all: 'Hãy trả lời tất cả câu hỏi để nộp bài.',
+      mock_pass_rule: 'Đạt khi trả lời đúng từ 65% số câu.', mock_score: 'Điểm', mock_pass: 'Đạt', mock_fail: 'Chưa đạt',
+      mock_review: 'Xem lại đáp án', mock_retry: 'Làm lại đề', mock_back: 'Danh sách đề', mock_empty: 'Khóa này chưa có đề thi thử.', mock_entry: 'Đề thi thử',
+      mock_right: 'Đúng', mock_wrong: 'Sai', mock_your: 'Bạn chọn', mock_correct_set: 'Đáp án đúng',
+      mock_summary: 'Kết quả bài thi', mock_correct_count: 'Câu đúng', mock_wrong_count: 'Câu sai', mock_wrong_list: 'Các câu sai', mock_no_wrong: 'Không có câu nào sai.',
+      mock_check: 'Kiểm tra câu này', mock_progress: 'Đã làm', mock_correct_so_far: 'Đúng', mock_tag_correct: 'Đáp án đúng',
       welcome: 'Chào mừng đến với', welcome_sub: 'ISTQB Interactive Learning Lab',
       home_intro: 'Học theo đúng cấu trúc đề cương: khóa học → chương → mục → mục tiêu học tập → bài học → thực hành → quiz.',
       continue_title: 'Tiếp tục học', continue_btn: 'Tiếp tục', start_btn: 'Bắt đầu học',
@@ -42,6 +50,14 @@
     en: {
       brand: 'ISTQB Interactive Learning Lab',
       nav_courses: 'Courses', nav_labs: 'Labs', nav_progress: 'Progress',
+      mock: 'Mock exam', mock_intro: 'Practice exams. Each exam has 40 questions; some are single-answer, some have several correct options.',
+      mock_exam: 'Exam', mock_questions: 'questions', mock_start: 'Start exam', mock_best: 'Best score', mock_none: 'Not taken',
+      mock_select_all: 'Select all correct options', mock_submit: 'Submit', mock_answer_all: 'Answer every question to submit.',
+      mock_pass_rule: 'Pass with at least 65% correct.', mock_score: 'Score', mock_pass: 'Passed', mock_fail: 'Not passed',
+      mock_review: 'Review answers', mock_retry: 'Retake exam', mock_back: 'All exams', mock_empty: 'This course has no mock exam yet.', mock_entry: 'Mock exam',
+      mock_right: 'Correct', mock_wrong: 'Wrong', mock_your: 'You chose', mock_correct_set: 'Correct answer',
+      mock_summary: 'Exam summary', mock_correct_count: 'Correct', mock_wrong_count: 'Wrong', mock_wrong_list: 'Wrong questions', mock_no_wrong: 'No wrong answers.',
+      mock_check: 'Check this question', mock_progress: 'Answered', mock_correct_so_far: 'Correct', mock_tag_correct: 'Correct answer',
       welcome: 'Welcome to the', welcome_sub: 'ISTQB Interactive Learning Lab',
       home_intro: 'Learn in the structure of the syllabus: course → chapter → section → learning objective → lesson → practice → quiz.',
       continue_title: 'Continue learning', continue_btn: 'Continue', start_btn: 'Start learning',
@@ -212,6 +228,7 @@
     if (!p.length) return { view: 'home' };
     if (p[0] === 'labs') return { view: 'labs' };
     if (p[0] === 'progress') return { view: 'progress' };
+    if (p[0] === 'course' && p[1] && p[2] === 'mock') return { view: 'mock', course: p[1], num: p[3] || null };
     if (p[0] === 'course' && p[1]) return { view: 'course', course: p[1], ch: (p[2] === 'ch' ? p[3] : null) };
     if (p[0] === 'lo' && p[1] && p[2]) return { view: 'lo', course: p[1], code: p[2] };
     return { view: 'home' };
@@ -234,7 +251,8 @@
     if (avail) {
       body += '<div class="progress-row"><div class="bar"><span style="width:' + pct(done, all.length) + '%"></span></div>' +
         '<span class="muted small">' + done + '/' + all.length + '</span></div>' +
-        '<a class="btn primary" href="#/course/' + c.id + '">' + t('start_btn') + ' →</a>';
+        '<a class="btn primary" href="#/course/' + c.id + '">' + t('start_btn') + ' →</a> ' +
+        '<a class="btn ghost" href="#/course/' + c.id + '/mock">' + t('mock_entry') + '</a>';
     } else {
       body += '<span class="chip soon">' + t('coming_soon') + '</span>';
     }
@@ -413,6 +431,195 @@
     return html;
   }
 
+  /* ------------------------------------------------------------ mock exam */
+  var MOCK_PASS = 0.65;
+  var mockDraft = { course: null, num: null, answers: {}, locked: {} };
+
+  function mockExams(courseId) {
+    var c = courseById(courseId);
+    return (c && c.mockExams) || [];
+  }
+  function mockExam(courseId, num) {
+    return mockExams(courseId).find(function (e) { return String(e.num) === String(num); }) || null;
+  }
+  function mockKey(courseId, num) { return courseId + '/' + num; }
+  function mockState(courseId, num) { return (state.mock && state.mock[mockKey(courseId, num)]) || null; }
+  function sameSet(a, b) {
+    var x = (a || []).slice().sort(function (p, q) { return p - q; });
+    var y = (b || []).slice().sort(function (p, q) { return p - q; });
+    return x.length === y.length && x.every(function (v, i) { return v === y[i]; });
+  }
+
+  function renderMockList(courseId) {
+    var c = courseById(courseId);
+    var exams = mockExams(courseId);
+    var html = breadcrumb([{ href: '#/', label: t('home') }, { href: '#/course/' + c.id, label: tr(c.name) }, { label: t('mock') }]) +
+      '<h1>' + t('mock') + ': ' + esc(tr(c.name)) + '</h1><p class="muted">' + t('mock_intro') + '</p>';
+    if (!exams.length) return html + '<p>' + t('mock_empty') + '</p>';
+    html += '<div class="grid">' + exams.map(function (e) {
+      var best = mockState(courseId, e.num);
+      return '<article class="card"><h2>' + esc(tr(e.title)) + '</h2>' +
+        '<div class="muted small">' + e.questions.length + ' ' + t('mock_questions') + '</div>' +
+        '<div class="muted small">' + t('mock_best') + ': ' +
+          (best ? best.correct + '/' + best.total + ' (' + Math.round(best.correct / best.total * 100) + '%)' : t('mock_none')) + '</div>' +
+        '<div class="quiz-actions"><a class="btn primary" href="#/course/' + c.id + '/mock/' + e.num + '">' + t('mock_start') + '</a></div></article>';
+    }).join('') + '</div>';
+    return html;
+  }
+
+  // Question text: escape, then turn **bold** markers into <strong> (stray markers are dropped)
+  function mockBold(text) {
+    return esc(text).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*\*/g, '');
+  }
+
+  // Explanation text -> HTML: lead sentence(s) as paragraphs, "i. ... ii. ... iii. ..." items as a list
+  function explainHTML(text) {
+    var src = String(text || '').replace(/\r/g, '');
+    var parts = src.split(/\s+(?=(?:i|ii|iii|iv|v|vi)\.\s)/);
+    var lead = [], items = [];
+    parts.forEach(function (chunk) {
+      var m = chunk.match(/^(i|ii|iii|iv|v|vi)\.\s+([\s\S]*)$/);
+      if (m) items.push({ num: m[1], body: m[2] });
+      else if (chunk.trim()) lead.push(chunk);
+    });
+    var html = lead.join('\n').split(/\n+/).map(function (line) {
+      return line.trim() ? '<p>' + esc(line.trim()) + '</p>' : '';
+    }).join('');
+    if (items.length) {
+      html += '<ul class="expl-list">' + items.map(function (it) {
+        return '<li><span class="expl-num">' + esc(it.num) + '.</span><span>' + esc(it.body.trim()) + '</span></li>';
+      }).join('') + '</ul>';
+    }
+    return html || esc(src);
+  }
+
+  function mockScore(exam, d) {
+    var correct = 0, answered = 0;
+    exam.questions.forEach(function (q, qi) {
+      if (d.locked[qi]) {
+        answered++;
+        if (sameSet(d.answers[qi] || [], q.answers)) correct++;
+      }
+    });
+    return { correct: correct, answered: answered, total: exam.questions.length };
+  }
+
+  function renderMockExam(courseId, num) {
+    var c = courseById(courseId);
+    var exam = mockExam(courseId, num);
+    if (!exam) { notFound(); return; }
+    if (mockDraft.course !== courseId || String(mockDraft.num) !== String(num)) {
+      mockDraft = { course: courseId, num: num, answers: {}, locked: {} };
+    }
+    var d = mockDraft;
+    var qs = exam.questions;
+    var score = mockScore(exam, d);
+    var finished = score.answered === score.total;
+    var listHref = '#/course/' + c.id + '/mock';
+    var html = breadcrumb([{ href: '#/', label: t('home') }, { href: '#/course/' + c.id, label: tr(c.name) },
+      { href: listHref, label: t('mock') }, { label: tr(exam.title) }]) +
+      '<h1>' + esc(tr(exam.title)) + '</h1><p class="muted small">' + qs.length + ' ' + t('mock_questions') + ' · ' + t('mock_pass_rule') + '</p>';
+
+    if (finished) {
+      var pass = score.correct / score.total >= MOCK_PASS;
+      var wrongNums = [];
+      qs.forEach(function (q, qi) { if (!sameSet(d.answers[qi] || [], q.answers)) wrongNums.push(qi + 1); });
+      html += '<section class="mock-summary ' + (pass ? 'pass' : 'fail') + '">' +
+        '<h2>' + t('mock_summary') + '</h2>' +
+        '<div class="mock-stats">' +
+          '<div class="mock-stat"><span class="mock-stat-n">' + score.correct + '</span><span class="mock-stat-l">' + t('mock_correct_count') + '</span></div>' +
+          '<div class="mock-stat"><span class="mock-stat-n">' + (score.total - score.correct) + '</span><span class="mock-stat-l">' + t('mock_wrong_count') + '</span></div>' +
+          '<div class="mock-stat"><span class="mock-stat-n">' + Math.round(score.correct / score.total * 100) + '%</span><span class="mock-stat-l">' + t('mock_score') + '</span></div>' +
+        '</div>' +
+        '<p class="mock-verdict-line"><strong>' + (pass ? t('mock_pass') : t('mock_fail')) + '</strong> — ' + t('mock_pass_rule') + '</p>' +
+        '<div class="mock-wrong-list"><strong>' + t('mock_wrong_list') + ':</strong> ' +
+          (wrongNums.length
+            ? wrongNums.map(function (n) {
+                return '<button class="mock-jump" data-action="mock-jump" data-n="' + n + '">' + n + '</button>';
+              }).join(' ')
+            : t('mock_no_wrong')) +
+        '</div>' +
+        '<div class="quiz-actions"><button class="btn primary" data-action="mock-retry">' + t('mock_retry') + '</button> ' +
+        '<a class="btn ghost" href="' + listHref + '">' + t('mock_back') + '</a></div>' +
+        '</section>';
+    } else {
+      html += '<div class="mock-progress muted small">' + t('mock_progress') + ': ' + score.answered + '/' + score.total +
+        ' · ' + t('mock_correct_so_far') + ': ' + score.correct + '</div>';
+    }
+
+    html += qs.map(function (q, qi) {
+      var opts = pick(q.options) || [];
+      var expl = pick(q.explain) || [];
+      var sel = d.answers[qi] || [];
+      var locked = !!d.locked[qi];
+      var isMulti = q.answers.length > 1;
+      var ok = locked ? sameSet(sel, q.answers) : null;
+      var head = '<div class="mock-head"><span class="mock-num">' + (qi + 1) + '</span>' +
+        '<div class="mock-qtext">' + mockBold(pick(q.question)) + '</div></div>';
+      if (q.images && q.images.length) {
+        head += q.images.map(function (src) {
+          return '<figure class="mock-figure"><img src="' + esc(src) + '" alt="" loading="lazy"></figure>';
+        }).join('');
+      }
+      var hint = (isMulti && !locked) ? '<div class="mock-hint">' + t('mock_select_all') + '</div>' : '';
+      var verdict = locked
+        ? '<div class="mock-verdict ' + (ok ? 'ok' : 'bad') + '">' + (ok ? '✓ ' + t('mock_right') : '✗ ' + t('mock_wrong')) + '</div>'
+        : '';
+      var rows = opts.map(function (opt, oi) {
+        var m = opt.match(/^([A-Za-z0-9]{1,2})[.)]\s*/);
+        var letter = m ? m[1].toUpperCase() : '';
+        var text = m ? opt.slice(m[0].length) : opt;
+        var isAns = q.answers.indexOf(oi) !== -1;
+        var isSel = sel.indexOf(oi) !== -1;
+        var cls = 'mock-opt';
+        if (isSel) cls += ' chosen';
+        var tag = '';
+        if (locked) {
+          if (isAns) { cls += ' correct'; tag = '<span class="mock-tag ok">✓ ' + t('mock_tag_correct') + (isSel ? ' · ' + t('mock_your') : '') + '</span>'; }
+          else if (isSel) { cls += ' wrong'; tag = '<span class="mock-tag bad">✗ ' + t('mock_your') + '</span>'; }
+        }
+        var btn = '<button class="' + cls + '" data-action="mock-answer" data-q="' + qi + '" data-o="' + oi + '"' +
+          (locked ? ' disabled' : '') + '><span class="mock-letter">' + esc(letter) + '</span>' +
+          '<span class="mock-text">' + esc(text) + '</span>' + tag + '</button>';
+        var ex = locked ? '<div class="mock-opt-expl ' + (isAns ? 'ok' : (isSel ? 'bad' : '')) + '">' + explainHTML(expl[oi] || '') + '</div>' : '';
+        return '<div class="mock-row">' + btn + ex + '</div>';
+      }).join('');
+      var actions = (isMulti && !locked)
+        ? '<div class="quiz-actions"><button class="btn primary" data-action="mock-check" data-q="' + qi + '"' +
+          (sel.length ? '' : ' disabled') + '>' + t('mock_check') + '</button></div>'
+        : '';
+      return '<article class="quiz-q mock-q" id="mq-' + (qi + 1) + '">' + head + hint + verdict + '<div class="mock-opts">' + rows + '</div>' + actions + '</article>';
+    }).join('');
+    app.innerHTML = html;
+  }
+
+  function renderMock(courseId, num) {
+    if (!courseById(courseId)) return notFound();
+    if (!num) { app.innerHTML = renderMockList(courseId); return; }
+    renderMockExam(courseId, num);
+  }
+
+  // re-render without jumping to the top of the page (used while working through a long exam)
+  function renderKeepScroll() {
+    var y = window.scrollY;
+    render();
+    window.scrollTo(0, y);
+  }
+
+  function saveMockIfFinished() {
+    var exam = mockExam(mockDraft.course, mockDraft.num);
+    if (!exam) return;
+    var score = mockScore(exam, mockDraft);
+    if (score.answered !== score.total) return;
+    state.mock = state.mock || {};
+    var k = mockKey(mockDraft.course, exam.num);
+    var best = state.mock[k];
+    if (!best || score.correct > best.correct) {
+      state.mock[k] = { correct: score.correct, total: score.total };
+    }
+    save();
+  }
+
   function renderQuiz(lo) {
     var qs = pick(lo.quiz) || [];
     if (!qs.length) return '<p class="muted">' + t('not_found') + '</p>';
@@ -536,7 +743,7 @@
     var route = parseRoute();
     document.querySelectorAll('[data-nav]').forEach(function (a) {
       var key = a.getAttribute('data-nav');
-      var on = (key === 'courses' && (route.view === 'home' || route.view === 'course' || route.view === 'lo')) ||
+      var on = (key === 'courses' && (route.view === 'home' || route.view === 'course' || route.view === 'lo' || route.view === 'mock')) ||
         (key === 'labs' && route.view === 'labs') || (key === 'progress' && route.view === 'progress');
       a.classList.toggle('active', on);
     });
@@ -550,6 +757,7 @@
     else if (r.view === 'lo') renderLesson(r.course, r.code);
     else if (r.view === 'labs') renderLabs();
     else if (r.view === 'progress') renderProgress();
+    else if (r.view === 'mock') renderMock(r.course, r.num);
     window.scrollTo(0, 0);
   }
 
@@ -576,6 +784,34 @@
       state.los[lo.code] = st;
       setStatus(lo.code, correct / qs.length >= PASS_RATIO ? 'done' : 'progress');
       render();
+    } else if (action === 'mock-answer') {
+      var mexam = mockExam(mockDraft.course, mockDraft.num);
+      var mqi = Number(el.getAttribute('data-q'));
+      var moi = Number(el.getAttribute('data-o'));
+      if (mockDraft.locked[mqi]) return;
+      var mq = mexam.questions[mqi];
+      var cur = mockDraft.answers[mqi] || [];
+      if (mq.answers.length > 1) {
+        mockDraft.answers[mqi] = cur.indexOf(moi) !== -1 ? cur.filter(function (x) { return x !== moi; }) : cur.concat([moi]);
+      } else {
+        mockDraft.answers[mqi] = [moi];
+        mockDraft.locked[mqi] = true;
+        saveMockIfFinished();
+      }
+      renderKeepScroll();
+    } else if (action === 'mock-check') {
+      var cqi = Number(el.getAttribute('data-q'));
+      if (!mockDraft.locked[cqi] && (mockDraft.answers[cqi] || []).length) {
+        mockDraft.locked[cqi] = true;
+        saveMockIfFinished();
+        renderKeepScroll();
+      }
+    } else if (action === 'mock-jump') {
+      var jt = document.getElementById('mq-' + el.getAttribute('data-n'));
+      if (jt) jt.scrollIntoView({ block: 'start' });
+    } else if (action === 'mock-retry') {
+      mockDraft = { course: mockDraft.course, num: mockDraft.num, answers: {}, locked: {} };
+      renderKeepScroll();
     } else if (action === 'retry') {
       quizDraft.answers = []; quizDraft.submitted = false; quizDraft.result = null;
       render();

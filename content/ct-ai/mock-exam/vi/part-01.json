@@ -1,0 +1,684 @@
+[
+  {
+    "id": "1",
+    "question": "Điều nào sau đây mô tả đúng nhất sự khác biệt chính giữa một hệ thống phần mềm thông thường và một hệ thống dựa trên AI?",
+    "options": [
+      "A. Hệ thống thông thường có tính không xác định (non-deterministic), trong khi hệ thống dựa trên AI luôn cho ra đầu ra giống hệt nhau với cùng đầu vào.",
+      "B. Hệ thống thông thường dựa vào các chỉ dẫn từng bước rõ ràng do lập trình viên viết sẵn, trong khi hệ thống dựa trên AI học các mẫu trực tiếp từ dữ liệu.",
+      "C. Hệ thống dựa trên AI không cần giám sát liên tục sau khi triển khai, trong khi hệ thống thông thường cần giám sát thủ công liên tục.",
+      "D. Hệ thống thông thường tự động thích ứng với những thay đổi trong môi trường vận hành, trong khi hệ thống dựa trên AI hoàn toàn tĩnh."
+    ],
+    "explaination": {
+      "A. Hệ thống thông thường có tính không xác định (non-deterministic), trong khi hệ thống dựa trên AI luôn cho ra đầu ra giống hệt nhau với cùng đầu vào.": "Sai! Hệ thống thông thường thường có tính xác định (deterministic), tức là cho cùng một đầu ra với cùng một đầu vào. Hệ thống dựa trên AI có thể không xác định do bản chất học máy và các mô hình xác suất.",
+      "B. Hệ thống thông thường dựa vào các chỉ dẫn từng bước rõ ràng do lập trình viên viết sẵn, trong khi hệ thống dựa trên AI học các mẫu trực tiếp từ dữ liệu.": "Đúng! Phần mềm thông thường được xây dựng bằng lập trình tường minh, còn hệ thống AI học từ dữ liệu và có thể thích nghi với các mẫu mới mà không cần được lập trình tường minh.",
+      "C. Hệ thống dựa trên AI không cần giám sát liên tục sau khi triển khai, trong khi hệ thống thông thường cần giám sát thủ công liên tục.": "Sai! Cả hệ thống AI lẫn hệ thống thông thường đều có thể cần giám sát sau khi triển khai, đặc biệt trong các ứng dụng quan trọng. Hệ thống AI cần được giám sát để đảm bảo hoạt động đúng kỳ vọng và phát hiện trôi dạt (drift) trong quá trình học.",
+      "D. Hệ thống thông thường tự động thích ứng với những thay đổi trong môi trường vận hành, trong khi hệ thống dựa trên AI hoàn toàn tĩnh.": "Sai! Hệ thống thông thường thường không tự thích ứng; chúng cần được cập nhật hoặc thay đổi mã nguồn. Hệ thống dựa trên AI có thể thích ứng với môi trường thông qua học và huấn luyện lại, dù điều này có thể cần thêm dữ liệu và sự can thiệp."
+    },
+    "src": "1d54fdfbca5e973c"
+  },
+  {
+    "id": "2",
+    "question": "Phát biểu nào sau đây phản ánh đúng khả năng thích ứng của hệ thống dựa trên AI so với phần mềm thông thường?",
+    "options": [
+      "A. Hệ thống thông thường tự động viết lại mã nguồn của chính nó khi gặp dữ liệu chưa từng thấy trong môi trường vận hành.",
+      "B. Hệ thống dựa trên AI có thể liên tục cải thiện hiệu năng thông qua tự học, và đòi hỏi phải giám sát liên tục sự phù hợp với kỳ vọng.",
+      "C. Hệ thống dựa trên AI là tĩnh và chỉ có thể được cập nhật bằng cách sửa trực tiếp các câu lệnh mã nguồn.",
+      "D. Cả hệ thống thông thường và hệ thống dựa trên AI đều có khả năng tự học giống hệt nhau trong môi trường vận hành động."
+    ],
+    "explaination": {
+      "A. Hệ thống thông thường tự động viết lại mã nguồn của chính nó khi gặp dữ liệu chưa từng thấy trong môi trường vận hành.": "Sai! Hệ thống thông thường không tự viết lại mã nguồn. Chúng cần được cập nhật hoặc chỉnh sửa thủ công để xử lý dữ liệu mới.",
+      "B. Hệ thống dựa trên AI có thể liên tục cải thiện hiệu năng thông qua tự học, và đòi hỏi phải giám sát liên tục sự phù hợp với kỳ vọng.": "Đúng! Hệ thống dựa trên AI có thể học từ dữ liệu mới và cải thiện hiệu năng theo thời gian, nhưng điều này đòi hỏi phải giám sát liên tục để đảm bảo hệ thống hoạt động như kỳ vọng.",
+      "C. Hệ thống dựa trên AI là tĩnh và chỉ có thể được cập nhật bằng cách sửa trực tiếp các câu lệnh mã nguồn.": "Sai! Hệ thống dựa trên AI được thiết kế để linh hoạt và có thể thích ứng với dữ liệu mới mà không cần chỉnh sửa mã nguồn thủ công.",
+      "D. Cả hệ thống thông thường và hệ thống dựa trên AI đều có khả năng tự học giống hệt nhau trong môi trường vận hành động.": "Sai! Hệ thống thông thường không có khả năng tự học, trong khi hệ thống dựa trên AI được thiết kế đặc biệt để học từ dữ liệu."
+    },
+    "src": "1ed02a6db6791af9"
+  },
+  {
+    "id": "3",
+    "question": "Phát biểu nào sau đây về phổ năng lực của AI là ĐÚNG?",
+    "options": [
+      "A. AI tổng quát (General AI) được triển khai rộng rãi trong các ứng dụng thương mại hiện nay, chẳng hạn nhận diện khuôn mặt và công cụ dịch thuật.",
+      "B. AI tiên phong (Frontier AI) là một lớp của AI tổng quát đã đạt được sự linh hoạt nhận thức tương đương con người trên mọi lĩnh vực.",
+      "C. Tất cả các hệ thống AI đang được triển khai trong môi trường vận hành hiện nay đều được phân loại là AI hẹp (Narrow AI).",
+      "D. Siêu AI (Super AI) đề cập cụ thể đến các hệ thống chuyên gia dựa trên luật hoạt động trong một lĩnh vực nhiệm vụ được xác định rõ."
+    ],
+    "explaination": {
+      "A. AI tổng quát (General AI) được triển khai rộng rãi trong các ứng dụng thương mại hiện nay, chẳng hạn nhận diện khuôn mặt và công cụ dịch thuật.": "Sai! AI tổng quát, có thể thực hiện mọi tác vụ trí tuệ mà con người làm được, vẫn chưa được hiện thực hóa và chưa được triển khai trong các ứng dụng thương mại hiện nay.",
+      "B. AI tiên phong (Frontier AI) là một lớp của AI tổng quát đã đạt được sự linh hoạt nhận thức tương đương con người trên mọi lĩnh vực.": "Sai! Frontier AI là một lĩnh vực nghiên cứu đang nổi lên nhưng chưa đạt đến mức AI tổng quát với sự linh hoạt nhận thức tương đương con người.",
+      "C. Tất cả các hệ thống AI đang được triển khai trong môi trường vận hành hiện nay đều được phân loại là AI hẹp (Narrow AI).": "Đúng! AI hẹp (còn gọi là Weak AI) được thiết kế để thực hiện các tác vụ cụ thể và là loại AI hiện đang được triển khai trong môi trường vận hành.",
+      "D. Siêu AI (Super AI) đề cập cụ thể đến các hệ thống chuyên gia dựa trên luật hoạt động trong một lĩnh vực nhiệm vụ được xác định rõ.": "Sai! Siêu AI là một dạng AI giả định, vượt trội trí tuệ con người trên mọi lĩnh vực, chứ không chỉ là các hệ thống chuyên gia dựa trên luật."
+    },
+    "src": "72353b8f139e58c7"
+  },
+  {
+    "id": "4",
+    "question": "Một kỹ sư kiểm thử đang xem xét kiến trúc các mô hình học sâu. Loại mạng nơ-ron nào được ghép đúng với lĩnh vực ứng dụng chính của nó?",
+    "options": [
+      "A. Mạng nơ-ron hồi quy (RNN) – Được tối ưu đặc biệt để xử lý các tập dữ liệu hình ảnh dạng lưới 2D.",
+      "B. Mạng nơ-ron tích chập (CNN) – Được thiết kế để nhận diện các mẫu không gian trong các tác vụ nhận dạng hình ảnh và thị giác.",
+      "C. Transformer – Chỉ giới hạn trong bài toán hồi quy một biến số, không có khả năng xử lý tuần tự.",
+      "D. Logic mờ (Fuzzy Logic) – Một kiến trúc học sâu xử lý dữ liệu chuỗi bằng các lớp tích chập."
+    ],
+    "explaination": {
+      "A. Mạng nơ-ron hồi quy (RNN) – Được tối ưu đặc biệt để xử lý các tập dữ liệu hình ảnh dạng lưới 2D.": "Sai! RNN được tối ưu để xử lý dữ liệu tuần tự, không phải tập dữ liệu hình ảnh 2D.",
+      "B. Mạng nơ-ron tích chập (CNN) – Được thiết kế để nhận diện các mẫu không gian trong các tác vụ nhận dạng hình ảnh và thị giác.": "Đúng! CNN được thiết kế đặc biệt để xử lý và nhận diện các mẫu không gian trong dữ liệu hình ảnh.",
+      "C. Transformer – Chỉ giới hạn trong bài toán hồi quy một biến số, không có khả năng xử lý tuần tự.": "Sai! Transformer được thiết kế để xử lý dữ liệu tuần tự và đã thành công trong nhiều tác vụ xử lý ngôn ngữ tự nhiên.",
+      "D. Logic mờ (Fuzzy Logic) – Một kiến trúc học sâu xử lý dữ liệu chuỗi bằng các lớp tích chập.": "Sai! Logic mờ là một cách tiếp cận khác để xử lý sự không chắc chắn và không phải là một kiến trúc học sâu."
+    },
+    "src": "20181f404ec55ff2"
+  },
+  {
+    "id": "5",
+    "question": "Công nghệ AI nào được đặc trưng bởi việc đánh giá sự thật một phần bằng các hệ số chắc chắn (certainty factor) trong khoảng từ 0 đến 1 để hỗ trợ suy luận trong điều kiện không chắc chắn?",
+    "options": [
+      "A. Hệ chuyên gia (Expert Systems)",
+      "B. Thị giác máy tính (Computer Vision)",
+      "C. Logic mờ (Fuzzy Logic)",
+      "D. Học tăng cường (Reinforcement Learning)"
+    ],
+    "explaination": {
+      "A. Hệ chuyên gia (Expert Systems)": "Sai! Hệ chuyên gia sử dụng các cách tiếp cận dựa trên luật để ra quyết định.",
+      "B. Thị giác máy tính (Computer Vision)": "Sai! Thị giác máy tính tập trung vào việc giúp máy móc diễn giải và hiểu thông tin hình ảnh.",
+      "C. Logic mờ (Fuzzy Logic)": "Đúng! Logic mờ đánh giá sự thật một phần bằng các hệ số chắc chắn trong khoảng từ 0 đến 1.",
+      "D. Học tăng cường (Reinforcement Learning)": "Sai! Học tăng cường là việc huấn luyện các tác tử (agent) ra quyết định dựa trên phần thưởng và hình phạt."
+    },
+    "src": "38b5398521565812"
+  },
+  {
+    "id": "6",
+    "question": "Câu 6: Mạng đối nghịch tạo sinh (GANs) tạo ra nội dung tổng hợp như thế nào?",
+    "options": [
+      "A. Bằng cách sử dụng cơ chế tự chú ý (self-attention) để tính phân phối xác suất trên các token văn bản.",
+      "B. Bằng cách sử dụng hai mạng nơ-ron cạnh tranh với nhau để tạo ra dữ liệu tổng hợp có độ chân thực cao.",
+      "C. Bằng cách thêm nhiễu một cách có hệ thống vào hình ảnh cho đến khi tạo ra đầu ra xác định theo luật.",
+      "D. Bằng cách truy xuất các bản ghi cơ sở dữ liệu có cấu trúc bên ngoài để bổ sung cho kho tri thức của một hệ chuyên gia tĩnh."
+    ],
+    "explaination": {
+      "A. Bằng cách sử dụng cơ chế tự chú ý (self-attention) để tính phân phối xác suất trên các token văn bản.": "Sai! Mô tả này thuộc về kiến trúc Transformer.",
+      "B. Bằng cách sử dụng hai mạng nơ-ron cạnh tranh với nhau để tạo ra dữ liệu tổng hợp có độ chân thực cao.": "Đúng! GAN gồm một bộ sinh (generator) và một bộ phân biệt (discriminator) cạnh tranh với nhau.",
+      "C. Bằng cách thêm nhiễu một cách có hệ thống vào hình ảnh cho đến khi tạo ra đầu ra xác định theo luật.": "Sai! Mô tả này không phản ánh cơ chế của GAN.",
+      "D. Bằng cách truy xuất các bản ghi cơ sở dữ liệu có cấu trúc bên ngoài để bổ sung cho kho tri thức của một hệ chuyên gia tĩnh.": "Sai! Điều này không liên quan đến GAN."
+    },
+    "src": "a9d6b820b39b8d6f"
+  },
+  {
+    "id": "7",
+    "question": "Khi lựa chọn phần cứng cho các hệ thống học máy, lợi thế chính của việc áp dụng lượng tử hóa (số học độ chính xác thấp) là gì?",
+    "options": [
+      "A. Nó tăng độ chính xác của phép tính số học từ số dấu phẩy động 32-bit lên 64-bit.",
+      "B. Nó giảm băng thông tính toán, giảm mức tiêu thụ năng lượng và cho phép xử lý nhanh hơn.",
+      "C. Nó cho phép CPU thay thế GPU trong phép nhân ma trận song song quy mô lớn trên các cụm đám mây hiệu năng cao.",
+      "D. Nó loại bỏ nhu cầu huấn luyện mạng nơ-ron bằng cách chuyển đổi mô hình học sâu thành hệ chuyên gia."
+    ],
+    "explaination": {
+      "A. Nó tăng độ chính xác của phép tính số học từ số dấu phẩy động 32-bit lên 64-bit.": "Sai! Lượng tử hóa làm giảm độ chính xác, chứ không tăng độ chính xác.",
+      "B. Nó giảm băng thông tính toán, giảm mức tiêu thụ năng lượng và cho phép xử lý nhanh hơn.": "Đúng! Lượng tử hóa giảm độ rộng bit của trọng số và kích hoạt, dẫn đến giảm bộ nhớ sử dụng và tính toán nhanh hơn.",
+      "C. Nó cho phép CPU thay thế GPU trong phép nhân ma trận song song quy mô lớn trên các cụm đám mây hiệu năng cao.": "Sai! Đây không phải là lợi ích chính của lượng tử hóa.",
+      "D. Nó loại bỏ nhu cầu huấn luyện mạng nơ-ron bằng cách chuyển đổi mô hình học sâu thành hệ chuyên gia.": "Sai! Lượng tử hóa không loại bỏ nhu cầu huấn luyện mô hình."
+    },
+    "src": "5c47aa3991fb5eba"
+  },
+  {
+    "id": "8",
+    "question": "Kiến trúc phần cứng nào được thiết kế đặc biệt để mô phỏng cấu trúc nơ-ron sinh học thay vì sử dụng kiến trúc máy tính von Neumann truyền thống?",
+    "options": [
+      "A. Bộ xử lý trung tâm (CPU)",
+      "B. Mạch tích hợp chuyên dụng (ASIC)",
+      "C. Bộ xử lý nơ-ron hình thái (Neuromorphic Processors)",
+      "D. Bộ xử lý đồ họa (GPU)"
+    ],
+    "explaination": {
+      "A. Bộ xử lý trung tâm (CPU)": "Sai! CPU tuân theo kiến trúc von Neumann.",
+      "B. Mạch tích hợp chuyên dụng (ASIC)": "Sai! ASIC được thiết kế cho các tác vụ cụ thể nhưng không mô phỏng cấu trúc sinh học.",
+      "C. Bộ xử lý nơ-ron hình thái (Neuromorphic Processors)": "Đúng! Bộ xử lý neuromorphic được thiết kế để mô phỏng cấu trúc và chức năng của mạng nơ-ron sinh học.",
+      "D. Bộ xử lý đồ họa (GPU)": "Sai! GPU được tối ưu cho xử lý song song nhưng không mô phỏng cấu trúc nơ-ron sinh học."
+    },
+    "src": "bd2354c6bb1487bb"
+  },
+  {
+    "id": "9",
+    "question": "Một tổ chức cần tạo nguyên mẫu (prototype) một hệ thống AI sử dụng dữ liệu khách hàng nhạy cảm trên máy cục bộ, đồng thời cần sức mạnh tính toán linh hoạt để huấn luyện mô hình quy mô lớn. Cách tiếp cận phát triển và triển khai nào phù hợp nhất?",
+    "options": [
+      "A. Chỉ lưu trữ cục bộ trên thiết bị di động cá nhân.",
+      "B. Dịch vụ AI công cộng (AIaaS) hoàn toàn không có kiểm soát cục bộ.",
+      "C. Cách tiếp cận lai (Hybrid) kết hợp xử lý dữ liệu cục bộ/tại chỗ với tài nguyên tính toán đám mây.",
+      "D. Triển khai dựa trên luật tĩnh, không có hạ tầng đám mây."
+    ],
+    "explaination": {
+      "A. Chỉ lưu trữ cục bộ trên thiết bị di động cá nhân.": "Sai! Cách này không cung cấp đủ sức mạnh tính toán cho việc huấn luyện mô hình quy mô lớn.",
+      "B. Dịch vụ AI công cộng (AIaaS) hoàn toàn không có kiểm soát cục bộ.": "Sai! Cách này không cho phép xử lý cục bộ dữ liệu khách hàng nhạy cảm.",
+      "C. Cách tiếp cận lai (Hybrid) kết hợp xử lý dữ liệu cục bộ/tại chỗ với tài nguyên tính toán đám mây.": "Đúng! Cách này cho phép xử lý dữ liệu nhạy cảm tại chỗ đồng thời tận dụng hạ tầng đám mây cho nhu cầu tính toán.",
+      "D. Triển khai dựa trên luật tĩnh, không có hạ tầng đám mây.": "Sai! Cách này không cung cấp đủ sức mạnh tính toán cho việc huấn luyện mô hình quy mô lớn."
+    },
+    "src": "82472b2e21c744da"
+  },
+  {
+    "id": "10",
+    "question": "Nhóm hoạt động nào thể hiện các chức năng cốt lõi do các framework phát triển học máy (ví dụ: PyTorch, TensorFlow) cung cấp?",
+    "options": [
+      "A. Sản xuất phần cứng, chế tạo chip và quản lý làm mát vật lý.",
+      "B. Xử lý dữ liệu, xây dựng mô hình, huấn luyện & tối ưu hóa, đánh giá và triển khai.",
+      "C. Thực thi quy định pháp lý, kiểm toán pháp lý và cấp chứng nhận tuân thủ an toàn.",
+      "D. Thực hiện thủ công các ca kiểm thử, ký chấp nhận của người dùng và đàm phán hợp đồng."
+    ],
+    "explaination": {
+      "A. Sản xuất phần cứng, chế tạo chip và quản lý làm mát vật lý.": "Sai! Đây là các hoạt động liên quan đến phần cứng, không phải chức năng cốt lõi của framework học máy.",
+      "B. Xử lý dữ liệu, xây dựng mô hình, huấn luyện & tối ưu hóa, đánh giá và triển khai.": "Đúng! Đây là các hoạt động chính được framework phát triển học máy hỗ trợ.",
+      "C. Thực thi quy định pháp lý, kiểm toán pháp lý và cấp chứng nhận tuân thủ an toàn.": "Sai! Đây là các hoạt động pháp lý bên ngoài, không phải chức năng cốt lõi của framework học máy.",
+      "D. Thực hiện thủ công các ca kiểm thử, ký chấp nhận của người dùng và đàm phán hợp đồng.": "Sai! Đây là các hoạt động quản lý dự án và kinh doanh, không phải chức năng cốt lõi của framework học máy."
+    },
+    "src": "098509512fe95c07"
+  },
+  {
+    "id": "11",
+    "question": "Theo Đạo luật AI của EU (EU AI Act), các hệ thống AI đóng vai trò thành phần an toàn trong các lĩnh vực quan trọng (ví dụ: ô tô hoặc thiết bị y tế) được phân loại như thế nào?",
+    "options": [
+      "A. Rủi ro thấp",
+      "B. Rủi ro cao",
+      "C. Không được quản lý",
+      "D. AI tổng quát"
+    ],
+    "explaination": {
+      "A. Rủi ro thấp": "Sai! Các hệ thống AI trong lĩnh vực quan trọng không được phân loại là rủi ro thấp.",
+      "B. Rủi ro cao": "Đúng! Các hệ thống AI đóng vai trò thành phần an toàn trong lĩnh vực quan trọng được phân loại là rủi ro cao theo EU AI Act.",
+      "C. Không được quản lý": "Sai! Các hệ thống này thuộc phạm vi điều chỉnh của EU AI Act.",
+      "D. AI tổng quát": "Sai! Cách phân loại này không áp dụng cho các hệ thống AI có vai trò an toàn quan trọng."
+    },
+    "src": "3113a2226dd2c84c"
+  },
+  {
+    "id": "12",
+    "question": "Tiêu chuẩn quốc tế nào cung cấp hướng dẫn cụ thể và thực hành tốt nhất về KIỂM THỬ các hệ thống dựa trên AI?",
+    "options": [
+      "A. ISO/IEC 25010",
+      "B. ISO/IEC TR 29119-11",
+      "C. ISO/IEC 2382",
+      "D. ISO 26262-6"
+    ],
+    "explaination": {
+      "A. ISO/IEC 25010": "Sai! Tiêu chuẩn này cung cấp các yêu cầu chất lượng phần mềm và tiêu chí đánh giá chung, không phải hướng dẫn cụ thể cho hệ thống AI.",
+      "B. ISO/IEC TR 29119-11": "Đúng! Báo cáo kỹ thuật này cung cấp hướng dẫn cụ thể và thực hành tốt nhất cho việc kiểm thử hệ thống dựa trên AI.",
+      "C. ISO/IEC 2382": "Sai! Tiêu chuẩn này định nghĩa thuật ngữ trong kỹ thuật phần mềm nhưng không cung cấp hướng dẫn kiểm thử cụ thể cho hệ thống AI.",
+      "D. ISO 26262-6": "Sai! Tiêu chuẩn này liên quan đến an toàn chức năng cho phương tiện giao thông đường bộ, không dành riêng cho hệ thống dựa trên AI."
+    },
+    "src": "3ea5cec71ff10ef4"
+  },
+  {
+    "id": "13",
+    "question": "Phát biểu nào sau đây thể hiện RÕ NHẤT sự khác biệt giữa hệ thống thông thường và hệ thống dựa trên AI?",
+    "options": [
+      "A. Hệ thống dựa trên AI có xu hướng học từ các mẫu trong dữ liệu và có thể thích ứng với tình huống mới, trong khi hệ thống thông thường tuân theo các luật định sẵn và cho ra đầu ra nhất quán với cùng đầu vào.",
+      "B. Hệ thống dựa trên AI có xu hướng nhanh hơn hệ thống thông thường vì không phụ thuộc vào lập trình tường minh, trong khi hệ thống thông thường chậm hơn do xử lý dựa trên luật cứng nhắc.",
+      "C. Hệ thống dựa trên AI có xu hướng mang tính xác định và có thể giải thích, trong khi hệ thống thông thường mang tính xác suất và thường khó diễn giải.",
+      "D. Hệ thống dựa trên AI có xu hướng phù hợp hơn với các tác vụ quan trọng đòi hỏi khả năng giải thích, trong khi hệ thống thông thường tốt hơn trong việc xử lý các tác vụ phức tạp ở những lĩnh vực không được quản lý."
+    ],
+    "explaination": {
+      "A. Hệ thống dựa trên AI có xu hướng học từ các mẫu trong dữ liệu và có thể thích ứng với tình huống mới, trong khi hệ thống thông thường tuân theo các luật định sẵn và cho ra đầu ra nhất quán với cùng đầu vào.": "Đúng! Phát biểu này phản ánh chính xác sự khác biệt cơ bản giữa hệ thống thông thường và hệ thống dựa trên AI.",
+      "B. Hệ thống dựa trên AI có xu hướng nhanh hơn hệ thống thông thường vì không phụ thuộc vào lập trình tường minh, trong khi hệ thống thông thường chậm hơn do xử lý dựa trên luật cứng nhắc.": "Sai! Hệ thống AI đôi khi có thể nhanh hơn trong một số trường hợp, nhưng điều này không phải lúc nào cũng đúng, và hệ thống thông thường cũng có thể được tối ưu hóa về tốc độ.",
+      "C. Hệ thống dựa trên AI có xu hướng mang tính xác định và có thể giải thích, trong khi hệ thống thông thường mang tính xác suất và thường khó diễn giải.": "Sai! Hệ thống dựa trên AI thường không xác định và ít giải thích được hơn so với hệ thống thông thường.",
+      "D. Hệ thống dựa trên AI có xu hướng phù hợp hơn với các tác vụ quan trọng đòi hỏi khả năng giải thích, trong khi hệ thống thông thường tốt hơn trong việc xử lý các tác vụ phức tạp ở những lĩnh vực không được quản lý.": "Sai! Phát biểu này đảo ngược mức độ phù hợp thông thường của mỗi loại hệ thống."
+    },
+    "src": "4ddf227153434725"
+  },
+  {
+    "id": "14",
+    "question": "Chọn HAI phát biểu phân biệt RÕ NHẤT giữa AI hẹp (narrow AI), AI tổng quát (general AI) và siêu AI (super AI). Chọn HAI đáp án.",
+    "options": [
+      "A. AI hẹp có khả năng tự học, AI tổng quát tập trung vào giải quyết các bài toán chuyên biệt, còn siêu AI chỉ giới hạn ở các tác vụ được xác định trong quá trình phát triển.",
+      "B. AI hẹp hoạt động độc lập với đầu vào của con người, AI tổng quát chỉ được dùng trong robot tiên tiến, còn siêu AI cải thiện việc ra quyết định của con người trong các lĩnh vực chuyên biệt.",
+      "C. AI hẹp thực hiện các tác vụ cụ thể một cách hiệu quả, AI tổng quát có thể xử lý nhiều loại tác vụ trí tuệ như con người, còn siêu AI vượt trội trí tuệ con người.",
+      "D. AI hẹp mang tính chuyên biệt theo tác vụ, AI tổng quát là một khái niệm có ứng dụng thực tế hạn chế, còn siêu AI mô tả các mô hình AI tạo sinh tiên tiến.",
+      "E. AI hẹp là trạng thái hiện tại của AI, việc đạt được AI tổng quát còn chưa chắc chắn, nhưng khi đã đạt được AI tổng quát thì siêu AI có khả năng cao sẽ xuất hiện."
+    ],
+    "explaination": {
+      "A. AI hẹp có khả năng tự học, AI tổng quát tập trung vào giải quyết các bài toán chuyên biệt, còn siêu AI chỉ giới hạn ở các tác vụ được xác định trong quá trình phát triển.": "Không đúng. AI hẹp không phải lúc nào cũng tự học; nó mang tính chuyên biệt theo tác vụ. AI tổng quát không bị giới hạn ở các bài toán chuyên biệt, và siêu AI cũng không bị giới hạn ở các tác vụ được định nghĩa trước.",
+      "B. AI hẹp hoạt động độc lập với đầu vào của con người, AI tổng quát chỉ được dùng trong robot tiên tiến, còn siêu AI cải thiện việc ra quyết định của con người trong các lĩnh vực chuyên biệt.": "Không đúng. AI hẹp không hoạt động độc lập với đầu vào của con người, AI tổng quát không chỉ dành cho robot, và siêu AI không chỉ đơn thuần nâng cao việc ra quyết định của con người mà được giả định là vượt trội hoàn toàn trí tuệ con người.",
+      "C. AI hẹp thực hiện các tác vụ cụ thể một cách hiệu quả, AI tổng quát có thể xử lý nhiều loại tác vụ trí tuệ như con người, còn siêu AI vượt trội trí tuệ con người.": "Đúng. Phát biểu này phân biệt chính xác ba loại AI: tính chuyên biệt theo tác vụ của AI hẹp, khả năng linh hoạt như con người của AI tổng quát, và bản chất giả định cùng năng lực vượt trội của siêu AI.",
+      "D. AI hẹp mang tính chuyên biệt theo tác vụ, AI tổng quát là một khái niệm có ứng dụng thực tế hạn chế, còn siêu AI mô tả các mô hình AI tạo sinh tiên tiến.": "Không đúng. Mặc dù AI hẹp đúng là mang tính chuyên biệt theo tác vụ, AI tổng quát nếu đạt được sẽ có nhiều ứng dụng thực tế. Ngoài ra, chưa rõ mối quan hệ giữa siêu AI và các mô hình AI tạo sinh.",
+      "E. AI hẹp là trạng thái hiện tại của AI, việc đạt được AI tổng quát còn chưa chắc chắn, nhưng khi đã đạt được AI tổng quát thì siêu AI có khả năng cao sẽ xuất hiện.": "Đúng. Hiện nay mọi AI đều là AI hẹp. Thời điểm đạt được AI tổng quát chưa rõ ràng. Khi đã có AI tổng quát, với kiến thức sẵn có trên internet thì gần như chắc chắn sẽ đạt được siêu AI."
+    },
+    "src": "baa02a9415029e99"
+  },
+  {
+    "id": "15",
+    "question": "Phát biểu nào sau đây mô tả BEST mối quan hệ giữa AI, ML và DL?",
+    "options": [
+      "A. ML là tập con của AI, còn DL là tập con chuyên biệt hơn của ML, tạo thành một hệ thống phân cấp các công nghệ chuyên biệt.",
+      "B. DL là công nghệ nền tảng, còn ML và AI đều là các ứng dụng chuyên biệt được xây dựng trên nguyên lý của DL.",
+      "C. DL và ML về cơ bản là các thuật ngữ có thể thay thế cho nhau, trong khi AI là một cách tiếp cận giải quyết vấn đề hoàn toàn riêng biệt.",
+      "D. AI bao gồm cả ML và DL như hai phương pháp khác biệt nhưng quan trọng, hoạt động song song để giải quyết các bài toán phức tạp."
+    ],
+    "explaination": {
+      "A. ML là tập con của AI, còn DL là tập con chuyên biệt hơn của ML, tạo thành một hệ thống phân cấp các công nghệ chuyên biệt.": "Đúng! Học máy (ML) là tập con của trí tuệ nhân tạo (AI), và học sâu (DL) là một tập con chuyên biệt hơn nữa của ML.",
+      "B. DL là công nghệ nền tảng, còn ML và AI đều là các ứng dụng chuyên biệt được xây dựng trên nguyên lý của DL.": "Sai! DL không phải là công nghệ nền tảng; nó là một cách tiếp cận chuyên biệt trong ML.",
+      "C. DL và ML về cơ bản là các thuật ngữ có thể thay thế cho nhau, trong khi AI là một cách tiếp cận giải quyết vấn đề hoàn toàn riêng biệt.": "Sai! DL và ML không thể thay thế cho nhau; DL là một loại ML cụ thể.",
+      "D. AI bao gồm cả ML và DL như hai phương pháp khác biệt nhưng quan trọng, hoạt động song song để giải quyết các bài toán phức tạp.": "Sai! Mặc dù AI đúng là bao gồm cả ML và DL, phát biểu này không mô tả chính xác mối quan hệ phân cấp giữa chúng."
+    },
+    "src": "5a813928621357bb"
+  },
+  {
+    "id": "16",
+    "question": "Phát biểu nào sau đây mô tả BEST về AI tạo sinh (generative AI)?",
+    "options": [
+      "A. Được thiết kế để phân tích và hiểu dữ liệu có sẵn, như văn bản hoặc hình ảnh, cho phép máy phân loại thông tin và rút ra những hiểu biết chính.",
+      "B. Tạo ra nội dung mới, như văn bản, hình ảnh hoặc âm thanh, bằng cách học các mẫu từ dữ liệu huấn luyện và sinh ra đầu ra có tính chất tương tự.",
+      "C. Chủ yếu tập trung vào việc cải thiện nội dung có sẵn, như văn bản, hình ảnh hoặc âm thanh, bằng cách tối ưu hóa cho các tác vụ phân loại hoặc dự đoán.",
+      "D. Tạo ra các mô hình chỉ giới hạn ở việc sinh văn bản và hình ảnh, không thể dùng cho các tác vụ sáng tạo như khám phá thuốc hoặc mô phỏng dữ liệu."
+    ],
+    "explaination": {
+      "A. Được thiết kế để phân tích và hiểu dữ liệu có sẵn, như văn bản hoặc hình ảnh, cho phép máy phân loại thông tin và rút ra những hiểu biết chính.": "Sai! Mô tả này thuộc về AI phân biệt (discriminative AI), không phải AI tạo sinh.",
+      "B. Tạo ra nội dung mới, như văn bản, hình ảnh hoặc âm thanh, bằng cách học các mẫu từ dữ liệu huấn luyện và sinh ra đầu ra có tính chất tương tự.": "Đúng! AI tạo sinh tạo ra nội dung mới bằng cách học các mẫu từ dữ liệu huấn luyện.",
+      "C. Chủ yếu tập trung vào việc cải thiện nội dung có sẵn, như văn bản, hình ảnh hoặc âm thanh, bằng cách tối ưu hóa cho các tác vụ phân loại hoặc dự đoán.": "Sai! Mô tả này thuộc về AI phân biệt, không phải AI tạo sinh.",
+      "D. Tạo ra các mô hình chỉ giới hạn ở việc sinh văn bản và hình ảnh, không thể dùng cho các tác vụ sáng tạo như khám phá thuốc hoặc mô phỏng dữ liệu.": "Sai! AI tạo sinh có thể được dùng trong nhiều tác vụ sáng tạo đa dạng."
+    },
+    "src": "50786dd65bf43cbe"
+  },
+  {
+    "id": "17",
+    "question": "Phát biểu nào sau đây so sánh BEST các lựa chọn phần cứng có thể dùng để triển khai hệ thống học máy?",
+    "options": [
+      "A. GPU rất phù hợp để huấn luyện và chạy mô hình ML nhờ khả năng xử lý song song khối lượng lớn, trong khi CPU phù hợp hơn cho tính toán đa dụng.",
+      "B. CPU hiệu quả hơn GPU cho các tác vụ ML vì có xung nhịp (clock speed) cao hơn và có thể xử lý các phép toán phức tạp.",
+      "C. Phần cứng chuyên dụng cho AI, như ASIC, chủ yếu được dùng để huấn luyện mô hình ML, còn GPU phù hợp hơn cho điện toán biên (edge computing).",
+      "D. Bộ xử lý neuromorphic là một dạng phần cứng AI được tối ưu đặc biệt cho các phép tính mạng nơ-ron."
+    ],
+    "explaination": {
+      "A. GPU rất phù hợp để huấn luyện và chạy mô hình ML nhờ khả năng xử lý song song khối lượng lớn, trong khi CPU phù hợp hơn cho tính toán đa dụng.": "Đúng! GPU vượt trội trong xử lý song song, nên rất lý tưởng để huấn luyện và chạy mô hình ML, còn CPU linh hoạt hơn cho các tác vụ tính toán đa dụng.",
+      "B. CPU hiệu quả hơn GPU cho các tác vụ ML vì có xung nhịp (clock speed) cao hơn và có thể xử lý các phép toán phức tạp.": "Sai! Dù CPU có xung nhịp cao hơn, chúng không hiệu quả bằng GPU đối với xử lý song song cần thiết trong ML.",
+      "C. Phần cứng chuyên dụng cho AI, như ASIC, chủ yếu được dùng để huấn luyện mô hình ML, còn GPU phù hợp hơn cho điện toán biên (edge computing).": "Sai! ASIC có thể dùng cho cả huấn luyện và suy luận (inference), không chỉ giới hạn ở huấn luyện. GPU cũng được dùng rộng rãi cho cả hai.",
+      "D. Bộ xử lý neuromorphic là một dạng phần cứng AI được tối ưu đặc biệt cho các phép tính mạng nơ-ron.": "Sai! Bộ xử lý neuromorphic được thiết kế để mô phỏng cấu trúc não người và không được tối ưu đặc biệt cho các phép tính mạng nơ-ron truyền thống."
+    },
+    "src": "e272df09808ca075"
+  },
+  {
+    "id": "18",
+    "question": "Cho các phát biểu sau về việc phát triển và triển khai mô hình AI:\n i. Đạt được chi phí phát triển thấp hơn nhờ sử dụng tài nguyên đám mây công cộng, loại bỏ nhu cầu đầu tư phần cứng cục bộ\n ii. Phát triển cục bộ các thành phần chuẩn bị dữ liệu cho dữ liệu nhạy cảm nhằm tăng cường bảo mật, trước khi chuyển lên đám mây để huấn luyện toàn bộ hệ thống\n iii. Chi phí thấp hơn vì sử dụng laptop để phát triển cục bộ và chi phí phần cứng ban đầu thấp khi lưu trữ mô hình AI trên đám mây công cộng\n iv. Đơn giản hóa phát triển và triển khai bằng cách chuẩn hóa quy trình trên máy chủ cục bộ, loại bỏ nhu cầu cấu hình phức tạp trên đám mây\n Việc lưu trữ mô hình AI trên đám mây riêng (private cloud) đảm bảo bảo mật cao nhất, nhờ tránh được các rủi ro liên quan đến lỗ hổng phần cứng cục bộ\n Phát biểu nào sau đây phản ánh ĐÚNG NHẤT các ưu điểm của cách tiếp cận lai (hybrid) cho việc phát triển và triển khai này?",
+    "options": [
+      "A. i, ii và v",
+      "B. ii và iii",
+      "C. iii và iv",
+      "D. i, iv và v"
+    ],
+    "explaination": {
+      "A. i, ii và v": "Sai! Phát biểu i không nhất thiết là ưu điểm của cách tiếp cận lai, vì nó tập trung vào tài nguyên đám mây công cộng chứ không phải sự kết hợp giữa cục bộ và đám mây.",
+      "B. ii và iii": "Đúng! Phát biểu ii nêu bật ưu điểm bảo mật của việc phát triển cục bộ với dữ liệu nhạy cảm, còn phát biểu iii nhấn mạnh tiết kiệm chi phí nhờ phát triển cục bộ và lưu trữ trên đám mây.",
+      "C. iii và iv": "Sai! Phát biểu iv không phản ánh đúng ưu điểm của cách tiếp cận lai, vì nó tập trung vào máy chủ cục bộ thay vì sự kết hợp giữa tài nguyên cục bộ và đám mây.",
+      "D. i, iv và v": "Sai! Phát biểu i và iv không phản ánh đúng ưu điểm của cách tiếp cận lai, vì chúng lần lượt tập trung vào đám mây công cộng và máy chủ cục bộ thay vì kết hợp cả hai."
+    },
+    "src": "1666cdde3c3cec98"
+  },
+  {
+    "id": "19",
+    "question": "Theo ISO/IEC 25059, đặc tính chất lượng nào được định nghĩa là một đặc tính con mới của ĐỘ TIN CẬY (RELIABILITY), cho phép hệ thống dựa trên AI duy trì tính đúng đắn chức năng khi gặp đầu vào không hợp lệ hoặc điều kiện môi trường bất lợi?",
+    "options": [
+      "A. Khả năng thích ứng chức năng (Functional adaptability)",
+      "B. Tính bền vững của AI (AI robustness)",
+      "C. Khả năng can thiệp (Intervenability)",
+      "D. Khả năng điều khiển của người dùng (User controllability)"
+    ],
+    "explaination": {
+      "A. Khả năng thích ứng chức năng (Functional adaptability)": "Sai! Khả năng thích ứng chức năng không phải là đặc tính con mới của độ tin cậy được định nghĩa cho hệ thống dựa trên AI.",
+      "B. Tính bền vững của AI (AI robustness)": "Đúng! Tính bền vững của AI là đặc tính con mới của độ tin cậy, cho phép hệ thống dựa trên AI duy trì tính đúng đắn chức năng khi gặp đầu vào không hợp lệ hoặc điều kiện môi trường bất lợi.",
+      "C. Khả năng can thiệp (Intervenability)": "Sai! Khả năng can thiệp không phải là đặc tính con mới của độ tin cậy được định nghĩa cho hệ thống dựa trên AI.",
+      "D. Khả năng điều khiển của người dùng (User controllability)": "Sai! Khả năng điều khiển của người dùng không phải là đặc tính con mới của độ tin cậy được định nghĩa cho hệ thống dựa trên AI."
+    },
+    "src": "179b86b68a9cd8d5"
+  },
+  {
+    "id": "20",
+    "question": "Một tester đang phân loại các đặc tính chất lượng cho một robot công nghiệp tự hành. Yêu cầu nêu: 'Người vận hành phải có thể tắt robot trong vòng 0.5 giây nếu nó vi phạm ranh giới an toàn vật lý, nhằm ngăn ngừa thương tích cho con người.' Yêu cầu này BEST đại diện cho đặc tính chất lượng nào theo ISO/IEC 25059?",
+    "options": [
+      "A. Khả năng điều khiển của người dùng (User controllability) thuộc nhóm Khả năng tương tác (Interaction Capability)",
+      "B. Khả năng thích ứng chức năng (Functional adaptability) thuộc nhóm Tính phù hợp chức năng (Functional Suitability)",
+      "C. Khả năng can thiệp (Intervenability) thuộc nhóm Bảo mật (Security)",
+      "D. Tính minh bạch (Transparency) thuộc nhóm Chất lượng khi sử dụng (Quality in Use)"
+    ],
+    "explaination": {
+      "A. Khả năng điều khiển của người dùng (User controllability) thuộc nhóm Khả năng tương tác (Interaction Capability)": "Sai! Khả năng điều khiển của người dùng là khả năng người dùng kiểm soát hành vi của hệ thống, nhưng không trực tiếp đề cập đến yêu cầu tắt ngay lập tức khi vi phạm an toàn.",
+      "B. Khả năng thích ứng chức năng (Functional adaptability) thuộc nhóm Tính phù hợp chức năng (Functional Suitability)": "Sai! Khả năng thích ứng chức năng là khả năng hệ thống điều chỉnh chức năng của mình, nhưng không trực tiếp đề cập đến yêu cầu tắt ngay lập tức khi vi phạm an toàn.",
+      "C. Khả năng can thiệp (Intervenability) thuộc nhóm Bảo mật (Security)": "Đúng! Khả năng can thiệp thuộc nhóm Bảo mật là khả năng người vận hành can thiệp và kiểm soát hệ thống nhằm ngăn ngừa thương tích hoặc giảm thiểu rủi ro, phù hợp với yêu cầu tắt ngay khi vi phạm ranh giới an toàn.",
+      "D. Tính minh bạch (Transparency) thuộc nhóm Chất lượng khi sử dụng (Quality in Use)": "Sai! Tính minh bạch đề cập đến sự rõ ràng và dễ hiểu trong hoạt động của hệ thống, nhưng không trực tiếp đề cập đến yêu cầu tắt ngay lập tức khi vi phạm an toàn."
+    },
+    "src": "3376bfea543567c9"
+  },
+  {
+    "id": "21",
+    "question": "Phát biểu nào sau đây ghép ĐÚNG một đặc tính chất lượng theo ISO/IEC 25059 với đặc tính cha của nó trong khung ISO/IEC 25010 đã được cập nhật?",
+    "options": [
+      "A. Khả năng thích ứng chức năng là đặc tính con của Hiệu suất hoạt động (Performance Efficiency).",
+      "B. Khả năng điều khiển của người dùng là đặc tính con của Khả năng tương tác (Interaction Capability).",
+      "C. Tính bền vững của AI là đặc tính con của Khả năng bảo trì (Maintainability).",
+      "D. Khả năng can thiệp là đặc tính con của Tự do khỏi rủi ro (Freedom from Risk)."
+    ],
+    "explaination": {
+      "A. Khả năng thích ứng chức năng là đặc tính con của Hiệu suất hoạt động (Performance Efficiency).": "Sai! Khả năng thích ứng chức năng là đặc tính con của Tính phù hợp chức năng (Functional Suitability).",
+      "B. Khả năng điều khiển của người dùng là đặc tính con của Khả năng tương tác (Interaction Capability).": "Đúng! Khả năng điều khiển của người dùng đúng là đặc tính con của Khả năng tương tác (Interaction Capability) trong khung ISO/IEC 25010 đã được cập nhật.",
+      "C. Tính bền vững của AI là đặc tính con của Khả năng bảo trì (Maintainability).": "Sai! Tính bền vững của AI là đặc tính con của Độ tin cậy (Reliability).",
+      "D. Khả năng can thiệp là đặc tính con của Tự do khỏi rủi ro (Freedom from Risk).": "Sai! Khả năng can thiệp là đặc tính con của Bảo mật (Security)."
+    },
+    "src": "993516fc1f9c4568"
+  },
+  {
+    "id": "22",
+    "question": "Tại sao khả năng 'tự học' của các hệ thống AI thích ứng lại đặt ra thách thức lớn trong các ứng dụng an toàn quan trọng (safety-critical)?",
+    "options": [
+      "A. Các hệ thống tự học chuyển đổi tất cả mạng nơ-ron sâu thành các hệ chuyên gia xác định, dựa trên luật.",
+      "B. Việc học sau khi triển khai khiến hành vi của hệ thống dần trôi dạt khỏi trạng thái cơ sở đã được kiểm thử và xác minh ban đầu.",
+      "C. Tự học loại bỏ nhu cầu sử dụng các công cụ giải thích như LIME trong quá trình kiểm toán an toàn.",
+      "D. Tự học đảm bảo rằng không có đầu vào đối kháng nào có thể làm giảm độ chính xác của hệ thống."
+    ],
+    "explaination": {
+      "A. Các hệ thống tự học chuyển đổi tất cả mạng nơ-ron sâu thành các hệ chuyên gia xác định, dựa trên luật.": "Sai! Hệ thống tự học không chuyển đổi mạng nơ-ron sâu thành hệ thống xác định.",
+      "B. Việc học sau khi triển khai khiến hành vi của hệ thống dần trôi dạt khỏi trạng thái cơ sở đã được kiểm thử và xác minh ban đầu.": "Đúng! Đây là thách thức lớn trong các ứng dụng an toàn quan trọng vì hành vi của hệ thống có thể thay đổi khó đoán sau khi triển khai.",
+      "C. Tự học loại bỏ nhu cầu sử dụng các công cụ giải thích như LIME trong quá trình kiểm toán an toàn.": "Sai! Tự học thực tế làm tăng nhu cầu về công cụ giải thích để hiểu các quyết định của hệ thống.",
+      "D. Tự học đảm bảo rằng không có đầu vào đối kháng nào có thể làm giảm độ chính xác của hệ thống.": "Sai! Tự học không đảm bảo khả năng chống lại các đầu vào đối kháng."
+    },
+    "src": "e7561a607af0a320"
+  },
+  {
+    "id": "23",
+    "question": "Một nhóm kỹ sư đang triển khai mô hình học sâu để chẩn đoán hình ảnh y tế. Kỹ thuật nào có thể giúp cung cấp thông tin giải thích tại sao mô hình AI đưa ra một phân loại cụ thể, dù điều này có thể ảnh hưởng đến hiệu năng hệ thống?",
+    "options": [
+      "A. Lượng tử hóa (Quantization)",
+      "B. Giải thích cục bộ, không phụ thuộc mô hình (Local Interpretable Model-agnostic Explanations – LIME)",
+      "C. Sinh hạt giống ngẫu nhiên không xác định (Non-deterministic random seed generation)",
+      "D. Kiểm thử triển khai A/B tự động (Automated A/B deployment testing)"
+    ],
+    "explaination": {
+      "A. Lượng tử hóa (Quantization)": "Sai! Lượng tử hóa là kỹ thuật giảm độ chính xác của trọng số mô hình, không dùng để giải thích.",
+      "B. Giải thích cục bộ, không phụ thuộc mô hình (Local Interpretable Model-agnostic Explanations – LIME)": "Đúng! LIME là kỹ thuật giúp giải thích dự đoán của bất kỳ bộ phân loại nào bằng cách xấp xỉ mô hình cục bộ bằng một mô hình có thể diễn giải được.",
+      "C. Sinh hạt giống ngẫu nhiên không xác định (Non-deterministic random seed generation)": "Sai! Kỹ thuật này không cung cấp thông tin về quá trình ra quyết định của mô hình.",
+      "D. Kiểm thử triển khai A/B tự động (Automated A/B deployment testing)": "Sai! Đây là chiến lược triển khai, không phải kỹ thuật giải thích."
+    },
+    "src": "c6e0d49b3f23863c"
+  },
+  {
+    "id": "24",
+    "question": "Điều nào sau đây là một TIÊU CHÍ CHẤP NHẬN (ACCEPTANCE CRITERION) điển hình cho đặc tính chất lượng 'Giảm thiểu rủi ro xã hội và đạo đức'?",
+    "options": [
+      "A. Hệ thống xét xử tự động phải duy trì thời gian phản hồi suy luận dưới 100 mili giây.",
+      "B. Mô hình ML đánh giá khoản vay không được thể hiện sự phân biệt đối xử có ý nghĩa thống kê giữa các nhóm nhân khẩu học, dựa trên các chỉ số công bằng đã định nghĩa.",
+      "C. API của hệ thống phải cung cấp một endpoint định danh phiên bản, liên kết đến nguồn gốc dữ liệu huấn luyện mô hình.",
+      "D. Mô-đun điều khiển phanh không dùng AI phải tuân thủ ISO 26262 ở mức ASIL D."
+    ],
+    "explaination": {
+      "A. Hệ thống xét xử tự động phải duy trì thời gian phản hồi suy luận dưới 100 mili giây.": "Sai! Đây là tiêu chí về hiệu năng, không phải tiêu chí giảm thiểu rủi ro đạo đức.",
+      "B. Mô hình ML đánh giá khoản vay không được thể hiện sự phân biệt đối xử có ý nghĩa thống kê giữa các nhóm nhân khẩu học, dựa trên các chỉ số công bằng đã định nghĩa.": "Đúng! Tiêu chí này trực tiếp giải quyết mối lo ngại đạo đức về tính công bằng trong việc ra quyết định của AI.",
+      "C. API của hệ thống phải cung cấp một endpoint định danh phiên bản, liên kết đến nguồn gốc dữ liệu huấn luyện mô hình.": "Sai! Đây là tiêu chí về tính minh bạch, không phải tiêu chí giảm thiểu rủi ro đạo đức cụ thể.",
+      "D. Mô-đun điều khiển phanh không dùng AI phải tuân thủ ISO 26262 ở mức ASIL D.": "Sai! Đây là tiêu chí về an toàn, không phải tiêu chí giảm thiểu rủi ro đạo đức."
+    },
+    "src": "8881c96fbdd6ebf0"
+  },
+  {
+    "id": "25",
+    "question": "Tiêu chí chấp nhận của hệ thống dựa trên AI thường khác với phần mềm thông thường như thế nào?",
+    "options": [
+      "A. Tiêu chí chấp nhận của AI luôn là các khẳng định đạt/không đạt (nhị phân) dựa trên logic từng bước cố định.",
+      "B. Tiêu chí chấp nhận của AI hoàn toàn định tính và không thể đo lường bằng số.",
+      "C. Tiêu chí chấp nhận của AI thường mang tính thống kê, xác suất hoặc dựa trên ngưỡng do đầu ra vốn có sự biến thiên.",
+      "D. Tiêu chí chấp nhận của AI chỉ áp dụng cho mức tiêu thụ điện năng của phần cứng thay vì độ chính xác của phần mềm."
+    ],
+    "explaination": {
+      "A. Tiêu chí chấp nhận của AI luôn là các khẳng định đạt/không đạt (nhị phân) dựa trên logic từng bước cố định.": "Sai! Tiêu chí chấp nhận của AI thường dựa trên các thước đo thống kê hoặc xác suất hơn là logic nhị phân nghiêm ngặt.",
+      "B. Tiêu chí chấp nhận của AI hoàn toàn định tính và không thể đo lường bằng số.": "Sai! Tiêu chí chấp nhận của AI có thể đo lường bằng số, thường dùng các phương pháp thống kê hoặc xác suất.",
+      "C. Tiêu chí chấp nhận của AI thường mang tính thống kê, xác suất hoặc dựa trên ngưỡng do đầu ra vốn có sự biến thiên.": "Đúng! Do tính không xác định của hệ thống AI, tiêu chí chấp nhận thường liên quan đến các thước đo thống kê hoặc xác suất.",
+      "D. Tiêu chí chấp nhận của AI chỉ áp dụng cho mức tiêu thụ điện năng của phần cứng thay vì độ chính xác của phần mềm.": "Sai! Tiêu chí chấp nhận của AI tập trung vào hiệu năng và độ chính xác của phần mềm, không chỉ mức tiêu thụ điện năng phần cứng."
+    },
+    "src": "9bc78ec35096cda6"
+  },
+  {
+    "id": "26",
+    "question": "Cho các đặc tính chất lượng theo ISO/IEC 25059:\n 1. Tính bền vững của AI (AI robustness)\n 2. Khả năng điều khiển của người dùng (User controllability)\n 3. Khả năng thích ứng chức năng (Functional adaptability)\n 4. Khả năng can thiệp (Intervenability)\n Và các ví dụ về thước đo đặc tính chất lượng sau:\n A. Tỷ lệ thành công của một người vận hành từ xa trong việc buộc một máy bay không người lái chuyển sang quy trình hạ cánh an toàn khi hệ thống điều hướng AI có hành vi nguy hiểm\n B. Thời gian trung bình cần thiết để ghi đè thành công quyết định tự động của hệ thống quản lý gian lận khi chặn giao dịch của khách hàng\n C. Điểm F1 của mô hình nhận diện đối tượng trên xe tự lái khi trời mưa lớn\n D. Thời gian cần thiết để công cụ gợi ý thương mại điện tử cập nhật đề xuất nhằm phản ánh một xu hướng thời trang mới, lan truyền nhanh\n Cách ghép nào sau đây là ĐÚNG NHẤT giữa các đặc tính chất lượng với các thước đo ví dụ?",
+    "options": [
+      "a) 1D – 2A – 3C – 4B",
+      "b) 1C – 2D – 3B – 4A",
+      "c) 1C – 2B – 3D – 4A",
+      "d) 1A – 2D – 3C – 4B"
+    ],
+    "explaination": {
+      "a) 1D – 2A – 3C – 4B": "Sai! Cách ghép này không căn chỉnh đúng các đặc tính chất lượng với thước đo tương ứng.",
+      "b) 1C – 2D – 3B – 4A": "Sai! Cách ghép này không căn chỉnh đúng các đặc tính chất lượng với thước đo tương ứng.",
+      "c) 1C – 2B – 3D – 4A": "Đúng! Cách ghép này căn chỉnh chính xác từng đặc tính chất lượng với thước đo tương ứng theo định nghĩa trong ISO/IEC 25059.",
+      "d) 1A – 2D – 3C – 4B": "Sai! Cách ghép này không căn chỉnh đúng các đặc tính chất lượng với thước đo tương ứng."
+    },
+    "src": "26749af2212ef57d"
+  },
+  {
+    "id": "27",
+    "question": "Phát biểu nào sau đây mô tả BEST một thách thức chính khi AI được sử dụng trong các hệ thống liên quan đến an toàn?",
+    "options": [
+      "A. Khi các yêu cầu quá chi tiết, mô hình ML sẽ ít có không gian để học từ các mục tiêu ngầm định chứa trong dữ liệu huấn luyện.",
+      "B. Tính không xác định và khả năng tự học có thể khiến một số hệ thống dựa trên AI trở nên khó đoán vì chúng dần lệch khỏi trạng thái đã được kiểm thử ban đầu.",
+      "C. Vì các hệ thống an toàn có khả năng tự học ngừng thích ứng sau khi triển khai, nên an toàn thường bị ảnh hưởng do cần cập nhật thủ công hệ thống AI đang vận hành.",
+      "D. Các tiêu chuẩn an toàn đã trưởng thành có xu hướng lỗi thời và đòi hỏi sử dụng các công nghệ AI cũ, điều này cản trở các giải pháp AI đổi mới trong hệ thống dựa trên AI."
+    ],
+    "explaination": {
+      "A. Khi các yêu cầu quá chi tiết, mô hình ML sẽ ít có không gian để học từ các mục tiêu ngầm định chứa trong dữ liệu huấn luyện.": "Đây không phải là thách thức chính của AI trong các hệ thống liên quan đến an toàn.",
+      "B. Tính không xác định và khả năng tự học có thể khiến một số hệ thống dựa trên AI trở nên khó đoán vì chúng dần lệch khỏi trạng thái đã được kiểm thử ban đầu.": "Đây là thách thức chính, vì nó có thể dẫn đến hành vi không lường trước trong các ứng dụng an toàn quan trọng.",
+      "C. Vì các hệ thống an toàn có khả năng tự học ngừng thích ứng sau khi triển khai, nên an toàn thường bị ảnh hưởng do cần cập nhật thủ công hệ thống AI đang vận hành.": "Đây có thể là một mối lo ngại, nhưng không phải là thách thức chính.",
+      "D. Các tiêu chuẩn an toàn đã trưởng thành có xu hướng lỗi thời và đòi hỏi sử dụng các công nghệ AI cũ, điều này cản trở các giải pháp AI đổi mới trong hệ thống dựa trên AI.": "Đây là vấn đề thứ yếu so với tính khó đoán của hệ thống AI."
+    },
+    "src": "2fc6824592f5909f"
+  },
+  {
+    "id": "28",
+    "question": "Ví dụ nào sau đây ÍT CÓ KHẢ NĂNG là một tiêu chí chấp nhận hợp lệ cho các đặc tính chất lượng đặc thù AI được định nghĩa trong tiêu chuẩn ISO 25059 đối với một hệ thống dựa trên AI?",
+    "options": [
+      "A. Nhân viên bảo vệ trong phòng điều khiển của bảo tàng có thể kích hoạt lệnh 'dừng toàn bộ' ngay lập tức, khiến robot tuần tra ngừng mọi chuyển động trong vòng 0.5 giây để tránh va chạm với một tác phẩm điêu khắc.",
+      "B. Hệ thống điều khiển nhà kính phản ứng trong vòng 20 phút khi độ ẩm đo được chênh lệch hơn 10% so với độ ẩm tối ưu.",
+      "C. Hệ thống cảnh báo thư rác dễ thiết lập đối với người dùng và chỉ cần kiến thức kỹ thuật tối thiểu để bảo trì.",
+      "D. Khi công cụ phân tích gắn cờ một ảnh quét võng mạc có bệnh võng mạc tiểu đường nặng, công cụ phải hiển thị lớp phủ bản đồ nhiệt (heatmap) trực quan trên ảnh, làm nổi bật các đặc trưng chính."
+    ],
+    "explaination": {
+      "A. Nhân viên bảo vệ trong phòng điều khiển của bảo tàng có thể kích hoạt lệnh 'dừng toàn bộ' ngay lập tức, khiến robot tuần tra ngừng mọi chuyển động trong vòng 0.5 giây để tránh va chạm với một tác phẩm điêu khắc.": "Đây là tiêu chí chấp nhận hợp lệ liên quan đến khả năng can thiệp và an toàn.",
+      "B. Hệ thống điều khiển nhà kính phản ứng trong vòng 20 phút khi độ ẩm đo được chênh lệch hơn 10% so với độ ẩm tối ưu.": "Đây là tiêu chí chấp nhận hợp lệ liên quan đến khả năng thích ứng chức năng và hiệu năng.",
+      "C. Hệ thống cảnh báo thư rác dễ thiết lập đối với người dùng và chỉ cần kiến thức kỹ thuật tối thiểu để bảo trì.": "Đúng! Đây là tiêu chí ÍT CÓ KHẢ NĂNG hợp lệ nhất, vì nó tập trung vào tính dễ sử dụng thay vì các đặc tính chất lượng đặc thù AI.",
+      "D. Khi công cụ phân tích gắn cờ một ảnh quét võng mạc có bệnh võng mạc tiểu đường nặng, công cụ phải hiển thị lớp phủ bản đồ nhiệt (heatmap) trực quan trên ảnh, làm nổi bật các đặc trưng chính.": "Đây là tiêu chí chấp nhận hợp lệ liên quan đến tính minh bạch và khả năng giải thích."
+    },
+    "src": "73f6ed8a5dd693a3"
+  },
+  {
+    "id": "29",
+    "question": "Một nhóm phát triển phần mềm đang xây dựng một thành phần ML cho nền tảng thương mại điện tử, tự động phân cụm người dùng dựa trên hành vi mua sắm mà không có nhãn định trước. Đây là dạng học máy nào?",
+    "options": [
+      "A. Học có giám sát – Phân loại",
+      "B. Học không giám sát – Phân cụm",
+      "C. Học có giám sát – Hồi quy ML",
+      "D. Học tăng cường – Khai thác phần thưởng (Reward Hacking)"
+    ],
+    "explaination": {
+      "A. Học có giám sát – Phân loại": "Phương pháp này sẽ được dùng nếu có nhãn định trước cho các nhóm người dùng.",
+      "B. Học không giám sát – Phân cụm": "Đúng! Đây là phương pháp được dùng khi thuật toán nhóm các điểm dữ liệu thành cụm dựa trên độ tương đồng mà không có nhãn định trước.",
+      "C. Học có giám sát – Hồi quy ML": "Phương pháp này được dùng để dự đoán các giá trị liên tục dựa trên các đặc trưng đầu vào.",
+      "D. Học tăng cường – Khai thác phần thưởng (Reward Hacking)": "Đây là hiện tượng khai thác hàm phần thưởng trong học tăng cường, không áp dụng cho tình huống này."
+    },
+    "src": "068bfa27865cfe09"
+  },
+  {
+    "id": "30",
+    "question": "Trong giai đoạn Tạo mô hình (Model Generation) của quy trình ML, một kỹ sư học máy điều chỉnh độ sâu của cây quyết định và số vòng lặp huấn luyện tối đa. Theo thuật ngữ của ISTQB CT-AI, các tham số này được phân loại như thế nào?",
+    "options": [
+      "A. Độ sâu cây quyết định là siêu tham số của thuật toán; số vòng lặp huấn luyện là tham số của mô hình.",
+      "B. Độ sâu cây quyết định là siêu tham số của mô hình; số vòng lặp huấn luyện là siêu tham số của thuật toán.",
+      "C. Cả độ sâu cây quyết định và số vòng lặp huấn luyện đều là trọng số mô hình được học.",
+      "D. Độ sâu cây quyết định là tham số được học; số vòng lặp huấn luyện là siêu tham số của mô hình."
+    ],
+    "explaination": {
+      "A. Độ sâu cây quyết định là siêu tham số của thuật toán; số vòng lặp huấn luyện là tham số của mô hình.": "Sai. Độ sâu của cây quyết định là siêu tham số của mô hình, không phải siêu tham số của thuật toán.",
+      "B. Độ sâu cây quyết định là siêu tham số của mô hình; số vòng lặp huấn luyện là siêu tham số của thuật toán.": "Đúng! Độ sâu của cây quyết định và số vòng lặp huấn luyện tối đa đều là siêu tham số được thiết lập trước khi huấn luyện bắt đầu.",
+      "C. Cả độ sâu cây quyết định và số vòng lặp huấn luyện đều là trọng số mô hình được học.": "Sai. Siêu tham số được thiết lập trước khi huấn luyện bắt đầu, còn tham số được học thì được điều chỉnh trong quá trình huấn luyện.",
+      "D. Độ sâu cây quyết định là tham số được học; số vòng lặp huấn luyện là siêu tham số của mô hình.": "Sai. Độ sâu của cây quyết định là siêu tham số của mô hình, không phải tham số được học."
+    },
+    "src": "e18629141b7f77e2"
+  },
+  {
+    "id": "31",
+    "question": "Một nhóm kỹ thuật muốn nâng cấp một Mô hình ngôn ngữ lớn (LLM) để trả lời các truy vấn bằng cơ sở tri thức nội bộ cập nhật của công ty mà không thay đổi trọng số của mô hình gốc. Cách tiếp cận nào PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Tinh chỉnh có giám sát (Supervised Fine-Tuning)",
+      "B. Sinh tăng cường truy xuất (Retrieval-Augmented Generation – RAG)",
+      "C. Lượng tử hóa xuống độ chính xác 4-bit",
+      "D. Huấn luyện perceptron một lớp (Single-layer Perceptron)"
+    ],
+    "explaination": {
+      "A. Tinh chỉnh có giám sát (Supervised Fine-Tuning)": "Sai! Cách này sẽ làm thay đổi trọng số của mô hình gốc, điều không được phép.",
+      "B. Sinh tăng cường truy xuất (Retrieval-Augmented Generation – RAG)": "Đúng! Cách này cho phép LLM truy cập và sử dụng cơ sở tri thức nội bộ cập nhật của công ty mà không cần thay đổi trọng số của mô hình gốc.",
+      "C. Lượng tử hóa xuống độ chính xác 4-bit": "Sai! Cách này làm giảm độ chính xác của trọng số mô hình nhưng không giải quyết nhu cầu về tri thức cập nhật.",
+      "D. Huấn luyện perceptron một lớp (Single-layer Perceptron)": "Sai! Cách này đòi hỏi phải huấn luyện lại mô hình, điều không được phép."
+    },
+    "src": "02beaa4981f00a7e"
+  },
+  {
+    "id": "32",
+    "question": "Hoạt động chuẩn bị dữ liệu nào sau đây được phân loại ĐÚNG vào nhóm Kỹ thuật đặc trưng (Feature Engineering)?",
+    "options": [
+      "A. Tạo ảnh tổng hợp để cân bằng phân bố các lớp.",
+      "B. Loại bỏ các bản ghi bị thiếu hoặc bị hỏng khỏi tập dữ liệu thô.",
+      "C. Trích xuất một tập con gọn các thuộc tính có giá trị thông tin và không dư thừa từ các trường dữ liệu thô hiện có.",
+      "D. Trực quan hóa phân bố đặc trưng bằng biểu đồ phân tán trong quá trình phân tích dữ liệu khám phá (EDA)."
+    ],
+    "explaination": {
+      "A. Tạo ảnh tổng hợp để cân bằng phân bố các lớp.": "Đây là kỹ thuật tăng cường dữ liệu (data augmentation), không phải kỹ thuật đặc trưng.",
+      "B. Loại bỏ các bản ghi bị thiếu hoặc bị hỏng khỏi tập dữ liệu thô.": "Đây là làm sạch dữ liệu (data cleaning), không phải kỹ thuật đặc trưng.",
+      "C. Trích xuất một tập con gọn các thuộc tính có giá trị thông tin và không dư thừa từ các trường dữ liệu thô hiện có.": "Đúng! Đây là ví dụ điển hình của kỹ thuật đặc trưng, trong đó các đặc trưng mới được tạo ra từ dữ liệu có sẵn.",
+      "D. Trực quan hóa phân bố đặc trưng bằng biểu đồ phân tán trong quá trình phân tích dữ liệu khám phá (EDA).": "Đây là một phần của phân tích dữ liệu khám phá (EDA), không phải kỹ thuật đặc trưng."
+    },
+    "src": "2f9640a848894ea3"
+  },
+  {
+    "id": "33",
+    "question": "Vì sao cần giữ tập dữ liệu kiểm thử giữ lại (holdout) hoàn toàn tách biệt khỏi tập Huấn luyện và tập Xác thực trong quá trình phát triển mô hình ML?",
+    "options": [
+      "A. Để ngăn các siêu tham số của thuật toán bị cập nhật trong quá trình lan truyền thuận của mạng nơ-ron.",
+      "B. Để đảm bảo rằng kết quả kiểm thử hiệu năng cuối cùng là đánh giá không thiên lệch về khả năng tổng quát hóa của mô hình trên dữ liệu vận hành chưa từng thấy.",
+      "C. Để cho phép mô hình học trực tiếp các mẫu nhiễu từ tập giữ lại.",
+      "D. Để loại bỏ nhu cầu kiểm định chéo (cross-validation) khi dữ liệu khan hiếm."
+    ],
+    "explaination": {
+      "A. Để ngăn các siêu tham số của thuật toán bị cập nhật trong quá trình lan truyền thuận của mạng nơ-ron.": "Đây không phải là lý do chính để tách biệt tập kiểm thử.",
+      "B. Để đảm bảo rằng kết quả kiểm thử hiệu năng cuối cùng là đánh giá không thiên lệch về khả năng tổng quát hóa của mô hình trên dữ liệu vận hành chưa từng thấy.": "Đây là lý do đúng và chính yếu để tách biệt tập kiểm thử.",
+      "C. Để cho phép mô hình học trực tiếp các mẫu nhiễu từ tập giữ lại.": "Điều này sẽ gây bất lợi cho hiệu năng của mô hình.",
+      "D. Để loại bỏ nhu cầu kiểm định chéo (cross-validation) khi dữ liệu khan hiếm.": "Đây không phải là lý do hợp lệ để tách biệt tập kiểm thử."
+    },
+    "src": "b90a39047c04656b"
+  },
+  {
+    "id": "34",
+    "question": "Một kỹ sư kiểm thử muốn đo tỷ lệ các nơ-ron có đầu ra trong quá trình kiểm thử vượt quá giá trị lớn nhất hoặc nhỏ hơn giá trị nhỏ nhất đã ghi nhận trong quá trình huấn luyện. Nên áp dụng metric độ bao phủ cấu trúc nào?",
+    "options": [
+      "A. Độ bao phủ nơ-ron (Neuron Coverage)",
+      "B. Độ bao phủ k-đa phân đoạn nơ-ron (k-Multisection Neuron Coverage – kMNC)",
+      "C. Độ bao phủ biên nơ-ron (Neuron Boundary Coverage – NBC)",
+      "D. Độ bao phủ trích xuất đặc trưng (Feature Extraction Coverage)"
+    ],
+    "explaination": {
+      "A. Độ bao phủ nơ-ron (Neuron Coverage)": "Metric này đo tỷ lệ các nơ-ron được kích hoạt trong quá trình kiểm thử, nhưng không đề cập cụ thể đến các điều kiện biên.",
+      "B. Độ bao phủ k-đa phân đoạn nơ-ron (k-Multisection Neuron Coverage – kMNC)": "Metric này chia không gian kích hoạt nơ-ron thành nhiều phân đoạn, nhưng không phải là cách đo trực tiếp nhất cho tình huống này.",
+      "C. Độ bao phủ biên nơ-ron (Neuron Boundary Coverage – NBC)": "Metric này đo cụ thể tỷ lệ các nơ-ron có đầu ra vượt giá trị lớn nhất hoặc nhỏ hơn giá trị nhỏ nhất đã ghi nhận trong quá trình huấn luyện.",
+      "D. Độ bao phủ trích xuất đặc trưng (Feature Extraction Coverage)": "Đây không phải là metric độ bao phủ cấu trúc liên quan đến hành vi của nơ-ron."
+    },
+    "src": "90b36d0cd1f4c3da"
+  },
+  {
+    "id": "35",
+    "question": "Một mô hình học máy chẩn đoán y tế tự động được đánh giá trên một tập dữ liệu kiểm thử độc lập gồm 200 hồ sơ bệnh nhân. Kết quả kiểm thử cho ra ma trận nhầm lẫn sau:\nThực tế Dương (Actual Positive) + Dự đoán Dương (Predicted Positive) = 70\nThực tế Dương (Actual Positive) + Dự đoán Âm (Predicted Negative) = 20\nThực tế Âm (Actual Negative) + Dự đoán Dương (Predicted Positive) = 10\nThực tế Âm (Actual Negative) + Dự đoán Âm (Predicted Negative) = 100\nHãy tính Accuracy, Precision, Recall và F1-score của mô hình chẩn đoán này.",
+    "options": [
+      "A. Accuracy = 85%, Precision = 87.5%, Recall = 77.8%, F1-score = 82.4%",
+      "B. Accuracy = 85%, Precision = 77.8%, Recall = 87.5%, F1-score = 82.4%",
+      "C. Accuracy = 70%, Precision = 87.5%, Recall = 70.0%, F1-score = 77.8%",
+      "D. Accuracy = 90%, Precision = 70.0%, Recall = 87.5%, F1-score = 77.8%"
+    ],
+    "explaination": {
+      "A. Accuracy = 85%, Precision = 87.5%, Recall = 77.8%, F1-score = 82.4%": "Đúng! Các phép tính như sau: Accuracy = (70 + 100) / 200 = 85%, Precision = 70 / (70 + 10) = 87.5%, Recall = 70 / (70 + 20) = 77.8%, F1-score = 2 × (Precision × Recall) / (Precision + Recall) ≈ 82.4%.",
+      "B. Accuracy = 85%, Precision = 77.8%, Recall = 87.5%, F1-score = 82.4%": "Sai! Giá trị precision và recall bị đảo ngược.",
+      "C. Accuracy = 70%, Precision = 87.5%, Recall = 70.0%, F1-score = 77.8%": "Sai! Accuracy được tính sai.",
+      "D. Accuracy = 90%, Precision = 70.0%, Recall = 87.5%, F1-score = 77.8%": "Sai! Accuracy và precision được tính sai."
+    },
+    "src": "f1c21594cec03c9d"
+  },
+  {
+    "id": "36",
+    "question": "Bạn đang kiểm thử một hệ thống phát hiện gian lận dựa trên AI, trong đó việc bỏ sót một giao dịch gian lận (False Negative) gây thiệt hại tài chính nghiêm trọng ($1,000,000+), còn việc gắn cờ nhầm một giao dịch hợp lệ (False Positive) chỉ gây ra độ trễ nhỏ 5 giây do xác minh qua SMS. Metric nào cần được TỐI ĐA HÓA chủ yếu để đáp ứng tiêu chí chấp nhận?",
+    "options": [
+      "A. Precision, để giảm số lượng cảnh báo xác minh SMS gửi tới khách hàng.",
+      "B. Accuracy, để đảm bảo cân bằng tổng thể giữa lớp gian lận và không gian lận.",
+      "C. Recall (Sensitivity), để đảm bảo càng ít giao dịch gian lận bị bỏ sót càng tốt.",
+      "D. k-Multisection Neuron Coverage, để đảm bảo kích hoạt nơ-ron tối đa."
+    ],
+    "explaination": {
+      "A. Precision, để giảm số lượng cảnh báo xác minh SMS gửi tới khách hàng.": "Sai! Tối đa hóa precision sẽ giảm số cảnh báo sai nhưng có thể bỏ sót nhiều giao dịch gian lận hơn.",
+      "B. Accuracy, để đảm bảo cân bằng tổng thể giữa lớp gian lận và không gian lận.": "Sai! Accuracy không giải quyết cụ thể sự mất cân bằng giữa các lớp trong tình huống này.",
+      "C. Recall (Sensitivity), để đảm bảo càng ít giao dịch gian lận bị bỏ sót càng tốt.": "Đúng! Vì việc bỏ sót một giao dịch gian lận gây hậu quả nghiêm trọng, tối đa hóa recall đảm bảo phát hiện được phần lớn giao dịch gian lận.",
+      "D. k-Multisection Neuron Coverage, để đảm bảo kích hoạt nơ-ron tối đa.": "Sai! Đây không phải là metric tiêu chuẩn để đánh giá mô hình phân loại."
+    },
+    "src": "a56e4c9ee12e33cd"
+  },
+  {
+    "id": "37",
+    "question": "Một công ty phần mềm đang xây dựng bộ phân loại AI để phát hiện một lỗi công nghiệp hiếm, chỉ xảy ra ở 1.5% mẫu sản xuất. Tập dữ liệu có tổng cộng 10,000 mẫu. Khi chia dữ liệu cho kiểm định chéo k-fold, kỹ thuật lấy mẫu nào BẮT BUỘC phải được áp dụng để đảm bảo mỗi fold có tỷ lệ lỗi bằng nhau là 1.5%?",
+    "options": [
+      "A. Lấy mẫu ngẫu nhiên thuần túy (Pure Random Sampling)",
+      "B. Lấy mẫu phân tầng (Stratified Sampling)",
+      "C. Lấy mẫu bootstrap có hoàn lại (Bootstrap Sampling with Replacement)",
+      "D. Kiểm định chéo bỏ một mẫu (Leave-One-Out Cross Validation)"
+    ],
+    "explaination": {
+      "A. Lấy mẫu ngẫu nhiên thuần túy (Pure Random Sampling)": "Sai! Lấy mẫu ngẫu nhiên thuần túy không đảm bảo mỗi fold có tỷ lệ lỗi hiếm bằng nhau.",
+      "B. Lấy mẫu phân tầng (Stratified Sampling)": "Đúng! Lấy mẫu phân tầng đảm bảo mỗi fold có cùng tỷ lệ lỗi hiếm như tập dữ liệu gốc.",
+      "C. Lấy mẫu bootstrap có hoàn lại (Bootstrap Sampling with Replacement)": "Sai! Bootstrap được dùng để lấy mẫu lại, không dùng để duy trì tỷ lệ các lớp trong kiểm định chéo.",
+      "D. Kiểm định chéo bỏ một mẫu (Leave-One-Out Cross Validation)": "Sai! Kiểm định chéo bỏ một mẫu là một kiểu kiểm định chéo cụ thể, không giải quyết vấn đề duy trì tỷ lệ các lớp."
+    },
+    "src": "c55bf5d2d00d8664"
+  },
+  {
+    "id": "38",
+    "question": "Một nhóm QA đánh giá mô hình phân loại ảnh bằng học sâu trên các tập dữ liệu huấn luyện, xác thực và kiểm thử giữ lại (holdout), và thu được các kết quả F1-score sau:\nF1-score tập huấn luyện: 99.4%\nF1-score tập xác thực: 98.9%\nF1-score tập kiểm thử giữ lại: 61.2%\nHiện tượng nào đang xảy ra, và chiến lược khắc phục HIỆU QUẢ NHẤT là gì?",
+    "options": [
+      "A. Thiếu khớp (Underfitting); khắc phục bằng cách đơn giản hóa kiến trúc mô hình và tăng cường chính quy hóa (regularization).",
+      "B. Quá khớp (Overfitting); khắc phục bằng cách thu thập thêm dữ liệu huấn luyện/kiểm thử đại diện hơn, áp dụng tăng cường dữ liệu (data augmentation), hoặc giảm độ phức tạp của mô hình.",
+      "C. Khớp đúng (Right-fitting); triển khai mô hình ngay lập tức lên môi trường sản xuất vì hiệu năng huấn luyện trên 99%.",
+      "D. Khai thác phần thưởng (Reward Hacking); điều chỉnh hàm phần thưởng của môi trường."
+    ],
+    "explaination": {
+      "A. Thiếu khớp (Underfitting); khắc phục bằng cách đơn giản hóa kiến trúc mô hình và tăng cường chính quy hóa (regularization).": "Sai! Mô hình hoạt động tốt trên tập huấn luyện và xác thực nhưng kém trên tập kiểm thử giữ lại, cho thấy quá khớp chứ không phải thiếu khớp.",
+      "B. Quá khớp (Overfitting); khắc phục bằng cách thu thập thêm dữ liệu huấn luyện/kiểm thử đại diện hơn, áp dụng tăng cường dữ liệu (data augmentation), hoặc giảm độ phức tạp của mô hình.": "Đúng! Sự giảm mạnh F1-score trên tập kiểm thử giữ lại cho thấy mô hình đã học quá kỹ dữ liệu huấn luyện và không tổng quát hóa được cho dữ liệu chưa thấy.",
+      "C. Khớp đúng (Right-fitting); triển khai mô hình ngay lập tức lên môi trường sản xuất vì hiệu năng huấn luyện trên 99%.": "Sai! Hiệu năng huấn luyện cao không đảm bảo khả năng tổng quát hóa tốt trên dữ liệu chưa thấy, như thể hiện qua F1-score thấp trên tập kiểm thử giữ lại.",
+      "D. Khai thác phần thưởng (Reward Hacking); điều chỉnh hàm phần thưởng của môi trường.": "Sai! Reward hacking là khái niệm trong học tăng cường và không áp dụng cho tình huống học có giám sát này."
+    },
+    "src": "7ff724706feea309"
+  },
+  {
+    "id": "39",
+    "question": "Cho các dạng học máy sau:\n1. Phân cụm (Clustering)\n2. Học tăng cường (Reinforcement learning)\n3. Phân loại (Classification)\n4. Hồi quy (Regression)\nVà các ví dụ sau:\nA. Ứng dụng trò chơi di động cập nhật phản hồi, thời gian phản hồi và số lượng lựa chọn cho người chơi dựa trên mức chi tiêu của họ\nB. Ứng dụng dịch ngôn ngữ tìm kiếm trên internet các đoạn văn bản được cung cấp bằng nhiều ngôn ngữ để cải thiện chức năng dịch\nC. Một công ty sản xuất dự đoán thời điểm thiết bị có khả năng hỏng dựa trên dữ liệu cảm biến và lịch sử bảo trì\nD. Một nền tảng mạng xã hội nhóm người dùng thành các cộng đồng dựa trên tương tác của họ với nhau và sở thích đã khai báo\nPhát biểu nào sau đây ghép ĐÚNG NHẤT các ví dụ với các dạng học máy?",
+    "options": [
+      "a) 1B – 2D – 3A – 4C",
+      "b) 1C – 2A – 3D – 4B",
+      "c) 1D – 2A – 3B – 4C",
+      "d) 1D – 2C – 3B – 4A"
+    ],
+    "explaination": {
+      "a) 1B – 2D – 3A – 4C": "Sai! Cách ghép này không căn chỉnh đúng các dạng học máy với ví dụ tương ứng.",
+      "b) 1C – 2A – 3D – 4B": "Sai! Cách ghép này không căn chỉnh đúng các dạng học máy với ví dụ tương ứng.",
+      "c) 1D – 2A – 3B – 4C": "Đúng! Cách ghép này căn chỉnh chính xác từng dạng học máy với ví dụ tương ứng dựa trên các định nghĩa đã cho.",
+      "d) 1D – 2C – 3B – 4A": "Sai! Cách ghép này không căn chỉnh đúng các dạng học máy với ví dụ tương ứng."
+    },
+    "src": "9e5756c9b5b54e62"
+  },
+  {
+    "id": "40",
+    "question": "Cho các hoạt động sau trong quy trình ML:\n1. Triển khai mô hình (Deploy the Model)\n2. Chuẩn bị & kiểm thử dữ liệu (Prepare & Test Data)\n3. Kiểm thử mô hình (Test the Model)\n4. Đánh giá mô hình (Evaluate the Model)\nVà các mô tả sau:\nA. Hiệu năng mô hình được kiểm thử bằng dữ liệu xác thực\nB. Nguồn gốc của dữ liệu kiểm thử dùng để kiểm thử mô hình được xác định\nC. Dữ liệu kiểm thử được dùng để xác minh các tiêu chí hiệu năng đã thống nhất được đáp ứng\nD. Mô hình được kiểm thử trên nền tảng mục tiêu\nPhát biểu nào sau đây ghép ĐÚNG NHẤT các mô tả với các hoạt động trong quy trình ML?",
+    "options": [
+      "a) 1A – 2C – 3B – 4D",
+      "b) 1C – 2D – 3B – 4A",
+      "c) 1D – 2B – 3A – 4C",
+      "d) 1D – 2B – 3C – 4A"
+    ],
+    "explaination": {
+      "a) 1A – 2C – 3B – 4D": "Sai! Cách ghép này không căn chỉnh đúng các hoạt động với mô tả tương ứng.",
+      "b) 1C – 2D – 3B – 4A": "Sai! Cách ghép này không căn chỉnh đúng các hoạt động với mô tả tương ứng.",
+      "c) 1D – 2B – 3A – 4C": "Sai! Cách ghép này không căn chỉnh đúng các hoạt động với mô tả tương ứng.",
+      "d) 1D – 2B – 3C – 4A": "Đúng! Cách ghép này căn chỉnh chính xác từng hoạt động trong quy trình ML với mô tả tương ứng."
+    },
+    "src": "06cd457a35b54e1c"
+  }
+]

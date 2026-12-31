@@ -1,0 +1,690 @@
+[
+  {
+    "id": "161",
+    "question": "Theo syllabus, vì sao các tổ chức thường áp dụng cách tiếp cận lai (hybrid)?",
+    "options": [
+      "1. Để tránh sử dụng mô hình AI",
+      "2. Để kết hợp ưu điểm của tài nguyên cục bộ và đám mây",
+      "3. Để loại bỏ các yêu cầu bảo mật",
+      "4. Để không cần GPU"
+    ],
+    "explaination": {
+      "1. Để tránh sử dụng mô hình AI": "Sai! Cách tiếp cận lai được dùng để triển khai AI.",
+      "2. Để kết hợp ưu điểm của tài nguyên cục bộ và đám mây": "Đúng! Mô hình lai cho phép tổ chức tận dụng hạ tầng cục bộ cho dữ liệu nhạy cảm và tuân thủ quy định, đồng thời sử dụng khả năng mở rộng của đám mây cho các khối lượng huấn luyện lớn.",
+      "3. Để loại bỏ các yêu cầu bảo mật": "Sai! Bảo mật vẫn là yêu cầu tối quan trọng.",
+      "4. Để không cần GPU": "Sai! GPU vẫn cần thiết cho khối lượng công việc AI."
+    },
+    "src": "0e8208ea5548ef26"
+  },
+  {
+    "id": "162",
+    "question": "Yếu tố nào có thể ảnh hưởng đến việc lựa chọn chiến lược lưu trữ (hosting) và phát triển mô hình AI?",
+    "options": [
+      "1. Kích thước mô hình",
+      "2. Ràng buộc ngân sách",
+      "3. Yêu cầu pháp lý",
+      "4. Tất cả các yếu tố trên"
+    ],
+    "explaination": {
+      "1. Kích thước mô hình": "Sai! Chỉ là một phần đúng; kích thước mô hình quyết định nhu cầu tính toán.",
+      "2. Ràng buộc ngân sách": "Sai! Chỉ là một phần đúng; chi phí quyết định lựa chọn hosting.",
+      "3. Yêu cầu pháp lý": "Sai! Chỉ là một phần đúng; các quy định về quyền riêng tư dữ liệu quyết định việc lưu trữ cục bộ/riêng tư.",
+      "4. Tất cả các yếu tố trên": "Đúng! Kích thước mô hình, ràng buộc ngân sách và yêu cầu pháp lý cùng ảnh hưởng đến chiến lược lưu trữ và phát triển tối ưu."
+    },
+    "src": "7c0a48d4a493fe80"
+  },
+  {
+    "id": "163",
+    "question": "Hoạt động nào sau đây thường là một phần của chức năng xử lý dữ liệu trong framework ML?",
+    "options": [
+      "1. Triển khai mô hình lên môi trường production",
+      "2. Làm sạch và biến đổi dữ liệu",
+      "3. Đo lường recall",
+      "4. Điều chỉnh trọng số mô hình"
+    ],
+    "explaination": {
+      "1. Triển khai mô hình lên môi trường production": "Sai! Đây là tác vụ triển khai/phục vụ mô hình.",
+      "2. Làm sạch và biến đổi dữ liệu": "Đúng! Framework ML cung cấp các tiện ích (như data loader, biến đổi tensor và pipeline tiền xử lý) cho việc xử lý dữ liệu.",
+      "3. Đo lường recall": "Sai! Đây là tác vụ đánh giá.",
+      "4. Điều chỉnh trọng số mô hình": "Sai! Đây là tác vụ huấn luyện/tối ưu hóa."
+    },
+    "src": "ca13a7565ea0e7ed"
+  },
+  {
+    "id": "164",
+    "question": "Mục tiêu chính của huấn luyện và tối ưu hóa trong framework ML là gì?",
+    "options": [
+      "1. Giảm kích thước tập dữ liệu",
+      "2. Triển khai mô hình",
+      "3. Điều chỉnh tham số mô hình để cải thiện hiệu năng tác vụ",
+      "4. Chuyển đổi mô hình sang định dạng di động"
+    ],
+    "explaination": {
+      "1. Giảm kích thước tập dữ liệu": "Sai! Giảm dữ liệu là bước tiền xử lý.",
+      "2. Triển khai mô hình": "Sai! Triển khai diễn ra sau khi huấn luyện.",
+      "3. Điều chỉnh tham số mô hình để cải thiện hiệu năng tác vụ": "Đúng! Huấn luyện và tối ưu hóa lặp đi lặp lại cập nhật trọng số và tham số nội tại của mô hình thông qua việc tối thiểu hóa hàm mất mát, nhằm nâng cao độ chính xác dự đoán.",
+      "4. Chuyển đổi mô hình sang định dạng di động": "Sai! Chuyển đổi/lượng tử hóa mô hình là một bước riêng sau huấn luyện."
+    },
+    "src": "d7e215b6d29884f2"
+  },
+  {
+    "id": "165",
+    "question": "Phát biểu nào về đánh giá (evaluation) là ĐÚNG?",
+    "options": [
+      "1. Chỉ được thực hiện trước khi huấn luyện.",
+      "2. Đo lường hiệu năng trên dữ liệu chưa từng thấy.",
+      "3. Thay thế các hoạt động triển khai.",
+      "4. Chỉ dùng cho mô hình hồi quy."
+    ],
+    "explaination": {
+      "1. Chỉ được thực hiện trước khi huấn luyện.": "Sai! Đánh giá diễn ra sau huấn luyện, trên tập xác thực và tập kiểm thử.",
+      "2. Đo lường hiệu năng trên dữ liệu chưa từng thấy.": "Đúng! Đánh giá mô hình kiểm tra mức độ tổng quát hóa của mô hình đã huấn luyện trên các tập dữ liệu xác thực và kiểm thử độc lập mà nó chưa gặp trong quá trình huấn luyện.",
+      "3. Thay thế các hoạt động triển khai.": "Sai! Đánh giá đi trước triển khai.",
+      "4. Chỉ dùng cho mô hình hồi quy.": "Sai! Được dùng cho phân loại, phân cụm, NLP và mọi loại mô hình."
+    },
+    "src": "78de416164dbf442"
+  },
+  {
+    "id": "166",
+    "question": "Đặc điểm chính của API cấp thấp (low-level API) là gì?",
+    "options": [
+      "1. Ít code hơn và đơn giản hơn",
+      "2. Kiểm soát nhiều hơn việc xây dựng mô hình",
+      "3. Không hỗ trợ tùy biến",
+      "4. Chỉ dùng để triển khai"
+    ],
+    "explaination": {
+      "1. Ít code hơn và đơn giản hơn": "Sai! API cấp thấp đòi hỏi code dài dòng và cài đặt thủ công hơn.",
+      "2. Kiểm soát nhiều hơn việc xây dựng mô hình": "Đúng! API cấp thấp cho phép nhà phát triển kiểm soát chi tiết các phép toán tensor, kiến trúc lớp tùy chỉnh và việc tính gradient.",
+      "3. Không hỗ trợ tùy biến": "Sai! Chúng cung cấp khả năng tùy biến tối đa.",
+      "4. Chỉ dùng để triển khai": "Sai! Được dùng nhiều trong nghiên cứu và thiết kế mô hình tùy chỉnh."
+    },
+    "src": "f9c5fcf49019e285"
+  },
+  {
+    "id": "167",
+    "question": "Yếu tố nào có thể ảnh hưởng đến việc lựa chọn framework phát triển machine learning?",
+    "options": [
+      "1. Kinh nghiệm của người dùng",
+      "2. Yêu cầu triển khai",
+      "3. Sự hỗ trợ từ cộng đồng",
+      "4. Tất cả các yếu tố trên"
+    ],
+    "explaination": {
+      "1. Kinh nghiệm của người dùng": "Sai! Chỉ là một yếu tố riêng lẻ.",
+      "2. Yêu cầu triển khai": "Sai! Chỉ là một yếu tố riêng lẻ.",
+      "3. Sự hỗ trợ từ cộng đồng": "Sai! Chỉ là một yếu tố riêng lẻ.",
+      "4. Tất cả các yếu tố trên": "Đúng! Việc lựa chọn framework phụ thuộc vào kinh nghiệm của nhóm, môi trường triển khai, hệ sinh thái cộng đồng, tài liệu và hiệu năng."
+    },
+    "src": "c1d3458d79420e79"
+  },
+  {
+    "id": "168",
+    "question": "Một framework được thiết kế riêng cho tác vụ nhận dạng giọng nói. Theo syllabus, framework này được mô tả đúng nhất là:",
+    "options": [
+      "1. Đa dụng (general-purpose)",
+      "2. Chuyên biệt (specialized)",
+      "3. Phân tán (distributed)",
+      "4. Nhúng (embedded)"
+    ],
+    "explaination": {
+      "1. Đa dụng (general-purpose)": "Sai! Framework đa dụng xử lý nhiều lĩnh vực (ví dụ PyTorch, TensorFlow).",
+      "2. Chuyên biệt (specialized)": "Đúng! Các framework được thiết kế cho một lĩnh vực đơn lẻ (như âm thanh, giọng nói hoặc một số tác vụ thị giác cụ thể) được phân loại là framework chuyên biệt.",
+      "3. Phân tán (distributed)": "Sai! Đề cập đến khả năng huấn luyện đa nút (multi-node).",
+      "4. Nhúng (embedded)": "Sai! Đề cập đến việc triển khai trên phần cứng biên (edge)."
+    },
+    "src": "50115d83c2009b95"
+  },
+  {
+    "id": "169",
+    "question": "Mục tiêu chính của các quy định và tiêu chuẩn về AI là gì?",
+    "options": [
+      "1. Loại bỏ tất cả hệ thống AI",
+      "2. Tăng hiệu năng phần cứng",
+      "3. Xây dựng niềm tin vào AI đồng thời giảm thiểu các tác hại tiềm ẩn",
+      "4. Thay thế các hoạt động kiểm thử phần mềm"
+    ],
+    "explaination": {
+      "1. Loại bỏ tất cả hệ thống AI": "Sai! Quy định nhằm quản lý, không cấm các hệ thống AI có lợi.",
+      "2. Tăng hiệu năng phần cứng": "Sai! Hiệu năng phần cứng được thúc đẩy bởi kỹ thuật, không phải chính sách.",
+      "3. Xây dựng niềm tin vào AI đồng thời giảm thiểu các tác hại tiềm ẩn": "Đúng! Quy định và tiêu chuẩn AI tạo ra các rào chắn để đảm bảo an toàn, đạo đức, tính minh bạch và trách nhiệm giải trình, đồng thời thúc đẩy đổi mới đáng tin cậy.",
+      "4. Thay thế các hoạt động kiểm thử phần mềm": "Sai! Quy định yêu cầu kiểm thử nghiêm ngặt."
+    },
+    "src": "110916a846c5eb1a"
+  },
+  {
+    "id": "170",
+    "question": "Đâu là ví dụ về công cụ soft law?",
+    "options": [
+      "1. EU AI Act",
+      "2. ISO/IEC TR 29119-11",
+      "3. Nguyên tắc AI của OECD",
+      "4. Luật quốc gia"
+    ],
+    "explaination": {
+      "1. EU AI Act": "Sai! Đây là hard law (luật ràng buộc).",
+      "2. ISO/IEC TR 29119-11": "Sai! Đây là tiêu chuẩn/hướng dẫn kỹ thuật.",
+      "3. Nguyên tắc AI của OECD": "Đúng! Nguyên tắc AI của OECD là các hướng dẫn chính sách không ràng buộc, nên là ví dụ điển hình của công cụ soft law.",
+      "4. Luật quốc gia": "Sai! Đây là hard law."
+    },
+    "src": "e1f80e72acd0d15b"
+  },
+  {
+    "id": "171",
+    "question": "EU AI Act sử dụng cách tiếp cận quản lý nào?",
+    "options": [
+      "1. Cách tiếp cận dựa trên phần cứng",
+      "2. Cách tiếp cận dựa trên rủi ro",
+      "3. Cách tiếp cận dựa trên chi phí",
+      "4. Cách tiếp cận dựa trên hiệu năng"
+    ],
+    "explaination": {
+      "1. Cách tiếp cận dựa trên phần cứng": "Sai! Không liên quan đến phân loại phần cứng.",
+      "2. Cách tiếp cận dựa trên rủi ro": "Đúng! EU AI Act phân loại hệ thống AI thành các mức (không chấp nhận được, rủi ro cao, rủi ro hạn chế, rủi ro tối thiểu) và áp dụng nghĩa vụ pháp lý tương ứng với mức rủi ro.",
+      "3. Cách tiếp cận dựa trên chi phí": "Sai! Không dựa trên chi phí tài chính.",
+      "4. Cách tiếp cận dựa trên hiệu năng": "Sai! Tập trung chủ yếu vào các mức rủi ro."
+    },
+    "src": "fc0102e11728ca4c"
+  },
+  {
+    "id": "172",
+    "question": "Yêu cầu nào gắn liền cụ thể với hệ thống AI rủi ro cao theo EU AI Act?",
+    "options": [
+      "1. Loại bỏ sự giám sát của con người",
+      "2. Loại bỏ các hoạt động kiểm thử",
+      "3. Kiểm thử nghiêm ngặt và quản trị dữ liệu",
+      "4. Bắt buộc công bố mã nguồn mở"
+    ],
+    "explaination": {
+      "1. Loại bỏ sự giám sát của con người": "Sai! Sự giám sát của con người là yêu cầu bắt buộc, không bị loại bỏ.",
+      "2. Loại bỏ các hoạt động kiểm thử": "Sai! Kiểm thử là yêu cầu bắt buộc.",
+      "3. Kiểm thử nghiêm ngặt và quản trị dữ liệu": "Đúng! Hệ thống AI rủi ro cao phải đáp ứng các yêu cầu nghiêm ngặt về chất lượng dữ liệu, tài liệu, quản lý rủi ro, khả năng truy vết, giám sát của con người và kiểm thử nghiêm ngặt.",
+      "4. Bắt buộc công bố mã nguồn mở": "Sai! Mã nguồn mở không phải là yêu cầu pháp lý theo đạo luật này."
+    },
+    "src": "c88fd20fa2762bf1"
+  },
+  {
+    "id": "173",
+    "question": "Tiêu chuẩn nào cung cấp hướng dẫn chi tiết về kiểm thử hệ thống dựa trên AI?",
+    "options": [
+      "1. ISO/IEC TR 29119-11",
+      "2. Nguyên tắc AI của OECD",
+      "3. EU AI Act",
+      "4. IEEE 802.11"
+    ],
+    "explaination": {
+      "1. ISO/IEC TR 29119-11": "Đúng! ISO/IEC TR 29119-11 là báo cáo/tiêu chuẩn kỹ thuật quốc tế cung cấp hướng dẫn riêng về kiểm thử AI.",
+      "2. Nguyên tắc AI của OECD": "Sai! Là các nguyên tắc chính sách ở mức cao.",
+      "3. EU AI Act": "Sai! Là văn bản pháp luật, không phải tiêu chuẩn kỹ thuật về kiểm thử.",
+      "4. IEEE 802.11": "Sai! Là chuẩn mạng không dây Wi-Fi."
+    },
+    "src": "92a0645a75f5d480"
+  },
+  {
+    "id": "174",
+    "question": "Vì sao các tiêu chuẩn và quy định về AI cần được cập nhật thường xuyên?",
+    "options": [
+      "1. Vì hệ thống AI không còn cần kiểm thử",
+      "2. Vì phần cứng trở nên lỗi thời",
+      "3. Vì công nghệ AI phát triển nhanh chóng",
+      "4. Vì dịch vụ đám mây yêu cầu kiểm toán hằng năm"
+    ],
+    "explaination": {
+      "1. Vì hệ thống AI không còn cần kiểm thử": "Sai! Kiểm thử vẫn rất quan trọng.",
+      "2. Vì phần cứng trở nên lỗi thời": "Sai! Phần cứng là yếu tố thứ yếu so với tiến bộ về thuật toán.",
+      "3. Vì công nghệ AI phát triển nhanh chóng": "Đúng! Sự phát triển nhanh chóng của năng lực, kỹ thuật và mô hình triển khai AI đòi hỏi tiêu chuẩn và quy định phải liên tục thích ứng với rủi ro mới.",
+      "4. Vì dịch vụ đám mây yêu cầu kiểm toán hằng năm": "Sai! Không liên quan đến vòng đời cập nhật quy định."
+    },
+    "src": "ad9cfb550745d1ef"
+  },
+  {
+    "id": "175",
+    "question": "Đặc tính chất lượng riêng của AI nào ghi nhận rằng hệ thống AI có thể tạo ra một mức độ kết quả sai chấp nhận được?",
+    "options": [
+      "1. Tính bền vững của AI (AI Robustness)",
+      "2. Khả năng kiểm soát của người dùng",
+      "3. Tính đúng đắn chức năng của AI",
+      "4. Tính minh bạch"
+    ],
+    "explaination": {
+      "1. Tính bền vững của AI (AI Robustness)": "Sai! Liên quan đến khả năng chống chịu trước các nhiễu loạn.",
+      "2. Khả năng kiểm soát của người dùng": "Sai! Liên quan đến sự can thiệp của người dùng.",
+      "3. Tính đúng đắn chức năng của AI": "Đúng! Tính đúng đắn chức năng của AI đánh giá mức độ chính xác khi một mô hình xác suất thực hiện tác vụ được giao, thừa nhận rằng hệ thống xác suất vốn cho phép một biên sai số chấp nhận được.",
+      "4. Tính minh bạch": "Sai! Liên quan đến khả năng giải thích."
+    },
+    "src": "418a88346fd39866"
+  },
+  {
+    "id": "176",
+    "question": "Khả năng thích ứng chức năng (Functional Adaptability) là gì?",
+    "options": [
+      "1. Khả năng giải thích các quyết định",
+      "2. Khả năng tự động thích ứng sau khi triển khai",
+      "3. Khả năng ngăn ngừa rủi ro nguy hiểm",
+      "4. Khả năng duy trì các biện pháp kiểm soát bảo mật"
+    ],
+    "explaination": {
+      "1. Khả năng giải thích các quyết định": "Sai! Mô tả tính minh bạch/khả năng giải thích.",
+      "2. Khả năng tự động thích ứng sau khi triển khai": "Đúng! Khả năng thích ứng chức năng là năng lực của một hệ thống tự học để điều chỉnh hành vi và tham số khi dữ liệu vận hành thay đổi sau khi triển khai.",
+      "3. Khả năng ngăn ngừa rủi ro nguy hiểm": "Sai! Mô tả an toàn/khả năng can thiệp.",
+      "4. Khả năng duy trì các biện pháp kiểm soát bảo mật": "Sai! Mô tả bảo mật."
+    },
+    "src": "ec99e766431af059"
+  },
+  {
+    "id": "177",
+    "question": "Đặc tính nào tập trung vào việc duy trì hiệu năng khi gặp đầu vào thiên lệch, đối kháng hoặc không hợp lệ?",
+    "options": [
+      "1. Tính minh bạch",
+      "2. Tính bền vững của AI (AI Robustness)",
+      "3. Khả năng can thiệp (Intervenability)",
+      "4. Mức độ hài lòng"
+    ],
+    "explaination": {
+      "1. Tính minh bạch": "Sai! Liên quan đến khả năng diễn giải.",
+      "2. Tính bền vững của AI (AI Robustness)": "Đúng! Tính bền vững của AI đo lường khả năng chống chịu và duy trì hiệu năng chức năng đúng đắn khi hệ thống gặp đầu vào nhiễu, thiên lệch, đối kháng hoặc nằm ngoài phân phối.",
+      "3. Khả năng can thiệp (Intervenability)": "Sai! Liên quan đến việc dừng hoặc ghi đè hệ thống.",
+      "4. Mức độ hài lòng": "Sai! Không phải đặc tính chất lượng cốt lõi của AI theo ISTQB."
+    },
+    "src": "0e6af8e14d3ba1a2"
+  },
+  {
+    "id": "178",
+    "question": "Điều gì phân biệt Intervenability với User Controllability?",
+    "options": [
+      "1. Intervenability liên quan đến triển khai",
+      "2. Intervenability tập trung vào ngăn ngừa tác hại hoặc rủi ro nguy hiểm",
+      "3. Intervenability chỉ áp dụng cho hệ thống đám mây",
+      "4. Không có sự khác biệt"
+    ],
+    "explaination": {
+      "1. Intervenability liên quan đến triển khai": "Sai! Không liên quan.",
+      "2. Intervenability tập trung vào ngăn ngừa tác hại hoặc rủi ro nguy hiểm": "Đúng! Trong khi user controllability bao quát tương tác thông thường, intervenability nhấn mạnh cụ thể khả năng con người tạm dừng, ghi đè hoặc dừng hệ thống để ngăn ngừa nguy hiểm hoặc sự cố an toàn.",
+      "3. Intervenability chỉ áp dụng cho hệ thống đám mây": "Sai! Cũng áp dụng cho hệ thống biên và hệ thống tự hành.",
+      "4. Không có sự khác biệt": "Sai! Hai khái niệm có các sắc thái khác nhau trong tiêu chuẩn an toàn."
+    },
+    "src": "0d73c6a10c4e8913"
+  },
+  {
+    "id": "179",
+    "question": "Thách thức an toàn nào phát sinh vì các yêu cầu của AI thường được học ngầm từ dữ liệu huấn luyện?",
+    "options": [
+      "1. Tự học (self-learning)",
+      "2. Khả năng giải thích",
+      "3. Đặc tả (Specifications)",
+      "4. Tính không xác định (non-determinism)"
+    ],
+    "explaination": {
+      "1. Tự học (self-learning)": "Sai! Liên quan đến việc thích ứng sau triển khai.",
+      "2. Khả năng giải thích": "Sai! Liên quan đến việc diễn giải mô hình hộp đen.",
+      "3. Đặc tả (Specifications)": "Đúng! Thách thức ‘specification gaming’ hay đặc tả không đầy đủ xuất hiện vì yêu cầu trong AI được suy ra ngầm từ dữ liệu huấn luyện thay vì được mã hóa tường minh, dẫn đến hành vi không mong đợi.",
+      "4. Tính không xác định (non-determinism)": "Sai! Liên quan đến kết quả thực thi thay đổi."
+    },
+    "src": "e667b639d59932f0"
+  },
+  {
+    "id": "180",
+    "question": "Vì sao tự học (self-learning) đặt ra thách thức về an toàn?",
+    "options": [
+      "1. Nó làm giảm tính minh bạch",
+      "2. Nó làm giảm hiệu năng phần cứng",
+      "3. Hành vi hệ thống có thể trôi dạt khỏi hành vi đã được kiểm thử ban đầu",
+      "4. Nó loại bỏ sự giám sát của con người"
+    ],
+    "explaination": {
+      "1. Nó làm giảm tính minh bạch": "Sai! Là mối quan tâm thứ yếu so với sự trôi dạt hành vi.",
+      "2. Nó làm giảm hiệu năng phần cứng": "Sai! Không liên quan đến phần cứng.",
+      "3. Hành vi hệ thống có thể trôi dạt khỏi hành vi đã được kiểm thử ban đầu": "Đúng! Vì hệ thống tự học liên tục cập nhật mô hình nội tại từ dữ liệu thực, hành vi vận hành có thể thay đổi và trôi dạt khỏi những gì đã được xác thực trong giai đoạn kiểm thử trước triển khai.",
+      "4. Nó loại bỏ sự giám sát của con người": "Sai! Việc giám sát vẫn có thể được duy trì."
+    },
+    "src": "de3b8a9a9ce4f0be"
+  },
+  {
+    "id": "181",
+    "question": "LIME chủ yếu được dùng để làm gì?",
+    "options": [
+      "1. Nén dữ liệu",
+      "2. Huấn luyện phân tán",
+      "3. Trí tuệ nhân tạo có khả năng giải thích (Explainable AI)",
+      "4. Triển khai mô hình"
+    ],
+    "explaination": {
+      "1. Nén dữ liệu": "Sai! Không liên quan.",
+      "2. Huấn luyện phân tán": "Sai! Được xử lý bởi các framework như Horovod hoặc PyTorch DDP.",
+      "3. Trí tuệ nhân tạo có khả năng giải thích (Explainable AI)": "Đúng! Local Interpretable Model-agnostic Explanations (LIME) là kỹ thuật phổ biến trong Explainable AI (XAI), dùng để giải thích từng dự đoán riêng lẻ của mô hình hộp đen.",
+      "4. Triển khai mô hình": "Sai! Được xử lý bởi các công cụ phục vụ mô hình (ví dụ Triton, TorchServe)."
+    },
+    "src": "dab6bd369af71a6c"
+  },
+  {
+    "id": "182",
+    "question": "Một yêu cầu quy định rằng người vận hành máy bay không người lái tự hành phải có thể chuyển sang điều khiển thủ công trong vòng 0,5 giây sau khi nhận cảnh báo. Yêu cầu này chủ yếu đề cập đến đặc tính chất lượng nào?",
+    "options": [
+      "1. Tính bền vững của AI (AI Robustness)",
+      "2. Tính minh bạch",
+      "3. Khả năng kiểm soát của người dùng (User Controllability)",
+      "4. Khả năng thích ứng chức năng"
+    ],
+    "explaination": {
+      "1. Tính bền vững của AI (AI Robustness)": "Sai! Liên quan đến khả năng chống chịu nhiễu loạn.",
+      "2. Tính minh bạch": "Sai! Liên quan đến sự rõ ràng trong vận hành.",
+      "3. Khả năng kiểm soát của người dùng (User Controllability)": "Đúng! Cho phép người vận hành chuyển sang điều khiển thủ công trực tiếp đáp ứng yêu cầu về khả năng kiểm soát của người dùng và ghi đè hệ thống.",
+      "4. Khả năng thích ứng chức năng": "Sai! Liên quan đến học tự động."
+    },
+    "src": "be1fb98eb2b2591b"
+  },
+  {
+    "id": "183",
+    "question": "Một hệ thống AI phải tiếp tục hoạt động và chuyển sang chế độ tiết kiệm năng lượng khi nhiệt độ vượt 85°C, thay vì tắt máy. Đặc tính chất lượng nào đang được đánh giá?",
+    "options": [
+      "1. Khả năng can thiệp (Intervenability)",
+      "2. Tính bền vững của AI (AI Robustness)",
+      "3. Tính minh bạch",
+      "4. An toàn (Safety)"
+    ],
+    "explaination": {
+      "1. Khả năng can thiệp (Intervenability)": "Sai! Khả năng can thiệp liên quan đến việc con người ghi đè, trong khi cơ chế chuyển chế độ theo nhiệt độ là khả năng chống chịu tự động của hệ thống.",
+      "2. Tính bền vững của AI (AI Robustness)": "Đúng! Duy trì hoạt động cốt lõi trong điều kiện môi trường khắc nghiệt (như nhiệt độ cao) thể hiện tính bền vững và khả năng chịu lỗi.",
+      "3. Tính minh bạch": "Sai! Không liên quan.",
+      "4. An toàn (Safety)": "Sai! Dù an toàn được hỗ trợ, tính bền vững là đặc tính kỹ thuật chính bao quát các trạng thái vận hành bất lợi."
+    },
+    "src": "fb9e1a17c2273433"
+  },
+  {
+    "id": "184",
+    "question": "Một chatbot không được tạo nội dung thù ghét, bạo lực hoặc hướng dẫn tự gây hại, và phải đạt ít nhất 95% trong kiểm thử red-team. Đặc tính chất lượng nào liên quan nhất?",
+    "options": [
+      "1. Tính đúng đắn chức năng của AI",
+      "2. Khả năng kiểm soát của người dùng",
+      "3. Giảm thiểu rủi ro xã hội và đạo đức",
+      "4. Khả năng thích ứng chức năng"
+    ],
+    "explaination": {
+      "1. Tính đúng đắn chức năng của AI": "Sai! Là độ chính xác tác vụ chung, không phải ranh giới đạo đức.",
+      "2. Khả năng kiểm soát của người dùng": "Sai! Không liên quan đến lọc nội dung an toàn.",
+      "3. Giảm thiểu rủi ro xã hội và đạo đức": "Đúng! Ngăn chặn đầu ra có hại như thù ghét và bạo lực thông qua red-teaming trực tiếp giải quyết việc giảm thiểu rủi ro xã hội và đạo đức.",
+      "4. Khả năng thích ứng chức năng": "Sai! Không liên quan."
+    },
+    "src": "cc9b2f2590f958c4"
+  },
+  {
+    "id": "185",
+    "question": "Một yêu cầu quy định rằng mô hình dự đoán đã triển khai phải cung cấp số phiên bản và tài liệu qua một API endpoint. Đặc tính chất lượng nào được đề cập chủ yếu?",
+    "options": [
+      "1. Tính minh bạch",
+      "2. Tính bền vững của AI (AI Robustness)",
+      "3. Khả năng can thiệp (Intervenability)",
+      "4. An toàn (Safety)"
+    ],
+    "explaination": {
+      "1. Tính minh bạch": "Đúng! Việc công bố metadata, phiên bản và tài liệu đảm bảo tính minh bạch và khả năng truy vết đối với mô hình đang thực thi.",
+      "2. Tính bền vững của AI (AI Robustness)": "Sai! Liên quan đến nhiễu loạn đầu vào.",
+      "3. Khả năng can thiệp (Intervenability)": "Sai! Liên quan đến việc con người ghi đè.",
+      "4. An toàn (Safety)": "Sai! Liên quan đến phòng ngừa rủi ro nguy hiểm."
+    },
+    "src": "7eba4631a5f2d656"
+  },
+  {
+    "id": "186",
+    "question": "Một hệ thống nhận dạng hình ảnh phải đạt độ chính xác ít nhất 95%. Đây là ví dụ về tiêu chí chấp nhận cho:",
+    "options": [
+      "1. Tính bền vững của AI (AI Robustness)",
+      "2. Tính đúng đắn chức năng của AI",
+      "3. Tính minh bạch",
+      "4. Khả năng kiểm soát của người dùng"
+    ],
+    "explaination": {
+      "1. Tính bền vững của AI (AI Robustness)": "Sai! Tính bền vững đo khả năng chống chịu nhiễu/tấn công.",
+      "2. Tính đúng đắn chức năng của AI": "Đúng! Đặt ngưỡng độ chính xác mục tiêu (ví dụ 95%) là tiêu chí chấp nhận tiêu chuẩn cho tính đúng đắn và hiệu năng chức năng của AI.",
+      "3. Tính minh bạch": "Sai! Liên quan đến khả năng giải thích.",
+      "4. Khả năng kiểm soát của người dùng": "Sai! Liên quan đến việc ghi đè của người dùng."
+    },
+    "src": "13429c8f62dc8a26"
+  },
+  {
+    "id": "187",
+    "question": "Theo ISO/IEC 25059, đặc tính chất lượng nào được định nghĩa là một sub-characteristic mới của RELIABILITY (độ tin cậy), cho phép hệ thống dựa trên AI duy trì mức đúng đắn chức năng bất chấp đầu vào không hợp lệ, điều kiện môi trường bất lợi hoặc sử dụng sai của người vận hành?",
+    "options": [
+      "A. Khả năng thích ứng chức năng",
+      "B. Tính bền vững của AI (AI robustness)",
+      "C. Khả năng can thiệp (Intervenability)",
+      "D. Khả năng kiểm soát của người dùng"
+    ],
+    "explaination": {
+      "A. Khả năng thích ứng chức năng": "Sai! *Khả năng thích ứng chức năng* là sub-characteristic của *Functional Suitability* (không phải Reliability), đề cập đến khả năng hệ thống tự thích ứng hành vi với thay đổi của môi trường vận hành sau triển khai.",
+      "B. Tính bền vững của AI (AI robustness)": "Đúng! ISO/IEC 25059 định nghĩa **tính bền vững của AI** là sub-characteristic của *Reliability*. Đặc tính này đo khả năng duy trì tính đúng đắn chức năng của AI bất kể điều kiện bất lợi, đầu vào nhiễu, nhiễu loạn đối kháng hoặc sử dụng sai.",
+      "C. Khả năng can thiệp (Intervenability)": "Sai! *Khả năng can thiệp* là sub-characteristic của *Security* (không phải Reliability), đề cập đến mức độ người vận hành có thể can thiệp kịp thời nhằm ngăn ngừa tác hại hoặc nguy hiểm.",
+      "D. Khả năng kiểm soát của người dùng": "Sai! *Khả năng kiểm soát của người dùng* là sub-characteristic của *Interaction Capability* (thay thế cho Usability), cho phép con người hoặc tác nhân bên ngoài can thiệp vào hoạt động bình thường của hệ thống."
+    },
+    "src": "e3c0de10b84fde7b"
+  },
+  {
+    "id": "188",
+    "question": "Một đánh đổi chính khi sử dụng Application-Specific Integrated Circuits (ASIC) trong triển khai AI là gì?",
+    "options": [
+      "A. Chúng kết hợp mô thần kinh sinh học với chip silicon von Neumann truyền thống.",
+      "B. Chúng cho hiệu năng tối ưu và tiết kiệm năng lượng cho tác vụ chuyên dụng nhưng thiếu tính linh hoạt đa dụng.",
+      "C. Chúng yêu cầu cập nhật mã nguồn thủ công liên tục để thay đổi trọng số đã học sau triển khai.",
+      "D. Chúng chuyển các mạng nơ-ron sâu thành các hệ chuyên gia tĩnh dựa trên luật."
+    ],
+    "explaination": {
+      "A. Chúng kết hợp mô thần kinh sinh học với chip silicon von Neumann truyền thống.": "ASIC hoàn toàn là chip silicon tổng hợp và không chứa mô sinh học. Kiến trúc mô phỏng nơ-ron sinh học lấy cảm hứng từ não bộ thuộc về bộ xử lý neuromorphic.",
+      "B. Chúng cho hiệu năng tối ưu và tiết kiệm năng lượng cho tác vụ chuyên dụng nhưng thiếu tính linh hoạt đa dụng.": "Đúng! ASIC là mạch tích hợp silicon được thiết kế riêng cho các phép toán học máy cụ thể (như nhân ma trận). Dù đạt tốc độ thực thi cao và tiêu thụ điện năng thấp, chúng khó thích ứng khi kiến trúc thuật toán thay đổi do thiếu tính linh hoạt đa dụng.",
+      "C. Chúng yêu cầu cập nhật mã nguồn thủ công liên tục để thay đổi trọng số đã học sau triển khai.": "Việc lựa chọn phần cứng không quyết định việc phải cập nhật mã thủ công để điều chỉnh trọng số; trọng số được cập nhật thông qua huấn luyện lại mô hình.",
+      "D. Chúng chuyển các mạng nơ-ron sâu thành các hệ chuyên gia tĩnh dựa trên luật.": "ASIC thực thi các phép tính tensor của ML và không chuyển đổi mạng nơ-ron thành hệ chuyên gia dựa trên luật mệnh lệnh."
+    },
+    "src": "a9b4a3d8565fa32a"
+  },
+  {
+    "id": "189",
+    "question": "Một hệ thống robot công nghiệp tự động có giao thức ghi đè khẩn cấp cho phép giám sát viên dừng robot trong vòng 0,5 giây nếu nó vi phạm vùng an toàn vật lý, nhằm ngăn ngừa thương tích cho con người. Theo ISO/IEC 25059, yêu cầu này thể hiện đặc tính chất lượng nào TỐT NHẤT?",
+    "options": [
+      "A. Khả năng kiểm soát của người dùng thuộc Interaction Capability",
+      "B. Khả năng can thiệp (Intervenability) thuộc Security",
+      "C. Khả năng thích ứng chức năng thuộc Functional Suitability",
+      "D. Tính minh bạch thuộc Quality in Use"
+    ],
+    "explaination": {
+      "A. Khả năng kiểm soát của người dùng thuộc Interaction Capability": "Sai! Khả năng kiểm soát của người dùng thuộc Interaction Capability (Product Quality) và đề cập đến việc ghi đè thủ công thông thường đối với hoạt động bình thường của hệ thống, trong khi can thiệp khẩn cấp để ngăn ngừa thương tích vật lý thuộc Intervenability (Security).",
+      "B. Khả năng can thiệp (Intervenability) thuộc Security": "Đúng! Khả năng can thiệp là sub-characteristic của Security theo ISO/IEC 25059, được định nghĩa là mức độ người vận hành có thể can thiệp kịp thời nhằm ngăn ngừa tác hại hoặc nguy hiểm.",
+      "C. Khả năng thích ứng chức năng thuộc Functional Suitability": "Sai! Khả năng thích ứng chức năng đo lường năng lực của hệ thống AI tự động cập nhật hành vi khi môi trường vận hành thay đổi.",
+      "D. Tính minh bạch thuộc Quality in Use": "Sai! Tính minh bạch đo mức độ thông tin phù hợp về hệ thống AI (nguồn gốc dữ liệu, phiên bản mô hình) được truyền đạt đến các bên liên quan."
+    },
+    "src": "66d6bf26517d3a54"
+  },
+  {
+    "id": "190",
+    "question": "Một đội QA đang kiểm thử mô hình chuyển giọng nói thành văn bản dựa trên AI, trong đó không có bản chép chuẩn (ground truth) cho âm thanh nền nhiễu. Đội kiểm tra rằng khi tiếng ồn nền giảm, độ chính xác phiên âm phải tăng hoặc giữ nguyên, nhưng không bao giờ giảm. Kỹ thuật kiểm thử nào đang được áp dụng?",
+    "options": [
+      "A. Kiểm thử back-to-back sử dụng pseudo-oracle",
+      "B. Kiểm thử biến hình (metamorphic testing) sử dụng quan hệ đơn điệu (Monotonicity)",
+      "C. Phân tích tác động không đồng đều (Disparate Impact Analysis) sử dụng thuộc tính phản thực (counterfactual)",
+      "D. Kiểm thử A/B trong production"
+    ],
+    "explaination": {
+      "A. Kiểm thử back-to-back sử dụng pseudo-oracle": "Kiểm thử back-to-back so sánh trực tiếp đầu ra của SUT với một cài đặt tham chiếu độc lập (pseudo-oracle).",
+      "B. Kiểm thử biến hình (metamorphic testing) sử dụng quan hệ đơn điệu (Monotonicity)": "Kiểm thử biến hình (MT) đánh giá các quan hệ biến hình (metamorphic relation) giữa ca kiểm thử nguồn và ca kiểm thử theo sau khi không có test oracle chính xác. Kỳ vọng độ chính xác giữ nguyên hoặc tăng (không bao giờ giảm) khi chất lượng đầu vào được cải thiện là một quan hệ biến hình kiểu đơn điệu (Monotonicity).",
+      "C. Phân tích tác động không đồng đều (Disparate Impact Analysis) sử dụng thuộc tính phản thực (counterfactual)": "Phân tích tác động không đồng đều kiểm tra tính công bằng và thiên lệch bằng cách hoán đổi các thuộc tính nhân khẩu học nhạy cảm.",
+      "D. Kiểm thử A/B trong production": "Kiểm thử A/B so sánh lưu lượng khách hàng thực giữa hai biến thể mô hình để đánh giá các chỉ số hiệu năng kinh doanh."
+    },
+    "src": "54ffa0273d90f19b"
+  },
+  {
+    "id": "191",
+    "question": "Một nhóm kiểm thử đánh giá hệ thống chấm điểm tín dụng dựa trên AI về khả năng thiên lệch giới tính. Họ tạo hai hồ sơ ứng viên giống hệt nhau, chỉ khác nhau ở thuộc tính giới tính (từ nam sang nữ), rồi phân tích xem điểm dự đoán có khác biệt đáng kể hay không. Kỹ thuật nào đang được thực hiện?",
+    "options": [
+      "A. Phân tích tác động không đồng đều (Disparate Impact Analysis) sử dụng thuộc tính phản thực (counterfactual)",
+      "B. Kiểm thử tính đại diện của dữ liệu sử dụng kiểm định Kolmogorov-Smirnov",
+      "C. Kiểm thử chuyển đổi mô hình sử dụng lượng tử hóa",
+      "D. Kiểm thử đối kháng hộp đen sử dụng mô hình thay thế (surrogate)"
+    ],
+    "explaination": {
+      "A. Phân tích tác động không đồng đều (Disparate Impact Analysis) sử dụng thuộc tính phản thực (counterfactual)": "Phân tích tác động không đồng đều phát hiện thiên lệch của hệ thống bằng cách xác định các thuộc tính nhạy cảm, tạo ca kiểm thử phản thực (hoán đổi giá trị nhạy cảm như giới tính hoặc chủng tộc trong khi giữ nguyên các biến khác) và đánh giá sự khác biệt của đầu ra.",
+      "B. Kiểm thử tính đại diện của dữ liệu sử dụng kiểm định Kolmogorov-Smirnov": "Kiểm định Kolmogorov-Smirnov so sánh phân phối các đặc trưng liên tục giữa tập mẫu và hồ sơ vận hành trong kiểm thử tính đại diện của dữ liệu.",
+      "C. Kiểm thử chuyển đổi mô hình sử dụng lượng tử hóa": "Kiểm thử chuyển đổi mô hình kiểm tra việc giữ độ chính xác và độ trễ sau khi chuyển mô hình sang định dạng triển khai đích (ví dụ ONNX, lượng tử hóa 4-bit).",
+      "D. Kiểm thử đối kháng hộp đen sử dụng mô hình thay thế (surrogate)": "Kiểm thử đối kháng hộp đen tạo ra các nhiễu loạn đầu vào khó nhận thấy để gây ra phân loại sai."
+    },
+    "src": "d79f3654707bb7b4"
+  },
+  {
+    "id": "192",
+    "question": "Một đội QA cần kiểm thử mô hình phân loại hình ảnh có kiến trúc và tham số nội bộ bị ẩn (truy cập hộp đen). Họ nên khai thác thuộc tính hoặc kỹ thuật nào để tạo đầu vào kiểm thử đối kháng hiệu quả?",
+    "options": [
+      "A. Phân tích tác động không đồng đều (Disparate Impact Analysis) sử dụng thuộc tính phản thực (counterfactual)",
+      "B. Thuộc tính chuyển giao (transferability) sử dụng mô hình thay thế hộp trắng (white-box surrogate)",
+      "C. Local Interpretable Model-agnostic Explanations (LIME)",
+      "D. Đồng thuận giữa người gán nhãn (Inter-Annotator Agreement) sử dụng hệ số Cohen's Kappa"
+    ],
+    "explaination": {
+      "A. Phân tích tác động không đồng đều (Disparate Impact Analysis) sử dụng thuộc tính phản thực (counterfactual)": "Phân tích tác động không đồng đều đo lường tính công bằng và thiên lệch nhân khẩu học, chứ không đo khả năng chống chịu đối kháng trước nhiễu hình ảnh.",
+      "B. Thuộc tính chuyển giao (transferability) sử dụng mô hình thay thế hộp trắng (white-box surrogate)": "Thuộc tính chuyển giao nêu rằng các ví dụ đối kháng được tạo ra trên một mô hình thay thế hộp trắng hoàn toàn truy cập được thường đánh lừa thành công một mô hình hộp đen độc lập được huấn luyện trên tác vụ tương tự.",
+      "C. Local Interpretable Model-agnostic Explanations (LIME)": "LIME cung cấp khả năng giải thích hậu kỳ, cục bộ cho dự đoán của mô hình hộp đen; nó không tạo ra đầu vào kiểm thử đối kháng.",
+      "D. Đồng thuận giữa người gán nhãn (Inter-Annotator Agreement) sử dụng hệ số Cohen's Kappa": "Cohen's Kappa đo lường độ đồng thuận giữa người gán nhãn trong kiểm thử tính đúng đắn của nhãn."
+    },
+    "src": "cf15653a2ed31dc1"
+  },
+  {
+    "id": "193",
+    "question": "Một công ty phần mềm tài chính muốn kiểm thử mô hình phát hiện gian lận mới cập nhật với các giao dịch thực tế của khách hàng theo thời gian thực. Tuy nhiên, quy định tuân thủ nghiêm ngặt yêu cầu rằng dự đoán chưa được xác thực KHÔNG ĐƯỢC trả về cho khách hàng thực. Chiến lược kiểm thử triển khai nào PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử Canary",
+      "B. Kiểm thử Shadow",
+      "C. Kiểm thử Rollback",
+      "D. Kiểm thử khả năng cài đặt (Installability Testing)"
+    ],
+    "explaination": {
+      "A. Kiểm thử Canary": "Kiểm thử canary thực sự trả về phản hồi của mô hình mới cho một nhóm nhỏ (ví dụ 5%) người dùng thực trong môi trường sản xuất.",
+      "B. Kiểm thử Shadow": "Kiểm thử shadow định tuyến các yêu cầu sản xuất trực tiếp đến cả mô hình hiện tại và mô hình mới đồng thời theo thời gian thực, nhưng chỉ trả về kết quả của mô hình hiện tại cho người dùng. Nhờ vậy có thể đánh giá an toàn trên dữ liệu vận hành thực mà không gây rủi ro cho người dùng.",
+      "C. Kiểm thử Rollback": "Kiểm thử rollback xác minh cơ chế khôi phục để quay lại an toàn trạng thái ổn định trước đó nếu việc triển khai thất bại.",
+      "D. Kiểm thử khả năng cài đặt (Installability Testing)": "Kiểm thử khả năng cài đặt xác minh phần mềm được cài đặt, cấu hình và gỡ bỏ đúng cách trên phần cứng đích."
+    },
+    "src": "d0adb37ac76781c6"
+  },
+  {
+    "id": "194",
+    "question": "Chọn HAI phát biểu ĐÚNG về tập dữ liệu huấn luyện, tập dữ liệu xác thực và tập dữ liệu kiểm thử trong học máy?",
+    "options": [
+      "A. Tập dữ liệu xác thực được thuật toán sử dụng trực tiếp để điều chỉnh trọng số nút trong quá trình lan truyền ngược (backpropagation).",
+      "B. Tập dữ liệu xác thực được dùng để đánh giá hiệu năng mô hình và điều chỉnh siêu tham số.",
+      "C. Tập dữ liệu kiểm thử giữ lại (holdout) phải hoàn toàn độc lập với huấn luyện và điều chỉnh siêu tham số để đánh giá cuối cùng không thiên lệch.",
+      "D. Tập dữ liệu kiểm thử giữ lại nên được gộp với dữ liệu huấn luyện trong cross-validation để tối đa hóa độ chính xác.",
+      "E. Siêu tham số của thuật toán được học tự động trong quá trình huấn luyện trên tập kiểm thử."
+    ],
+    "explaination": {
+      "A. Tập dữ liệu xác thực được thuật toán sử dụng trực tiếp để điều chỉnh trọng số nút trong quá trình lan truyền ngược (backpropagation).": "Chính tập dữ liệu huấn luyện (không phải tập xác thực) được thuật toán sử dụng trực tiếp để tối ưu trọng số và bias của nút.",
+      "B. Tập dữ liệu xác thực được dùng để đánh giá hiệu năng mô hình và điều chỉnh siêu tham số.": "Đúng! Trong cách chia dữ liệu ba phần chuẩn, tập xác thực được dùng để đánh giá trung gian và điều chỉnh siêu tham số, còn tập kiểm thử giữ lại độc lập chỉ dành riêng cho kiểm thử cuối cùng không thiên lệch.",
+      "C. Tập dữ liệu kiểm thử giữ lại (holdout) phải hoàn toàn độc lập với huấn luyện và điều chỉnh siêu tham số để đánh giá cuối cùng không thiên lệch.": "Đúng!",
+      "D. Tập dữ liệu kiểm thử giữ lại nên được gộp với dữ liệu huấn luyện trong cross-validation để tối đa hóa độ chính xác.": "Gộp dữ liệu kiểm thử giữ lại vào dữ liệu huấn luyện hoặc cross-validation gây rò rỉ dữ liệu (data leakage), dẫn đến các chỉ số bị đánh giá quá lạc quan.",
+      "E. Siêu tham số của thuật toán được học tự động trong quá trình huấn luyện trên tập kiểm thử.": "Siêu tham số của thuật toán (ví dụ tốc độ học, số epoch) được cấu hình trước khi huấn luyện, còn tham số mô hình (trọng số/bias) được học trong quá trình huấn luyện."
+    },
+    "src": "643eeb272d948a70"
+  },
+  {
+    "id": "195",
+    "question": "Cặp ghép nào sau đây đúng giữa một sub-characteristic chất lượng theo ISO/IEC 25059 với đặc tính cha của nó trong khung ISO/IEC 25010 đã cập nhật?",
+    "options": [
+      "A. Functional adaptability là sub-characteristic của Performance Efficiency.",
+      "B. User controllability là sub-characteristic của Interaction Capability.",
+      "C. AI robustness là sub-characteristic của Maintainability.",
+      "D. Intervenability là sub-characteristic của Freedom from Risk."
+    ],
+    "explaination": {
+      "A. Functional adaptability là sub-characteristic của Performance Efficiency.": "Sai! Functional adaptability là sub-characteristic của Functional Suitability, không phải Performance Efficiency.",
+      "B. User controllability là sub-characteristic của Interaction Capability.": "Đúng! Trong ISO/IEC 25059, User controllability (khả năng kiểm soát của người dùng) được bổ sung chính thức làm sub-characteristic mới của Interaction Capability (thuật ngữ thay thế Usability trong ISO/IEC 25010:2023).",
+      "C. AI robustness là sub-characteristic của Maintainability.": "Sai! AI robustness là sub-characteristic của Reliability, không phải Maintainability.",
+      "D. Intervenability là sub-characteristic của Freedom from Risk.": "Sai! Intervenability là sub-characteristic của Security (Product Quality). Còn Societal and ethical risk mitigation (giảm thiểu rủi ro xã hội và đạo đức) mới là sub-characteristic thuộc Freedom from Risk (Quality in Use)."
+    },
+    "src": "c88be5cfece968c4"
+  },
+  {
+    "id": "196",
+    "question": "**Chọn HAI phát biểu ĐÚNG về “Transparency” (tính minh bạch) trong tiêu chuẩn ISO/IEC 25059?** *(Chọn 2 đáp án)*",
+    "options": [
+      "A. Transparency được xếp vào cả hai nhóm sub-characteristic: Product Quality và Quality in Use.",
+      "B. Transparency là sub-characteristic của Reliability, đảm bảo khả năng giải thích 100% về mặt toán học đối với mạng nơ-ron sâu.",
+      "C. Transparency được xếp dưới Interaction Capability (Product Quality) và Satisfaction (Quality in Use).",
+      "D. Transparency yêu cầu trọng số và bias bên trong của mô hình học sâu phải được đóng băng sau khi triển khai.",
+      "E. Transparency đo độ trễ thực thi phát sinh khi chạy các script giải thích LIME."
+    ],
+    "explaination": {
+      "A. Transparency được xếp vào cả hai nhóm sub-characteristic: Product Quality và Quality in Use.": "Đúng! ISO/IEC 25059 đặt **Transparency** ở cả hai chiều chính: *Product Quality* và *Quality in Use*.",
+      "B. Transparency là sub-characteristic của Reliability, đảm bảo khả năng giải thích 100% về mặt toán học đối với mạng nơ-ron sâu.": "Sai! Transparency không phải sub-characteristic của Reliability, và cũng không đảm bảo khả năng giải thích 100% về mặt toán học đối với mạng nơ-ron hộp đen.",
+      "C. Transparency được xếp dưới Interaction Capability (Product Quality) và Satisfaction (Quality in Use).": "Đúng! Trong Product Quality, Transparency là sub-characteristic của **Interaction Capability**; trong Quality in Use, nó là sub-characteristic của **Satisfaction**.",
+      "D. Transparency yêu cầu trọng số và bias bên trong của mô hình học sâu phải được đóng băng sau khi triển khai.": "Sai! Việc đóng băng trọng số mô tả một *hệ thống AI bị khóa*, chứ không phải Transparency.",
+      "E. Transparency đo độ trễ thực thi phát sinh khi chạy các script giải thích LIME.": "Sai! Đo độ trễ do LIME gây ra liên quan đến *Performance Efficiency*, không phải định nghĩa của Transparency."
+    },
+    "src": "71ea168a0b07da5a"
+  },
+  {
+    "id": "197",
+    "question": "Một đội y tế triển khai Local Interpretable Model-agnostic Explanations (LIME) để cung cấp cho bác sĩ lâm sàng các minh họa trực quan về lý do của hệ thống phát hiện tổn thương bằng AI. Đánh đổi nào được syllabus ISTQB CT-AI nêu rõ đối với các công cụ Explainable AI (XAI) như vậy?",
+    "options": [
+      "A. Công cụ XAI chuyển đổi mô hình học sâu thành các nhị phân luật cố định, mang tính xác định.",
+      "B. Chi phí tính toán bổ sung để tạo ra các giải thích có thể làm ảnh hưởng đến hiệu năng tổng thể của hệ thống.",
+      "C. Công cụ XAI tự động loại bỏ tính không xác định trong các phép toán ma trận trên GPU.",
+      "D. Công cụ XAI vi phạm các yêu cầu tuân thủ EU AI Act đối với hệ thống rủi ro cao."
+    ],
+    "explaination": {
+      "A. Công cụ XAI chuyển đổi mô hình học sâu thành các nhị phân luật cố định, mang tính xác định.": "Sai! LIME là lớp giải thích hậu kỳ bên ngoài; nó không thay đổi hay chuyển đổi mạng nơ-ron thành nhị phân luật.",
+      "B. Chi phí tính toán bổ sung để tạo ra các giải thích có thể làm ảnh hưởng đến hiệu năng tổng thể của hệ thống.": "Đúng! Syllabus ISTQB CT-AI (mục 2.1.2) nêu rõ rằng dù các công cụ XAI như LIME cung cấp thông tin về quá trình ra quyết định của hệ thống AI, chúng tốn nhiều tính toán và **có thể ảnh hưởng đến hiệu năng hệ thống** (ví dụ làm tăng độ trễ phản hồi).",
+      "C. Công cụ XAI tự động loại bỏ tính không xác định trong các phép toán ma trận trên GPU.": "Sai! LIME không thay đổi thực thi song song trên GPU hay loại bỏ tính không xác định.",
+      "D. Công cụ XAI vi phạm các yêu cầu tuân thủ EU AI Act đối với hệ thống rủi ro cao.": "Sai! EU AI Act yêu cầu tính minh bạch và khả năng giải thích đối với hệ thống rủi ro cao; công cụ XAI giúp đáp ứng kỳ vọng pháp lý chứ không vi phạm."
+    },
+    "src": "a2dcce5b404f8a61"
+  },
+  {
+    "id": "198",
+    "question": "**Chọn HAI yếu tố làm cho việc đảm bảo hành vi chính xác trở nên khó khăn về bản chất trong các hệ thống AI liên quan đến an toàn?** *(Chọn 2 đáp án)*",
+    "options": [
+      "A. Tính không xác định gây ra bởi khởi tạo random seed hoặc các thay đổi nhỏ của đầu vào.",
+      "B. Cấu trúc mã nguồn tĩnh trong lập trình mệnh lệnh truyền thống.",
+      "C. Sự trôi dạt hành vi do tự học liên tục sau triển khai.",
+      "D. Tuân thủ chuẩn ISO 26262-6 đối với các thành phần phần cứng không phải AI.",
+      "E. Các đảm bảo độ chính xác 100% bắt buộc do framework học sâu cung cấp."
+    ],
+    "explaination": {
+      "A. Tính không xác định gây ra bởi khởi tạo random seed hoặc các thay đổi nhỏ của đầu vào.": "Đúng! Tính không xác định (do độ chính xác số thực, song song hóa GPU hoặc random seed) gây ra sự khác biệt đầu ra với đầu vào giống nhau hoặc chỉ thay đổi nhẹ.",
+      "B. Cấu trúc mã nguồn tĩnh trong lập trình mệnh lệnh truyền thống.": "Sai! Mã nguồn tĩnh thuộc về phần mềm truyền thống, nơi hành vi có thể dự đoán và xác định.",
+      "C. Sự trôi dạt hành vi do tự học liên tục sau triển khai.": "Đúng! Tự học làm thay đổi tham số mô hình động trong môi trường thực, đưa hệ thống ra khỏi trạng thái đã được kiểm thử.",
+      "D. Tuân thủ chuẩn ISO 26262-6 đối với các thành phần phần cứng không phải AI.": "Sai! Tuân thủ ISO 26262-6 cho các thành phần không phải AI giúp đơn giản hóa việc kiểm chứng an toàn truyền thống; đây không phải yếu tố gây khó lường của AI.",
+      "E. Các đảm bảo độ chính xác 100% bắt buộc do framework học sâu cung cấp.": "Sai! Mô hình học sâu có tính xác suất và không bao giờ có thể đảm bảo độ chính xác 100%."
+    },
+    "src": "bb4782b1d34c4273"
+  },
+  {
+    "id": "199",
+    "question": "Tiêu chí chấp nhận (acceptance criteria) cho hệ thống dựa trên AI thường khác với hệ thống phần mềm truyền thống như thế nào?",
+    "options": [
+      "A. Tiêu chí chấp nhận của AI luôn là các phát biểu đạt/không đạt nhị phân dựa trên logic boolean cứng nhắc.",
+      "B. Tiêu chí chấp nhận của AI hoàn toàn định tính và không thể phát biểu bằng các con số.",
+      "C. Tiêu chí chấp nhận của AI thường mang tính thống kê, xác suất hoặc dựa trên ngưỡng do sự biến thiên vốn có của đầu ra.",
+      "D. Tiêu chí chấp nhận của AI chỉ áp dụng cho mức tiêu thụ điện năng của phần cứng chứ không phải đầu ra chức năng của mô hình."
+    ],
+    "explaination": {
+      "A. Tiêu chí chấp nhận của AI luôn là các phát biểu đạt/không đạt nhị phân dựa trên logic boolean cứng nhắc.": "Sai! Điều kiện đạt/không đạt nhị phân phù hợp với mã truyền thống xác định, nhưng không đánh giá công bằng hiệu năng xác suất của AI.",
+      "B. Tiêu chí chấp nhận của AI hoàn toàn định tính và không thể phát biểu bằng các con số.": "Sai! Các chỉ số AI có tính định lượng cao (ví dụ Precision, F1-score, ngưỡng độ trễ).",
+      "C. Tiêu chí chấp nhận của AI thường mang tính thống kê, xác suất hoặc dựa trên ngưỡng do sự biến thiên vốn có của đầu ra.": "Đúng! Vì mô hình ML tạo ra đầu ra xác suất chứ không phải kết quả xác định, tiêu chí chấp nhận phải tính đến biên sai số chấp nhận được bằng các chỉ số thống kê, xác suất hoặc giới hạn ngưỡng (ví dụ Accuracy >= 95%, Recall >= 90%).",
+      "D. Tiêu chí chấp nhận của AI chỉ áp dụng cho mức tiêu thụ điện năng của phần cứng chứ không phải đầu ra chức năng của mô hình.": "Sai! Tiêu chí chấp nhận áp dụng cho mọi đặc tính chất lượng sản phẩm và chất lượng khi sử dụng, không chỉ mức tiêu thụ điện năng của phần cứng."
+    },
+    "src": "cc6e6cb1c629f6ce"
+  },
+  {
+    "id": "200",
+    "question": "Chọn BA ví dụ HỢP LỆ về tiêu chí chấp nhận cho các đặc tính chất lượng riêng của AI được quy định trong ISO/IEC 25059?",
+    "options": [
+      "A. Mô hình nhận dạng hình ảnh phải đạt độ chính xác ít nhất 95% trên tập dữ liệu kiểm thử.** *(Tính đúng đắn chức năng của AI)",
+      "B. Hệ thống quản lý lưới điện phải cung cấp khoảng thời gian 30 giây để kỹ sư phủ quyết một hành động quan trọng do AI đề xuất trước khi thực thi.** *(Khả năng can thiệp)",
+      "C. Framework học sâu phải được biên dịch bằng các câu lệnh C++ mệnh lệnh mà không có phép nhân ma trận.",
+      "D. Hệ thống quản lý động cơ phải tự điều chỉnh tham số trong vòng 20 giây khi vượt qua một ngưỡng độ cao xác định.** *(Khả năng thích ứng chức năng)",
+      "E. Mạng nơ-ron phải đảm bảo độ chính xác đầu ra tuyệt đối không lỗi trên mọi đầu vào hình ảnh thực tế có thể có."
+    ],
+    "explaination": {
+      "A. Mô hình nhận dạng hình ảnh phải đạt độ chính xác ít nhất 95% trên tập dữ liệu kiểm thử.** *(Tính đúng đắn chức năng của AI)": "Đúng! Độ chính xác ≥ 95% là tiêu chí chấp nhận dựa trên ngưỡng tiêu biểu cho tính đúng đắn chức năng của AI.",
+      "B. Hệ thống quản lý lưới điện phải cung cấp khoảng thời gian 30 giây để kỹ sư phủ quyết một hành động quan trọng do AI đề xuất trước khi thực thi.** *(Khả năng can thiệp)": "Đúng! Khoảng thời gian 30 giây để phủ quyết nhằm ngăn ngừa nguy cơ mất điện là ví dụ hợp lệ về **Khả năng can thiệp** thuộc Security.",
+      "C. Framework học sâu phải được biên dịch bằng các câu lệnh C++ mệnh lệnh mà không có phép nhân ma trận.": "Sai! Đây là chi tiết triển khai, không phải tiêu chí chấp nhận về chất lượng.",
+      "D. Hệ thống quản lý động cơ phải tự điều chỉnh tham số trong vòng 20 giây khi vượt qua một ngưỡng độ cao xác định.** *(Khả năng thích ứng chức năng)": "Đúng! Việc điều chỉnh tham số động cơ trong vòng 20 giây khi vượt ngưỡng độ cao là ví dụ điển hình về **Khả năng thích ứng chức năng** thuộc Functional Suitability.",
+      "E. Mạng nơ-ron phải đảm bảo độ chính xác đầu ra tuyệt đối không lỗi trên mọi đầu vào hình ảnh thực tế có thể có.": "Sai! Yêu cầu độ chính xác không lỗi 100% cho mạng nơ-ron xác suất là bất khả thi về mặt toán học và không hợp lệ đối với hệ thống AI."
+    },
+    "src": "51c81d53ecef98c4"
+  }
+]

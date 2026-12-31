@@ -1,0 +1,722 @@
+[
+  {
+    "id": "241",
+    "question": "Hai người gán nhãn (annotator) độc lập cùng gán nhãn một tập hình ảnh. Họ bất đồng ở 30% số hình ảnh, đặc biệt là những hình chứa đặc trưng thị giác mơ hồ. Bước tiếp theo PHÙ HỢP NHẤT là gì?",
+    "options": [
+      "A. Giả định người gán nhãn thứ nhất luôn đúng.",
+      "B. Điều tra các trường hợp bất đồng, rà soát hướng dẫn gán nhãn, và sử dụng đánh giá của chuyên gia có đủ năng lực hoặc quy trình phân xử khi thích hợp.",
+      "C. Xóa mọi hình ảnh mà người gán nhãn bất đồng mà không điều tra thêm.",
+      "D. Kết luận rằng mô hình bị quá khớp vì người gán nhãn bất đồng với nhau."
+    ],
+    "explaination": {
+      "A. Giả định người gán nhãn thứ nhất luôn đúng.": "Sai! Không có cơ sở nào để cho rằng người gán nhãn thứ nhất chính xác hơn. Các trường hợp bất đồng cần được điều tra dựa trên bằng chứng phù hợp và quy tắc gán nhãn.",
+      "B. Điều tra các trường hợp bất đồng, rà soát hướng dẫn gán nhãn, và sử dụng đánh giá của chuyên gia có đủ năng lực hoặc quy trình phân xử khi thích hợp.": "Đúng! Mức bất đồng cao có thể cho thấy các trường hợp mơ hồ, hướng dẫn chưa rõ ràng hoặc lỗi gán nhãn. Điều tra các trường hợp bất đồng giúp cải thiện chất lượng và tính nhất quán của nhãn.",
+      "C. Xóa mọi hình ảnh mà người gán nhãn bất đồng mà không điều tra thêm.": "Sai! Loại bỏ tùy tiện các mẫu gây tranh cãi có thể làm giảm kích thước và tính đại diện của tập dữ liệu, đồng thời có thể loại bỏ các trường hợp khó nhưng quan trọng.",
+      "D. Kết luận rằng mô hình bị quá khớp vì người gán nhãn bất đồng với nhau.": "Sai! Việc người gán nhãn bất đồng là bằng chứng cho một vấn đề tiềm ẩn về chất lượng nhãn hoặc tính mơ hồ, không phải bằng chứng cho thấy mô hình bị quá khớp. Quá khớp liên quan đến khả năng tổng quát hóa của mô hình ngoài dữ liệu huấn luyện."
+    },
+    "src": "c0c9a899791be6fb"
+  },
+  {
+    "id": "242",
+    "question": "Các phát biểu nào về mối quan hệ giữa kiểm thử dữ liệu đầu vào và chất lượng mô hình là ĐÚNG? (Chọn BA đáp án.)",
+    "options": [
+      "A. Dữ liệu đầu vào chất lượng cao là quan trọng để học máy hoạt động đáng tin cậy.",
+      "B. Mô hình có thể học các liên hệ sai lệch từ nhãn huấn luyện không chính xác.",
+      "C. Các vấn đề chất lượng dữ liệu đầu vào vẫn có thể tồn tại ngay cả khi cài đặt mô hình không có lỗi lập trình.",
+      "D. Vượt qua tất cả kiểm thử ràng buộc của tập dữ liệu chứng minh rằng mô hình công bằng và tổng quát hóa tốt.",
+      "E. Kiểm thử dữ liệu đầu vào loại bỏ nhu cầu kiểm thử mô hình đã huấn luyện."
+    ],
+    "explaination": {
+      "A. Dữ liệu đầu vào chất lượng cao là quan trọng để học máy hoạt động đáng tin cậy.": "Đúng! Hệ thống học máy phụ thuộc vào dữ liệu để huấn luyện và dự đoán. Các vấn đề về chất lượng dữ liệu có thể làm ảnh hưởng đến hành vi của mô hình.",
+      "B. Mô hình có thể học các liên hệ sai lệch từ nhãn huấn luyện không chính xác.": "Đúng! Nhãn không chính xác có thể khiến mô hình liên kết đặc trưng đầu vào với kết quả mục tiêu sai.",
+      "C. Các vấn đề chất lượng dữ liệu đầu vào vẫn có thể tồn tại ngay cả khi cài đặt mô hình không có lỗi lập trình.": "Đúng! Một cài đặt đúng về mặt kỹ thuật vẫn có thể học từ dữ liệu thiên lệch, thiếu sót, không nhất quán hoặc gán nhãn sai.",
+      "D. Vượt qua tất cả kiểm thử ràng buộc của tập dữ liệu chứng minh rằng mô hình công bằng và tổng quát hóa tốt.": "Sai! Kiểm thử ràng buộc chỉ kiểm tra các quy tắc dữ liệu đã định sẵn. Nó không xác lập được tính công bằng, tính đại diện hay khả năng tổng quát hóa.",
+      "E. Kiểm thử dữ liệu đầu vào loại bỏ nhu cầu kiểm thử mô hình đã huấn luyện.": "Sai! Kiểm thử dữ liệu đầu vào và kiểm thử mô hình giải quyết các rủi ro khác nhau. Cả hai đều cần thiết để có bằng chứng phù hợp về chất lượng của hệ thống học máy."
+    },
+    "src": "8de07d9833a3428e"
+  },
+  {
+    "id": "243",
+    "question": "Một công ty sử dụng tăng cường dữ liệu (data augmentation) để tăng số lượng ảnh huấn luyện. Sau khi tăng cường, tập dữ liệu chứa nhiều ảnh của một lớp mục tiêu hơn hẳn các lớp khác, và một số ảnh được sinh ra không thực tế. Những phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Tăng cường dữ liệu có thể đưa độ lệch (skew) vào tập dữ liệu.",
+      "B. Tập dữ liệu lớn hơn luôn mang tính đại diện hơn tập dữ liệu nhỏ hơn.",
+      "C. Kiểm thử tính đại diện của dữ liệu có thể giúp điều tra sự mất cân bằng lớp và độ bao phủ.",
+      "D. Dữ liệu tổng hợp hoặc dữ liệu tăng cường không bao giờ cần đánh giá chất lượng.",
+      "E. Vấn đề chỉ có thể được giải quyết bằng cách tăng số lớp của mạng nơ-ron."
+    ],
+    "explaination": {
+      "A. Tăng cường dữ liệu có thể đưa độ lệch (skew) vào tập dữ liệu.": "Đúng! Tăng cường có thể thay đổi tỷ lệ các lớp hoặc tạo ra các mẫu không thực tế. Tác động của nó đến chất lượng tập dữ liệu cần được đánh giá thay vì giả định là có lợi.",
+      "B. Tập dữ liệu lớn hơn luôn mang tính đại diện hơn tập dữ liệu nhỏ hơn.": "Sai! Tập dữ liệu lớn hơn có thể chứa nhiều mẫu trùng lặp, thiên lệch, không thực tế hoặc không liên quan. Kích thước riêng lẻ không đảm bảo tính đại diện.",
+      "C. Kiểm thử tính đại diện của dữ liệu có thể giúp điều tra sự mất cân bằng lớp và độ bao phủ.": "Đúng! Kiểm thử này có thể phát hiện xem tập dữ liệu có đại diện đầy đủ cho các lớp mục tiêu và các trường hợp sử dụng liên quan hay không.",
+      "D. Dữ liệu tổng hợp hoặc dữ liệu tăng cường không bao giờ cần đánh giá chất lượng.": "Sai! Dữ liệu được sinh ra có thể gây ra lỗi, làm méo phân phối, hoặc không phản ánh đúng điều kiện thực tế. Cần đánh giá dữ liệu theo đúng mục đích sử dụng.",
+      "E. Vấn đề chỉ có thể được giải quyết bằng cách tăng số lớp của mạng nơ-ron.": "Sai! Thêm tầng không khắc phục được một tập dữ liệu thiếu tính đại diện. Cần xem xét lại quy trình sinh và chuẩn bị dữ liệu."
+    },
+    "src": "3c7d7d11154e793f"
+  },
+  {
+    "id": "244",
+    "question": "Phát biểu nào sau đây ghép đúng một rủi ro của mô hình học máy với cách tiếp cận kiểm thử phù hợp? (Chọn BA đáp án.)",
+    "options": [
+      "A. Mô hình đưa ra dự đoán không công bằng cho các nhóm nhân khẩu học khác nhau — kiểm thử thiên lệch (bias).",
+      "B. Mô hình hoạt động tốt trên dữ liệu huấn luyện nhưng kém trên dữ liệu chưa thấy — kiểm thử quá khớp.",
+      "C. Phân phối dữ liệu đầu vào của mô hình thay đổi sau khi triển khai — kiểm thử trôi dạt (drift).",
+      "D. Mô hình có lỗi API — chỉ kiểm thử biến hình.",
+      "E. Mô hình tạo ra đầu ra có hại hoặc không mong muốn — chỉ kiểm thử ràng buộc tập dữ liệu."
+    ],
+    "explaination": {
+      "A. Mô hình đưa ra dự đoán không công bằng cho các nhóm nhân khẩu học khác nhau — kiểm thử thiên lệch (bias).": "Đúng! Kiểm thử thiên lệch điều tra xem mô hình có tạo ra kết quả có khả năng không công bằng hay không, bao gồm các chênh lệch liên quan đến thuộc tính nhạy cảm.",
+      "B. Mô hình hoạt động tốt trên dữ liệu huấn luyện nhưng kém trên dữ liệu chưa thấy — kiểm thử quá khớp.": "Đúng! Quá khớp xảy ra khi mô hình học dữ liệu huấn luyện quá cụ thể và không tổng quát hóa đủ tốt cho các mẫu chưa thấy.",
+      "C. Phân phối dữ liệu đầu vào của mô hình thay đổi sau khi triển khai — kiểm thử trôi dạt (drift).": "Đúng! Kiểm thử trôi dạt theo dõi những thay đổi trong dữ liệu vận hành và mối quan hệ giữa đầu vào với kết quả mong đợi.",
+      "D. Mô hình có lỗi API — chỉ kiểm thử biến hình.": "Sai! Kiểm thử API là cách tiếp cận trực tiếp để phát hiện lỗi API. Kiểm thử biến hình xử lý các quan hệ chức năng giữa các đầu vào và đầu ra liên quan, đặc biệt khi khó xác định kết quả mong đợi.",
+      "E. Mô hình tạo ra đầu ra có hại hoặc không mong muốn — chỉ kiểm thử ràng buộc tập dữ liệu.": "Sai! Kiểm thử khám phá và red teaming là các cách tiếp cận phù hợp để khảo sát đầu ra có hại. Ràng buộc tập dữ liệu một mình không thể chứng minh rằng đầu ra do mô hình sinh ra là an toàn hoặc phù hợp."
+    },
+    "src": "f6514dbbf376e0ab"
+  },
+  {
+    "id": "245",
+    "question": "Một bản cập nhật mô hình đưa vào lỗi khiến dịch vụ dự đoán hiện có trả về kết quả sai cho các đầu vào đã được hỗ trợ trước đó. Những cách tiếp cận kiểm thử nào PHÙ HỢP NHẤT để phát hiện các vấn đề này? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Kiểm thử khám phá mô hình đã cập nhật.",
+      "B. Kiểm thử hồi quy để kiểm tra xem hành vi hoạt động trước đó có bị ảnh hưởng hay không.",
+      "C. Chỉ kiểm thử tính đại diện của tập dữ liệu.",
+      "D. Chỉ kiểm thử tính đúng đắn của nhãn.",
+      "E. Chỉ kiểm thử nguồn gốc dữ liệu (data provenance)."
+    ],
+    "explaination": {
+      "A. Kiểm thử khám phá mô hình đã cập nhật.": "Đúng! Kiểm thử khám phá có thể giúp phát hiện các hành vi bất ngờ và lỗi do bản cập nhật mô hình gây ra.",
+      "B. Kiểm thử hồi quy để kiểm tra xem hành vi hoạt động trước đó có bị ảnh hưởng hay không.": "Đúng! Kiểm thử hồi quy kiểm tra xem các thay đổi có làm cho chức năng vốn hoạt động trước đó bị lỗi hoặc hoạt động sai hay không.",
+      "C. Chỉ kiểm thử tính đại diện của tập dữ liệu.": "Sai! Kiểm thử tính đại diện kiểm tra xem dữ liệu có phản ánh đúng quần thể và điều kiện vận hành dự kiến hay không. Nó không trực tiếp xác định việc cập nhật có làm hỏng chức năng hiện có hay không.",
+      "D. Chỉ kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn xem xét độ chính xác và tính nhất quán của nhãn. Nó không đủ để phát hiện mọi lỗi do bản cập nhật mô hình gây ra.",
+      "E. Chỉ kiểm thử nguồn gốc dữ liệu (data provenance).": "Sai! Kiểm thử nguồn gốc dữ liệu xem xét nguồn gốc và lịch sử của dữ liệu. Nó không trực tiếp kiểm tra hành vi của mô hình đã cập nhật với các đầu vào đã được hỗ trợ trước đó."
+    },
+    "src": "8e4f34bf7b3a6d17"
+  },
+  {
+    "id": "246",
+    "question": "Vì sao việc rà soát tài liệu mô hình học máy là quan trọng? (Chọn BA đáp án.)",
+    "options": [
+      "A. Nó giúp phát hiện thông tin thiếu sót, không chính xác hoặc không nhất quán về mô hình.",
+      "B. Nó giúp người kiểm thử hiểu mục đích sử dụng dự kiến, các giới hạn và kết quả đánh giá của mô hình.",
+      "C. Nó giúp xác định xem có đủ thông tin để hỗ trợ kiểm thử, triển khai và bảo trì hay không.",
+      "D. Nó đảm bảo rằng các dự đoán của mô hình là chính xác.",
+      "E. Nó loại bỏ nhu cầu kiểm thử mô hình vì tài liệu là bằng chứng đầy đủ về chất lượng."
+    ],
+    "explaination": {
+      "A. Nó giúp phát hiện thông tin thiếu sót, không chính xác hoặc không nhất quán về mô hình.": "Đúng! Rà soát tài liệu đánh giá tính đầy đủ, chính xác, nhất quán, rõ ràng và tính hữu dụng của thông tin được cung cấp về mô hình.",
+      "B. Nó giúp người kiểm thử hiểu mục đích sử dụng dự kiến, các giới hạn và kết quả đánh giá của mô hình.": "Đúng! Tài liệu cần giúp các bên liên quan hiểu mô hình được dự kiến làm gì, được đánh giá như thế nào và có những giới hạn hoặc rủi ro nào đã biết.",
+      "C. Nó giúp xác định xem có đủ thông tin để hỗ trợ kiểm thử, triển khai và bảo trì hay không.": "Đúng! Tài liệu cung cấp thông tin cần thiết cho lập kế hoạch kiểm thử, đánh giá, giám sát vận hành, bảo trì và các quyết định triển khai có cơ sở.",
+      "D. Nó đảm bảo rằng các dự đoán của mô hình là chính xác.": "Sai! Tài liệu mô tả mô hình và cung cấp bằng chứng về việc đánh giá nó, nhưng việc rà soát tài liệu không thể đảm bảo các dự đoán đúng.",
+      "E. Nó loại bỏ nhu cầu kiểm thử mô hình vì tài liệu là bằng chứng đầy đủ về chất lượng.": "Sai! Rà soát tài liệu bổ sung cho kiểm thử mô hình, chứ không thay thế. Các tuyên bố và kết quả báo cáo có thể cần được xác minh bằng kiểm thử độc lập."
+    },
+    "src": "b095a2c6eb33d6c3"
+  },
+  {
+    "id": "247",
+    "question": "Thông tin nào có liên quan khi rà soát tài liệu mô hình học máy? (Chọn BỐN đáp án.)",
+    "options": [
+      "A. Mục đích sử dụng, người dùng dự kiến và các giới hạn đã biết của mô hình.",
+      "B. Các tập dữ liệu dùng để huấn luyện, xác thực và kiểm thử, bao gồm đặc điểm và nguồn gốc của chúng.",
+      "C. Các chỉ số đánh giá của mô hình và tiêu chí chấp nhận được dùng để đánh giá hiệu năng của nó.",
+      "D. Các chỉ số giám sát vận hành, cảnh báo và chiến lược cập nhật hoặc khôi phục (rollback) mô hình.",
+      "E. Chỉ tên nhà phát triển của mô hình, vì các chi tiết khác là không cần thiết cho kiểm thử."
+    ],
+    "explaination": {
+      "A. Mục đích sử dụng, người dùng dự kiến và các giới hạn đã biết của mô hình.": "Đúng! Những chi tiết này xác lập bối cảnh mà mô hình cần được đánh giá và giúp nhận diện các cách sử dụng không phù hợp hoặc các giả định không được hỗ trợ.",
+      "B. Các tập dữ liệu dùng để huấn luyện, xác thực và kiểm thử, bao gồm đặc điểm và nguồn gốc của chúng.": "Đúng! Tài liệu về tập dữ liệu giúp người rà soát đánh giá mức độ phù hợp của dữ liệu, nguồn gốc, tính đại diện và tính độc lập của các tập dữ liệu đánh giá.",
+      "C. Các chỉ số đánh giá của mô hình và tiêu chí chấp nhận được dùng để đánh giá hiệu năng của nó.": "Đúng! Người rà soát cần hiểu mô hình được đánh giá như thế nào và những tiêu chí nào quyết định hiệu năng của nó có được chấp nhận hay không.",
+      "D. Các chỉ số giám sát vận hành, cảnh báo và chiến lược cập nhật hoặc khôi phục (rollback) mô hình.": "Đúng! Tài liệu vận hành hỗ trợ việc giám sát liên tục và giúp các nhóm ứng phó khi hiệu năng suy giảm hoặc khi bản cập nhật mô hình gây vấn đề.",
+      "E. Chỉ tên nhà phát triển của mô hình, vì các chi tiết khác là không cần thiết cho kiểm thử.": "Sai! Việc xác định nhà phát triển có thể hữu ích, nhưng chưa đủ. Kiểm thử đòi hỏi thông tin về mục đích, thiết kế, dữ liệu, đánh giá, giới hạn và hành vi vận hành của mô hình."
+    },
+    "src": "0737a7a9348055a8"
+  },
+  {
+    "id": "248",
+    "question": "Một bộ phân loại học máy xác suất được yêu cầu đạt độ chính xác (accuracy) ít nhất 95%. Cách tiếp cận NÀO PHÙ HỢP NHẤT để đánh giá xem nó có đáp ứng yêu cầu này không?",
+    "options": [
+      "A. Thực hiện một ca kiểm thử và chấp nhận mô hình nếu dự đoán đúng.",
+      "B. Đánh giá mô hình bằng một tập dữ liệu kiểm thử đủ lớn, đại diện và độc lập, rồi so sánh kết quả thống kê với các tiêu chí chấp nhận đã định trước.",
+      "C. Chỉ đánh giá mô hình trên tập dữ liệu huấn luyện vì nó chứa các ví dụ đã dùng để tạo ra mô hình.",
+      "D. Chấp nhận mô hình nếu nhà phát triển báo cáo rằng nó hoạt động tốt trong quá trình huấn luyện."
+    ],
+    "explaination": {
+      "A. Thực hiện một ca kiểm thử và chấp nhận mô hình nếu dự đoán đúng.": "Sai! Một dự đoán đúng đơn lẻ không đủ bằng chứng để chứng minh rằng mô hình xác suất đáp ứng yêu cầu độ chính xác ở mức tổng thể.",
+      "B. Đánh giá mô hình bằng một tập dữ liệu kiểm thử đủ lớn, đại diện và độc lập, rồi so sánh kết quả thống kê với các tiêu chí chấp nhận đã định trước.": "Đúng! Kiểm thử hiệu năng chức năng ML sử dụng tập dữ liệu kiểm thử độc lập và đại diện để đo hiệu năng và xác định xem các tiêu chí chấp nhận thống kê có được đáp ứng hay không.",
+      "C. Chỉ đánh giá mô hình trên tập dữ liệu huấn luyện vì nó chứa các ví dụ đã dùng để tạo ra mô hình.": "Sai! Dữ liệu huấn luyện không phải là sự thay thế phù hợp cho tập dữ liệu kiểm thử độc lập. Hiệu năng trên dữ liệu huấn luyện có thể bị lạc quan hóa, đặc biệt khi mô hình bị quá khớp.",
+      "D. Chấp nhận mô hình nếu nhà phát triển báo cáo rằng nó hoạt động tốt trong quá trình huấn luyện.": "Sai! Báo cáo của nhà phát triển không thay thế việc đánh giá độc lập theo các tiêu chí chấp nhận đã định nghĩa."
+    },
+    "src": "3c193f2f100e9e8d"
+  },
+  {
+    "id": "249",
+    "question": "Một yêu cầu kiểm thử ghi rằng: 'Mô hình phải đạt độ chính xác 98% với sai số ±4% ở mức tin cậy 95%.' Những phát biểu nào là ĐÚNG? (Chọn BA đáp án.)",
+    "options": [
+      "A. Tiêu chí chấp nhận bao gồm cả mục tiêu hiệu năng và các yêu cầu về độ không chắc chắn thống kê.",
+      "B. Tăng kích thước mẫu có thể làm cho ước lượng hiệu năng chặt chẽ hơn.",
+      "C. Kết quả cần được diễn giải theo mức tin cậy và sai số đã nêu.",
+      "D. Một dự đoán thành công duy nhất chứng minh rằng mô hình đáp ứng yêu cầu.",
+      "E. Tập huấn luyện có thể thay thế tập kiểm thử độc lập vì độ chính xác yêu cầu đã được nêu rõ."
+    ],
+    "explaination": {
+      "A. Tiêu chí chấp nhận bao gồm cả mục tiêu hiệu năng và các yêu cầu về độ không chắc chắn thống kê.": "Đúng! Yêu cầu này đặt ra một độ chính xác mục tiêu và đồng thời giới hạn độ không chắc chắn của ước lượng độ chính xác thông qua sai số và mức tin cậy.",
+      "B. Tăng kích thước mẫu có thể làm cho ước lượng hiệu năng chặt chẽ hơn.": "Đúng! Khi mức tin cậy được cố định, tăng kích thước mẫu thường làm giảm sai số, khiến ước lượng chặt chẽ hơn.",
+      "C. Kết quả cần được diễn giải theo mức tin cậy và sai số đã nêu.": "Đúng! Các tiêu chí chấp nhận thống kê đòi hỏi phải diễn giải hiệu năng đo được cùng với độ không chắc chắn của nó, chứ không chỉ xem mỗi kết quả là đạt hoặc không đạt một cách đơn giản.",
+      "D. Một dự đoán thành công duy nhất chứng minh rằng mô hình đáp ứng yêu cầu.": "Sai! Một dự đoán đơn lẻ cung cấp bằng chứng thống kê không đủ để khẳng định mô hình đạt độ chính xác đã nêu.",
+      "E. Tập huấn luyện có thể thay thế tập kiểm thử độc lập vì độ chính xác yêu cầu đã được nêu rõ.": "Sai! Yêu cầu về hiệu năng không loại bỏ nhu cầu có tập kiểm thử độc lập. Dữ liệu kiểm thử cũng cần đại diện cho miền đầu vào vận hành dự kiến."
+    },
+    "src": "a40d6e7df8d9fa7f"
+  },
+  {
+    "id": "250",
+    "question": "Những phát biểu nào mô tả đúng về kiểm thử đối kháng (adversarial testing) đối với hệ thống học máy? (Chọn BA đáp án.)",
+    "options": [
+      "A. Nó kiểm tra xem các đầu vào được tạo có chủ đích có thể gây ra hành vi sai hoặc không mong muốn của mô hình hay không.",
+      "B. Ví dụ đối kháng có thể liên quan đến những thay đổi nhỏ trên đầu vào khiến mô hình dự đoán sai.",
+      "C. Nó có thể được thực hiện thủ công hoặc bằng các thuật toán tự động tạo ra các biến thể đầu vào.",
+      "D. Nó chỉ liên quan đến việc kiểm tra API có trả về mã trạng thái HTTP hợp lệ hay không.",
+      "E. Nó chỉ có thể được thực hiện khi người kiểm thử có toàn quyền truy cập vào kiến trúc và tham số bên trong của mô hình."
+    ],
+    "explaination": {
+      "A. Nó kiểm tra xem các đầu vào được tạo có chủ đích có thể gây ra hành vi sai hoặc không mong muốn của mô hình hay không.": "Đúng! Kiểm thử đối kháng chủ động khai thác điểm yếu bằng cách xây dựng các đầu vào được thiết kế để phơi bày lỗ hổng trong hành vi của mô hình.",
+      "B. Ví dụ đối kháng có thể liên quan đến những thay đổi nhỏ trên đầu vào khiến mô hình dự đoán sai.": "Đúng! Một ví dụ đối kháng có thể được tạo bằng cách sửa đổi đầu vào để mô hình cho ra kết quả sai hoặc không mong muốn, đôi khi dù thay đổi đó khó nhận ra với con người.",
+      "C. Nó có thể được thực hiện thủ công hoặc bằng các thuật toán tự động tạo ra các biến thể đầu vào.": "Đúng! Người kiểm thử có thể tạo ví dụ đối kháng thủ công hoặc sử dụng các kỹ thuật tự động để sinh ra nhiều đầu vào ứng viên.",
+      "D. Nó chỉ liên quan đến việc kiểm tra API có trả về mã trạng thái HTTP hợp lệ hay không.": "Sai! Kiểm tra phản hồi API là một mối quan tâm kiểm thử khác. Kiểm thử đối kháng tập trung vào các lỗ hổng của mô hình được phơi bày bởi đầu vào được thiết kế có chủ đích.",
+      "E. Nó chỉ có thể được thực hiện khi người kiểm thử có toàn quyền truy cập vào kiến trúc và tham số bên trong của mô hình.": "Sai! Kiểm thử đối kháng có thể dùng cách tiếp cận hộp đen, dựa trên đầu vào và đầu ra quan sát được. Truy cập hộp trắng có thể giúp xây dựng một số cuộc tấn công dễ hơn nhưng không phải lúc nào cũng cần thiết."
+    },
+    "src": "e44e0ac3a494687a"
+  },
+  {
+    "id": "251",
+    "question": "Một mô hình nhận dạng khuôn mặt nhận diện sai người khi có những thay đổi nhỏ, được thiết kế cẩn thận trên ảnh đầu vào. Cách tiếp cận kiểm thử NÀO LIÊN QUAN TRỰC TIẾP NHẤT để điều tra điểm yếu này?",
+    "options": [
+      "A. Kiểm thử đối kháng.",
+      "B. Chỉ kiểm thử ràng buộc phần mở rộng tệp ảnh.",
+      "C. Chỉ rà soát tài liệu.",
+      "D. Kiểm thử A/B hai bố cục trang web."
+    ],
+    "explaination": {
+      "A. Kiểm thử đối kháng.": "Đúng! Kiểm thử đối kháng điều tra xem các đầu vào được tạo có chủ đích, bao gồm cả ảnh đã bị sửa đổi cẩn thận, có thể khai thác điểm yếu của mô hình học máy hay không.",
+      "B. Chỉ kiểm thử ràng buộc phần mở rộng tệp ảnh.": "Sai! Kiểm tra phần mở rộng tệp ảnh có thể phát hiện lỗi định dạng đầu vào nhưng không trực tiếp điều tra khả năng bị tác động bởi các chỉnh sửa đối kháng trên ảnh.",
+      "C. Chỉ rà soát tài liệu.": "Sai! Rà soát tài liệu có thể phát hiện các giới hạn hoặc rủi ro đã biết, nhưng thực thi các kiểm thử đối kháng liên quan trực tiếp hơn đến điểm yếu đã quan sát.",
+      "D. Kiểm thử A/B hai bố cục trang web.": "Sai! So sánh các bố cục trang web không liên quan đến lỗ hổng đối kháng trong nhận dạng khuôn mặt."
+    },
+    "src": "5c5dfd9d8a6b69ea"
+  },
+  {
+    "id": "252",
+    "question": "Một tester đánh giá mô hình nhận dạng hình ảnh, nhưng không thể xác định kết quả đúng cho mọi ảnh có thể có. Tester muốn sinh ra các ca kiểm thử tiếp theo từ một ca kiểm thử đã pass trước đó. Kỹ thuật kiểm thử NÀO PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử biến hình (metamorphic testing).",
+      "B. Kiểm thử nguồn gốc tập dữ liệu.",
+      "C. Chỉ kiểm thử khói (smoke testing).",
+      "D. Kiểm thử khả năng sử dụng (usability testing)."
+    ],
+    "explaination": {
+      "A. Kiểm thử biến hình (metamorphic testing).": "Đúng! Kiểm thử biến hình suy ra các ca kiểm thử tiếp theo từ ca kiểm thử nguồn bằng một quan hệ biến hình. Nó đặc biệt hữu ích khi các kết quả mong đợi đáng tin cậy khó hoặc tốn kém để thu được.",
+      "B. Kiểm thử nguồn gốc tập dữ liệu.": "Sai! Kiểm thử nguồn gốc dữ liệu xem xét nguồn gốc và lịch sử của dữ liệu, chứ không xem xét quan hệ giữa các đầu ra của mô hình với các đầu vào liên quan.",
+      "C. Chỉ kiểm thử khói (smoke testing).": "Sai! Kiểm thử khói kiểm tra xem các chức năng thiết yếu có hoạt động sau khi build hoặc triển khai hay không. Nó không sinh ra ca kiểm thử tiếp theo dựa trên quan hệ đầu vào-đầu ra.",
+      "D. Kiểm thử khả năng sử dụng (usability testing).": "Sai! Kiểm thử khả năng sử dụng đánh giá mức độ dễ dàng để người dùng tương tác với hệ thống. Nó không trực tiếp giải quyết bài toán test oracle được mô tả."
+    },
+    "src": "50beb3ae43b38ccb"
+  },
+  {
+    "id": "253",
+    "question": "Một mô hình định tuyến tối ưu hóa đề xuất một lộ trình giữa hai địa điểm. Tester tạo một ca kiểm thử tiếp theo bằng cách đảo ngược điểm xuất phát và điểm đến. Tester kỳ vọng lộ trình thu được kết nối các điểm cuối đã đảo, nhưng không giả định rằng lộ trình phải giống hệt. Phát biểu NÀO MÔ TẢ ĐÚNG NHẤT cách tiếp cận này?",
+    "options": [
+      "A. Nó sử dụng một quan hệ biến hình định nghĩa mối quan hệ mong đợi giữa kết quả của ca kiểm thử nguồn và ca kiểm thử tiếp theo.",
+      "B. Nó chứng minh rằng mô hình phải trả về đúng lộ trình giống nhau theo cả hai chiều.",
+      "C. Đây là kiểm thử back-to-back vì hai triển khai mô hình được so sánh.",
+      "D. Đây là kiểm thử A/B vì hai lộ trình khác nhau được hiển thị."
+    ],
+    "explaination": {
+      "A. Nó sử dụng một quan hệ biến hình định nghĩa mối quan hệ mong đợi giữa kết quả của ca kiểm thử nguồn và ca kiểm thử tiếp theo.": "Đúng! Quan hệ biến hình xác định kết quả mong đợi liên hệ thế nào với kết quả của đầu vào đã biến đổi. Ở đây, lộ trình phải kết nối các điểm cuối đã đảo, còn lộ trình cụ thể có thể khác một cách hợp lệ.",
+      "B. Nó chứng minh rằng mô hình phải trả về đúng lộ trình giống nhau theo cả hai chiều.": "Sai! Đảo ngược điểm đầu cuối nói chung không suy ra rằng mô hình sẽ trả về cùng một lộ trình theo chiều ngược lại. Đường một chiều, giao thông và tiêu chí tối ưu hóa lộ trình có thể làm thay đổi kết quả.",
+      "C. Đây là kiểm thử back-to-back vì hai triển khai mô hình được so sánh.": "Sai! Kiểm thử back-to-back so sánh đầu ra của hai hoặc nhiều triển khai hoặc phiên bản với cùng hoặc tương đương đầu vào. Kịch bản này mô tả việc suy ra một đầu vào tiếp theo bằng quan hệ biến hình.",
+      "D. Đây là kiểm thử A/B vì hai lộ trình khác nhau được hiển thị.": "Sai! Kiểm thử A/B so sánh các phiên bản hoặc biến thể thay thế trong một thiết lập thử nghiệm phù hợp. Việc chỉ có hai kết quả lộ trình không cấu thành kiểm thử A/B."
+    },
+    "src": "bcb455a64d701275"
+  },
+  {
+    "id": "254",
+    "question": "Một mô hình phân tích cảm xúc phân loại một đánh giá của khách hàng là TIÊU CỰC. Tester sau đó thay đổi tên khách hàng trong đánh giá nhưng giữ nguyên nội dung mang cảm xúc. Tester kỳ vọng kết quả phân loại cảm xúc vẫn không đổi. Lựa chọn NÀO MÔ TẢ ĐÚNG NHẤT ca kiểm thử này?",
+    "options": [
+      "A. Một kiểm thử biến hình sử dụng quan hệ bất biến (invariance relation).",
+      "B. Một kiểm thử đối kháng nhất thiết phải có một cuộc tấn công độc hại.",
+      "C. Một kiểm thử trôi dạt đo lường sự thay đổi của dữ liệu vận hành qua nhiều tháng.",
+      "D. Một kiểm thử back-to-back so sánh hai mô hình khác nhau."
+    ],
+    "explaination": {
+      "A. Một kiểm thử biến hình sử dụng quan hệ bất biến (invariance relation).": "Đúng! Tester thay đổi một thuộc tính đầu vào không được ảnh hưởng đến cảm xúc và kiểm tra xem đầu ra có ổn định hay không. Đây là một quan hệ bất biến. Tính hợp lệ của kiểm thử phụ thuộc vào việc đổi tên không làm thay đổi ý nghĩa mang cảm xúc của đánh giá.",
+      "B. Một kiểm thử đối kháng nhất thiết phải có một cuộc tấn công độc hại.": "Sai! Kịch bản này không đòi hỏi một cuộc tấn công độc hại. Kiểm thử biến hình có thể kiểm tra tính nhất quán chức năng thông thường mà không cần cố khai thác lỗ hổng.",
+      "C. Một kiểm thử trôi dạt đo lường sự thay đổi của dữ liệu vận hành qua nhiều tháng.": "Sai! Kiểm thử trôi dạt theo dõi sự thay đổi theo thời gian trong phân phối dữ liệu vận hành hoặc mối quan hệ giữa đầu vào và kết quả. Kịch bản này so sánh các đầu vào liên quan trong một ca kiểm thử.",
+      "D. Một kiểm thử back-to-back so sánh hai mô hình khác nhau.": "Sai! Không có hai triển khai nào đang được so sánh. Tester kiểm tra mối quan hệ giữa các đầu ra của hai đầu vào liên quan."
+    },
+    "src": "bafc4d0c3fb19df5"
+  },
+  {
+    "id": "255",
+    "question": "Những phát biểu nào về kiểm thử biến hình là ĐÚNG? (Chọn BA đáp án.)",
+    "options": [
+      "A. Một quan hệ biến hình mô tả việc thay đổi đầu vào sẽ ảnh hưởng đến kết quả mong đợi như thế nào.",
+      "B. Các ca kiểm thử tiếp theo có thể được suy ra từ một ca kiểm thử nguồn đã pass trước đó.",
+      "C. Nó hữu ích khi không có test oracle đáng tin cậy hoặc khi sử dụng oracle tốn kém.",
+      "D. Mọi quan hệ biến hình đều phải yêu cầu đầu ra của ca nguồn và ca tiếp theo phải giống hệt nhau.",
+      "E. Kiểm thử biến hình đảm bảo tính đúng đắn ngay cả khi không có ca kiểm thử nguồn nào pass."
+    ],
+    "explaination": {
+      "A. Một quan hệ biến hình mô tả việc thay đổi đầu vào sẽ ảnh hưởng đến kết quả mong đợi như thế nào.": "Đúng! Quan hệ biến hình xác định mối quan hệ mong đợi giữa kết quả của ca kiểm thử nguồn và kết quả của ca kiểm thử tiếp theo sau khi đầu vào được biến đổi.",
+      "B. Các ca kiểm thử tiếp theo có thể được suy ra từ một ca kiểm thử nguồn đã pass trước đó.": "Đúng! Một đặc điểm chính của kiểm thử biến hình là sinh ra các ca tiếp theo từ các ca nguồn bằng các biến đổi và quan hệ đã định nghĩa.",
+      "C. Nó hữu ích khi không có test oracle đáng tin cậy hoặc khi sử dụng oracle tốn kém.": "Đúng! Kiểm thử biến hình đặc biệt hữu ích khi không thể xác định dễ dàng kết quả mong đợi chính xác cho mọi đầu vào.",
+      "D. Mọi quan hệ biến hình đều phải yêu cầu đầu ra của ca nguồn và ca tiếp theo phải giống hệt nhau.": "Sai! Một số quan hệ đòi hỏi tính bất biến, trong đó đầu ra không đổi. Số khác đòi hỏi một thay đổi có thể dự đoán được, chẳng hạn một thay đổi có hướng trong đầu ra.",
+      "E. Kiểm thử biến hình đảm bảo tính đúng đắn ngay cả khi không có ca kiểm thử nguồn nào pass.": "Sai! Kiểm thử biến hình không đảm bảo tính đúng đắn. Độ tin cậy của kết luận phụ thuộc vào tính hợp lệ của các quan hệ và ca kiểm thử. Một ca nguồn đã pass cung cấp cơ sở hữu ích để suy ra các ca tiếp theo."
+    },
+    "src": "b3e7b7655dfcc66a"
+  },
+  {
+    "id": "256",
+    "question": "Một mô hình triển khai nhận các giao dịch của khách hàng. Trong vài tháng, phân phối số tiền giao dịch và tuổi khách hàng thay đổi đáng kể so với dữ liệu huấn luyện. Loại trôi dạt NÀO trực tiếp nhất được chỉ ra?",
+    "options": [
+      "A. Trôi dạt dữ liệu (data drift).",
+      "B. Trôi dạt khái niệm (concept drift).",
+      "C. Quá khớp.",
+      "D. Reward hacking."
+    ],
+    "explaination": {
+      "A. Trôi dạt dữ liệu (data drift).": "Đúng! Trôi dạt dữ liệu xảy ra khi thuộc tính thống kê hoặc phân phối của dữ liệu đầu vào vận hành thay đổi theo thời gian so với dữ liệu tham chiếu.",
+      "B. Trôi dạt khái niệm (concept drift).": "Sai! Trôi dạt khái niệm đề cập đến sự thay đổi trong mối quan hệ giữa đầu vào và kết quả mục tiêu. Chỉ riêng sự thay đổi phân phối đầu vào trực tiếp cho thấy trôi dạt dữ liệu.",
+      "C. Quá khớp.": "Sai! Quá khớp xảy ra khi mô hình học dữ liệu huấn luyện quá cụ thể và tổng quát hóa kém trên dữ liệu chưa thấy. Nó không mô tả sự thay đổi theo thời gian của phân phối đầu vào được quan sát.",
+      "D. Reward hacking.": "Sai! Reward hacking xảy ra khi mô hình khai thác điểm yếu trong định nghĩa phần thưởng hoặc mục tiêu thay vì đạt được mục tiêu dự kiến. Nó không liên quan đến sự thay đổi phân phối đã nêu."
+    },
+    "src": "5598fddf921566e5"
+  },
+  {
+    "id": "257",
+    "question": "Một mô hình phát hiện gian lận tiếp tục nhận các giao dịch của khách hàng với phân phối đặc trưng xấp xỉ như trước đây. Tuy nhiên, kẻ gian thay đổi hành vi, nên mối quan hệ giữa đặc điểm giao dịch và việc gian lận thực tế xảy ra thay đổi. Loại trôi dạt NÀO được chỉ ra trực tiếp nhất?",
+    "options": [
+      "A. Trôi dạt khái niệm (concept drift).",
+      "B. Chỉ trôi dạt dữ liệu.",
+      "C. Vi phạm ràng buộc tập dữ liệu.",
+      "D. Trôi dạt định dạng nhãn (label format drift)."
+    ],
+    "explaination": {
+      "A. Trôi dạt khái niệm (concept drift).": "Đúng! Trôi dạt khái niệm xảy ra khi mối quan hệ giữa các đặc trưng đầu vào và kết quả mục tiêu thay đổi theo thời gian. Các mẫu gian lận thay đổi có thể làm cho các mối quan hệ đã học trước đó kém tin cậy hơn.",
+      "B. Chỉ trôi dạt dữ liệu.": "Sai! Trôi dạt dữ liệu liên quan đến sự thay đổi thuộc tính thống kê của dữ liệu đầu vào. Kịch bản nêu rõ rằng phân phối đặc trưng gần như ổn định trong khi mối quan hệ với mục tiêu thay đổi.",
+      "C. Vi phạm ràng buộc tập dữ liệu.": "Sai! Vi phạm ràng buộc xảy ra khi dữ liệu không thỏa mãn các quy tắc đã định sẵn. Kịch bản mô tả mối quan hệ thay đổi giữa đầu vào và kết quả, chứ không phải bản ghi không hợp lệ.",
+      "D. Trôi dạt định dạng nhãn (label format drift).": "Sai! Kịch bản không mô tả sự thay đổi trong cách biểu diễn hoặc định dạng nhãn. Nó mô tả sự thay đổi về ý nghĩa hoặc mối quan hệ dự đoán của các đặc trưng đầu vào."
+    },
+    "src": "d0612602335bbf0c"
+  },
+  {
+    "id": "258",
+    "question": "Những hoạt động nào phù hợp khi kiểm thử một hệ thống học máy vận hành để phát hiện trôi dạt? (Chọn BA đáp án.)",
+    "options": [
+      "A. Giám sát phân phối đầu vào vận hành và so sánh chúng với dữ liệu tham chiếu phù hợp.",
+      "B. Điều tra sự thay đổi hiệu năng của mô hình và mối quan hệ giữa đầu vào với kết quả mục tiêu.",
+      "C. Xác định ngưỡng hoặc điều kiện phù hợp để kích hoạt việc điều tra hoặc huấn luyện lại.",
+      "D. Giả định rằng mô hình sẽ vẫn hợp lệ vô thời hạn sau khi vượt qua các kiểm thử chấp nhận ban đầu.",
+      "E. Tự động huấn luyện lại mô hình sau mỗi thay đổi nhỏ của đầu vào mà không đánh giá mức độ đáng kể của nó."
+    ],
+    "explaination": {
+      "A. Giám sát phân phối đầu vào vận hành và so sánh chúng với dữ liệu tham chiếu phù hợp.": "Đúng! Giám sát phân phối giúp nhận diện trôi dạt dữ liệu và có thể cảnh báo sớm rằng đầu vào vận hành khác với dữ liệu dùng trong quá trình phát triển.",
+      "B. Điều tra sự thay đổi hiệu năng của mô hình và mối quan hệ giữa đầu vào với kết quả mục tiêu.": "Đúng! Sự thay đổi về hiệu năng và mối quan hệ đầu vào-kết quả có thể cho thấy trôi dạt khái niệm hoặc các vấn đề vận hành khác.",
+      "C. Xác định ngưỡng hoặc điều kiện phù hợp để kích hoạt việc điều tra hoặc huấn luyện lại.": "Đúng! Việc giám sát cần các tiêu chí có thể hành động được để những thay đổi đáng kể kích hoạt điều tra, hành động khắc phục hoặc huấn luyện lại khi có lý do chính đáng.",
+      "D. Giả định rằng mô hình sẽ vẫn hợp lệ vô thời hạn sau khi vượt qua các kiểm thử chấp nhận ban đầu.": "Sai! Môi trường vận hành và hành vi người dùng có thể thay đổi. Việc vượt qua kiểm thử chấp nhận ban đầu không đảm bảo hiệu năng tiếp tục được duy trì.",
+      "E. Tự động huấn luyện lại mô hình sau mỗi thay đổi nhỏ của đầu vào mà không đánh giá mức độ đáng kể của nó.": "Sai! Không phải mọi thay đổi đều đáng kể hoặc gây hại. Việc huấn luyện lại cần dựa trên bằng chứng phù hợp và một quy trình có kiểm soát; nếu không, huấn luyện lại không cần thiết có thể đưa vào lỗi mới."
+    },
+    "src": "ad6ce72417857944"
+  },
+  {
+    "id": "259",
+    "question": "Một mô hình phân loại đạt độ chính xác 99% trên tập dữ liệu huấn luyện nhưng chỉ đạt 72% trên tập dữ liệu kiểm thử độc lập. Kết luận NÀO PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Mô hình có khả năng cao bị quá khớp.",
+      "B. Mô hình nhất thiết bị thiếu khớp.",
+      "C. Mô hình đã được chứng minh là công bằng.",
+      "D. Mô hình không có vấn đề tổng quát hóa vì độ chính xác khi huấn luyện cao."
+    ],
+    "explaination": {
+      "A. Mô hình có khả năng cao bị quá khớp.": "Đúng! Khoảng cách lớn giữa hiệu năng cao khi huấn luyện và hiệu năng thấp hơn đáng kể trên dữ liệu chưa thấy là dấu hiệu điển hình của quá khớp.",
+      "B. Mô hình nhất thiết bị thiếu khớp.": "Sai! Thiếu khớp thường xảy ra khi mô hình không học đủ các mẫu liên quan, thường dẫn đến hiệu năng kém cả trên dữ liệu huấn luyện lẫn dữ liệu chưa thấy. Mẫu được nêu có xu hướng cho thấy quá khớp rõ hơn.",
+      "C. Mô hình đã được chứng minh là công bằng.": "Sai! Chênh lệch độ chính xác giữa tập huấn luyện và tập kiểm thử không chứng minh được tính công bằng. Tính công bằng đòi hỏi đánh giá phù hợp về các kết quả có thể không công bằng.",
+      "D. Mô hình không có vấn đề tổng quát hóa vì độ chính xác khi huấn luyện cao.": "Sai! Độ chính xác khi huấn luyện cao tự nó không chứng minh khả năng tổng quát hóa tốt. Độ chính xác trên tập kiểm thử thấp hơn đáng kể cho thấy khả năng tổng quát hóa là một mối quan tâm."
+    },
+    "src": "426aec3a691d14cd"
+  },
+  {
+    "id": "260",
+    "question": "Một mô hình đạt độ chính xác thấp cả trên tập dữ liệu huấn luyện lẫn tập dữ liệu kiểm thử độc lập. Kết luận NÀO PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Mô hình có thể bị thiếu khớp.",
+      "B. Mô hình nhất thiết bị quá khớp.",
+      "C. Mô hình chắc chắn sẽ hoạt động tốt sau khi triển khai.",
+      "D. Mô hình đã chứng minh rằng tập dữ liệu huấn luyện có tính đại diện."
+    ],
+    "explaination": {
+      "A. Mô hình có thể bị thiếu khớp.": "Đúng! Hiệu năng kém trên cả dữ liệu huấn luyện và dữ liệu kiểm thử có thể cho thấy mô hình chưa học đủ các mẫu liên quan. Các nguyên nhân khác, như chất lượng dữ liệu kém hoặc thiết lập đánh giá không phù hợp, cũng cần được điều tra.",
+      "B. Mô hình nhất thiết bị quá khớp.": "Sai! Quá khớp thường được nhận biết qua hiệu năng huấn luyện mạnh kết hợp với hiệu năng yếu hơn trên dữ liệu chưa thấy. Hiệu năng kém trên cả hai tập phù hợp hơn với thiếu khớp, dù vẫn cần điều tra thêm.",
+      "C. Mô hình chắc chắn sẽ hoạt động tốt sau khi triển khai.": "Sai! Hiệu năng kém trên cả hai tập dữ liệu không cung cấp cơ sở nào để đảm bảo hoạt động tốt khi vận hành.",
+      "D. Mô hình đã chứng minh rằng tập dữ liệu huấn luyện có tính đại diện.": "Sai! Độ chính xác của mô hình tự nó không chứng minh được tính đại diện. Tính đại diện của dữ liệu cần được đánh giá bằng bằng chứng phù hợp về quần thể mục tiêu và điều kiện vận hành."
+    },
+    "src": "07a3288eeb3d0025"
+  },
+  {
+    "id": "261",
+    "question": "Một công ty muốn so sánh một mô hình học máy mới với mô hình sản xuất hiện có để xác định xem mô hình mới có cải thiện một chỉ số kinh doanh hoặc hiệu năng đã định trước hay không. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử A/B.",
+      "B. Kiểm thử ràng buộc tập dữ liệu.",
+      "C. Kiểm thử tính đúng đắn của nhãn.",
+      "D. Kiểm thử nguồn gốc dữ liệu."
+    ],
+    "explaination": {
+      "A. Kiểm thử A/B.": "Đúng! Kiểm thử A/B so sánh hai biến thể, chẳng hạn mô hình hiện có và mô hình mới, bằng các chỉ số phù hợp và phân tích thống kê để xác định xem chênh lệch quan sát được có ủng hộ một cải thiện hay không.",
+      "B. Kiểm thử ràng buộc tập dữ liệu.": "Sai! Kiểm thử ràng buộc kiểm tra xem dữ liệu có thỏa mãn các quy tắc đã định sẵn hay không. Nó không trực tiếp so sánh hiệu năng của hai biến thể mô hình.",
+      "C. Kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn điều tra xem nhãn mục tiêu có chính xác và nhất quán hay không. Nó không trực tiếp đánh giá hiệu năng so sánh của hai mô hình.",
+      "D. Kiểm thử nguồn gốc dữ liệu.": "Sai! Kiểm thử nguồn gốc xem xét nguồn gốc và lịch sử của dữ liệu. Nó không trực tiếp đo xem mô hình mới có vượt trội hơn mô hình hiện có hay không."
+    },
+    "src": "2751451afcbd2313"
+  },
+  {
+    "id": "262",
+    "question": "Những phát biểu nào mô tả đúng kiểm thử A/B trong bối cảnh hệ thống học máy? (Chọn BA đáp án.)",
+    "options": [
+      "A. Nó so sánh hai biến thể bằng các chỉ số hiệu năng hoặc kinh doanh đã định trước.",
+      "B. Nó có thể sử dụng các phương pháp thống kê để đánh giá xem các chênh lệch quan sát được có ý nghĩa hay không.",
+      "C. Nó có thể giúp xác định xem một mô hình mới có cải thiện hiệu năng so với mô hình hiện có hay không.",
+      "D. Nó đảm bảo rằng mô hình mới sẽ tốt hơn trong mọi tình huống vận hành.",
+      "E. Nó giống như kiểm tra xem hai triển khai có tạo ra đầu ra giống hệt nhau với cùng đầu vào hay không."
+    ],
+    "explaination": {
+      "A. Nó so sánh hai biến thể bằng các chỉ số hiệu năng hoặc kinh doanh đã định trước.": "Đúng! Kiểm thử A/B so sánh các biến thể bằng các chỉ số đã chọn, chẳng hạn tỷ lệ chuyển đổi, độ chính xác hoặc một kết quả liên quan khác.",
+      "B. Nó có thể sử dụng các phương pháp thống kê để đánh giá xem các chênh lệch quan sát được có ý nghĩa hay không.": "Đúng! Phân tích thống kê giúp xác định xem một chênh lệch quan sát được có khả năng phản ánh hiệu ứng thực hay chỉ là biến động ngẫu nhiên.",
+      "C. Nó có thể giúp xác định xem một mô hình mới có cải thiện hiệu năng so với mô hình hiện có hay không.": "Đúng! Kiểm thử A/B có thể cung cấp bằng chứng về việc một mô hình mới có cải thiện các kết quả đã định trước so với mô hình hiện có hay không.",
+      "D. Nó đảm bảo rằng mô hình mới sẽ tốt hơn trong mọi tình huống vận hành.": "Sai! Kiểm thử A/B cung cấp bằng chứng về các kết quả đo được trong các điều kiện đã kiểm thử. Nó không thể đảm bảo tính vượt trội trong mọi tình huống có thể xảy ra.",
+      "E. Nó giống như kiểm tra xem hai triển khai có tạo ra đầu ra giống hệt nhau với cùng đầu vào hay không.": "Sai! Mô tả đó gần với kiểm thử back-to-back hơn. Kiểm thử A/B đánh giá sự khác biệt về kết quả so sánh, và các kết quả này có thể khác nhau giữa các biến thể."
+    },
+    "src": "17e75a0ed705e45b"
+  },
+  {
+    "id": "263",
+    "question": "Một nhóm có hai triển khai của cùng một thuật toán học máy. Nhóm cung cấp cùng các đầu vào kiểm thử cho cả hai triển khai và so sánh đầu ra để tìm ra những khác biệt không mong đợi. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử back-to-back.",
+      "B. Chỉ kiểm thử A/B.",
+      "C. Kiểm thử trôi dạt.",
+      "D. Kiểm thử tính đúng đắn của nhãn."
+    ],
+    "explaination": {
+      "A. Kiểm thử back-to-back.": "Đúng! Kiểm thử back-to-back so sánh đầu ra của hai hoặc nhiều triển khai hoặc phiên bản với cùng hoặc tương đương đầu vào. Các khác biệt có thể phát hiện lỗi hoặc hành vi bất ngờ.",
+      "B. Chỉ kiểm thử A/B.": "Sai! Kiểm thử A/B so sánh các biến thể bằng các chỉ số đã chọn và một cách thiết lập thử nghiệm phù hợp. Việc trực tiếp so sánh đầu ra từ các triển khai được cung cấp cùng đầu vào là đặc trưng của kiểm thử back-to-back.",
+      "C. Kiểm thử trôi dạt.": "Sai! Kiểm thử trôi dạt điều tra sự thay đổi theo thời gian của phân phối đầu vào vận hành hoặc mối quan hệ đầu vào-kết quả.",
+      "D. Kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra độ chính xác và tính nhất quán của nhãn, chứ không phải sự khác biệt giữa đầu ra của hai triển khai mô hình."
+    },
+    "src": "55d81bbf002da837"
+  },
+  {
+    "id": "264",
+    "question": "Một đội học máy thay thế một thư viện mô hình bằng một triển khai mới. Cả hai triển khai được kỳ vọng hoạt động tương đương với cùng đầu vào, nhưng không có cách nào chi phí hợp lý để xác định kết quả đúng cho mọi đầu vào có thể có. Cách tiếp cận NÀO PHÙ HỢP NHẤT để phát hiện các khác biệt không mong đợi?",
+    "options": [
+      "A. Kiểm thử back-to-back.",
+      "B. Chỉ kiểm thử tính đại diện của dữ liệu.",
+      "C. Chỉ rà soát tài liệu mô hình.",
+      "D. Chỉ kiểm thử tính đúng đắn của nhãn."
+    ],
+    "explaination": {
+      "A. Kiểm thử back-to-back.": "Đúng! Kiểm thử back-to-back so sánh đầu ra từ triển khai cũ và mới với cùng hoặc tương đương đầu vào. Nó có thể phát hiện các khác biệt không mong đợi mà không cần một đáp án đúng đã biết cho mọi đầu vào, miễn là có một oracle so sánh hoặc tiêu chí tương đương phù hợp.",
+      "B. Chỉ kiểm thử tính đại diện của dữ liệu.": "Sai! Kiểm thử tính đại diện xem xét sự phù hợp và độ bao phủ của dữ liệu. Nó không trực tiếp so sánh hành vi của hai triển khai.",
+      "C. Chỉ rà soát tài liệu mô hình.": "Sai! Rà soát tài liệu có thể xác định các giả định và hành vi mong đợi liên quan, nhưng không thay thế được việc thực thi cả hai triển khai và so sánh đầu ra của chúng.",
+      "D. Chỉ kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn chỉ đánh giá nhãn có đúng hay không. Nó không trực tiếp so sánh hai triển khai mô hình."
+    },
+    "src": "39663648f334b2e4"
+  },
+  {
+    "id": "265",
+    "question": "Những phát biểu nào phân biệt đúng kiểm thử A/B với kiểm thử back-to-back? (Chọn BA đáp án.)",
+    "options": [
+      "A. Kiểm thử A/B so sánh các biến thể bằng các chỉ số đã định trước để đánh giá sự khác biệt về kết quả.",
+      "B. Kiểm thử back-to-back so sánh đầu ra từ các triển khai hoặc phiên bản khác nhau với cùng hoặc tương đương đầu vào.",
+      "C. Cả hai cách tiếp cận đều có thể giúp phát hiện vấn đề khi một mô hình học máy được thay đổi hoặc thay thế.",
+      "D. Kiểm thử back-to-back luôn chứng minh được triển khai nào đúng về mặt khách quan, ngay cả khi không biết hành vi tham chiếu.",
+      "E. Kiểm thử A/B yêu cầu hai biến thể phải cho ra dự đoán giống hệt nhau."
+    ],
+    "explaination": {
+      "A. Kiểm thử A/B so sánh các biến thể bằng các chỉ số đã định trước để đánh giá sự khác biệt về kết quả.": "Đúng! Kiểm thử A/B tập trung so sánh kết quả hoặc các chỉ số hiệu năng của các biến thể khác nhau bằng cách tiếp cận thử nghiệm và thống kê phù hợp.",
+      "B. Kiểm thử back-to-back so sánh đầu ra từ các triển khai hoặc phiên bản khác nhau với cùng hoặc tương đương đầu vào.": "Đúng! Ý tưởng cốt lõi là so sánh các triển khai hoặc phiên bản trong các điều kiện đầu vào tương đương và điều tra những khác biệt không mong đợi.",
+      "C. Cả hai cách tiếp cận đều có thể giúp phát hiện vấn đề khi một mô hình học máy được thay đổi hoặc thay thế.": "Đúng! Kiểm thử A/B có thể cho thấy sự suy giảm hoặc cải thiện hiệu năng, trong khi kiểm thử back-to-back có thể phơi bày sự khác biệt hành vi giữa các phiên bản.",
+      "D. Kiểm thử back-to-back luôn chứng minh được triển khai nào đúng về mặt khách quan, ngay cả khi không biết hành vi tham chiếu.": "Sai! Một khác biệt giữa các đầu ra không cho biết đầu ra nào đúng. Người kiểm thử vẫn cần các kỳ vọng phù hợp, một triển khai tham chiếu, một tiêu chí tương đương có căn cứ, hoặc điều tra thêm.",
+      "E. Kiểm thử A/B yêu cầu hai biến thể phải cho ra dự đoán giống hệt nhau.": "Sai! Kiểm thử A/B được dùng để so sánh các biến thể, và các biến thể có thể cố ý cho ra dự đoán hoặc kết quả khác nhau. Mục tiêu là đánh giá mức độ đáng kể và tính mong muốn của những khác biệt đó."
+    },
+    "src": "35e08b155435d6a5"
+  },
+  {
+    "id": "266",
+    "question": "Hiệu năng của một mô hình là chấp nhận được trong lần kiểm thử ban đầu. Vài tháng sau khi triển khai, giám sát cho thấy số lỗi dự đoán tăng đáng kể. Phân phối dữ liệu đầu vào cũng đã thay đổi. Những hành động NÀO PHÙ HỢP NHẤT? (Chọn BA đáp án.)",
+    "options": [
+      "A. Điều tra xem trôi dạt dữ liệu hay trôi dạt khái niệm giải thích được sự suy giảm hiệu năng.",
+      "B. So sánh hành vi vận hành hiện tại với dữ liệu lịch sử hoặc dữ liệu tham chiếu phù hợp.",
+      "C. Đánh giá xem việc huấn luyện lại hoặc một hành động khắc phục khác có được chứng cứ hỗ trợ hay không.",
+      "D. Giả định rằng kiểm thử chấp nhận ban đầu đảm bảo hiệu năng vận hành tiếp tục được duy trì.",
+      "E. Xóa toàn bộ dữ liệu giám sát lịch sử trước khi điều tra sự suy giảm."
+    ],
+    "explaination": {
+      "A. Điều tra xem trôi dạt dữ liệu hay trôi dạt khái niệm giải thích được sự suy giảm hiệu năng.": "Đúng! Sự thay đổi trong phân phối đầu vào có thể cho thấy trôi dạt dữ liệu, còn sự thay đổi trong mối quan hệ đầu vào-kết quả có thể cho thấy trôi dạt khái niệm. Cả hai đều có thể góp phần làm giảm hiệu năng.",
+      "B. So sánh hành vi vận hành hiện tại với dữ liệu lịch sử hoặc dữ liệu tham chiếu phù hợp.": "Đúng! So sánh với phân phối tham chiếu phù hợp và các phép đo hiệu năng giúp xác định điều gì đã thay đổi và mức độ suy giảm nghiêm trọng đến đâu.",
+      "C. Đánh giá xem việc huấn luyện lại hoặc một hành động khắc phục khác có được chứng cứ hỗ trợ hay không.": "Đúng! Khi đã hiểu nguyên nhân và mức độ nghiêm trọng của vấn đề, nhóm có thể đánh giá xem huấn luyện lại, cải thiện dữ liệu, thay thế mô hình hay một can thiệp khác có phù hợp hay không.",
+      "D. Giả định rằng kiểm thử chấp nhận ban đầu đảm bảo hiệu năng vận hành tiếp tục được duy trì.": "Sai! Kiểm thử chấp nhận ban đầu phản ánh các điều kiện và bằng chứng có sẵn tại thời điểm đó. Điều kiện vận hành có thể thay đổi, vì vậy việc giám sát liên tục là cần thiết.",
+      "E. Xóa toàn bộ dữ liệu giám sát lịch sử trước khi điều tra sự suy giảm.": "Sai! Dữ liệu giám sát lịch sử là bằng chứng quý giá để hiểu xu hướng và nhận diện thay đổi. Xóa nó sẽ cản trở việc điều tra."
+    },
+    "src": "b2b80f9c25c28fc1"
+  },
+  {
+    "id": "267",
+    "question": "Một mô hình tạo ra phân loại chính xác cho một ảnh nguồn. Tester tạo một ảnh tiếp theo bằng cách thay đổi nhẹ độ sáng của ảnh. Dự đoán của mô hình được kỳ vọng sẽ không đổi vì thay đổi độ sáng nằm trong điều kiện vận hành được hỗ trợ. Những phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Ảnh tiếp theo được suy ra bằng một phép biến đổi định nghĩa một ca kiểm thử biến hình.",
+      "B. Quan hệ mong đợi là tính bất biến: dự đoán phải không đổi.",
+      "C. Kiểm thử này không hợp lệ vì kiểm thử biến hình chỉ cho phép các phép biến đổi làm thay đổi đầu ra mong đợi.",
+      "D. Kiểm thử chứng minh rằng mô hình bền vững trước mọi phép biến đổi ảnh có thể có.",
+      "E. Kiểm thử này là một dạng kiểm thử nguồn gốc dữ liệu vì ảnh đã bị chỉnh sửa."
+    ],
+    "explaination": {
+      "A. Ảnh tiếp theo được suy ra bằng một phép biến đổi định nghĩa một ca kiểm thử biến hình.": "Đúng! Một phiên bản đã biến đổi của đầu vào nguồn có thể được dùng làm ca kiểm thử tiếp theo khi phép biến đổi gắn với một quan hệ biến hình đã định nghĩa.",
+      "B. Quan hệ mong đợi là tính bất biến: dự đoán phải không đổi.": "Đúng! Kiểm thử kỳ vọng dự đoán ổn định dưới một phép biến đổi không được ảnh hưởng đến phân loại trong điều kiện vận hành được hỗ trợ.",
+      "C. Kiểm thử này không hợp lệ vì kiểm thử biến hình chỉ cho phép các phép biến đổi làm thay đổi đầu ra mong đợi.": "Sai! Quan hệ biến hình có thể yêu cầu đầu ra không đổi hoặc thay đổi theo cách có thể dự đoán được. Tính bất biến là một quan hệ hợp lệ.",
+      "D. Kiểm thử chứng minh rằng mô hình bền vững trước mọi phép biến đổi ảnh có thể có.": "Sai! Một ca kiểm thử chỉ đưa ra bằng chứng cho phép biến đổi và điều kiện cụ thể đã kiểm thử. Nó không thể chứng minh tính bền vững trước mọi phép biến đổi có thể có.",
+      "E. Kiểm thử này là một dạng kiểm thử nguồn gốc dữ liệu vì ảnh đã bị chỉnh sửa.": "Sai! Kiểm thử nguồn gốc dữ liệu điều tra nguồn gốc và lịch sử của dữ liệu. Biến đổi ảnh để kiểm tra quan hệ mong đợi giữa các đầu ra là một cách tiếp cận kiểm thử biến hình."
+    },
+    "src": "13cf9f7da3b5ff5e"
+  },
+  {
+    "id": "268",
+    "question": "Một nhóm có quyền truy cập hạn chế vào cấu trúc bên trong của một mô hình học máy. Nhóm muốn điều tra xem các đầu vào không mong đợi có gây ra hành vi không ổn định hoặc sai hay không. Những cách tiếp cận kiểm thử NÀO LIÊN QUAN? (Chọn BA đáp án.)",
+    "options": [
+      "A. Kiểm thử khám phá.",
+      "B. Kiểm thử đối kháng.",
+      "C. Kiểm thử fuzz.",
+      "D. Chỉ rà soát tài liệu mà không thực thi mô hình.",
+      "E. Cho rằng các mô hình hộp đen không thể được kiểm thử."
+    ],
+    "explaination": {
+      "A. Kiểm thử khám phá.": "Đúng! Kiểm thử khám phá có thể phát hiện các hành vi bất ngờ bằng cách khảo sát phản hồi của mô hình với nhiều đầu vào, kịch bản và trường hợp biên khác nhau.",
+      "B. Kiểm thử đối kháng.": "Đúng! Kiểm thử đối kháng có thể điều tra xem các đầu vào được tạo có chủ đích có khai thác điểm yếu hay không. Nó có thể được thực hiện bằng quan sát hộp đen cũng như thông tin hộp trắng.",
+      "C. Kiểm thử fuzz.": "Đúng! Kiểm thử fuzz cung cấp các đầu vào đa dạng, bất ngờ hoặc sai định dạng để phát hiện vấn đề về tính bền vững và các lỗi khác. Nó đặc biệt hữu ích khi việc xử lý đầu vào có thể thất bại trong điều kiện bất thường.",
+      "D. Chỉ rà soát tài liệu mà không thực thi mô hình.": "Sai! Rà soát tài liệu hữu ích nhưng không thay thế được kiểm thử dựa trên thực thi khi mục tiêu là quan sát phản hồi của mô hình trước các đầu vào bất ngờ.",
+      "E. Cho rằng các mô hình hộp đen không thể được kiểm thử.": "Sai! Có thể kiểm thử hộp đen bằng các đầu vào và đầu ra quan sát được. Việc hạn chế truy cập vào chi tiết bên trong có thể ảnh hưởng đến các kỹ thuật khả dụng, nhưng không làm cho việc kiểm thử trở nên bất khả thi."
+    },
+    "src": "4b4106c699e99797"
+  },
+  {
+    "id": "269",
+    "question": "Những phát biểu nào mô tả đúng phạm vi của kiểm thử phát triển học máy? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Nó đề cập đến các rủi ro do công cụ phát triển ML, lựa chọn cấu hình và cơ chế triển khai gây ra.",
+      "B. Nó chỉ tập trung vào độ chính xác của mô hình đã huấn luyện, bất kể môi trường phát triển.",
+      "C. Nó bao gồm việc kiểm tra xem hệ thống ML có hoạt động đúng và đáng tin cậy trong môi trường mục tiêu hay không.",
+      "D. Nó thay thế mọi kiểm thử dữ liệu đầu vào và kiểm thử mô hình.",
+      "E. Nó chỉ quan tâm đến việc kiểm tra mã nguồn có biên dịch được hay không."
+    ],
+    "explaination": {
+      "A. Nó đề cập đến các rủi ro do công cụ phát triển ML, lựa chọn cấu hình và cơ chế triển khai gây ra.": "Đúng! Mục 7.1 của syllabus ISTQB CT-AI v2.0 tập trung vào các rủi ro phát sinh từ công cụ phát triển ML, lựa chọn cấu hình và cơ chế triển khai.",
+      "B. Nó chỉ tập trung vào độ chính xác của mô hình đã huấn luyện, bất kể môi trường phát triển.": "Sai! Kiểm thử phát triển không chỉ bao gồm độ chính xác dự đoán. Nó còn đề cập đến mức độ phù hợp của framework, cài đặt, cấu hình, giao diện, khả năng tương thích khi triển khai và hành vi vận hành.",
+      "C. Nó bao gồm việc kiểm tra xem hệ thống ML có hoạt động đúng và đáng tin cậy trong môi trường mục tiêu hay không.": "Đúng! Kiểm thử triển khai xác minh rằng hệ thống ML hoạt động đúng và đáng tin cậy trong môi trường dự kiến, chẳng hạn nền tảng đám mây, thiết bị di động hoặc thiết bị biên.",
+      "D. Nó thay thế mọi kiểm thử dữ liệu đầu vào và kiểm thử mô hình.": "Sai! Kiểm thử phát triển bổ sung cho kiểm thử dữ liệu đầu vào và kiểm thử mô hình. Mỗi loại giải quyết các rủi ro khác nhau trong vòng đời ML.",
+      "E. Nó chỉ quan tâm đến việc kiểm tra mã nguồn có biên dịch được hay không.": "Sai! Biên dịch chỉ là một khía cạnh có thể có của xác minh phát triển. Syllabus còn bao gồm hiệu năng chức năng, bảo mật, mức độ phù hợp của framework và kiểm thử triển khai."
+    },
+    "src": "278e05a4dcf714ce"
+  },
+  {
+    "id": "270",
+    "question": "Một nhóm phát triển phát hiện rằng họ đã sử dụng sai API của một framework học máy, dẫn đến hành vi ngoài ý muốn trong quá trình huấn luyện mô hình. Cách tiếp cận kiểm thử NÀO LIÊN QUAN TRỰC TIẾP NHẤT để phát hiện vấn đề này?",
+    "options": [
+      "A. Kiểm thử API.",
+      "B. Kiểm thử đa thiết bị (cross-device testing).",
+      "C. Kiểm thử shadow.",
+      "D. Kiểm thử rollback."
+    ],
+    "explaination": {
+      "A. Kiểm thử API.": "Đúng! Syllabus xác định việc sử dụng sai hoặc không đúng mục đích các API của thư viện hoặc framework, chẳng hạn API của TensorFlow hoặc PyTorch, là một rủi ro phát triển có thể được giảm thiểu bằng kiểm thử API.",
+      "B. Kiểm thử đa thiết bị (cross-device testing).": "Sai! Kiểm thử đa thiết bị kiểm tra xem hệ thống ML có hoạt động đúng trên các mục tiêu triển khai dự kiến hay không. Nó không trực tiếp xử lý việc sử dụng sai API của framework phát triển.",
+      "C. Kiểm thử shadow.": "Sai! Kiểm thử shadow chạy mô hình mới song song với mô hình sản xuất hiện tại bằng các yêu cầu thực, mà không cho phép mô hình mới ảnh hưởng đến phản hồi thực. Đây không phải là cách tiếp cận chính để phát hiện việc sử dụng sai API trong quá trình phát triển.",
+      "D. Kiểm thử rollback.": "Sai! Kiểm thử rollback kiểm tra khả năng hệ thống quay về trạng thái ổn định trước đó sau một lần triển khai thất bại hoặc suy giảm."
+    },
+    "src": "3a28980e7f046e77"
+  },
+  {
+    "id": "271",
+    "question": "Một công ty đang chọn một framework học máy cho ứng dụng thị giác máy tính mới. Nhóm lo ngại framework đã chọn có thể không phù hợp với yêu cầu kỹ thuật của ứng dụng. Hoạt động kiểm thử NÀO PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Rà soát mức độ phù hợp của framework.",
+      "B. Kiểm thử rollback.",
+      "C. Kiểm thử tính đúng đắn của nhãn.",
+      "D. Kiểm thử canary."
+    ],
+    "explaination": {
+      "A. Rà soát mức độ phù hợp của framework.": "Đúng! Syllabus xác định rà soát mức độ phù hợp của framework là biện pháp giảm thiểu phù hợp cho việc lựa chọn framework chưa tối ưu. Việc rà soát cần đánh giá xem framework có đáp ứng yêu cầu của ứng dụng hay không.",
+      "B. Kiểm thử rollback.": "Sai! Kiểm thử rollback kiểm tra khả năng khôi phục trạng thái hệ thống ổn định trước đó sau một lần triển khai thất bại hoặc suy giảm. Nó không trực tiếp đánh giá việc lựa chọn framework.",
+      "C. Kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn điều tra xem nhãn mục tiêu trong tập dữ liệu có chính xác và nhất quán hay không.",
+      "D. Kiểm thử canary.": "Sai! Kiểm thử canary đánh giá một lần triển khai mới bằng một phần nhỏ lưu lượng sản xuất. Nó không trực tiếp xác định framework phát triển đã chọn có phù hợp hay không."
+    },
+    "src": "579d1ac5c2299fd4"
+  },
+  {
+    "id": "272",
+    "question": "Một framework học máy tính toán sai các chỉ số đánh giá do lỗi trong phần cài đặt đánh giá của nó. Những cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT để giảm thiểu rủi ro này? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Rà soát mã đánh giá của framework.",
+      "B. Đối chiếu kết quả đánh giá của framework với các chuẩn thủ công độc lập.",
+      "C. Chỉ thực hiện kiểm thử rollback.",
+      "D. Chỉ thực hiện kiểm thử đa thiết bị.",
+      "E. Chỉ thực hiện kiểm thử tính đúng đắn của nhãn."
+    ],
+    "explaination": {
+      "A. Rà soát mã đánh giá của framework.": "Đúng! Syllabus xác định việc rà soát mã đánh giá của framework là biện pháp giảm thiểu cho lỗi trong phần cài đặt đánh giá của framework.",
+      "B. Đối chiếu kết quả đánh giá của framework với các chuẩn thủ công độc lập.": "Đúng! Các chuẩn độc lập có thể phát hiện sự khác biệt giữa kết quả của framework và các kết quả mong đợi đã được xác lập một cách độc lập.",
+      "C. Chỉ thực hiện kiểm thử rollback.": "Sai! Kiểm thử rollback kiểm tra khả năng khôi phục sau các lần triển khai thất bại hoặc suy giảm. Nó không trực tiếp xác nhận tính đúng đắn của các phép tính đánh giá.",
+      "D. Chỉ thực hiện kiểm thử đa thiết bị.": "Sai! Kiểm thử đa thiết bị kiểm tra hành vi trên các mục tiêu triển khai. Nó không trực tiếp xác định xem các chỉ số đánh giá có được tính đúng hay không.",
+      "E. Chỉ thực hiện kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra nhãn của tập dữ liệu. Nhãn đúng không đảm bảo rằng framework tính toán các chỉ số đánh giá một cách chính xác."
+    },
+    "src": "077505a29ea637e8"
+  },
+  {
+    "id": "273",
+    "question": "Một framework học máy phản hồi quá chậm trong quá trình huấn luyện và đánh giá, làm giảm hiệu quả của quy trình phát triển. Cách tiếp cận kiểm thử NÀO LIÊN QUAN TRỰC TIẾP NHẤT để điều tra vấn đề này?",
+    "options": [
+      "A. Kiểm thử hiệu năng.",
+      "B. Kiểm thử khả năng sử dụng.",
+      "C. Kiểm thử tính đúng đắn của nhãn.",
+      "D. Kiểm thử tính đại diện của dữ liệu."
+    ],
+    "explaination": {
+      "A. Kiểm thử hiệu năng.": "Đúng! Syllabus xác định hiệu năng xử lý kém, chẳng hạn framework phản hồi chậm, là một rủi ro có thể được giảm thiểu bằng kiểm thử hiệu năng.",
+      "B. Kiểm thử khả năng sử dụng.": "Sai! Kiểm thử khả năng sử dụng điều tra mức độ dễ dàng để người dùng tương tác với framework. Nó không trực tiếp đo tốc độ xử lý hay thời gian phản hồi.",
+      "C. Kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn điều tra xem nhãn gán cho các mẫu huấn luyện có chính xác và nhất quán hay không.",
+      "D. Kiểm thử tính đại diện của dữ liệu.": "Sai! Kiểm thử tính đại diện của dữ liệu kiểm tra xem tập dữ liệu có đại diện đầy đủ cho quần thể và điều kiện vận hành dự kiến hay không."
+    },
+    "src": "086ab7728a482e28"
+  },
+  {
+    "id": "274",
+    "question": "Một nhóm lo ngại rằng giao diện của một framework học máy khó hiểu và khó sử dụng với lập trình viên, dẫn đến các lỗi cấu hình thường xuyên. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT để điều tra khả năng sử dụng của framework?",
+    "options": [
+      "A. Kiểm thử khả năng sử dụng.",
+      "B. Kiểm thử bảo mật.",
+      "C. Kiểm thử trôi dạt.",
+      "D. Kiểm thử chuyển đổi mô hình."
+    ],
+    "explaination": {
+      "A. Kiểm thử khả năng sử dụng.": "Đúng! Syllabus xác định khả năng sử dụng kém của framework phát triển ML là một rủi ro có thể được giảm thiểu bằng kiểm thử khả năng sử dụng.",
+      "B. Kiểm thử bảo mật.": "Sai! Kiểm thử bảo mật điều tra các lỗ hổng có thể làm tổn hại đến tính bảo mật, toàn vẹn, sẵn sàng hoặc các mục tiêu bảo mật khác. Nó không phải là cách tiếp cận chính để đánh giá khả năng sử dụng giao diện.",
+      "C. Kiểm thử trôi dạt.": "Sai! Kiểm thử trôi dạt điều tra sự thay đổi theo thời gian của phân phối đầu vào vận hành hoặc mối quan hệ giữa đầu vào và đầu ra.",
+      "D. Kiểm thử chuyển đổi mô hình.": "Sai! Kiểm thử chuyển đổi mô hình kiểm tra xem mô hình có giữ được độ chính xác dự đoán, hành vi và hiệu quả vận hành chấp nhận được sau khi chuyển sang định dạng triển khai hay không."
+    },
+    "src": "ba7c06f02a4b1e75"
+  },
+  {
+    "id": "275",
+    "question": "Một nhóm nghi ngờ rằng một lỗi trong thư viện bên thứ ba được framework ML sử dụng đang ảnh hưởng đến dự đoán. Cách tiếp cận NÀO được syllabus nêu rõ là biện pháp giảm thiểu cho lỗi trong các thư viện mà framework sử dụng?",
+    "options": [
+      "A. Kiểm thử hiệu năng chức năng ML.",
+      "B. Kiểm thử tính đúng đắn của nhãn.",
+      "C. Chỉ kiểm thử khả năng cài đặt.",
+      "D. Chỉ kiểm thử nguồn gốc dữ liệu."
+    ],
+    "explaination": {
+      "A. Kiểm thử hiệu năng chức năng ML.": "Đúng! Syllabus liệt kê kiểm thử hiệu năng chức năng ML là biện pháp giảm thiểu cho lỗi trong thư viện mà framework sử dụng, chẳng hạn lỗi trong PyTorch. Nó giúp đánh giá xem hành vi mô hình thu được có đáp ứng kỳ vọng hiệu năng hay không.",
+      "B. Kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn điều tra các nhãn không chính xác hoặc không nhất quán. Nó không trực tiếp xác nhận hiệu năng chức năng của mô hình bị ảnh hưởng bởi lỗi thư viện.",
+      "C. Chỉ kiểm thử khả năng cài đặt.": "Sai! Kiểm thử khả năng cài đặt kiểm tra xem hệ thống ML có thể được cài đặt, cấu hình và gỡ cài đặt thành công trong các môi trường được hỗ trợ hay không. Nó không trực tiếp xác định ảnh hưởng của lỗi thư viện đến dự đoán.",
+      "D. Chỉ kiểm thử nguồn gốc dữ liệu.": "Sai! Kiểm thử nguồn gốc dữ liệu điều tra nguồn gốc và lịch sử của dữ liệu. Nó không trực tiếp xác định xem lỗi thư viện bên thứ ba có ảnh hưởng đến hiệu năng mô hình hay không."
+    },
+    "src": "56b6053a072ab729"
+  },
+  {
+    "id": "276",
+    "question": "Một thuật toán trong mô hình có thể chứa lỗi triển khai. Nhóm phát triển muốn so sánh hành vi của nó với một triển khai độc lập sử dụng các đầu vào tương đương. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử back-to-back.",
+      "B. Kiểm thử khả năng sử dụng.",
+      "C. Kiểm thử khả năng cài đặt.",
+      "D. Kiểm thử ràng buộc tập dữ liệu."
+    ],
+    "explaination": {
+      "A. Kiểm thử back-to-back.": "Đúng! Kiểm thử back-to-back so sánh đầu ra từ các triển khai hoặc phiên bản khác nhau với cùng hoặc tương đương đầu vào. Syllabus xác định nó là biện pháp giảm thiểu cho các triển khai thuật toán bị lỗi.",
+      "B. Kiểm thử khả năng sử dụng.": "Sai! Kiểm thử khả năng sử dụng đánh giá mức độ dễ dàng để con người tương tác với hệ thống hoặc framework. Nó không trực tiếp so sánh đầu ra của thuật toán.",
+      "C. Kiểm thử khả năng cài đặt.": "Sai! Kiểm thử khả năng cài đặt kiểm tra xem hệ thống có thể được cài đặt, cấu hình và gỡ cài đặt trong các môi trường được hỗ trợ hay không.",
+      "D. Kiểm thử ràng buộc tập dữ liệu.": "Sai! Kiểm thử ràng buộc tập dữ liệu xác minh rằng các bản ghi thỏa mãn các quy tắc đã định sẵn, chẳng hạn kiểu dữ liệu, phạm vi giá trị, tính duy nhất và các trường bắt buộc."
+    },
+    "src": "cc1e020ba354dc8d"
+  },
+  {
+    "id": "277",
+    "question": "Những ánh xạ rủi ro–biện pháp nào là ĐÚNG theo syllabus ISTQB CT-AI v2.0? (Chọn BỐN đáp án.)",
+    "options": [
+      "A. Lỗ hổng bảo mật trong framework — kiểm thử bảo mật.",
+      "B. Tài liệu hướng dẫn người dùng framework kém — rà soát tài liệu framework.",
+      "C. Phân bổ dữ liệu sai vào các tập huấn luyện, xác thực và kiểm thử — rà soát phân bổ dữ liệu.",
+      "D. Lựa chọn framework chưa tối ưu — rà soát mức độ phù hợp của framework.",
+      "E. Lỗi trong cài đặt hoặc build framework — kiểm thử shadow.",
+      "F. Các vấn đề gây ra sự bất công có hệ thống — kiểm thử khả năng cài đặt."
+    ],
+    "explaination": {
+      "A. Lỗ hổng bảo mật trong framework — kiểm thử bảo mật.": "Đúng! Kiểm thử bảo mật được xác định rõ ràng là cách tiếp cận giảm thiểu các lỗ hổng bảo mật trong framework phát triển ML.",
+      "B. Tài liệu hướng dẫn người dùng framework kém — rà soát tài liệu framework.": "Đúng! Rà soát tài liệu framework có thể phát hiện hướng dẫn thiếu sót, không rõ ràng hoặc không đầy đủ, vốn tạo ra rủi ro phát triển.",
+      "C. Phân bổ dữ liệu sai vào các tập huấn luyện, xác thực và kiểm thử — rà soát phân bổ dữ liệu.": "Đúng! Rà soát phân bổ dữ liệu kiểm tra xem các tập dữ liệu đã được gán phù hợp với vai trò dự kiến hay chưa.",
+      "D. Lựa chọn framework chưa tối ưu — rà soát mức độ phù hợp của framework.": "Đúng! Rà soát mức độ phù hợp của framework điều tra xem framework đã chọn có đáp ứng yêu cầu của ứng dụng hay không.",
+      "E. Lỗi trong cài đặt hoặc build framework — kiểm thử shadow.": "Sai! Syllabus xác định kiểm thử smoke là biện pháp giảm thiểu cho lỗi trong cài đặt hoặc build framework. Kiểm thử shadow là kỹ thuật triển khai, chạy mô hình mới song song với mô hình sản xuất hiện tại.",
+      "F. Các vấn đề gây ra sự bất công có hệ thống — kiểm thử khả năng cài đặt.": "Sai! Kiểm thử thiên lệch (bias) là biện pháp giảm thiểu phù hợp cho các vấn đề trong thuật toán, mô hình hoặc framework phát triển gây ra sự bất công có hệ thống. Kiểm thử khả năng cài đặt kiểm tra việc cài đặt, cấu hình và gỡ cài đặt thành công."
+    },
+    "src": "36149911590b1333"
+  },
+  {
+    "id": "278",
+    "question": "Một mô hình đã được tạo ra để triển khai lên một nền tảng mục tiêu, sử dụng một định dạng mô hình khác với định dạng huấn luyện ban đầu. Hoạt động kiểm thử NÀO PHÙ HỢP NHẤT để xác minh rằng việc chuyển đổi không gây ra vấn đề không thể chấp nhận?",
+    "options": [
+      "A. Kiểm thử chuyển đổi mô hình.",
+      "B. Kiểm thử nguồn gốc dữ liệu.",
+      "C. Kiểm thử tính đúng đắn của nhãn.",
+      "D. Kiểm thử khả năng sử dụng của framework phát triển."
+    ],
+    "explaination": {
+      "A. Kiểm thử chuyển đổi mô hình.": "Đúng! Kiểm thử chuyển đổi mô hình xác minh rằng độ chính xác dự đoán, hành vi và hiệu quả vận hành vẫn chấp nhận được sau khi chuyển sang định dạng phù hợp với môi trường sản xuất mục tiêu.",
+      "B. Kiểm thử nguồn gốc dữ liệu.": "Sai! Kiểm thử nguồn gốc dữ liệu điều tra nơi dữ liệu phát sinh và cách dữ liệu được xử lý. Nó không trực tiếp xác nhận tác động của việc chuyển đổi định dạng mô hình.",
+      "C. Kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn đánh giá xem nhãn tập dữ liệu có chính xác và nhất quán hay không. Nó không trực tiếp xác minh rằng mô hình đã chuyển đổi giữ được hành vi dự kiến.",
+      "D. Kiểm thử khả năng sử dụng của framework phát triển.": "Sai! Kiểm thử khả năng sử dụng của framework phát triển điều tra mức độ dễ dàng để người dùng tương tác với framework. Nó không trực tiếp xác minh việc chuyển đổi mô hình."
+    },
+    "src": "d6fb70a9efb52049"
+  },
+  {
+    "id": "279",
+    "question": "Một mô hình được chuyển đổi từ định dạng huấn luyện ban đầu sang một định dạng tối ưu hơn để triển khai. Những thuộc tính NÀO nên được kiểm tra trong quá trình kiểm thử chuyển đổi mô hình? (Chọn BA đáp án.)",
+    "options": [
+      "A. Độ chính xác dự đoán chấp nhận được.",
+      "B. Hành vi mô hình nhất quán.",
+      "C. Hiệu quả vận hành, chẳng hạn tốc độ suy luận và mức sử dụng bộ nhớ.",
+      "D. Số lượng lập trình viên đã đóng góp vào mô hình ban đầu.",
+      "E. Tập huấn luyện có chứa mã định danh duy nhất cho mọi bản ghi hay không, bất kể yêu cầu của ứng dụng."
+    ],
+    "explaination": {
+      "A. Độ chính xác dự đoán chấp nhận được.": "Đúng! Việc chuyển đổi không nên làm giảm độ chính xác dự đoán xuống dưới yêu cầu chấp nhận được.",
+      "B. Hành vi mô hình nhất quán.": "Đúng! Mô hình đã chuyển đổi cần hoạt động nhất quán với hành vi dự kiến của mô hình gốc trong các điều kiện tương đương.",
+      "C. Hiệu quả vận hành, chẳng hạn tốc độ suy luận và mức sử dụng bộ nhớ.": "Đúng! Kiểm thử chuyển đổi mô hình cũng xem xét hiệu quả vận hành, bao gồm tốc độ suy luận và mức tiêu thụ bộ nhớ.",
+      "D. Số lượng lập trình viên đã đóng góp vào mô hình ban đầu.": "Sai! Số lượng lập trình viên đóng góp không phải là thuộc tính mà kiểm thử chuyển đổi mô hình nhằm xác minh.",
+      "E. Tập huấn luyện có chứa mã định danh duy nhất cho mọi bản ghi hay không, bất kể yêu cầu của ứng dụng.": "Sai! Yêu cầu về mã định danh bản ghi là một mối quan tâm về chất lượng dữ liệu riêng biệt. Nó không phải là mục tiêu chính của kiểm thử chuyển đổi mô hình."
+    },
+    "src": "dce85da0324aa9e8"
+  },
+  {
+    "id": "280",
+    "question": "Một công ty triển khai hệ thống ML lên thiết bị di động, thiết bị biên và máy chủ đám mây. Công ty muốn xác minh rằng hệ thống hoạt động đúng trên tất cả các mục tiêu triển khai được hỗ trợ. Cách tiếp cận kiểm thử NÀO PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử đa thiết bị.",
+      "B. Kiểm thử shadow.",
+      "C. Kiểm thử rollback.",
+      "D. Rà soát tài liệu framework."
+    ],
+    "explaination": {
+      "A. Kiểm thử đa thiết bị.": "Đúng! Kiểm thử đa thiết bị xác minh rằng hệ thống ML hoạt động đúng trên dải mục tiêu triển khai dự kiến, từ thiết bị di động và thiết bị biên đến máy chủ đám mây.",
+      "B. Kiểm thử shadow.": "Sai! Kiểm thử shadow chạy mô hình mới song song với mô hình sản xuất hiện có bằng các yêu cầu thực, mà không ảnh hưởng đến phản hồi thực. Nó không trực tiếp xử lý khả năng tương thích giữa các loại thiết bị.",
+      "C. Kiểm thử rollback.": "Sai! Kiểm thử rollback kiểm tra khả năng quay về trạng thái ổn định và vận hành được trước đó sau một lần triển khai thất bại hoặc suy giảm.",
+      "D. Rà soát tài liệu framework.": "Sai! Rà soát tài liệu đánh giá chất lượng và tính đầy đủ của tài liệu framework. Nó không trực tiếp kiểm tra việc thực thi trên các thiết bị được hỗ trợ."
+    },
+    "src": "4f5523bdb60bb88a"
+  }
+]

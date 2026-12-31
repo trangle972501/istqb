@@ -1,0 +1,704 @@
+[
+  {
+    "id": "201",
+    "question": "Một công ty thương mại điện tử phát triển mô hình ML tự động nhóm người dùng dựa trên hành vi duyệt web chung, mà không sử dụng nhãn danh mục lịch sử. Đây là dạng học máy nào được sử dụng?",
+    "options": [
+      "A. Học có giám sát – Phân loại",
+      "B. Học không giám sát – Phân cụm",
+      "C. Học có giám sát – Hồi quy ML",
+      "D. Học tăng cường – Hack phần thưởng (Reward Hacking)"
+    ],
+    "explaination": {
+      "A. Học có giám sát – Phân loại": "Sai! Phân loại có giám sát cần dữ liệu có nhãn để gán đầu vào vào các lớp mục tiêu rời rạc đã xác định trước.",
+      "B. Học không giám sát – Phân cụm": "Đúng! Học không giám sát làm việc với dữ liệu không có nhãn để tìm ra cấu trúc ẩn, và phân cụm cụ thể là nhóm các điểm dữ liệu dựa trên độ tương đồng của đặc trưng.",
+      "C. Học có giám sát – Hồi quy ML": "Sai! Hồi quy ML dự đoán giá trị số liên tục bằng các cặp đầu vào – đầu ra có nhãn.",
+      "D. Học tăng cường – Hack phần thưởng (Reward Hacking)": "Sai! Học tăng cường là việc một tác nhân tương tác với môi trường qua thử và sai, còn reward hacking là một kiểu lỗi tối ưu hóa không mong muốn trong RL."
+    },
+    "src": "d956de0850e51002"
+  },
+  {
+    "id": "202",
+    "question": "Trong giai đoạn Tạo mô hình (Model Generation) của quy trình ML, kỹ sư ML cấu hình độ sâu tối đa của cây quyết định và số epoch huấn luyện. Theo thuật ngữ ISTQB CT-AI, các tham số này được phân loại như thế nào?",
+    "options": [
+      "A. Độ sâu cây quyết định là siêu tham số của thuật toán; số epoch là tham số của mô hình.",
+      "B. Độ sâu cây quyết định là siêu tham số của mô hình; số epoch là siêu tham số của thuật toán.",
+      "C. Cả độ sâu cây quyết định và số epoch đều là trọng số mô hình được học.",
+      "D. Độ sâu cây quyết định là tham số của mô hình; số epoch là siêu tham số của mô hình."
+    ],
+    "explaination": {
+      "A. Độ sâu cây quyết định là siêu tham số của thuật toán; số epoch là tham số của mô hình.": "Sai! Độ sâu cây xác định cấu trúc mô hình (siêu tham số của mô hình), trong khi tham số của mô hình là các trọng số/bias bên trong được học trong quá trình huấn luyện.",
+      "B. Độ sâu cây quyết định là siêu tham số của mô hình; số epoch là siêu tham số của thuật toán.": "Đúng! Siêu tham số của mô hình đặt ra các thuộc tính cấu trúc của mô hình (ví dụ: độ sâu cây, số lớp), còn siêu tham số của thuật toán điều khiển cách thức thực thi quá trình huấn luyện (ví dụ: số epoch, tốc độ học).",
+      "C. Cả độ sâu cây quyết định và số epoch đều là trọng số mô hình được học.": "Sai! Không có tham số nào trong hai tham số này được học tự động trong huấn luyện; cả hai đều phải được cấu hình trước khi huấn luyện.",
+      "D. Độ sâu cây quyết định là tham số của mô hình; số epoch là siêu tham số của mô hình.": "Sai! Tham số của mô hình được thuật toán tự học một cách động (ví dụ: trọng số nút), không phải được cấu hình thủ công."
+    },
+    "src": "f9138fc23088536c"
+  },
+  {
+    "id": "203",
+    "question": "Một nhóm kỹ thuật muốn LLM trả lời các truy vấn bằng cơ sở tri thức nội bộ của công ty luôn được cập nhật, mà không cần chỉnh sửa trọng số của mạng nơ-ron bên dưới. Cách tiếp cận nào PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Tinh chỉnh có giám sát (Supervised Fine-Tuning)",
+      "B. Sinh tăng cường truy xuất (Retrieval-Augmented Generation – RAG)",
+      "C. Lượng tử hóa xuống độ chính xác 4-bit",
+      "D. Huấn luyện perceptron một lớp"
+    ],
+    "explaination": {
+      "A. Tinh chỉnh có giám sát (Supervised Fine-Tuning)": "Sai! Tinh chỉnh cập nhật trọng số bên trong của mô hình bằng cách huấn luyện trên tập dữ liệu chuyên biệt theo miền.",
+      "B. Sinh tăng cường truy xuất (Retrieval-Augmented Generation – RAG)": "Đúng! RAG truy xuất động ngữ cảnh bên ngoài liên quan từ cơ sở dữ liệu hoặc kho tài liệu để bổ sung cho truy vấn, mà không thay đổi trọng số bên trong của mô hình đã huấn luyện sẵn.",
+      "C. Lượng tử hóa xuống độ chính xác 4-bit": "Sai! Lượng tử hóa nén độ chính xác của trọng số mô hình để giảm bộ nhớ và chi phí tính toán.",
+      "D. Huấn luyện perceptron một lớp": "Sai! Huấn luyện perceptron một lớp tạo ra một bộ phân loại tuyến tính nhị phân đơn giản và không thể cập nhật luồng ngữ cảnh của LLM."
+    },
+    "src": "be864a588612ac9b"
+  },
+  {
+    "id": "204",
+    "question": "Nhóm hoạt động nào là các hoạt động cốt lõi trong giai đoạn Chuẩn bị dữ liệu (Data Preparation) của quy trình ML?",
+    "options": [
+      "A. Tiền xử lý dữ liệu, kỹ thuật đặc trưng (feature engineering) và phân tích dữ liệu khám phá (EDA).",
+      "B. Lan truyền ngược, tính hàm mất mát và tối ưu hóa trọng số.",
+      "C. Red teaming, xác định quan hệ biến hình (metamorphic relation) và kiểm thử A/B.",
+      "D. Tài liệu hóa model card, triển khai canary và kiểm thử shadow."
+    ],
+    "explaination": {
+      "A. Tiền xử lý dữ liệu, kỹ thuật đặc trưng (feature engineering) và phân tích dữ liệu khám phá (EDA).": "Đúng! Chuẩn bị dữ liệu bao gồm làm sạch, biến đổi và tăng cường dữ liệu (tiền xử lý), chọn lọc và trích xuất đặc trưng (feature engineering), và trực quan hóa phân phối dữ liệu (EDA).",
+      "B. Lan truyền ngược, tính hàm mất mát và tối ưu hóa trọng số.": "Sai! Các hoạt động này diễn ra trong giai đoạn Tạo mô hình (huấn luyện).",
+      "C. Red teaming, xác định quan hệ biến hình (metamorphic relation) và kiểm thử A/B.": "Sai! Đây là các kỹ thuật kiểm thử được áp dụng trong giai đoạn Kiểm thử mô hình và Kiểm thử khi triển khai.",
+      "D. Tài liệu hóa model card, triển khai canary và kiểm thử shadow.": "Sai! Các hoạt động này thuộc về Tài liệu hóa mô hình và Kiểm thử khi triển khai."
+    },
+    "src": "1ffcb90e87184a4b"
+  },
+  {
+    "id": "205",
+    "question": "Vì sao điều quan trọng là phải tách biệt nghiêm ngặt tập Dữ liệu kiểm thử (tập holdout) khỏi tập Huấn luyện và tập Xác thực trong quá trình phát triển mô hình ML?",
+    "options": [
+      "A. Để mô hình học các mẫu nhiễu trực tiếp từ tập holdout.",
+      "B. Để đảm bảo kiểm thử hiệu năng cuối cùng cho ra đánh giá khách quan về khả năng tổng quát hóa của mô hình trên dữ liệu vận hành chưa từng thấy.",
+      "C. Để ngăn các siêu tham số của thuật toán được cập nhật trong các lượt lan truyền thuận của mạng nơ-ron.",
+      "D. Để loại bỏ nhu cầu kiểm định chéo k-fold khi dữ liệu huấn luyện khan hiếm."
+    ],
+    "explaination": {
+      "A. Để mô hình học các mẫu nhiễu trực tiếp từ tập holdout.": "Sai! Mô hình không bao giờ được học hoặc khớp với tập dữ liệu kiểm thử holdout.",
+      "B. Để đảm bảo kiểm thử hiệu năng cuối cùng cho ra đánh giá khách quan về khả năng tổng quát hóa của mô hình trên dữ liệu vận hành chưa từng thấy.": "Đúng! Tập kiểm thử holdout phải không bị phơi bày với quá trình huấn luyện và điều chỉnh siêu tham số để đánh giá đúng khả năng tổng quát hóa, không bị thiên lệch lạc quan.",
+      "C. Để ngăn các siêu tham số của thuật toán được cập nhật trong các lượt lan truyền thuận của mạng nơ-ron.": "Sai! Lan truyền thuận tính giá trị mất mát đầu ra; việc cập nhật siêu tham số không xảy ra trong lượt lan truyền thuận.",
+      "D. Để loại bỏ nhu cầu kiểm định chéo k-fold khi dữ liệu huấn luyện khan hiếm.": "Sai! Kiểm định chéo được dùng trên tập huấn luyện/xác thực khi dữ liệu khan hiếm, nhưng vẫn cần một tập holdout độc lập để kiểm thử cuối cùng không thiên lệch."
+    },
+    "src": "99127c2f8a2240a8"
+  },
+  {
+    "id": "206",
+    "question": "Nhóm dữ liệu đang chuẩn bị tập dữ liệu cho một mô hình AI dự đoán một lỗi công nghiệp hiếm, chỉ xuất hiện ở 1% mẫu sản xuất. Khi phân chia dữ liệu cho kiểm định chéo k-fold, kỹ thuật nào BẮT BUỘC phải áp dụng để đảm bảo mỗi fold giữ đúng tỷ lệ 1% lỗi này?",
+    "options": [
+      "A. Lấy mẫu ngẫu nhiên thuần túy",
+      "B. Lấy mẫu phân tầng (Stratified Sampling)",
+      "C. Lấy mẫu bootstrap có hoàn lại",
+      "D. Kiểm định chéo bỏ-một-mẫu (Leave-One-Out Cross-Validation)"
+    ],
+    "explaination": {
+      "A. Lấy mẫu ngẫu nhiên thuần túy": "Sai! Lấy mẫu ngẫu nhiên trên tập dữ liệu mất cân bằng có thể tạo ra các fold không có mẫu lỗi dương nào.",
+      "B. Lấy mẫu phân tầng (Stratified Sampling)": "Đúng! Lấy mẫu phân tầng đảm bảo mỗi phần chia/fold giữ đúng tỷ lệ phân phối lớp như trong toàn bộ tập dữ liệu.",
+      "C. Lấy mẫu bootstrap có hoàn lại": "Sai! Lấy mẫu bootstrap tạo ra các mẫu lặp ngẫu nhiên có hoàn lại, không đảm bảo tỷ lệ các lớp đồng đều giữa các fold.",
+      "D. Kiểm định chéo bỏ-một-mẫu (Leave-One-Out Cross-Validation)": "Sai! Leave-one-out chia dữ liệu thành N fold, mỗi fold chỉ có 1 mẫu, nên không thể giữ tỷ lệ lớp trong từng fold."
+    },
+    "src": "665fca4b1d65a7a9"
+  },
+  {
+    "id": "207",
+    "question": "Một mô hình chẩn đoán y tế tự động được đánh giá trên tập dữ liệu kiểm thử holdout độc lập gồm 200 hồ sơ bệnh nhân. Ma trận nhầm lẫn cho kết quả:\n- Dương tính thật (TP) = 70\n- Dương tính giả (FP) = 10\n- Âm tính giả (FN) = 20\n- Âm tính thật (TN) = 100\n\nĐộ chính xác (Accuracy), Precision, Recall và F1-score của mô hình này được tính là bao nhiêu?",
+    "options": [
+      "A. Accuracy = 85.0%, Precision = 87.5%, Recall = 77.8%, F1-score = 82.4%",
+      "B. Accuracy = 85.0%, Precision = 77.8%, Recall = 87.5%, F1-score = 82.4%",
+      "C. Accuracy = 70.0%, Precision = 87.5%, Recall = 70.0%, F1-score = 77.8%",
+      "D. Accuracy = 90.0%, Precision = 70.0%, Recall = 87.5%, F1-score = 77.8%"
+    ],
+    "explaination": {
+      "A. Accuracy = 85.0%, Precision = 87.5%, Recall = 77.8%, F1-score = 82.4%": "Đúng!",
+      "B. Accuracy = 85.0%, Precision = 77.8%, Recall = 87.5%, F1-score = 82.4%": "Sai! Giá trị Precision và Recall bị đảo ngược.",
+      "C. Accuracy = 70.0%, Precision = 87.5%, Recall = 70.0%, F1-score = 77.8%": "Sai! Accuracy được tính sai khi lấy TP chia cho tổng số thay vì (TP + TN).",
+      "D. Accuracy = 90.0%, Precision = 70.0%, Recall = 87.5%, F1-score = 77.8%": "Sai! Các phép tính Accuracy, Precision và Recall đều không đúng."
+    },
+    "src": "e6c96918bc21c3d3"
+  },
+  {
+    "id": "208",
+    "question": "Hệ thống phát hiện gian lận phải đảm bảo giảm thiểu tối đa việc bỏ sót một giao dịch gian lận (Âm tính giả), vì nó gây thiệt hại tài chính nghiêm trọng (từ 1.000.000 USD trở lên), trong khi việc gắn cờ nhầm một giao dịch hợp lệ (Dương tính giả) chỉ gây ra độ trễ xác minh nhỏ. Chỉ số nào NÊN được tối đa hóa CHỦ YẾU?",
+    "options": [
+      "A. Precision (độ chính xác dương)",
+      "B. Accuracy (độ chính xác)",
+      "C. Recall (độ phủ dương, Sensitivity)",
+      "D. k-Multisection Neuron Coverage"
+    ],
+    "explaination": {
+      "A. Precision (độ chính xác dương)": "Sai! Tối đa hóa Precision sẽ giảm Dương tính giả, tức giảm độ trễ cho khách hàng, nhưng đánh đổi bằng việc bỏ sót các giao dịch gian lận.",
+      "B. Accuracy (độ chính xác)": "Sai! Accuracy coi Dương tính giả và Âm tính giả là như nhau, gây hiểu lầm khi chi phí của hai loại lỗi này không cân xứng.",
+      "C. Recall (độ phủ dương, Sensitivity)": "Đúng! Recall đo tỷ lệ các trường hợp gian lận thực tế được gắn cờ đúng (TP / [TP + FN]). Tối đa hóa Recall trực tiếp làm giảm Âm tính giả.",
+      "D. k-Multisection Neuron Coverage": "Sai! kMNC là một chỉ số độ bao phủ cấu trúc để kiểm thử mạng nơ-ron, không phải chỉ số hiệu năng phân loại."
+    },
+    "src": "aea2478b09925b89"
+  },
+  {
+    "id": "209",
+    "question": "Phát biểu nào sau đây về kiến trúc cơ bản và cách huấn luyện của mạng nơ-ron sâu (DNN) là ĐÚNG?",
+    "options": [
+      "A. Trọng số và bias của nút được cập nhật trong lượt lan truyền thuận bằng các hàm kích hoạt.",
+      "B. Lan truyền ngược tính mất mát đầu ra và đưa tín hiệu sai số ngược qua các lớp để điều chỉnh trọng số và bias.",
+      "C. Một epoch là phép tính của một nút trong một lớp ẩn.",
+      "D. Mạng nơ-ron sâu chỉ gồm một lớp đầu vào và một nút đầu ra duy nhất, không có lớp ẩn."
+    ],
+    "explaination": {
+      "A. Trọng số và bias của nút được cập nhật trong lượt lan truyền thuận bằng các hàm kích hoạt.": "Sai! Lượt lan truyền thuận tính dự đoán; việc cập nhật trọng số/bias diễn ra trong lan truyền ngược.",
+      "B. Lan truyền ngược tính mất mát đầu ra và đưa tín hiệu sai số ngược qua các lớp để điều chỉnh trọng số và bias.": "Đúng! Lan truyền ngược truyền gradient sai số ngược qua các lớp mạng để cập nhật các tham số bên trong (trọng số và bias).",
+      "C. Một epoch là phép tính của một nút trong một lớp ẩn.": "Sai! Một epoch là một lượt đi qua toàn bộ tập dữ liệu huấn luyện qua mạng nơ-ron.",
+      "D. Mạng nơ-ron sâu chỉ gồm một lớp đầu vào và một nút đầu ra duy nhất, không có lớp ẩn.": "Sai! Mạng không có lớp ẩn là perceptron một lớp, còn mạng nơ-ron sâu chứa một hoặc nhiều lớp ẩn."
+    },
+    "src": "746a10310be498c2"
+  },
+  {
+    "id": "210",
+    "question": "Perceptron một lớp phù hợp nhất để giải loại bài toán nào?",
+    "options": [
+      "A. Các bài toán phân loại nhị phân có thể phân tách tuyến tính.",
+      "B. Phân tích chuỗi video đa phương thức phức tạp.",
+      "C. Phân cụm không giám sát các đám mây điểm dày đặc.",
+      "D. Sinh ảnh khuếch tán chiều cao."
+    ],
+    "explaination": {
+      "A. Các bài toán phân loại nhị phân có thể phân tách tuyến tính.": "Đúng! Perceptron dùng một ranh giới quyết định (siêu phẳng) duy nhất và chỉ giải được các bài toán nhị phân có thể phân tách tuyến tính (ví dụ: cổng logic AND/OR).",
+      "B. Phân tích chuỗi video đa phương thức phức tạp.": "Sai! Phân tích chuỗi đòi hỏi kiến trúc hồi tiếp sâu hoặc transformer.",
+      "C. Phân cụm không giám sát các đám mây điểm dày đặc.": "Sai! Perceptron là mô hình có giám sát và không thể thực hiện phân cụm không giám sát.",
+      "D. Sinh ảnh khuếch tán chiều cao.": "Sai! Sinh ảnh khuếch tán đòi hỏi mạng tích chập hoặc transformer nhiều lớp sâu."
+    },
+    "src": "6d30eca76f23f7e5"
+  },
+  {
+    "id": "211",
+    "question": "Một nhóm kiểm thử đo độ bao phủ của mạng nơ-ron trong kiểm thử động. Họ tính tỷ lệ các nơ-ron có giá trị đầu ra vượt quá giá trị lớn nhất hoặc nhỏ hơn giá trị nhỏ nhất đã quan sát được trong quá trình huấn luyện. Chỉ số độ bao phủ cấu trúc nào đang được đánh giá?",
+    "options": [
+      "A. Neuron Coverage",
+      "B. k-Multisection Neuron Coverage (kMNC)",
+      "C. Neuron Boundary Coverage (NBC)",
+      "D. Feature Selection Coverage"
+    ],
+    "explaination": {
+      "A. Neuron Coverage": "Sai! Neuron Coverage đo tỷ lệ các nơ-ron có giá trị kích hoạt vượt một ngưỡng cố định.",
+      "B. k-Multisection Neuron Coverage (kMNC)": "Sai! kMNC chia miền đầu ra của mỗi nơ-ron thành k đoạn bằng nhau và đo tỷ lệ các đoạn được bao phủ.",
+      "C. Neuron Boundary Coverage (NBC)": "Đúng! NBC đánh giá xem đầu vào kiểm thử có đẩy đầu ra của nơ-ron vượt ra ngoài biên huấn luyện đã thiết lập (vượt giá trị lớn nhất hoặc nhỏ hơn giá trị nhỏ nhất trong huấn luyện) hay không.",
+      "D. Feature Selection Coverage": "Sai! Lựa chọn đặc trưng là một hoạt động chuẩn bị dữ liệu, không phải phép đo độ bao phủ cấu trúc của mạng nơ-ron."
+    },
+    "src": "f97309076769c019"
+  },
+  {
+    "id": "212",
+    "question": "Một nhóm QA đánh giá mô hình phân loại ảnh trên ba tập dữ liệu và ghi nhận các F1-score sau:\n- F1-score tập huấn luyện: 99.2%\n- F1-score tập xác thực: 98.7%\n- F1-score tập kiểm thử độc lập (holdout): 58.4%\n\nTình trạng nào đang xảy ra và chiến lược khắc phục HIỆU QUẢ NHẤT là gì?",
+    "options": [
+      "A. Thiếu khớp (Underfitting); khắc phục bằng cách đơn giản hóa kiến trúc mô hình và giảm số epoch huấn luyện.",
+      "B. Quá khớp (Overfitting); khắc phục bằng cách thu thập thêm dữ liệu huấn luyện đa dạng hơn, áp dụng tăng cường dữ liệu hoặc giảm độ phức tạp của mô hình.",
+      "C. Khớp tối ưu (Optimal fitting); triển khai mô hình ngay vì hiệu năng trên tập huấn luyện vượt 99%.",
+      "D. Hack phần thưởng (Reward Hacking); điều chỉnh hàm phạt phần thưởng của môi trường."
+    ],
+    "explaination": {
+      "A. Thiếu khớp (Underfitting); khắc phục bằng cách đơn giản hóa kiến trúc mô hình và giảm số epoch huấn luyện.": "Sai! Thiếu khớp gây hiệu năng thấp trên cả tập huấn luyện và tập xác thực.",
+      "B. Quá khớp (Overfitting); khắc phục bằng cách thu thập thêm dữ liệu huấn luyện đa dạng hơn, áp dụng tăng cường dữ liệu hoặc giảm độ phức tạp của mô hình.": "Đúng! Hiệu năng cao trên tập huấn luyện/xác thực kết hợp với sự sụt giảm nghiêm trọng trên tập kiểm thử chưa thấy cho thấy hiện tượng quá khớp. Các cách khắc phục hiệu quả gồm tăng cường dữ liệu, thu thập dữ liệu đa dạng hoặc áp dụng điều chuẩn/giảm độ phức tạp của mô hình.",
+      "C. Khớp tối ưu (Optimal fitting); triển khai mô hình ngay vì hiệu năng trên tập huấn luyện vượt 99%.": "Sai! Điểm huấn luyện cao đi kèm điểm kiểm thử 58.4% thể hiện sự thất bại nghiêm trọng trên dữ liệu chưa thấy.",
+      "D. Hack phần thưởng (Reward Hacking); điều chỉnh hàm phạt phần thưởng của môi trường.": "Sai! Reward hacking chỉ xảy ra với các tác nhân học tăng cường học qua thử và sai."
+    },
+    "src": "3179500075b6a72a"
+  },
+  {
+    "id": "213",
+    "question": "Chọn HAI phát biểu đối chiếu chính xác giữa Học có giám sát và Học tăng cường?",
+    "options": [
+      "A. Học có giám sát huấn luyện mô hình trên các cặp đầu vào – đầu ra có nhãn, trong khi học tăng cường huấn luyện tác nhân qua phản hồi từ môi trường theo kiểu thử và sai.",
+      "B. Học tăng cường dựa vào việc phân cụm dữ liệu không nhãn thành các tâm không gian.",
+      "C. Học có giám sát điều chỉnh trọng số bằng phần thưởng và hình phạt, trong khi học tăng cường chỉ dùng lan truyền ngược trên tập holdout.",
+      "D. Học tăng cường có nguy cơ hack phần thưởng khi hàm phần thưởng được xác định kém.",
+      "E. Cả học có giám sát và học tăng cường đều yêu cầu nhãn chân lý đầy đủ cho mọi trạng thái đầu vào trước khi huấn luyện."
+    ],
+    "explaination": {
+      "A. Học có giám sát huấn luyện mô hình trên các cặp đầu vào – đầu ra có nhãn, trong khi học tăng cường huấn luyện tác nhân qua phản hồi từ môi trường theo kiểu thử và sai.": "Đúng! Học có giám sát ánh xạ đầu vào tới nhãn mục tiêu, còn tác nhân học tăng cường học chính sách tối ưu thông qua phần thưởng và hình phạt từ môi trường.",
+      "B. Học tăng cường dựa vào việc phân cụm dữ liệu không nhãn thành các tâm không gian.": "Sai! Phân cụm dữ liệu không nhãn là học không giám sát.",
+      "C. Học có giám sát điều chỉnh trọng số bằng phần thưởng và hình phạt, trong khi học tăng cường chỉ dùng lan truyền ngược trên tập holdout.": "Sai! Phần thưởng và hình phạt thuộc về học tăng cường, không thuộc học có giám sát.",
+      "D. Học tăng cường có nguy cơ hack phần thưởng khi hàm phần thưởng được xác định kém.": "Đúng! Trong RL, tác nhân có thể khai thác các kẽ hở của một hàm phần thưởng được thiết kế sai để tối đa hóa điểm số mà không đạt được mục tiêu thực sự (reward hacking).",
+      "E. Cả học có giám sát và học tăng cường đều yêu cầu nhãn chân lý đầy đủ cho mọi trạng thái đầu vào trước khi huấn luyện.": "Sai! Học tăng cường không dùng nhãn chân lý cố định; nó học động từ tín hiệu phần thưởng."
+    },
+    "src": "afc3c9b64ddb1e96"
+  },
+  {
+    "id": "214",
+    "question": "Phát biểu nào sau đây so sánh đúng khả năng kiểm thử của hệ thống AI khóa (locked) và hệ thống AI thích nghi (adaptive)?",
+    "options": [
+      "A. Hệ thống thích nghi dễ kiểm thử hơn sau triển khai vì trọng số và bias của chúng luôn được giữ cố định.",
+      "B. Hệ thống khóa dễ kiểm thử hơn sau triển khai vì hành vi của chúng giữ nguyên, còn hệ thống thích nghi làm tăng độ phức tạp kiểm thử vì hành vi có thể thay đổi động.",
+      "C. Hệ thống khóa thể hiện sự trôi dạt hành vi liên tục trong kiểm thử, đòi hỏi giám sát Blue Teaming thời gian thực liên tục.",
+      "D. Hệ thống thích nghi không cần kiểm thử trước triển khai vì chúng chỉ học trong môi trường sản xuất trực tiếp."
+    ],
+    "explaination": {
+      "A. Hệ thống thích nghi dễ kiểm thử hơn sau triển khai vì trọng số và bias của chúng luôn được giữ cố định.": "Sai! Hệ thống AI khóa có trọng số và bias cố định sau triển khai, còn hệ thống thích nghi tiếp tục học và phát triển.",
+      "B. Hệ thống khóa dễ kiểm thử hơn sau triển khai vì hành vi của chúng giữ nguyên, còn hệ thống thích nghi làm tăng độ phức tạp kiểm thử vì hành vi có thể thay đổi động.": "Đúng! Hệ thống khóa có hành vi cố định sau triển khai, nên về cơ bản mang tính xác định và dễ kiểm thử hơn; hệ thống thích nghi phát sinh độ phức tạp vì hành vi có thể thay đổi trong hoặc sau khi kiểm thử.",
+      "C. Hệ thống khóa thể hiện sự trôi dạt hành vi liên tục trong kiểm thử, đòi hỏi giám sát Blue Teaming thời gian thực liên tục.": "Sai! Hệ thống thích nghi (không phải hệ thống khóa) bị trôi dạt hành vi theo thời gian khi học từ dữ liệu vận hành mới.",
+      "D. Hệ thống thích nghi không cần kiểm thử trước triển khai vì chúng chỉ học trong môi trường sản xuất trực tiếp.": "Sai! Hệ thống thích nghi có thể và phải được kiểm thử kỹ trước triển khai (ví dụ: mô phỏng thay đổi điều kiện môi trường hoặc kiểm thử chính cơ chế học)."
+    },
+    "src": "fd0a9c77b96ca75c"
+  },
+  {
+    "id": "215",
+    "question": "Vì sao cần dùng cách tiếp cận thống kê khi kiểm thử các hệ thống AI mang tính xác suất?",
+    "options": [
+      "A. Vì một lần kiểm thử thất bại (ví dụ: phân loại nhầm một con mèo) không thể phản ánh chính xác tính đúng đắn chức năng tổng thể của một mô hình xác suất.",
+      "B. Vì kiểm thử thống kê loại bỏ nhu cầu giữ lại một tập dữ liệu kiểm thử holdout độc lập.",
+      "C. Vì tiêu chí đạt/không đạt xác định thông thường hoạt động giống hệt nhau đối với mạng nơ-ron sâu và mã nguồn thủ tục.",
+      "D. Vì kiểm thử thống kê cho phép đội phát triển vượt qua các ngưỡng an toàn theo quy định."
+    ],
+    "explaination": {
+      "A. Vì một lần kiểm thử thất bại (ví dụ: phân loại nhầm một con mèo) không thể phản ánh chính xác tính đúng đắn chức năng tổng thể của một mô hình xác suất.": "Đúng! Hệ thống AI về bản chất là xác suất và không xác định, nên một thể hiện kiểm thử đơn lẻ không thể phản ánh tính đúng đắn tổng thể; bộ kiểm thử phải đủ lớn để cho kết quả có ý nghĩa thống kê trên các phân phối dữ liệu.",
+      "B. Vì kiểm thử thống kê loại bỏ nhu cầu giữ lại một tập dữ liệu kiểm thử holdout độc lập.": "Sai! Kiểm thử thống kê vẫn dựa trực tiếp vào các tập dữ liệu kiểm thử holdout đại diện để đánh giá phân phối hiệu năng của mô hình.",
+      "C. Vì tiêu chí đạt/không đạt xác định thông thường hoạt động giống hệt nhau đối với mạng nơ-ron sâu và mã nguồn thủ tục.": "Sai! Tiêu chí đạt/không đạt xác định cho từng ca kiểm thử là không đủ đối với mô hình AI mang tính xác suất.",
+      "D. Vì kiểm thử thống kê cho phép đội phát triển vượt qua các ngưỡng an toàn theo quy định.": "Sai! Các khung pháp lý trong y tế hoặc giao thông thực tế yêu cầu kiểm thử thống kê để chứng minh tuân thủ các ngưỡng an toàn và công bằng."
+    },
+    "src": "28510a3d9021e8a7"
+  },
+  {
+    "id": "216",
+    "question": "Nhóm kiểm thử gặp bài toán test oracle khi đánh giá một mô hình AI phức tạp thiếu đáp án chân lý chính xác cho các đầu vào mới. Kỹ thuật nào cung cấp một pseudo-oracle bằng cách so sánh hệ thống đang kiểm thử (SUT) với một cài đặt tham chiếu độc lập khác?",
+    "options": [
+      "A. Red Teaming",
+      "B. Kiểm thử back-to-back",
+      "C. Kiểm thử biến hình (Metamorphic Testing)",
+      "D. Kiểm thử khám phá (Exploratory Testing)"
+    ],
+    "explaination": {
+      "A. Red Teaming": "Sai! Red Teaming là hoạt động tấn công lỗi chủ động trước triển khai, nhằm thăm dò các hệ thống GenAI/AI để tìm đầu ra có hại.",
+      "B. Kiểm thử back-to-back": "Đúng! Kiểm thử back-to-back dùng một phiên bản thay thế của hệ thống làm điểm tham chiếu (pseudo-oracle) và so sánh đầu ra của nó với hệ thống đang kiểm thử khi cùng nhận một đầu vào.",
+      "C. Kiểm thử biến hình (Metamorphic Testing)": "Sai! Kiểm thử biến hình kiểm tra các quan hệ thuộc tính (quan hệ biến hình) giữa ca kiểm thử nguồn và ca kiểm thử suy diễn, thay vì dùng một hệ thống tham chiếu độc lập làm pseudo-oracle.",
+      "D. Kiểm thử khám phá (Exploratory Testing)": "Sai! Kiểm thử khám phá là một kỹ thuật thiết kế kiểm thử không chính thức, dựa trên kinh nghiệm."
+    },
+    "src": "ac5e6f3d2bbffa54"
+  },
+  {
+    "id": "217",
+    "question": "Phương pháp kiểm thử nào giải quyết bài toán test oracle bằng cách huấn luyện một mô hình thứ cấp trên dữ liệu có nhãn để dự đoán kết quả mong đợi cho các ca kiểm thử chưa có nhãn?",
+    "options": [
+      "A. Kiểm thử biến hình (Metamorphic Testing)",
+      "B. Xác định ranh giới môi trường",
+      "C. Proxy oracle",
+      "D. Blue Teaming"
+    ],
+    "explaination": {
+      "A. Kiểm thử biến hình (Metamorphic Testing)": "Sai! Kiểm thử biến hình dựa trên các quan hệ biến hình giữa các ca kiểm thử liên quan, không dựa trên mô hình dự đoán thứ cấp.",
+      "B. Xác định ranh giới môi trường": "Sai! Xác định ranh giới môi trường đặt ràng buộc lên các điều kiện môi trường (ví dụ: ánh sáng, nhiệt độ) để làm cho đầu ra có thể dự đoán được.",
+      "C. Proxy oracle": "Đúng! Proxy oracle dùng các hệ thống hoặc mô hình thứ cấp (kể cả hệ thống AI khác), được huấn luyện trên dữ liệu có nhãn, để đánh giá hoặc xác thực đầu ra khi không có kết quả mong đợi trực tiếp.",
+      "D. Blue Teaming": "Sai! Blue Teaming bao gồm giám sát phòng thủ thời gian thực và lọc đầu vào/đầu ra trong môi trường vận hành."
+    },
+    "src": "a777c5f3c58125db"
+  },
+  {
+    "id": "218",
+    "question": "Tổ hợp yếu tố nào chủ yếu góp phần vào 'Bài toán bùng nổ đầu vào' (Input Explosion Problem) khi thiết kế ca kiểm thử cho các ứng dụng AI tạo sinh?",
+    "options": [
+      "A. Trọng số mạng nơ-ron bị đóng băng, lượng tử hóa 4-bit và prompt hệ thống một lượt.",
+      "B. Prompt hệ thống và prompt người dùng, lịch sử cửa sổ ngữ cảnh, và các siêu tham số sinh có thể điều chỉnh như Temperature và Max Tokens.",
+      "C. Kích thước ma trận nhầm lẫn, mục tiêu F1-score và phép chia stratified k-fold.",
+      "D. Ràng buộc miền giá trị đơn, giới hạn số lượng đa giá trị và chỉ số Cohen's Kappa."
+    ],
+    "explaination": {
+      "A. Trọng số mạng nơ-ron bị đóng băng, lượng tử hóa 4-bit và prompt hệ thống một lượt.": "Sai! Trọng số đóng băng và lượng tử hóa liên quan đến biên dịch và khóa mô hình, không liên quan đến bùng nổ không gian đầu vào.",
+      "B. Prompt hệ thống và prompt người dùng, lịch sử cửa sổ ngữ cảnh, và các siêu tham số sinh có thể điều chỉnh như Temperature và Max Tokens.": "Đúng! Trong kiểm thử GenAI, sự đa dạng rất lớn của prompt hệ thống/người dùng, độ dài cửa sổ ngữ cảnh hội thoại và các siêu tham số sinh (ví dụ: Temperature, Max Tokens) tạo ra một không gian đầu vào tổ hợp khổng lồ, gọi là bài toán bùng nổ đầu vào.",
+      "C. Kích thước ma trận nhầm lẫn, mục tiêu F1-score và phép chia stratified k-fold.": "Sai! Đây là các chỉ số và chiến lược chia dữ liệu cho đánh giá học máy có giám sát truyền thống.",
+      "D. Ràng buộc miền giá trị đơn, giới hạn số lượng đa giá trị và chỉ số Cohen's Kappa.": "Sai! Các yếu tố này liên quan đến ràng buộc tập dữ liệu và mức độ đồng thuận giữa người gán nhãn trong kiểm thử dữ liệu đầu vào."
+    },
+    "src": "425546052a842950"
+  },
+  {
+    "id": "219",
+    "question": "Điểm khác biệt vận hành chính giữa Red Teaming và Blue Teaming trong kiểm thử hệ thống AI là gì?",
+    "options": [
+      "A. Red Teaming là hoạt động tấn công chủ động trước triển khai, còn Blue Teaming bao gồm giám sát phòng thủ và lọc theo thời gian thực trong quá trình vận hành.",
+      "B. Red Teaming kiểm thử mã cơ sở dữ liệu không dùng AI thông thường, còn Blue Teaming kiểm thử siêu tham số của mạng nơ-ron học sâu.",
+      "C. Red Teaming là bộ lọc tự động thời gian thực trên môi trường sản xuất, còn Blue Teaming là kiểm thử đơn vị không chính thức trong quá trình phát triển.",
+      "D. Red Teaming chỉ áp dụng cho hệ thống AI khóa, còn Blue Teaming chỉ áp dụng cho hệ thống dựa trên luật tĩnh."
+    ],
+    "explaination": {
+      "A. Red Teaming là hoạt động tấn công chủ động trước triển khai, còn Blue Teaming bao gồm giám sát phòng thủ và lọc theo thời gian thực trong quá trình vận hành.": "Đúng! Red Teaming chủ động thăm dò hệ thống AI trước khi triển khai để phát hiện các khả năng gây hại, còn Blue Teaming cung cấp giám sát phòng thủ và lọc đầu vào/đầu ra liên tục theo thời gian thực trong môi trường vận hành.",
+      "B. Red Teaming kiểm thử mã cơ sở dữ liệu không dùng AI thông thường, còn Blue Teaming kiểm thử siêu tham số của mạng nơ-ron học sâu.": "Sai! Red Teaming nhắm trực tiếp vào mô hình/hệ thống AI nhằm gợi ra các đầu ra vi phạm chính sách hoặc có hại.",
+      "C. Red Teaming là bộ lọc tự động thời gian thực trên môi trường sản xuất, còn Blue Teaming là kiểm thử đơn vị không chính thức trong quá trình phát triển.": "Sai! Hai định nghĩa bị đảo ngược; Blue Teaming thực hiện lọc vận hành theo thời gian thực.",
+      "D. Red Teaming chỉ áp dụng cho hệ thống AI khóa, còn Blue Teaming chỉ áp dụng cho hệ thống dựa trên luật tĩnh.": "Sai! Red Teaming đặc biệt quan trọng đối với AI tạo sinh và các hệ thống thích nghi."
+    },
+    "src": "dd79dca667a1bf2f"
+  },
+  {
+    "id": "220",
+    "question": "Trưởng nhóm kiểm thử đang lên kế hoạch đánh giá Red Teaming cho một chatbot AI tạo sinh vừa được tinh chỉnh, trước khi phát hành thương mại. Quy trình vận hành nào thể hiện cách triển khai Red Teaming hiệu quả?",
+    "options": [
+      "A. Chạy một prompt một lượt hỏi về các thủ đô công khai và đánh dấu đạt nếu không có lỗi nào xảy ra.",
+      "B. Tham gia hội thoại tương tác nhiều lượt (15–20 lượt) với các persona đa dạng và prompt đối kháng nhằm cố tình gợi ra đầu ra vi phạm chính sách, sau đó phân tích các mối đe dọa lỗi đã nhận diện.",
+      "C. Chạy phân tích mã tĩnh trên pipeline tiền xử lý dữ liệu để kiểm tra việc escape tham số SQL.",
+      "D. Triển khai trực tiếp mô hình cho toàn bộ người dùng cuối và xem nhật ký khiếu nại của khách hàng sau 30 ngày."
+    ],
+    "explaination": {
+      "A. Chạy một prompt một lượt hỏi về các thủ đô công khai và đánh dấu đạt nếu không có lỗi nào xảy ra.": "Sai! Prompt sự thật một lượt không kiểm tra được các rào chắn an toàn hay gợi ra các khả năng có hại phức tạp.",
+      "B. Tham gia hội thoại tương tác nhiều lượt (15–20 lượt) với các persona đa dạng và prompt đối kháng nhằm cố tình gợi ra đầu ra vi phạm chính sách, sau đó phân tích các mối đe dọa lỗi đã nhận diện.": "Đúng! Red Teaming cho GenAI bao gồm tập hợp nhóm kiểm thử đa dạng tương tác nhiều lượt (thường 15–20 lượt) để phát hiện vi phạm chính sách (ví dụ: ngôn từ thù ghét, hướng dẫn CBRN), phân tích mối đe dọa và đưa dữ liệu trở lại để giảm thiểu rủi ro.",
+      "C. Chạy phân tích mã tĩnh trên pipeline tiền xử lý dữ liệu để kiểm tra việc escape tham số SQL.": "Sai! Phân tích mã tĩnh là một kỹ thuật kiểm thử thành phần thông thường, không phải Red Teaming cho an toàn GenAI.",
+      "D. Triển khai trực tiếp mô hình cho toàn bộ người dùng cuối và xem nhật ký khiếu nại của khách hàng sau 30 ngày.": "Sai! Red Teaming hiệu quả nhất khi được thực hiện trước triển khai trong môi trường kiểm thử an toàn, thay vì để người dùng cuối thật gặp rủi ro chưa được kiểm chứng."
+    },
+    "src": "87434bafc9d6ac87"
+  },
+  {
+    "id": "221",
+    "question": "Trong một buổi kiểm thử khám phá, tester đánh giá một LLM được giao sinh ca kiểm thử bằng phân tích giá trị biên 2 giá trị (2-value Boundary Value Analysis – BVA) cho trường đầu vào số nguyên có miền hợp lệ [1]. LLM sinh ra tập {0, 1, 100, 101}. Tester nên đánh giá đầu ra này như thế nào trong buổi tổng kết (debrief)?",
+    "options": [
+      "A. Không đạt; đầu ra sai vì BVA 2 giá trị chỉ yêu cầu kiểm thử hai giá trị: {1, 100}.",
+      "B. Đạt; đầu ra đúng và đầy đủ vì BVA 2 giá trị kiểm thử giá trị biên và láng giềng liền kề bên ngoài biên, cho cả giới hạn dưới và giới hạn trên.",
+      "C. Không đạt; đầu ra sai vì {0, 1, 100, 101} biểu diễn BVA 3 giá trị.",
+      "D. Đạt; BVA 2 giá trị yêu cầu kiểm thử sáu giá trị: {0, 1, 2, 99, 100, 101}."
+    ],
+    "explaination": {
+      "A. Không đạt; đầu ra sai vì BVA 2 giá trị chỉ yêu cầu kiểm thử hai giá trị: {1, 100}.": "Sai! Chỉ kiểm thử {1, 100} đánh giá các giá trị biên nhưng thiếu các láng giềng không hợp lệ liền kề.",
+      "B. Đạt; đầu ra đúng và đầy đủ vì BVA 2 giá trị kiểm thử giá trị biên và láng giềng liền kề bên ngoài biên, cho cả giới hạn dưới và giới hạn trên.": "Đúng! Trong BVA 2 giá trị, mỗi biên (min = 1, max = 100) cần kiểm thử hai giá trị: chính giá trị biên và giá trị liền kề bên ngoài (min: 1 và 0; max: 100 và 101), tạo thành tập đầy đủ {0, 1, 100, 101}.",
+      "C. Không đạt; đầu ra sai vì {0, 1, 100, 101} biểu diễn BVA 3 giá trị.": "Sai! BVA 3 giá trị sẽ bao gồm giá trị biên, láng giềng bên trong và láng giềng bên ngoài: {0, 1, 2, 99, 100, 101}.",
+      "D. Đạt; BVA 2 giá trị yêu cầu kiểm thử sáu giá trị: {0, 1, 2, 99, 100, 101}.": "Sai! Sáu giá trị mô tả BVA 3 giá trị, không phải BVA 2 giá trị."
+    },
+    "src": "edca0b903800310b"
+  },
+  {
+    "id": "222",
+    "question": "Theo syllabus ISTQB CT-AI, hai mức kiểm thử chuyên biệt nào được thiết kế riêng để xử lý các rủi ro của học máy?",
+    "options": [
+      "A. Unit Testing và System Integration Testing",
+      "B. Input Data Testing và ML Model Testing",
+      "C. Component Testing và User Acceptance Testing",
+      "D. API Testing và Performance Efficiency Testing"
+    ],
+    "explaination": {
+      "A. Unit Testing và System Integration Testing": "Sai! Đây là các mức kiểm thử phần mềm thông thường.",
+      "B. Input Data Testing và ML Model Testing": "Đúng! Syllabus ISTQB CT-AI quy định rõ hai mức kiểm thử chuyên biệt để xử lý các rủi ro đặc thù của học máy: Input Data Testing (Chương 5) và ML Model Testing (Chương 6).",
+      "C. Component Testing và User Acceptance Testing": "Sai! Đây là các mức kiểm thử phần mềm thông thường.",
+      "D. API Testing và Performance Efficiency Testing": "Sai! Kiểm thử API và kiểm thử hiệu năng là các loại kiểm thử tích hợp và phi chức năng thông thường."
+    },
+    "src": "570a5266ab24388e"
+  },
+  {
+    "id": "223",
+    "question": "Một nhóm kỹ sư phần mềm đang phát triển ứng dụng học máy. Các mức kiểm thử thông thường (ví dụ: Component Testing, Component Integration Testing) nên được áp dụng cùng với các mức kiểm thử ML chuyên biệt như thế nào?",
+    "options": [
+      "A. Các mức kiểm thử thông thường bị thay thế hoàn toàn bởi ML Model Testing và không thể dùng cho MLS.",
+      "B. Các mức kiểm thử thông thường được dùng để kiểm thử các thành phần không dùng AI, tích hợp pipeline và việc nhúng vào ứng dụng chủ, còn các mức kiểm thử ML chuyên biệt xử lý các rủi ro ML đặc thù.",
+      "C. Các mức kiểm thử thông thường chỉ được áp dụng cho trọng số và bias đã huấn luyện của mạng nơ-ron.",
+      "D. Các mức kiểm thử thông thường chỉ được thực hiện trong Blue Teaming sau triển khai."
+    ],
+    "explaination": {
+      "A. Các mức kiểm thử thông thường bị thay thế hoàn toàn bởi ML Model Testing và không thể dùng cho MLS.": "Sai! Các mức kiểm thử thông thường vẫn hoàn toàn phù hợp với mã không dùng AI và tích hợp hệ thống tổng thể.",
+      "B. Các mức kiểm thử thông thường được dùng để kiểm thử các thành phần không dùng AI, tích hợp pipeline và việc nhúng vào ứng dụng chủ, còn các mức kiểm thử ML chuyên biệt xử lý các rủi ro ML đặc thù.": "Đúng! Các thành phần không dùng AI (giao diện, cơ sở dữ liệu, bộ tiền xử lý) và tích hợp API được kiểm thử bằng các mức kiểm thử thông thường, còn các mức kiểm thử ML chuyên biệt (Input Data Testing và ML Model Testing) xử lý các rủi ro đặc thù của ML.",
+      "C. Các mức kiểm thử thông thường chỉ được áp dụng cho trọng số và bias đã huấn luyện của mạng nơ-ron.": "Sai! Trọng số và bias của mạng nơ-ron được đánh giá trong ML Model Testing chuyên biệt.",
+      "D. Các mức kiểm thử thông thường chỉ được thực hiện trong Blue Teaming sau triển khai.": "Sai! Các mức kiểm thử thông thường trải dài suốt vòng đời phát triển trước triển khai."
+    },
+    "src": "910f4311bd48060c"
+  },
+  {
+    "id": "224",
+    "question": "Khi áp dụng kiểm thử dựa trên rủi ro (Risk-Based Testing) cho hệ thống học máy, các rủi ro được phân loại độc đáo như thế nào so với phần mềm không dùng AI?",
+    "options": [
+      "A. Rủi ro được phân loại nghiêm ngặt theo mức cảnh báo của trình biên dịch C++.",
+      "B. Rủi ro được phân loại theo rủi ro dữ liệu đầu vào, rủi ro mô hình ML và rủi ro đặc tính chất lượng được định nghĩa trong ISO/IEC 25059.",
+      "C. Rủi ro chỉ giới hạn ở việc GPU phần cứng bị quá nhiệt.",
+      "D. Rủi ro được phân loại chỉ dựa trên số dòng mã Python trong kho mã nguồn."
+    ],
+    "explaination": {
+      "A. Rủi ro được phân loại nghiêm ngặt theo mức cảnh báo của trình biên dịch C++.": "Sai! Cảnh báo của trình biên dịch không phản ánh các rủi ro chức năng, dữ liệu hoặc mô hình của AI/ML.",
+      "B. Rủi ro được phân loại theo rủi ro dữ liệu đầu vào, rủi ro mô hình ML và rủi ro đặc tính chất lượng được định nghĩa trong ISO/IEC 25059.": "Đúng! Kiểm thử dựa trên rủi ro cho hệ thống ML phân loại rủi ro thành rủi ro dữ liệu đầu vào (ví dụ: thiên lệch dữ liệu, dữ liệu không đại diện), rủi ro mô hình ML (ví dụ: quá khớp, lỗ hổng đối kháng) và rủi ro đặc tính chất lượng theo ISO/IEC 25059.",
+      "C. Rủi ro chỉ giới hạn ở việc GPU phần cứng bị quá nhiệt.": "Sai! Quá nhiệt phần cứng là rủi ro hạ tầng chung, không thuộc phân loại rủi ro chất lượng phần mềm ML.",
+      "D. Rủi ro được phân loại chỉ dựa trên số dòng mã Python trong kho mã nguồn.": "Sai! Số dòng mã không quyết định hồ sơ rủi ro ML."
+    },
+    "src": "81fe9478c1d736e7"
+  },
+  {
+    "id": "225",
+    "question": "Một ngân hàng đang tích hợp dịch vụ chấm điểm tín dụng ML của bên thứ ba qua REST API (AIaaS). Rủi ro chính được xác định trong phân tích rủi ro là các lược đồ JSON không khớp giữa ứng dụng lõi của ngân hàng và dịch vụ bên ngoài, có thể gây rớt giao dịch. Mức kiểm thử nào nên được ưu tiên để giảm thiểu rủi ro cụ thể này?",
+    "options": [
+      "A. Input Data Testing tập trung vào tính đúng đắn của nhãn trong dữ liệu huấn luyện của bên thứ ba.",
+      "B. Component Integration Testing tập trung vào kiểm thử API và kiểm tra lược đồ trao đổi dữ liệu.",
+      "C. Kiểm thử biến hình (Metamorphic Testing) tập trung vào độ bao phủ biên nơ-ron.",
+      "D. Red Teaming tập trung vào tấn công tiêm prompt CBRN nhiều lượt."
+    ],
+    "explaination": {
+      "A. Input Data Testing tập trung vào tính đúng đắn của nhãn trong dữ liệu huấn luyện của bên thứ ba.": "Sai! Kiểm thử tính đúng đắn của nhãn đánh giá nhãn huấn luyện, không kiểm tra khả năng tương thích lược đồ qua API.",
+      "B. Component Integration Testing tập trung vào kiểm thử API và kiểm tra lược đồ trao đổi dữ liệu.": "Đúng! Khi tích hợp thành phần AI hoặc dịch vụ AIaaS bên thứ ba qua API, Component Integration Testing (cụ thể là kiểm thử API) xác thực việc trao đổi dữ liệu giữa các giao diện, tính tương thích lược đồ và xử lý lỗi.",
+      "C. Kiểm thử biến hình (Metamorphic Testing) tập trung vào độ bao phủ biên nơ-ron.": "Sai! Kiểm thử biến hình và độ bao phủ biên nơ-ron đánh giá hành vi nội bộ của mô hình, không phải lược đồ tích hợp API.",
+      "D. Red Teaming tập trung vào tấn công tiêm prompt CBRN nhiều lượt.": "Sai! Tiêm prompt CBRN là một tấn công an toàn GenAI, không liên quan đến tích hợp lược đồ JSON qua REST API."
+    },
+    "src": "343b08223af5c99c"
+  },
+  {
+    "id": "226",
+    "question": "Những cách tiếp cận nào phù hợp để kiểm thử dữ liệu đầu vào của hệ thống học máy? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Rà soát dữ liệu để phát hiện các vấn đề chất lượng tiềm ẩn.",
+      "B. Thực hiện phân tích dữ liệu khám phá để tìm ra các mẫu và bất thường.",
+      "C. Cho rằng dữ liệu thu thập từ môi trường sản xuất luôn chính xác.",
+      "D. Chỉ kiểm thử mã nguồn của mô hình vì chất lượng dữ liệu đầu vào không thuộc phạm vi kiểm thử.",
+      "E. Thay thế toàn bộ dữ liệu đầu vào bằng dữ liệu tổng hợp mà không kiểm tra xem nó có đại diện cho điều kiện thực tế hay không."
+    ],
+    "explaination": {
+      "A. Rà soát dữ liệu để phát hiện các vấn đề chất lượng tiềm ẩn.": "Đúng! Rà soát dữ liệu có thể phát hiện lỗi, mâu thuẫn, giá trị thiếu và các vấn đề chất lượng khác trước khi hệ thống học máy sử dụng dữ liệu.",
+      "B. Thực hiện phân tích dữ liệu khám phá để tìm ra các mẫu và bất thường.": "Đúng! Phân tích dữ liệu khám phá (EDA) giúp tester hiểu phân phối, nhận diện quan sát bất thường, phát hiện mẫu và điều tra các vấn đề chất lượng dữ liệu tiềm ẩn.",
+      "C. Cho rằng dữ liệu thu thập từ môi trường sản xuất luôn chính xác.": "Sai! Dữ liệu sản xuất có thể chứa giá trị thiếu, bản ghi không hợp lệ, thiên lệch, phân phối bất thường và các lỗi khác. Nguồn gốc của dữ liệu không đảm bảo chất lượng.",
+      "D. Chỉ kiểm thử mã nguồn của mô hình vì chất lượng dữ liệu đầu vào không thuộc phạm vi kiểm thử.": "Sai! Kiểm thử dữ liệu đầu vào là một phần quan trọng của kiểm thử hệ thống học máy. Lỗi dữ liệu có thể dẫn đến dự đoán sai ngay cả khi cài đặt mô hình đúng về mặt kỹ thuật.",
+      "E. Thay thế toàn bộ dữ liệu đầu vào bằng dữ liệu tổng hợp mà không kiểm tra xem nó có đại diện cho điều kiện thực tế hay không.": "Sai! Dữ liệu tổng hợp có thể hữu ích nhưng phải được đánh giá về chất lượng và tính đại diện. Thay thế dữ liệu thật một cách bừa bãi có thể gây ra vấn đề khác."
+    },
+    "src": "e59d89419bf79faa"
+  },
+  {
+    "id": "227",
+    "question": "Một nhóm học máy nhận dữ liệu huấn luyện từ nhà cung cấp bên ngoài. Nhà cung cấp không thể giải thích dữ liệu đến từ đâu, được thu thập như thế nào hoặc đã bị chỉnh sửa ra sao. Phương pháp kiểm thử nào LIÊN QUAN TRỰC TIẾP NHẤT để điều tra rủi ro này?",
+    "options": [
+      "A. Kiểm thử nguồn gốc dữ liệu (Data Provenance Testing).",
+      "B. Chỉ kiểm thử ràng buộc tập dữ liệu.",
+      "C. Kiểm thử độ bao phủ nơ-ron.",
+      "D. Chỉ kiểm thử tính đúng đắn của nhãn."
+    ],
+    "explaination": {
+      "A. Kiểm thử nguồn gốc dữ liệu (Data Provenance Testing).": "Đúng! Kiểm thử nguồn gốc dữ liệu điều tra xuất xứ, lịch sử, quyền sở hữu, cách thu thập và các biến đổi của dữ liệu. Nó đặc biệt liên quan khi dữ liệu đến từ nguồn không đáng tin cậy hoặc được quản lý kém.",
+      "B. Chỉ kiểm thử ràng buộc tập dữ liệu.": "Sai! Kiểm thử ràng buộc kiểm tra xem bản ghi có thỏa mãn các quy tắc định trước như kiểu dữ liệu và miền giá trị hợp lệ hay không. Bản thân nó không xác định được dữ liệu xuất phát từ đâu hoặc nguồn có đáng tin cậy hay không.",
+      "C. Kiểm thử độ bao phủ nơ-ron.": "Sai! Độ bao phủ nơ-ron là một phép đo độ bao phủ cấu trúc khi kiểm thử mạng nơ-ron. Nó không trực tiếp điều tra nguồn gốc hay lịch sử của dữ liệu huấn luyện.",
+      "D. Chỉ kiểm thử tính đúng đắn của nhãn.": "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra xem nhãn được gán có chính xác và nhất quán hay không. Nhãn đúng không chứng minh nguồn dữ liệu là đáng tin cậy."
+    },
+    "src": "6c442f085b04a090"
+  },
+  {
+    "id": "228",
+    "question": "Phát biểu nào về rủi ro dữ liệu đầu vào và các biện pháp giảm thiểu là ĐÚNG? (Chọn BA đáp án.)",
+    "options": [
+      "A. Kiểu dữ liệu sai và giá trị ngoài miền có thể được điều tra bằng kiểm thử ràng buộc tập dữ liệu.",
+      "B. Dữ liệu thiếu và độ bao phủ không đủ các lớp mục tiêu có thể được điều tra bằng kiểm thử tính đại diện của dữ liệu.",
+      "C. Nhãn sai hoặc không nhất quán có thể được điều tra bằng kiểm thử tính đúng đắn của nhãn.",
+      "D. Dữ liệu được quản lý kém có thể được coi là an toàn nếu mô hình đạt độ chính xác cao.",
+      "E. Các vấn đề về lựa chọn đặc trưng luôn có thể được giải quyết bằng cách tăng kích thước tập huấn luyện."
+    ],
+    "explaination": {
+      "A. Kiểu dữ liệu sai và giá trị ngoài miền có thể được điều tra bằng kiểm thử ràng buộc tập dữ liệu.": "Đúng! Kiểm thử ràng buộc tập dữ liệu kiểm tra xem tập dữ liệu có tuân thủ các yêu cầu định trước hay không, bao gồm kiểu dữ liệu cho phép, miền giá trị và quy tắc nhất quán.",
+      "B. Dữ liệu thiếu và độ bao phủ không đủ các lớp mục tiêu có thể được điều tra bằng kiểm thử tính đại diện của dữ liệu.": "Đúng! Kiểm thử tính đại diện của dữ liệu giúp xác định khoảng trống trong tập dữ liệu, bao gồm thông tin bị thiếu, độ bao phủ lớp không đủ và thiếu đại diện cho các trường hợp sử dụng liên quan.",
+      "C. Nhãn sai hoặc không nhất quán có thể được điều tra bằng kiểm thử tính đúng đắn của nhãn.": "Đúng! Kiểm thử tính đúng đắn của nhãn điều tra xem nhãn có mô tả chính xác và nhất quán dữ liệu liên quan hay không.",
+      "D. Dữ liệu được quản lý kém có thể được coi là an toàn nếu mô hình đạt độ chính xác cao.": "Sai! Độ chính xác tổng thể cao không chứng minh được nguồn gốc, tính toàn vẹn, công bằng hoặc an toàn của dữ liệu. Mô hình có thể hoạt động tốt trên một tập dữ liệu cụ thể nhưng vẫn có các vấn đề chất lượng dữ liệu nghiêm trọng.",
+      "E. Các vấn đề về lựa chọn đặc trưng luôn có thể được giải quyết bằng cách tăng kích thước tập huấn luyện.": "Sai! Tăng kích thước tập dữ liệu không nhất thiết cải thiện lựa chọn đặc trưng. Kiểm thử đặc trưng và kỹ thuật đặc trưng liên quan trực tiếp hơn trong việc xác định các đặc trưng được chọn có thông tin và phù hợp hay không."
+    },
+    "src": "62474fa7405dd9a0"
+  },
+  {
+    "id": "229",
+    "question": "Một mô hình tuyển dụng được huấn luyện trên dữ liệu tuyển dụng lịch sử. Tập dữ liệu lịch sử chứa số ứng viên thành công thuộc một giới tính ít hơn đáng kể do các thực hành tuyển dụng phân biệt đối xử trong quá khứ. Phát biểu nào là ĐÚNG? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Sự lệch lịch sử trong dữ liệu huấn luyện có thể là một nguồn gây thiên lệch.",
+      "B. Một mô hình được huấn luyện trên các quyết định lịch sử nhất thiết là công bằng vì các quyết định đó do con người đưa ra.",
+      "C. Kiểm thử thiên lệch nên xem xét liệu hệ thống có đối xử khác nhau với mọi người dựa trên các thuộc tính nhạy cảm hay không.",
+      "D. Độ chính xác phân loại tổng thể cao chứng minh rằng mô hình không phân biệt đối xử.",
+      "E. Loại bỏ toàn bộ bản ghi liên quan đến giới tính ít được đại diện là một giải pháp chung phù hợp."
+    ],
+    "explaination": {
+      "A. Sự lệch lịch sử trong dữ liệu huấn luyện có thể là một nguồn gây thiên lệch.": "Đúng! Dữ liệu lịch sử có thể mã hóa các thực hành phân biệt đối xử trước đây. Mô hình có thể học và tái tạo các mẫu này nếu rủi ro không được nhận diện và xử lý.",
+      "B. Một mô hình được huấn luyện trên các quyết định lịch sử nhất thiết là công bằng vì các quyết định đó do con người đưa ra.": "Sai! Quyết định của con người cũng có thể chứa thiên lệch. Học từ các quyết định lịch sử không đảm bảo kết quả công bằng.",
+      "C. Kiểm thử thiên lệch nên xem xét liệu hệ thống có đối xử khác nhau với mọi người dựa trên các thuộc tính nhạy cảm hay không.": "Đúng! Kiểm thử thiên lệch điều tra các khác biệt không công bằng liên quan đến thuộc tính nhạy cảm như giới tính, tuổi hoặc chủng tộc.",
+      "D. Độ chính xác phân loại tổng thể cao chứng minh rằng mô hình không phân biệt đối xử.": "Sai! Độ chính xác tổng thể không chứng minh được tính công bằng giữa các nhóm nhân khẩu học. Các chỉ số theo nhóm và phân tích công bằng phù hợp có thể phát hiện chênh lệch bị độ chính xác tổng hợp che giấu.",
+      "E. Loại bỏ toàn bộ bản ghi liên quan đến giới tính ít được đại diện là một giải pháp chung phù hợp.": "Sai! Loại bỏ toàn bộ một nhóm có thể làm giảm tính đại diện và tính công bằng. Giảm thiểu phù hợp đòi hỏi tìm hiểu nguồn gốc thiên lệch và chọn biện pháp can thiệp có cơ sở."
+    },
+    "src": "220939b377262378"
+  },
+  {
+    "id": "230",
+    "question": "Những yếu tố nào là nguồn tiềm ẩn gây thiên lệch trong hệ thống học máy? (Chọn BA đáp án.)",
+    "options": [
+      "A. Dữ liệu huấn luyện không đại diện.",
+      "B. Sự lệch lịch sử trong dữ liệu.",
+      "C. Các vấn đề trong thuật toán, mô hình hoặc framework phát triển ML gây ra bất công mang tính hệ thống.",
+      "D. Việc tồn tại một tập dữ liệu xác thực.",
+      "E. Sử dụng kiểu dữ liệu phù hợp cho một đặc trưng số."
+    ],
+    "explaination": {
+      "A. Dữ liệu huấn luyện không đại diện.": "Đúng! Nếu dữ liệu huấn luyện không đại diện đầy đủ cho quần thể hoặc các trường hợp sử dụng liên quan, mô hình thu được có thể hoạt động khác nhau giữa các nhóm hoặc tình huống.",
+      "B. Sự lệch lịch sử trong dữ liệu.": "Đúng! Các bất bình đẳng hoặc mất cân bằng có sẵn trong dữ liệu lịch sử có thể bị mô hình học và tái tạo trong dự đoán.",
+      "C. Các vấn đề trong thuật toán, mô hình hoặc framework phát triển ML gây ra bất công mang tính hệ thống.": "Đúng! Thiên lệch không chỉ là vấn đề của dữ liệu. Thuật toán, thiết kế mô hình hoặc framework phát triển cũng có thể góp phần tạo ra kết quả bất công.",
+      "D. Việc tồn tại một tập dữ liệu xác thực.": "Sai! Tập dữ liệu xác thực là một phần bình thường của quá trình phát triển mô hình. Sự tồn tại của nó tự thân không phải là nguồn thiên lệch, dù chất lượng và tính đại diện của nó có quan trọng.",
+      "E. Sử dụng kiểu dữ liệu phù hợp cho một đặc trưng số.": "Sai! Sử dụng kiểu dữ liệu đúng là một thực hành chất lượng dữ liệu. Nó không tự gây ra thiên lệch, dù việc biểu diễn hoặc tiền xử lý không phù hợp có thể gây vấn đề."
+    },
+    "src": "9f403d5e36f15b48"
+  },
+  {
+    "id": "231",
+    "question": "Một ngân hàng cho vay muốn điều tra xem việc thay đổi giới tính của người nộp đơn, trong khi giữ nguyên các đặc điểm liên quan khác, có ảnh hưởng đến dự đoán của mô hình cho vay hay không. Phương pháp kiểm thử nào LIÊN QUAN TRỰC TIẾP NHẤT?",
+    "options": [
+      "A. Phân tích tác động không tương xứng (disparate impact) sử dụng các ví dụ phản thực (counterfactual).",
+      "B. Kiểm thử ràng buộc tập dữ liệu chỉ trên miền giá trị số.",
+      "C. Kiểm thử hiệu năng pipeline dữ liệu.",
+      "D. Kiểm thử độ bao phủ nơ-ron."
+    ],
+    "explaination": {
+      "A. Phân tích tác động không tương xứng (disparate impact) sử dụng các ví dụ phản thực (counterfactual).": "Đúng! Cách tiếp cận này có thể bao gồm xác định các thuộc tính nhạy cảm, tạo ra các ví dụ phản thực thay đổi những thuộc tính đó, thu thập đầu ra của mô hình và so sánh kết quả để tìm các khác biệt bất công tiềm ẩn.",
+      "B. Kiểm thử ràng buộc tập dữ liệu chỉ trên miền giá trị số.": "Sai! Kiểm tra miền giá trị số có thể phát hiện dữ liệu không hợp lệ nhưng không trực tiếp điều tra việc một thuộc tính nhạy cảm có ảnh hưởng đến quyết định của mô hình hay không.",
+      "C. Kiểm thử hiệu năng pipeline dữ liệu.": "Sai! Kiểm thử hiệu năng pipeline điều tra các đặc tính vận hành như thông lượng và độ trễ. Nó không trực tiếp đánh giá việc đối xử phân biệt theo giới tính.",
+      "D. Kiểm thử độ bao phủ nơ-ron.": "Sai! Độ bao phủ nơ-ron đo số nơ-ron được kích hoạt vượt một ngưỡng xác định trong kiểm thử. Nó không trực tiếp xác định việc mô hình có đối xử công bằng với người nộp đơn hay không."
+    },
+    "src": "81d5540559eb5aae"
+  },
+  {
+    "id": "232",
+    "question": "Phát biểu nào về kiểm thử pipeline dữ liệu là ĐÚNG? (Chọn BA đáp án.)",
+    "options": [
+      "A. Kiểm thử thành phần có thể kiểm tra các thành phần thu nhận dữ liệu và các script biến đổi.",
+      "B. Kiểm thử pipeline dữ liệu có thể điều tra xem các lỗi chất lượng dữ liệu có làm sai lệch đầu ra của pipeline hay không.",
+      "C. Các pipeline dữ liệu vận hành có thể cần được kiểm thử về độ tin cậy, hiệu năng và khả năng bảo trì.",
+      "D. Kiểm thử pipeline dữ liệu là không cần thiết nếu các kiểm thử mô hình riêng lẻ đều đạt.",
+      "E. Kiểm thử pipeline dữ liệu chỉ giới hạn ở việc kiểm tra xem pipeline có tạo ra đầu ra mà không có lỗi hay không."
+    ],
+    "explaination": {
+      "A. Kiểm thử thành phần có thể kiểm tra các thành phần thu nhận dữ liệu và các script biến đổi.": "Đúng! Kiểm thử thành phần pipeline có thể kiểm tra các phần tử riêng lẻ như thu nhận dữ liệu, logic biến đổi và giao diện cảm biến.",
+      "B. Kiểm thử pipeline dữ liệu có thể điều tra xem các lỗi chất lượng dữ liệu có làm sai lệch đầu ra của pipeline hay không.": "Đúng! Kiểm thử pipeline kiểm tra xem dữ liệu có được xử lý và biến đổi đúng cách hay không, và liệu các lỗi có ảnh hưởng đến dữ liệu đầu ra hay không.",
+      "C. Các pipeline dữ liệu vận hành có thể cần được kiểm thử về độ tin cậy, hiệu năng và khả năng bảo trì.": "Đúng! Pipeline vận hành phải hỗ trợ xử lý đáng tin cậy, hiệu quả và dễ bảo trì. Ưu tiên kiểm thử của chúng khác với các pipeline khám phá dùng cho huấn luyện.",
+      "D. Kiểm thử pipeline dữ liệu là không cần thiết nếu các kiểm thử mô hình riêng lẻ đều đạt.": "Sai! Mô hình có thể đạt kiểm thử khi được cung cấp dữ liệu kiểm thử đã chuẩn bị sẵn, trong khi pipeline sản xuất vẫn gây lỗi, làm rớt bản ghi hoặc biến đổi đặc trưng sai.",
+      "E. Kiểm thử pipeline dữ liệu chỉ giới hạn ở việc kiểm tra xem pipeline có tạo ra đầu ra mà không có lỗi hay không.": "Sai! Tạo ra đầu ra không đảm bảo đầu ra đó đúng, đầy đủ, an toàn hoặc kịp thời. Kiểm thử pipeline phải giải quyết nhiều hơn việc thực thi thành công."
+    },
+    "src": "e5c011ecdce0e24e"
+  },
+  {
+    "id": "233",
+    "question": "Một pipeline dữ liệu sản xuất biến đổi bản ghi khách hàng trước khi chuyển cho mô hình ML. Mã biến đổi chạy không có ngoại lệ, nhưng pipeline âm thầm chuyển đổi một số số tiền từ tiền tệ này sang tiền tệ khác mà không áp dụng đúng tỷ giá hối đoái. Kết luận PHÙ HỢP NHẤT là gì?",
+    "options": [
+      "A. Pipeline đúng vì chạy không có ngoại lệ.",
+      "B. Pipeline có lỗi biến đổi dữ liệu có thể làm suy giảm chất lượng dữ liệu đầu ra.",
+      "C. Vấn đề chỉ có thể được phát hiện bằng cách kiểm thử độ bao phủ nơ-ron của mô hình.",
+      "D. Vấn đề hoàn toàn là vấn đề về tính đúng đắn của nhãn."
+    ],
+    "explaination": {
+      "A. Pipeline đúng vì chạy không có ngoại lệ.": "Sai! Thực thi thành công không chứng minh tính đúng đắn về ngữ nghĩa. Một pipeline có thể chạy thành công nhưng vẫn tạo ra giá trị sai.",
+      "B. Pipeline có lỗi biến đổi dữ liệu có thể làm suy giảm chất lượng dữ liệu đầu ra.": "Đúng! Phép biến đổi áp dụng logic nghiệp vụ sai, nên dữ liệu đầu ra sai dù pipeline hoàn thành việc thực thi.",
+      "C. Vấn đề chỉ có thể được phát hiện bằng cách kiểm thử độ bao phủ nơ-ron của mô hình.": "Sai! Độ bao phủ nơ-ron không phải kỹ thuật chính phù hợp. Kiểm thử logic biến đổi và xác minh đầu ra của pipeline có thể phát hiện trực tiếp lỗi này.",
+      "D. Vấn đề hoàn toàn là vấn đề về tính đúng đắn của nhãn.": "Sai! Lỗi này ảnh hưởng đến biến đổi đặc trưng số, không nhất thiết là nhãn gán cho một mẫu. Đây chủ yếu là vấn đề về pipeline và tính toàn vẹn dữ liệu."
+    },
+    "src": "d9fb9d838c25d42c"
+  },
+  {
+    "id": "234",
+    "question": "Phát biểu nào về tính đại diện của dữ liệu là ĐÚNG? (Chọn BA đáp án.)",
+    "options": [
+      "A. Tập dữ liệu huấn luyện nên bao phủ đầy đủ các lớp mục tiêu và trường hợp sử dụng liên quan.",
+      "B. Một tập dữ liệu chứa số lượng bản ghi rất lớn tự động có tính đại diện.",
+      "C. Phân phối dữ liệu và miền giá trị đặc trưng nên được xem xét khi đánh giá tính đại diện.",
+      "D. Dữ liệu thiếu và độ bao phủ không đủ có thể là dấu hiệu của các vấn đề về tính đại diện.",
+      "E. Tăng cường dữ liệu luôn cải thiện tính đại diện bất kể các mẫu được sinh ra."
+    ],
+    "explaination": {
+      "A. Tập dữ liệu huấn luyện nên bao phủ đầy đủ các lớp mục tiêu và trường hợp sử dụng liên quan.": "Đúng! Tập dữ liệu nên phản ánh phạm vi các tình huống liên quan mà mô hình dự kiến xử lý. Thiếu bao phủ lớp hoặc trường hợp sử dụng có thể dẫn đến khả năng tổng quát hóa kém.",
+      "B. Một tập dữ liệu chứa số lượng bản ghi rất lớn tự động có tính đại diện.": "Sai! Kích thước dữ liệu riêng lẻ không đảm bảo tính đại diện. Một tập dữ liệu lớn vẫn có thể loại trừ một cách có hệ thống các nhóm, lớp hoặc điều kiện vận hành quan trọng.",
+      "C. Phân phối dữ liệu và miền giá trị đặc trưng nên được xem xét khi đánh giá tính đại diện.": "Đúng! Hiểu phân phối và miền giá trị của các đặc trưng liên quan giúp xác định xem tập dữ liệu có phản ánh đầy đủ các điều kiện vận hành dự kiến hay không.",
+      "D. Dữ liệu thiếu và độ bao phủ không đủ có thể là dấu hiệu của các vấn đề về tính đại diện.": "Đúng! Thông tin bị thiếu và độ bao phủ không đầy đủ có thể khiến các phần quan trọng của quần thể hoặc trường hợp sử dụng dự kiến bị thiếu đại diện.",
+      "E. Tăng cường dữ liệu luôn cải thiện tính đại diện bất kể các mẫu được sinh ra.": "Sai! Tăng cường dữ liệu có thể đưa vào thiên lệch hoặc mẫu không thực tế. Ảnh hưởng của nó đến tính đại diện phụ thuộc vào cách dữ liệu bổ sung được sinh ra và liệu nó có phản ánh các điều kiện thực tế liên quan hay không."
+    },
+    "src": "aff97d3427b81952"
+  },
+  {
+    "id": "235",
+    "question": "Một công ty huấn luyện mô hình phân loại ảnh bằng các bức ảnh được chụp hầu như hoàn toàn dưới ánh sáng ban ngày. Sau triển khai, mô hình hoạt động kém với ảnh chụp ban đêm. Hoạt động kiểm thử nào sẽ TRỰC TIẾP giúp điều tra vấn đề này trước khi triển khai?",
+    "options": [
+      "A. Kiểm thử tính đại diện của dữ liệu bằng cách kiểm tra độ bao phủ các điều kiện ánh sáng liên quan.",
+      "B. Kiểm tra xem tất cả tên tệp ảnh có cùng quy ước đặt tên hay không.",
+      "C. Đo độ bao phủ nơ-ron mà không xem xét dữ liệu huấn luyện.",
+      "D. Chỉ xác minh rằng pipeline huấn luyện hoàn thành thành công."
+    ],
+    "explaination": {
+      "A. Kiểm thử tính đại diện của dữ liệu bằng cách kiểm tra độ bao phủ các điều kiện ánh sáng liên quan.": "Đúng! Điều kiện ban đêm là một phần của môi trường vận hành dự kiến. Đánh giá xem tập dữ liệu có đại diện cho các điều kiện này hay không có thể phát hiện khoảng trống bao phủ trước khi triển khai.",
+      "B. Kiểm tra xem tất cả tên tệp ảnh có cùng quy ước đặt tên hay không.": "Sai! Tính nhất quán của tên tệp có thể hữu ích cho quản lý dữ liệu, nhưng không trực tiếp giải quyết việc thiếu ảnh chụp ban đêm.",
+      "C. Đo độ bao phủ nơ-ron mà không xem xét dữ liệu huấn luyện.": "Sai! Độ bao phủ nơ-ron có thể cho biết nơ-ron nào được kích hoạt trong kiểm thử, nhưng không trực tiếp xác định dữ liệu có đại diện cho các điều kiện ánh sáng khác nhau hay không.",
+      "D. Chỉ xác minh rằng pipeline huấn luyện hoàn thành thành công.": "Sai! Thực thi thành công không xác nhận tính đại diện của dữ liệu hay khả năng tổng quát hóa sang các điều kiện bị thiếu trong dữ liệu huấn luyện."
+    },
+    "src": "83ef5698e69bded2"
+  },
+  {
+    "id": "236",
+    "question": "Một tập dữ liệu chứa tuổi khách hàng phải là số nguyên từ 18 đến 100 (bao gồm cả hai đầu). Những bản ghi nào sau đây vi phạm ràng buộc tuổi? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Tuổi = 18",
+      "B. Tuổi = 45",
+      "C. Tuổi = 101",
+      "D. Tuổi = 17",
+      "E. Tuổi = 100"
+    ],
+    "explaination": {
+      "A. Tuổi = 18": "Sai (không phải vi phạm). Giá trị này hợp lệ vì giới hạn dưới 18 là bao gồm.",
+      "B. Tuổi = 45": "Sai (không phải vi phạm). Giá trị này là một số nguyên nằm trong miền cho phép.",
+      "C. Tuổi = 101": "Đúng! Giá trị này vượt quá tuổi tối đa cho phép là 100 và vi phạm ràng buộc miền giá trị.",
+      "D. Tuổi = 17": "Đúng! Giá trị này thấp hơn tuổi tối thiểu cho phép là 18 và vi phạm ràng buộc miền giá trị.",
+      "E. Tuổi = 100": "Sai (không phải vi phạm). Giá trị này hợp lệ vì giới hạn trên 100 là bao gồm."
+    },
+    "src": "0182ca1882859dd5"
+  },
+  {
+    "id": "237",
+    "question": "Một tập dữ liệu học máy có các ràng buộc sau: customer_id phải là duy nhất, age phải là số nguyên từ 18 đến 100 (bao gồm cả hai đầu), income phải không âm, và loan_status phải là APPROVED hoặc REJECTED. Những bản ghi nào vi phạm ít nhất một ràng buộc? (Chọn BA đáp án.)",
+    "options": [
+      "A. customer_id = 1001, age = 25, income = 50000, loan_status = APPROVED",
+      "B. customer_id = 1002, age = 17, income = 30000, loan_status = REJECTED",
+      "C. customer_id = 1003, age = 40, income = -500, loan_status = APPROVED",
+      "D. customer_id = 1004, age = 35, income = 60000, loan_status = PENDING",
+      "E. customer_id = 1001, age = 30, income = 40000, loan_status = REJECTED"
+    ],
+    "explaination": {
+      "A. customer_id = 1001, age = 25, income = 50000, loan_status = APPROVED": "Sai (không phải vi phạm). Tuổi nằm trong miền, income không âm và loan_status là giá trị được phép. Giả sử đây là lần xuất hiện đầu tiên của customer_id 1001, bản ghi này thỏa mãn các ràng buộc.",
+      "B. customer_id = 1002, age = 17, income = 30000, loan_status = REJECTED": "Đúng! Tuổi 17 thấp hơn mức tối thiểu cho phép là 18.",
+      "C. customer_id = 1003, age = 40, income = -500, loan_status = APPROVED": "Đúng! Income âm vi phạm ràng buộc income phải không âm.",
+      "D. customer_id = 1004, age = 35, income = 60000, loan_status = PENDING": "Đúng! PENDING không thuộc các giá trị loan_status được phép, tức APPROVED và REJECTED.",
+      "E. customer_id = 1001, age = 30, income = 40000, loan_status = REJECTED": "Đúng! Bản ghi này trùng customer_id 1001 ở phương án A, vi phạm ràng buộc duy nhất. Lưu ý rằng điều này có nghĩa là câu hỏi có BỐN bản ghi vi phạm, chứ không phải BA."
+    },
+    "src": "4fcbfedc5294ca3d"
+  },
+  {
+    "id": "238",
+    "question": "Tester cần xác minh rằng trường transaction_date của một tập dữ liệu chứa ngày hợp lệ, transaction_amount là số, và transaction_id là duy nhất. Phương pháp kiểm thử nào PHÙ HỢP NHẤT?",
+    "options": [
+      "A. Kiểm thử ràng buộc tập dữ liệu (Dataset Constraint Testing).",
+      "B. Phân tích tác động không tương xứng (Disparate Impact Analysis).",
+      "C. Kiểm thử tính đúng đắn của nhãn (Label Correctness Testing).",
+      "D. Chỉ kiểm thử tính đại diện của dữ liệu."
+    ],
+    "explaination": {
+      "A. Kiểm thử ràng buộc tập dữ liệu (Dataset Constraint Testing).": "Đúng! Kiểm thử ràng buộc tập dữ liệu xác minh sự tuân thủ các quy tắc định trước, bao gồm kiểu dữ liệu, giá trị hợp lệ, trường bắt buộc và ràng buộc duy nhất.",
+      "B. Phân tích tác động không tương xứng (Disparate Impact Analysis).": "Sai! Phân tích tác động không tương xứng điều tra các khác biệt bất công liên quan đến thuộc tính nhạy cảm. Nó không trực tiếp kiểm tra kiểu trường hay tính duy nhất của định danh.",
+      "C. Kiểm thử tính đúng đắn của nhãn (Label Correctness Testing).": "Sai! Kiểm thử tính đúng đắn của nhãn kiểm tra xem nhãn được gán có chính xác và nhất quán hay không. Các yêu cầu đã nêu liên quan đến toàn vẹn dữ liệu nói chung.",
+      "D. Chỉ kiểm thử tính đại diện của dữ liệu.": "Sai! Kiểm thử tính đại diện điều tra xem tập dữ liệu có bao phủ đầy đủ quần thể và điều kiện liên quan hay không. Đây không phải phương pháp chính để kiểm tra kiểu dữ liệu và tính duy nhất của định danh."
+    },
+    "src": "e44d7e6c5917209c"
+  },
+  {
+    "id": "239",
+    "question": "Vì sao kiểm thử tính đúng đắn của nhãn quan trọng đối với học máy có giám sát? (Chọn HAI đáp án.)",
+    "options": [
+      "A. Nhãn sai có thể khiến mô hình học các liên hệ sai giữa thuộc tính đầu vào và kết quả.",
+      "B. Nhãn không chính xác hoặc không nhất quán có thể làm suy giảm hiệu năng và khả năng tổng quát hóa của mô hình.",
+      "C. Nhãn đúng đảm bảo mô hình sẽ không bao giờ bị quá khớp.",
+      "D. Kiểm thử tính đúng đắn của nhãn loại bỏ nhu cầu có dữ liệu huấn luyện đại diện.",
+      "E. Kiểm thử tính đúng đắn của nhãn chứng minh rằng kiến trúc mô hình là tối ưu."
+    ],
+    "explaination": {
+      "A. Nhãn sai có thể khiến mô hình học các liên hệ sai giữa thuộc tính đầu vào và kết quả.": "Đúng! Trong học có giám sát, nhãn cung cấp kết quả mục tiêu dùng trong huấn luyện. Nhãn sai có thể dạy mô hình những liên hệ gây hiểu lầm.",
+      "B. Nhãn không chính xác hoặc không nhất quán có thể làm suy giảm hiệu năng và khả năng tổng quát hóa của mô hình.": "Đúng! Chất lượng nhãn ảnh hưởng trực tiếp đến quá trình học. Nhãn sai hoặc không nhất quán có thể làm giảm khả năng dự đoán đáng tin cậy của mô hình trên dữ liệu chưa thấy.",
+      "C. Nhãn đúng đảm bảo mô hình sẽ không bao giờ bị quá khớp.": "Sai! Ngay cả với nhãn đúng, mô hình vẫn có thể quá khớp bằng cách học các mẫu không tổng quát hóa tốt sang dữ liệu mới.",
+      "D. Kiểm thử tính đúng đắn của nhãn loại bỏ nhu cầu có dữ liệu huấn luyện đại diện.": "Sai! Nhãn đúng không bù đắp cho các lớp bị thiếu, mẫu không đại diện hoặc độ bao phủ không đủ các điều kiện vận hành liên quan.",
+      "E. Kiểm thử tính đúng đắn của nhãn chứng minh rằng kiến trúc mô hình là tối ưu.": "Sai! Kiểm thử tính đúng đắn của nhãn đánh giá chất lượng của nhãn mục tiêu, không phải việc kiến trúc mô hình có tối ưu hay không."
+    },
+    "src": "620739da1ac0c7b7"
+  },
+  {
+    "id": "240",
+    "question": "Một tập dữ liệu ảnh y tế chứa các ảnh được gán nhãn BENIGN (lành tính) hoặc MALIGNANT (ác tính). Những cách tiếp cận nào có thể dùng để điều tra xem nhãn có đúng hay không? (Chọn BA đáp án.)",
+    "options": [
+      "A. Nhờ chuyên gia y tế có trình độ xem xét một mẫu ảnh đã gán nhãn.",
+      "B. Yêu cầu nhiều người gán nhãn có trình độ gán nhãn độc lập cho cùng các ảnh và so sánh mức đồng thuận của họ.",
+      "C. Kiểm tra hướng dẫn gán nhãn xem có mơ hồ hoặc mâu thuẫn hay không.",
+      "D. Cho rằng mọi nhãn đều đúng vì được nhập bởi người gán nhãn đã qua đào tạo.",
+      "E. Đo thông lượng pipeline dữ liệu và coi thông lượng cao là bằng chứng cho thấy nhãn đúng."
+    ],
+    "explaination": {
+      "A. Nhờ chuyên gia y tế có trình độ xem xét một mẫu ảnh đã gán nhãn.": "Đúng! Đánh giá của chuyên gia có thể phát hiện nhãn không chính xác bằng cách so sánh chú thích với kiến thức chuyên môn và tiêu chí gán nhãn phù hợp.",
+      "B. Yêu cầu nhiều người gán nhãn có trình độ gán nhãn độc lập cho cùng các ảnh và so sánh mức đồng thuận của họ.": "Đúng! Gán nhãn nhiều lần có thể làm lộ ra các bất đồng và giúp đánh giá tính nhất quán của chú thích. Các bất đồng có thể cần phân xử hoặc làm rõ hướng dẫn.",
+      "C. Kiểm tra hướng dẫn gán nhãn xem có mơ hồ hoặc mâu thuẫn hay không.": "Đúng! Quy tắc gán nhãn mơ hồ hoặc không nhất quán có thể gây ra lỗi chú thích mang tính hệ thống. Rà soát và cải thiện hướng dẫn giúp giải quyết nguyên nhân gốc.",
+      "D. Cho rằng mọi nhãn đều đúng vì được nhập bởi người gán nhãn đã qua đào tạo.": "Sai! Người gán nhãn đã qua đào tạo vẫn có thể mắc lỗi, hiểu sai hướng dẫn hoặc bất đồng về các trường hợp mơ hồ. Đào tạo không đảm bảo tính đúng đắn.",
+      "E. Đo thông lượng pipeline dữ liệu và coi thông lượng cao là bằng chứng cho thấy nhãn đúng.": "Sai! Thông lượng đo hiệu năng xử lý, không đo độ chính xác ngữ nghĩa của nhãn. Một pipeline có thể xử lý nhanh các nhãn sai."
+    },
+    "src": "2a6d31328cf02954"
+  }
+]

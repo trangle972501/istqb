@@ -12,8 +12,10 @@ Hierarchy produced: Course -> Chapter -> Section -> Unit. A unit is a learning o
 
 Usage:  python3 scripts/build_content.py
 """
+import hashlib
 import json
 import pathlib
+from collections import Counter
 import re
 import sys
 
@@ -27,6 +29,7 @@ COURSE_SOURCES = {
         "vi": ROOT / "AI/ct-genai/vi/ISTQB-CT-GenAI-Syllabus-v1.1-vi-day-du.md",
         "lo_prefix": "GenAI",
         "authored": ROOT / "content/ct-genai/practice-quiz",
+        "mock": ROOT / "content/ct-genai/mock-exam",
     },
     "ct-ai": {
         "en": ROOT / "content/source/ct-ai-v2.0-en.txt",
@@ -34,6 +37,7 @@ COURSE_SOURCES = {
         "lo_prefix": "AI",
         "authored": ROOT / "content/ct-ai/practice-quiz",
         "translation": ROOT / "content/ct-ai/translation",
+        "mock": ROOT / "content/ct-ai/mock-exam",
     },
     "ctfl": {
         "en": ROOT / "content/source/ctfl-v4.0.1-en.txt",
@@ -41,6 +45,7 @@ COURSE_SOURCES = {
         "lo_prefix": "FL",
         "authored": ROOT / "content/ctfl/practice-quiz",
         "translation": ROOT / "content/ctfl/translation",
+        "mock": ROOT / "content/ctfl/mock-exam",
     },
 }
 
@@ -282,6 +287,19 @@ def code_key(c):
     return tuple(map(int, c.split(".")))
 
 
+def lesson_fingerprint(c, los, hos, en_units):
+    """Fingerprint of one unit's English source (title, lesson text, objective, hands-on).
+    A Vietnamese lesson stores it in its "src" field; if the English changes, the
+    translation is out of date."""
+    ho = hos.get(c)
+    lo_text = los.get(c, {}).get("text") or (ho["text"] if ho else "")
+    ho_text = ho["text"] if ho else ""
+    en_u = en_units.get(c, {})
+    blob = json.dumps({"t": en_u.get("title", ""), "m": en_u.get("md", ""), "o": lo_text, "h": ho_text},
+                      ensure_ascii=False, sort_keys=True)
+    return hashlib.sha1(blob.encode("utf-8")).hexdigest()[:16]
+
+
 def load_translation(dirpath):
     """Vietnamese texts: <dir>/chN.json holds {code: {title, objective, md}} and
     <dir>/titles.json holds {"chapters": {num: title}, "sections": {code: title}}."""
@@ -318,6 +336,15 @@ def build_course(meta):
     tr_units, tr_titles = load_translation(src.get("translation"))
 
     unit_codes = sorted(set(los) | set(hos) | set(vi_los), key=code_key)
+    stale_lessons = []
+    for c in unit_codes:
+        t = tr_units.get(c)
+        if t and t.get("src") and t["src"] != lesson_fingerprint(c, los, hos, en_units):
+            stale_lessons.append(c)
+            tr_units[c] = {}  # English source changed after translation: show English
+    if stale_lessons:
+        print(f"[{meta['id']}] warning: {len(stale_lessons)} lesson translation(s) out of date, English shown: "
+              f"{', '.join(stale_lessons[:20])}", file=sys.stderr)
     problems = [f"{c}: no practice/quiz authored" for c in unit_codes if c not in authored]
     if problems:
         print(f"[{meta['id']}] WARNING:\n  " + "\n  ".join(problems), file=sys.stderr)
@@ -366,9 +393,126 @@ def build_course(meta):
     return dict(meta, chapters=chapters)
 
 
+EXAM_SIZE = 40  # questions per mock exam
+
+
+def _norm_opt(text):
+    """Comparable form of an option: no label, no trailing punctuation or brackets."""
+    text = re.sub(r"^[A-Za-z0-9]{1,2}[.)]\s*", "", text.strip())
+    return re.sub(r"[\s\].,;:]+$", "", text).lower()
+
+
+def source_hash(q, expl_en):
+    """Fingerprint of one source question. A Vietnamese translation stores it, so
+    the build can tell when the English source changed after the translation."""
+    blob = json.dumps({"q": q["question"], "o": q["options"], "a": q["answer"], "e": expl_en},
+                      ensure_ascii=False, sort_keys=True)
+    return hashlib.sha1(blob.encode("utf-8")).hexdigest()[:16]
+
+
+def option_label(opt):
+    m = re.match(r"^([A-Za-z0-9]{1,2})[.)]", opt.strip())
+    return m.group(1) if m else ""
+
+
+def match_explanations(options, expl):
+    """Return one explanation per option.
+
+    Source keys are usually the option text, but some are truncated ("...") or
+    differ by a stray bracket. Fall back to those matches, then to source order.
+    """
+    expl = expl or {}
+    out, missed = [], 0
+    for o in options:
+        if o in expl:
+            out.append(expl[o]); continue
+        hit = [k for k in expl if k.endswith("...") and o.startswith(k[:-3].rstrip())]
+        if not hit:
+            hit = [k for k in expl if _norm_opt(k) == _norm_opt(o)]
+        if hit:
+            out.append(expl[hit[0]])
+        else:
+            missed += 1
+            out.append(None)
+    if missed:
+        if len(expl) == len(options):
+            return list(expl.values())  # same count: trust the source order
+        print(f"    warning: {missed} explanation(s) could not be matched to options")
+        return [x or "" for x in out]
+    return out
+
+
+def build_mock_exams(mock_dir):
+    """Split the mock-exam question bank into exams of EXAM_SIZE questions.
+
+    Each question keeps its options in source order; `answers` holds the
+    indexes of the correct options (one or more). Vietnamese text is merged
+    by question id and falls back to English when a translation is missing.
+    """
+    if mock_dir is None or not (mock_dir / "quizz-en.json").exists():
+        return []
+    en_items = json.loads((mock_dir / "quizz-en.json").read_text(encoding="utf-8"))
+    seen = Counter(str(q["id"]) for q in en_items)
+    dups = [k for k, n in seen.items() if n > 1]
+    if dups:
+        print(f"    warning: duplicate question ids {', '.join(dups)} (display numbers still follow order)")
+    vi_dir = mock_dir / "vi"  # Vietnamese part-*.json files
+    vi_map = {}
+    for f in sorted(vi_dir.glob("part-*.json")) if vi_dir.exists() else []:
+        for x in json.loads(f.read_text(encoding="utf-8")):
+            vi_map[str(x["id"])] = x
+
+    questions, missing_vi, stale_vi, bad_vi = [], [], [], []
+    for q in en_items:
+        opts_en = q["options"]
+        answers = [opts_en.index(a) for a in q["answer"]]  # raises if an answer is not an option
+        expl_en = match_explanations(opts_en, q.get("explaination"))
+        qid = str(q["id"])
+        v = vi_map.get(qid)
+        h = source_hash(q, expl_en)
+        expl_map = v.get("explaination", {}) if v else {}  # keyed by the Vietnamese option text
+        usable = bool(v) and len(v.get("options", [])) == len(opts_en) and all(o in expl_map for o in v["options"])
+        if usable and [option_label(o) for o in v["options"]] != [option_label(o) for o in opts_en]:
+            usable = False; bad_vi.append(qid)          # option labels must match the source
+        if usable and v.get("src") and v["src"] != h:
+            usable = False; stale_vi.append(qid)        # source changed after this translation
+        if usable:
+            q_vi, opts_vi = v["question"], v["options"]
+            expl_vi = [expl_map[o] for o in opts_vi]
+        else:
+            missing_vi.append(qid)
+            q_vi, opts_vi, expl_vi = q["question"], opts_en, expl_en
+        questions.append({
+            "id": str(q["id"]),
+            "question": {"vi": q_vi, "en": q["question"]},
+            "options": {"vi": opts_vi, "en": opts_en},
+            "answers": answers,
+            "images": list(q.get("images", [])),
+            "explain": {"vi": expl_vi, "en": expl_en},
+        })
+
+    exams = []
+    for i in range(0, len(questions), EXAM_SIZE):
+        n = i // EXAM_SIZE + 1
+        exams.append({
+            "num": n,
+            "title": {"vi": f"Đề {n}", "en": f"Exam {n}"},
+            "questions": questions[i:i + EXAM_SIZE],
+        })
+    if stale_vi:
+        print(f"    warning: {len(stale_vi)} translation(s) out of date with source, English shown: {', '.join(stale_vi[:20])}")
+    if bad_vi:
+        print(f"    warning: {len(bad_vi)} translation(s) with wrong option labels, English shown: {', '.join(bad_vi[:20])}")
+    print(f"  {mock_dir.parent.name}: {len(exams)} mock exam(s), {len(questions)} questions"
+          + (f"; {len(missing_vi)} question(s) without Vietnamese (English shown)" if missing_vi else ""))
+    return exams
+
+
 def main():
     meta = json.loads(COURSES_JSON.read_text(encoding="utf-8"))
     courses = [build_course(m) for m in meta["courses"]]
+    for c in courses:
+        c["mockExams"] = build_mock_exams((COURSE_SOURCES.get(c["id"]) or {}).get("mock"))
     payload = {"generated_by": "scripts/build_content.py", "courses": courses}
     OUT_JS.parent.mkdir(parents=True, exist_ok=True)
     OUT_JS.write_text(

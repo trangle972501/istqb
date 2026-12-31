@@ -1,0 +1,684 @@
+[
+  {
+    "id": "81",
+    "question": "An thương mại điện tử: mô hình gợi ý bị giảm độ chính xác dự đoán sau khi một luật thuế mới làm thay đổi cách phân loại hành vi mua hàng của khách hàng. Các thuộc tính thống kê của dữ liệu đặc trưng đầu vào của khách hàng vẫn không đổi, nhưng định nghĩa của kết quả đích đã thay đổi. Loại trôi dạt nào đã xảy ra?",
+    "options": [
+      "A. Trôi dạt dữ liệu (Data Drift)",
+      "B. Trôi dạt khái niệm (Concept Drift)",
+      "C. Trôi dạt do quá khớp (Overfitting Drift)",
+      "D. Trôi dạt lược đồ pipeline (Pipeline Schema Drift)"
+    ],
+    "explaination": {
+      "A. Trôi dạt dữ liệu (Data Drift)": "Sai! Trôi dạt dữ liệu là sự thay đổi chính phân bố của dữ liệu đầu vào.",
+      "B. Trôi dạt khái niệm (Concept Drift)": "Đúng! Trôi dạt khái niệm xảy ra khi mối quan hệ thống kê giữa các đặc trưng đầu vào và nhãn đích thay đổi (tức là ý nghĩa hoặc quy tắc ánh xạ cơ bản thay đổi dù đầu vào trông vẫn giống nhau).",
+      "C. Trôi dạt do quá khớp (Overfitting Drift)": "Không phải thuật ngữ tiêu chuẩn trong ngành.",
+      "D. Trôi dạt lược đồ pipeline (Pipeline Schema Drift)": "Sai! Trôi dạt lược đồ liên quan đến sự không khớp về cấu trúc hoặc kiểu dữ liệu trong pipeline dữ liệu."
+    },
+    "src": "831c10e417f2657c"
+  },
+  {
+    "id": "82",
+    "question": "Kết quả kiểm thử nào cho thấy mô hình học máy đang bị THIẾU KHỚP (underfitting)?",
+    "options": [
+      "A. Mô hình đạt 99% độ chính xác trên tập huấn luyện nhưng chỉ 55% trên tập kiểm thử.",
+      "B. Mô hình đạt hiệu năng cao trên cả tập huấn luyện và tập kiểm thử.",
+      "C. Mô hình có hiệu năng chức năng ML luôn kém trên cả tập huấn luyện và tập xác thực.",
+      "D. Mô hình dễ bị tấn công Fast Gradient Sign Method kiểu hộp trắng (white-box)."
+    ],
+    "explaination": {
+      "A. Mô hình đạt 99% độ chính xác trên tập huấn luyện nhưng chỉ 55% trên tập kiểm thử.": "Sai! Mô tả này là quá khớp (overfitting).",
+      "B. Mô hình đạt hiệu năng cao trên cả tập huấn luyện và tập kiểm thử.": "Sai! Đây là mô hình khớp tốt.",
+      "C. Mô hình có hiệu năng chức năng ML luôn kém trên cả tập huấn luyện và tập xác thực.": "Đúng! Thiếu khớp xảy ra khi mô hình quá đơn giản để nắm bắt các quy luật trong dữ liệu, dẫn đến hiệu năng kém trên cả tập huấn luyện lẫn tập xác thực.",
+      "D. Mô hình dễ bị tấn công Fast Gradient Sign Method kiểu hộp trắng (white-box).": "Sai! Dễ bị tấn công đối kháng là đặc tính chung của mạng nơ-ron, không phải dấu hiệu của thiếu khớp."
+    },
+    "src": "757644b0410bac4a"
+  },
+  {
+    "id": "83",
+    "question": "Điểm khác biệt chính giữa A/B Testing và Back-to-Back Testing trong bối cảnh kiểm thử mô hình học máy là gì?",
+    "options": [
+      "A. A/B testing được dùng để phát hiện lỗi chức năng trong kiểm thử đơn vị, còn back-to-back testing đánh giá mức độ hài lòng của khách hàng khi đang vận hành.",
+      "B. A/B testing so sánh hai biến thể chương trình trong môi trường sản xuất thực tế bằng các chỉ số thống kê để đánh giá mức cải thiện hiệu năng, còn back-to-back testing so sánh đầu ra với một pseudo-oracle để phát hiện lỗi.",
+      "C. Back-to-back testing yêu cầu nhãn ground truth cho toàn bộ dữ liệu vận hành, còn A/B testing không cần đầu vào nào.",
+      "D. A/B testing chỉ được thực hiện trên các hệ thống dựa trên luật cố định."
+    ],
+    "explaination": {
+      "A. A/B testing được dùng để phát hiện lỗi chức năng trong kiểm thử đơn vị, còn back-to-back testing đánh giá mức độ hài lòng của khách hàng khi đang vận hành.": "Sai! A/B testing chạy trực tiếp với người dùng thật, không chạy trong kiểm thử đơn vị.",
+      "B. A/B testing so sánh hai biến thể chương trình trong môi trường sản xuất thực tế bằng các chỉ số thống kê để đánh giá mức cải thiện hiệu năng, còn back-to-back testing so sánh đầu ra với một pseudo-oracle để phát hiện lỗi.": "Đúng! A/B testing đo hiệu năng thực tế của người dùng và nghiệp vụ giữa các biến thể, còn back-to-back testing đưa cùng một đầu vào kiểm thử vào hai hệ thống (ví dụ mô hình cũ và mô hình mới) để phát hiện sự khác biệt đầu ra.",
+      "C. Back-to-back testing yêu cầu nhãn ground truth cho toàn bộ dữ liệu vận hành, còn A/B testing không cần đầu vào nào.": "Sai! Back-to-back testing không cần nhãn ground truth; nó so sánh đầu ra giữa hai hệ thống.",
+      "D. A/B testing chỉ được thực hiện trên các hệ thống dựa trên luật cố định.": "Sai! A/B testing áp dụng được cho mọi biến thể hệ thống, kể cả mô hình học máy."
+    },
+    "src": "4f6211f1564cf586"
+  },
+  {
+    "id": "84",
+    "question": "Tình huống: Bạn đang kiểm thử một ứng dụng định tuyến đường đi ngắn nhất dựa trên AI. Bạn có một ca kiểm thử nguồn đã đạt:\n- Đầu vào nguồn (TC1): Tuyến đường từ điểm A đến điểm B trên bản đồ có 100 nút giao.\n- Đầu ra nguồn (Result1): Khoảng cách = 12.5 km, thời gian ước tính = 15 phút.\nBạn định nghĩa một quan hệ biến hình (MR_1): “Nhân tất cả giá trị khoảng cách đường trên bản đồ với một hằng số k (k > 0) thì tổng khoảng cách tuyến đường ước tính cũng phải nhân đúng với hệ số k”.\nBạn tạo ca kiểm thử tiếp theo (TC2) bằng cách nhân tất cả khoảng cách đường trên bản đồ với k = 2.0.\nĐầu ra mong đợi của TC2 là gì, và cần rút ra kết luận gì nếu TC2 cho khoảng cách 30.0 km?",
+    "options": [
+      "A. Khoảng cách mong đợi = 12.5 km; nếu TC2 cho 30.0 km thì ca kiểm thử đạt theo MR bất biến (Invariance MR).",
+      "B. Khoảng cách mong đợi = 25.0 km; nếu TC2 cho 30.0 km thì đã phát hiện lỗi trong logic tính toán tuyến đường (Test Fails).",
+      "C. Khoảng cách mong đợi = 6.25 km; nếu TC2 cho 30.0 km thì đã xảy ra trôi dạt khái niệm (Concept Drift).",
+      "D. Khoảng cách mong đợi = 25.0 km; nếu TC2 cho 30.0 km thì ca kiểm thử đạt vì 30.0 > 12.5."
+    ],
+    "explaination": {
+      "A. Khoảng cách mong đợi = 12.5 km; nếu TC2 cho 30.0 km thì ca kiểm thử đạt theo MR bất biến (Invariance MR).": "Sai! Nhân đôi khoảng cách thì kết quả phải nhân với 2.0 (12.5 × 2.0 = 25.0 km).",
+      "B. Khoảng cách mong đợi = 25.0 km; nếu TC2 cho 30.0 km thì đã phát hiện lỗi trong logic tính toán tuyến đường (Test Fails).": "Đúng! Theo MR_1, khi nhân đầu vào đường đi với 2.0 thì phải mong đợi 25.0 km. Kết quả 30.0 km vi phạm quan hệ biến hình, cho thấy có lỗi.",
+      "C. Khoảng cách mong đợi = 6.25 km; nếu TC2 cho 30.0 km thì đã xảy ra trôi dạt khái niệm (Concept Drift).": "Sai! Khoảng cách mong đợi là 25.0 km, không phải 6.25 km.",
+      "D. Khoảng cách mong đợi = 25.0 km; nếu TC2 cho 30.0 km thì ca kiểm thử đạt vì 30.0 > 12.5.": "Sai! Ca kiểm thử thất bại vì đầu ra không khớp với giá trị đã nhân tỷ lệ mong đợi là 25.0 km."
+    },
+    "src": "93fe612862ce1892"
+  },
+  {
+    "id": "85",
+    "question": "Tình huống: Một nhóm kiểm thử đánh giá mô hình chẩn đoán hình ảnh y tế tự động trên ba tập dữ liệu tách biệt trong quá trình xác thực mô hình và thu được các chỉ số Recall sau:\n- Recall tập huấn luyện: 98.6%\n- Recall tập xác thực: 97.8%\n- Recall tập kiểm thử độc lập (holdout): 62.4%\nKỹ sư kiểm thử nên đánh giá mô hình này như thế nào, và khuyến nghị PHÙ HỢP NHẤT là gì?",
+    "options": [
+      "A. Mô hình bị thiếu khớp (underfitting); khuyến nghị tăng số lớp mạng nơ-ron và số epoch huấn luyện.",
+      "B. Mô hình bị quá khớp (overfitting); khuyến nghị thu thập thêm dữ liệu huấn luyện đa dạng hơn, áp dụng tăng cường dữ liệu (data augmentation) hoặc đơn giản hóa độ phức tạp mô hình trước khi triển khai.",
+      "C. Mô hình khớp đúng (right-fitted); khuyến nghị triển khai ngay lên môi trường sản xuất vì recall trên tập huấn luyện đạt 98.6%.",
+      "D. Mô hình bị trôi dạt dữ liệu (data drift); khuyến nghị chạy kiểm định thống kê Kolmogorov-Smirnov trên các máy chủ sản xuất."
+    ],
+    "explaination": {
+      "A. Mô hình bị thiếu khớp (underfitting); khuyến nghị tăng số lớp mạng nơ-ron và số epoch huấn luyện.": "Sai! Hiệu năng cao trên tập huấn luyện và tập xác thực kết hợp với hiệu năng giảm mạnh trên tập holdout cho thấy quá khớp, không phải thiếu khớp.",
+      "B. Mô hình bị quá khớp (overfitting); khuyến nghị thu thập thêm dữ liệu huấn luyện đa dạng hơn, áp dụng tăng cường dữ liệu (data augmentation) hoặc đơn giản hóa độ phức tạp mô hình trước khi triển khai.": "Đúng! Hiệu năng rất tốt trên tập huấn luyện và tập xác thực nhưng giảm mạnh trên tập kiểm thử độc lập cho thấy quá khớp nghiêm trọng (mô hình ghi nhớ dữ liệu huấn luyện mà không tổng quát hóa được).",
+      "C. Mô hình khớp đúng (right-fitted); khuyến nghị triển khai ngay lên môi trường sản xuất vì recall trên tập huấn luyện đạt 98.6%.": "Sai! Mô hình bị quá khớp, không phải khớp đúng.",
+      "D. Mô hình bị trôi dạt dữ liệu (data drift); khuyến nghị chạy kiểm định thống kê Kolmogorov-Smirnov trên các máy chủ sản xuất.": "Sai! Mô hình bị trôi dạt khái niệm (concept drift), không phải trôi dạt dữ liệu."
+    },
+    "src": "ac2b3d1d421d106a"
+  },
+  {
+    "id": "86",
+    "question": "Tình huống: Một hệ thống học máy lọc các đơn xin vay vốn của khách hàng. Bạn theo dõi hệ thống trong môi trường sản xuất trong 6 tháng và quan sát hai hiện tượng khác nhau:\n- Hiện tượng 1: Do một chiến dịch marketing nhắm vào người trẻ tuổi, độ tuổi trung bình của người nộp đơn giảm từ 45 xuống 22. Logic quyết định nội bộ của mô hình vẫn hợp lệ, nhưng phân bố của các đặc trưng đầu vào thay đổi đáng kể.\n- Hiện tượng 2: Một cuộc suy thoái kinh tế khiến tỷ lệ vỡ nợ ở các nhóm điểm tín dụng trước đây được coi là “ổn định” tăng gấp đôi. Những người có điểm tín dụng 700 từng được duyệt nay thường xuyên vỡ nợ.\nHai hiện tượng này nên được phân loại như thế nào?",
+    "options": [
+      "A. Hiện tượng 1 = Trôi dạt khái niệm (Concept Drift); Hiện tượng 2 = Trôi dạt dữ liệu (Data Drift)",
+      "B. Hiện tượng 1 = Trôi dạt dữ liệu (Data Drift); Hiện tượng 2 = Trôi dạt khái niệm (Concept Drift)",
+      "C. Hiện tượng 1 = Quá khớp (Overfitting); Hiện tượng 2 = Thiếu khớp (Underfitting)",
+      "D. Hiện tượng 1 = Tấn công đối kháng (Adversarial Attack); Hiện tượng 2 = Lệch nhãn (Label Mismatch)"
+    ],
+    "explaination": {
+      "A. Hiện tượng 1 = Trôi dạt khái niệm (Concept Drift); Hiện tượng 2 = Trôi dạt dữ liệu (Data Drift)": "Sai! Cách phân loại này đảo ngược định nghĩa.",
+      "B. Hiện tượng 1 = Trôi dạt dữ liệu (Data Drift); Hiện tượng 2 = Trôi dạt khái niệm (Concept Drift)": "Đúng! Hiện tượng 1 là sự thay đổi phân bố của đặc trưng đầu vào (Data Drift). Hiện tượng 2 là sự thay đổi mối quan hệ giữa đặc trưng và kết quả: cùng một điểm tín dụng nhưng khả năng vỡ nợ lại khác (Concept Drift).",
+      "C. Hiện tượng 1 = Quá khớp (Overfitting); Hiện tượng 2 = Thiếu khớp (Underfitting)": "Sai! Các khái niệm này liên quan đến khả năng tổng quát hóa trong huấn luyện, không phải trôi dạt sau triển khai.",
+      "D. Hiện tượng 1 = Tấn công đối kháng (Adversarial Attack); Hiện tượng 2 = Lệch nhãn (Label Mismatch)": "Sai! Đây không phải là tấn công đối kháng hay lệch nhãn; hai hiện tượng này là trôi dạt sau triển khai."
+    },
+    "src": "ec635a66601b2fd1"
+  },
+  {
+    "id": "87",
+    "question": "Tình huống: Một nhóm kỹ thuật đang chuyển mô hình phát hiện vật thể của xe tự lái từ môi trường phát triển trên đám mây sang System-on-Chip (SoC) của thiết bị biên với lượng tử hóa 4-bit. Nhóm phải xác minh rằng việc chuyển đổi mô hình không gây ra lỗi chức năng tinh vi hay sai khác hành vi nào trên 50,000 khung hình kiểm thử.\nCách tiếp cận kiểm thử nào mang lại giải pháp HIỆU QUẢ NHẤT mà không cần gán nhãn đầu ra mong đợi thủ công cho cả 50,000 khung hình?",
+    "options": [
+      "A. Kiểm thử khám phá thủ công với các phiên ghi chép (session sheets).",
+      "B. Back-to-Back Testing, dùng mô hình gốc trên đám mây làm pseudo-oracle để so sánh với mô hình trên SoC biên.",
+      "C. Phân tích tác động không cân xứng (Disparate Impact Analysis) bằng cách hoán đổi các thuộc tính nhân khẩu học nhạy cảm.",
+      "D. Red teaming với prompt injection nhiều lượt."
+    ],
+    "explaination": {
+      "A. Kiểm thử khám phá thủ công với các phiên ghi chép (session sheets).": "Sai! Kiểm thử thủ công 50,000 khung hình là hoàn toàn không khả thi.",
+      "B. Back-to-Back Testing, dùng mô hình gốc trên đám mây làm pseudo-oracle để so sánh với mô hình trên SoC biên.": "Đúng! Back-to-back testing cho phép mô hình gốc trên đám mây đóng vai trò pseudo-oracle, tự động so sánh đầu ra với mô hình lượng tử hóa trên biên qua toàn bộ 50,000 khung hình mà không cần nhãn ground truth thủ công.",
+      "C. Phân tích tác động không cân xứng (Disparate Impact Analysis) bằng cách hoán đổi các thuộc tính nhân khẩu học nhạy cảm.": "Sai! Phương pháp này xử lý tính công bằng, không xử lý sai khác khi chuyển đổi mô hình.",
+      "D. Red teaming với prompt injection nhiều lượt.": "Sai! Red teaming dùng để kiểm thử tính bền vững trước tấn công đối kháng, không dùng để kiểm tra tương đương chức năng."
+    },
+    "src": "fbc47b47425dfdaa"
+  },
+  {
+    "id": "88",
+    "question": "Cho các kỹ thuật và loại kiểm thử sau:\n1. Kiểm thử hiệu năng chức năng ML (ML functional performance testing)\n2. Kiểm thử thiên lệch (testing for bias)\n3. Kiểm thử đối kháng (adversarial testing)\n4. Kiểm thử trôi dạt (drift testing)\nVà các rủi ro sau:\nA. Mô hình ML có thể hoạt động khác nhau đối với các nhóm nhân khẩu học khác nhau\nB. Những thay đổi nhỏ trong đầu vào của mô hình ML có thể gây ra phản hồi khác biệt và không mong đợi\nC. Dự đoán của mô hình ML có thể không chính xác trong một số trường hợp\nD. Độ chính xác của mô hình ML có thể đã giảm đáng kể kể từ khi được triển khai\nPhương án nào PHÙ HỢP NHẤT khi ghép các kỹ thuật và loại kiểm thử với các rủi ro?",
+    "options": [
+      "a) 1A – 2D – 3C – 4B",
+      "b) 1C – 2A – 3B – 4D",
+      "c) 1B – 2A – 3C – 4D",
+      "d) 1A – 2C – 3D – 4B"
+    ],
+    "explaination": {
+      "a) 1A – 2D – 3C – 4B": "Sai! Các cặp ghép không khớp.",
+      "b) 1C – 2A – 3B – 4D": "Đúng!\n- 1 khớp với C: kiểm thử hiệu năng chức năng đánh giá độ chính xác tổng quát.\n- 2 khớp với A: kiểm thử thiên lệch kiểm tra tính công bằng giữa các nhóm nhân khẩu học.\n- 3 khớp với B: kiểm thử đối kháng kiểm tra độ nhạy trước các thay đổi nhỏ của đầu vào.\n- 4 khớp với D: kiểm thử trôi dạt kiểm tra sự suy giảm độ chính xác sau triển khai.",
+      "c) 1B – 2A – 3C – 4D": "Sai!",
+      "d) 1A – 2C – 3D – 4B": "Sai!"
+    },
+    "src": "64e89bac983525ea"
+  },
+  {
+    "id": "89",
+    "question": "Phát biểu nào về tài liệu hóa mô hình học máy là ĐÚNG?",
+    "options": [
+      "a) Thông tin về tốc độ dự đoán của mô hình là một phần của tài liệu về thành phần AI.",
+      "b) Sự tương tác giữa thành phần AI và thành phần không phải AI nằm trong phạm vi tài liệu mô hình.",
+      "c) Các đặc tính liên quan đến thiên lệch của dữ liệu đầu vào khó đánh giá vì tài liệu mô hình không chứa nguồn dữ liệu huấn luyện.",
+      "d) Các thay đổi do hệ thống học máy tự học thực hiện đã được tài liệu hóa đầy đủ tại thời điểm cập nhật, nên tài liệu luôn cập nhật."
+    ],
+    "explaination": {
+      "a) Thông tin về tốc độ dự đoán của mô hình là một phần của tài liệu về thành phần AI.": "Đúng! Tài liệu mô hình AI chuẩn (chẳng hạn Model Cards) bao gồm các đặc tính vận hành như tốc độ suy luận và yêu cầu tài nguyên.",
+      "b) Sự tương tác giữa thành phần AI và thành phần không phải AI nằm trong phạm vi tài liệu mô hình.": "Sai! Tài liệu kiến trúc hệ thống bao quát việc tích hợp các thành phần, còn tài liệu mô hình chỉ tập trung vào chính mô hình.",
+      "c) Các đặc tính liên quan đến thiên lệch của dữ liệu đầu vào khó đánh giá vì tài liệu mô hình không chứa nguồn dữ liệu huấn luyện.": "Sai! Datasheets for Datasets mô tả chi tiết nguồn gốc và xuất xứ của dữ liệu huấn luyện.",
+      "d) Các thay đổi do hệ thống học máy tự học thực hiện đã được tài liệu hóa đầy đủ tại thời điểm cập nhật, nên tài liệu luôn cập nhật.": "Sai! Các cập nhật tự học thường diễn ra động mà không có thao tác cập nhật tài liệu thủ công."
+    },
+    "src": "d6a31b92088973d6"
+  },
+  {
+    "id": "90",
+    "question": "Sau khi phát hành, một mô hình học máy đưa ra dự đoán đúng ít lần hơn mong đợi. Các kiểm thử bổ sung đã được tiến hành và đo được độ chính xác 83%. Trước đó, mô hình đạt độ chính xác 83% ± 4% với mức tin cậy 94%.\nTình trạng hiện tại nhiều khả năng được biểu diễn bởi phương án nào NHẤT?",
+    "options": [
+      "a) độ chính xác 83% ± 2% với mức tin cậy 94%",
+      "b) độ chính xác 83% ± 4% với mức tin cậy 92%",
+      "c) độ chính xác 83% ± 6% với mức tin cậy 94%",
+      "d) độ chính xác 85% ± 4% với mức tin cậy 94%"
+    ],
+    "explaination": {
+      "a) độ chính xác 83% ± 2% với mức tin cậy 94%": "Đúng! Nếu các kiểm thử bổ sung và mẫu lớn hơn được tiến hành để xác nhận độ chính xác 83%, biên sai số (khoảng tin cậy) thu hẹp (ví dụ từ ±4% xuống ±2%) trong khi mức tin cậy 94% được giữ nguyên.",
+      "b) độ chính xác 83% ± 4% với mức tin cậy 92%": "Sai!",
+      "c) độ chính xác 83% ± 6% với mức tin cậy 94%": "Sai! Biên sai số rộng hơn đồng nghĩa với ít kiểm thử hơn hoặc độ bất định cao hơn, trong khi kiểm thử bổ sung làm giảm độ bất định.",
+      "d) độ chính xác 85% ± 4% với mức tin cậy 94%": "Sai!"
+    },
+    "src": "5dd489d5449a77ea"
+  },
+  {
+    "id": "91",
+    "question": "Phát biểu nào TÓM TẮT ĐÚNG NHẤT về kiểm thử đối kháng (adversarial testing) đối với hệ thống học máy?",
+    "options": [
+      "a) Đây là một dạng kiểm thử hộp đen, bỏ qua kiến thức về cấu trúc bên trong của hệ thống học máy để tạo ví dụ đối kháng.",
+      "b) Tập trung vào việc tạo ví dụ đối kháng thủ công, không tự động hóa, để kiểm tra lỗ hổng của hệ thống học máy.",
+      "c) Xác định các lỗ hổng của mô hình thông qua ví dụ đối kháng (ví dụ đối kháng là các đầu vào bị nhiễu rất nhỏ khiến mô hình phân loại sai).",
+      "d) Xác minh chức năng của hệ thống học máy bằng cách dùng các kiểm thử đã từng chạy đúng để tránh lỗi mô hình trong quá trình đánh giá và tinh chỉnh."
+    ],
+    "explaination": {
+      "a) Đây là một dạng kiểm thử hộp đen, bỏ qua kiến thức về cấu trúc bên trong của hệ thống học máy để tạo ví dụ đối kháng.": "Sai! Kiểm thử đối kháng có thể là hộp trắng (sử dụng gradient nội bộ) hoặc hộp đen.",
+      "b) Tập trung vào việc tạo ví dụ đối kháng thủ công, không tự động hóa, để kiểm tra lỗ hổng của hệ thống học máy.": "Sai! Việc tạo ví dụ đối kháng thường được tự động hóa.",
+      "c) Xác định các lỗ hổng của mô hình thông qua ví dụ đối kháng (ví dụ đối kháng là các đầu vào bị nhiễu rất nhỏ khiến mô hình phân loại sai).": "Đúng! Kiểm thử đối kháng nhằm phát hiện độ mong manh của mô hình bằng cách đưa vào các thay đổi nhỏ, thường khó nhận thấy, trên đầu vào khiến mô hình dự đoán sai.",
+      "d) Xác minh chức năng của hệ thống học máy bằng cách dùng các kiểm thử đã từng chạy đúng để tránh lỗi mô hình trong quá trình đánh giá và tinh chỉnh.": "Sai!"
+    },
+    "src": "fbba5acc17f3a11d"
+  },
+  {
+    "id": "92",
+    "question": "Một hệ thống tìm kiếm điện thoại di động bằng AI đưa ra danh sách các điện thoại mà nó cho là phù hợp nhất với người dùng, dựa trên kiến thức về lịch sử sử dụng điện thoại trước đây và các tùy chọn người dùng đã chỉ định.\nKiểm thử biến hình (metamorphic testing) đang được sử dụng với ca kiểm thử nguồn sau:\nĐầu vào:\n- Khoảng giá đã chọn: $200-$300\n- Camera 3D: Không quan tâm\n- Kích thước màn hình: từ trung bình đến lớn\n- Hệ điều hành: Android hoặc iOS\n- Thời lượng pin: Không quan tâm\nĐầu ra - các điện thoại được đề xuất:\n  - SnapHappy_X1\n  - SnapHappy_M2\n  - SnapHappy_M3\n  - ClickNow_1000x\n  - ClickNow_1000xs\nVà dữ liệu kiểm thử sau cho hai ca kiểm thử tiếp theo tương ứng:\n- Đầu vào 1\n  - Khoảng giá đã chọn: $200-$300\n  - Camera 3D: có\n  - Kích thước màn hình: từ trung bình đến lớn\n  - Hệ điều hành: Android hoặc iOS\n  - Thời lượng pin: Không quan tâm\n- Đầu vào 2\n  - Khoảng giá đã chọn: $200-$300\n  - Camera 3D: không\n  - Kích thước màn hình: từ trung bình đến lớn\n  - Hệ điều hành: Android hoặc iOS\n  - Thời lượng pin: Không quan tâm\nPhương án nào NHIỀU KHẢ NĂNG là danh sách điện thoại được đề xuất hợp lệ cho các ca kiểm thử tiếp theo?",
+    "options": [
+      "a) T1: SnapHappy_X1, SnapHappy_M2 -- T2: ClickNow_1000x, ClickNow_1000xs",
+      "b) T1: SnapHappy_M2, SnapHappy_M3, ClickNow_1000xs -- T2: SnapHappy_X1, ClickNow_1000x",
+      "c) T1: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs -- T2: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs",
+      "d) T1: SnapHappy_M2, SnapHappy_M3, ClickNow_1000xs -- T2: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs"
+    ],
+    "explaination": {
+      "a) T1: SnapHappy_X1, SnapHappy_M2 -- T2: ClickNow_1000x, ClickNow_1000xs": "Sai!",
+      "b) T1: SnapHappy_M2, SnapHappy_M3, ClickNow_1000xs -- T2: SnapHappy_X1, ClickNow_1000x": "Đúng! Thêm ràng buộc cụ thể (“Camera 3D: có”) nên thu hẹp danh sách 5 điện thoại ban đầu thành một tập con (T1). Chỉ định “Camera 3D: không” hoặc nới lỏng ràng buộc sẽ cho ra tập rộng hơn hoặc giữ nguyên tập ban đầu (T2). Vì vậy T1 là tập con của các đề xuất gốc, còn T2 chứa phần còn lại hoặc toàn bộ tập.",
+      "c) T1: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs -- T2: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs": "Sai!",
+      "d) T1: SnapHappy_M2, SnapHappy_M3, ClickNow_1000xs -- T2: SnapHappy_X1, SnapHappy_M2, SnapHappy_M3, ClickNow_1000x, ClickNow_1000xs": "Sai!"
+    },
+    "src": "850f94d3fcaa0dd1"
+  },
+  {
+    "id": "93",
+    "question": "Một tổ chức sử dụng mô hình học máy để dự đoán tỷ lệ khách hàng rời bỏ (churn) nhưng không có cơ chế thu thập phản hồi trực tiếp từ người dùng hay theo dõi thời điểm khách hàng rời đi. Họ muốn kiểm tra trôi dạt bằng cách phân tích dữ liệu đưa vào mô hình đang chạy trực tiếp.\nLoại kiểm thử nào PHÙ HỢP NHẤT trong tình huống này, và vì sao?",
+    "options": [
+      "a) Kiểm thử trôi dạt động (dynamic drift testing), vì có thể suy ra ground truth hiện tại bằng cách phân tích thuộc tính thống kê của dữ liệu đầu vào.",
+      "b) Kiểm thử trôi dạt tĩnh (static drift testing), vì phát hiện trôi dạt bằng cách nhận diện thay đổi trong phân bố dữ liệu mà không cần ground truth.",
+      "c) Kiểm thử trôi dạt động (dynamic drift testing), vì so sánh dự đoán của mô hình với kết quả thực tế là cách trực tiếp nhất để đo suy giảm hiệu năng.",
+      "d) Kiểm thử trôi dạt tĩnh (static drift testing), vì so sánh các chỉ số hiệu năng trực tiếp của mô hình với ngưỡng chấp nhận đã định trước."
+    ],
+    "explaination": {
+      "a) Kiểm thử trôi dạt động (dynamic drift testing), vì có thể suy ra ground truth hiện tại bằng cách phân tích thuộc tính thống kê của dữ liệu đầu vào.": "Sai!",
+      "b) Kiểm thử trôi dạt tĩnh (static drift testing), vì phát hiện trôi dạt bằng cách nhận diện thay đổi trong phân bố dữ liệu mà không cần ground truth.": "Đúng! Vì không có ground truth (kết quả rời bỏ thực tế của khách hàng), kiểm thử trôi dạt tĩnh so sánh phân bố đặc trưng đầu vào với dữ liệu nền lúc huấn luyện (ví dụ bằng kiểm định Kolmogorov-Smirnov) mà không cần nhãn.",
+      "c) Kiểm thử trôi dạt động (dynamic drift testing), vì so sánh dự đoán của mô hình với kết quả thực tế là cách trực tiếp nhất để đo suy giảm hiệu năng.": "Sai! Kiểm thử trôi dạt động cần nhãn ground truth thực tế, mà trong tình huống này không có.",
+      "d) Kiểm thử trôi dạt tĩnh (static drift testing), vì so sánh các chỉ số hiệu năng trực tiếp của mô hình với ngưỡng chấp nhận đã định trước.": "Sai!"
+    },
+    "src": "e886bf0daa94f68c"
+  },
+  {
+    "id": "94",
+    "question": "Khi kiểm thử một mô hình học máy đã huấn luyện, nhóm phát triển nhận thấy mô hình có độ chính xác rất cao khi đánh giá bằng dữ liệu xác thực nhưng hoạt động kém với dữ liệu kiểm thử độc lập.\nNguyên nhân NHIỀU KHẢ NĂNG NHẤT của tình huống này là gì?",
+    "options": [
+      "a) Thiếu khớp (underfitting)",
+      "b) Trôi dạt khái niệm (concept drift)",
+      "c) Quá khớp (overfitting)",
+      "d) Tiêu chí chấp nhận quá thấp"
+    ],
+    "explaination": {
+      "a) Thiếu khớp (underfitting)": "Sai! Thiếu khớp cho hiệu năng kém trên mọi tập dữ liệu.",
+      "b) Trôi dạt khái niệm (concept drift)": "Sai! Trôi dạt khái niệm xảy ra sau triển khai do mối quan hệ thay đổi theo thời gian.",
+      "c) Quá khớp (overfitting)": "Đúng! Quá khớp xảy ra khi mô hình học dữ liệu huấn luyện và xác thực quá sát (kể cả nhiễu), dẫn đến tổng quát hóa kém trên dữ liệu kiểm thử độc lập chưa từng thấy.",
+      "d) Tiêu chí chấp nhận quá thấp": "Sai!"
+    },
+    "src": "74edc31e91862b6c"
+  },
+  {
+    "id": "95",
+    "question": "Phát biểu nào MÔ TẢ ĐÚNG NHẤT cách A/B testing được sử dụng trong hệ thống học máy (MLS)?",
+    "options": [
+      "a) A/B testing chủ yếu được dùng để tạo các ca kiểm thử đa dạng bao phủ mọi đầu vào có thể có của MLS.",
+      "b) A/B testing được dùng để xác minh rằng tất cả các thành phần trong MLS tương tác đúng với nhau.",
+      "c) A/B testing xác định xem phiên bản cập nhật của MLS có hoạt động tốt hơn phiên bản trước hay không.",
+      "d) A/B testing tập trung phân tích cấu trúc thuật toán bên trong của MLS để tìm lỗi tiềm ẩn."
+    ],
+    "explaination": {
+      "a) A/B testing chủ yếu được dùng để tạo các ca kiểm thử đa dạng bao phủ mọi đầu vào có thể có của MLS.": "Sai!",
+      "b) A/B testing được dùng để xác minh rằng tất cả các thành phần trong MLS tương tác đúng với nhau.": "Sai!",
+      "c) A/B testing xác định xem phiên bản cập nhật của MLS có hoạt động tốt hơn phiên bản trước hay không.": "Đúng! A/B testing triển khai hai phiên bản (A và B) cho người dùng thật cùng lúc để so sánh các chỉ số hiệu năng thực tế và xác định mô hình mới có vượt trội hơn mô hình cũ hay không.",
+      "d) A/B testing tập trung phân tích cấu trúc thuật toán bên trong của MLS để tìm lỗi tiềm ẩn.": "Sai!"
+    },
+    "src": "6ff0c1618ee7e4b8"
+  },
+  {
+    "id": "96",
+    "question": "Mô tả nào về việc tạo pseudo-oracle để hỗ trợ back-to-back testing của mô hình học máy là ĐÚNG NHẤT?",
+    "options": [
+      "a) Bằng cách thay đổi các siêu tham số (hyperparameter) dùng để huấn luyện mô hình học máy đang được kiểm thử.",
+      "b) Bằng cách tinh chỉnh (fine-tuning) mô hình học máy đang được kiểm thử.",
+      "c) Bằng cách bổ sung cho mô hình học máy đang được kiểm thử bằng sinh tăng cường truy xuất (RAG).",
+      "d) Bằng cách dùng một framework phát triển học máy khác với framework của mô hình đang được kiểm thử."
+    ],
+    "explaination": {
+      "a) Bằng cách thay đổi các siêu tham số (hyperparameter) dùng để huấn luyện mô hình học máy đang được kiểm thử.": "Sai!",
+      "b) Bằng cách tinh chỉnh (fine-tuning) mô hình học máy đang được kiểm thử.": "Sai!",
+      "c) Bằng cách bổ sung cho mô hình học máy đang được kiểm thử bằng sinh tăng cường truy xuất (RAG).": "Sai!",
+      "d) Bằng cách dùng một framework phát triển học máy khác với framework của mô hình đang được kiểm thử.": "Đúng! Pseudo-oracle trong back-to-back testing có thể được cài đặt bằng một cách triển khai độc lập khác, chẳng hạn huấn luyện mô hình trên framework khác hoặc dùng mô hình baseline đơn giản hơn, để đối chiếu đầu ra và phát hiện lỗi cài đặt."
+    },
+    "src": "7be90a69b800ab82"
+  },
+  {
+    "id": "97",
+    "question": "Phát biểu nào MÔ TẢ ĐÚNG NHẤT trọng tâm chính của Kiểm thử Phát triển Học máy (Machine Learning Development Testing) so với Kiểm thử Mô hình (Model Testing)?",
+    "options": [
+      "A. Kiểm thử phát triển học máy tập trung đánh giá các trọng số toán học nội bộ và ranh giới quyết định của một mạng nơ-ron đã huấn luyện.",
+      "B. Kiểm thử phát triển học máy tập trung xử lý các rủi ro do công cụ phát triển, lựa chọn cấu hình, API của framework và cơ chế triển khai gây ra.",
+      "C. Kiểm thử phát triển học máy chỉ tập trung tạo các prompt tấn công đối kháng cho mô hình AI tạo sinh.",
+      "D. Kiểm thử phát triển học máy thay thế nhu cầu kiểm thử tính đại diện của dữ liệu trong pipeline dữ liệu."
+    ],
+    "explaination": {
+      "A. Kiểm thử phát triển học máy tập trung đánh giá các trọng số toán học nội bộ và ranh giới quyết định của một mạng nơ-ron đã huấn luyện.": "Sai! Đánh giá chất lượng hoặc trọng số mô hình thuộc về Kiểm thử Mô hình.",
+      "B. Kiểm thử phát triển học máy tập trung xử lý các rủi ro do công cụ phát triển, lựa chọn cấu hình, API của framework và cơ chế triển khai gây ra.": "Đúng! Kiểm thử Phát triển Học máy nhắm đến các rủi ro liên quan đến môi trường phát triển phần mềm, pipeline, framework (ví dụ API của PyTorch/TensorFlow), chuỗi công cụ và môi trường triển khai.",
+      "C. Kiểm thử phát triển học máy chỉ tập trung tạo các prompt tấn công đối kháng cho mô hình AI tạo sinh.": "Sai! Kiểm thử đối kháng là một kỹ thuật bảo mật và độ bền vững cụ thể, không phải phạm vi cốt lõi của kiểm thử phát triển.",
+      "D. Kiểm thử phát triển học máy thay thế nhu cầu kiểm thử tính đại diện của dữ liệu trong pipeline dữ liệu.": "Sai! Kiểm thử phát triển bổ sung cho kiểm thử pipeline dữ liệu chứ không thay thế nó."
+    },
+    "src": "c90ef8128508d5f9"
+  },
+  {
+    "id": "98",
+    "question": "Một nhóm kỹ thuật lo ngại rằng rò rỉ dữ liệu (data leakage) có thể xảy ra do việc chia tập huấn luyện, xác thực và kiểm thử giữ lại (holdout) không đúng cách. Hoạt động giảm thiểu rủi ro nào nên được thực hiện?",
+    "options": [
+      "A. Kiểm thử chuyển đổi mô hình (Model conversion testing)",
+      "B. Rà soát phân bổ dữ liệu (Data allocation review)",
+      "C. Kiểm thử fuzz (Fuzz testing)",
+      "D. Kiểm thử khả năng cài đặt (Installability testing)"
+    ],
+    "explaination": {
+      "A. Kiểm thử chuyển đổi mô hình (Model conversion testing)": "Sai! Kiểm thử chuyển đổi mô hình đánh giá việc lượng tử hóa và chuyển đổi framework (ví dụ từ PyTorch sang ONNX).",
+      "B. Rà soát phân bổ dữ liệu (Data allocation review)": "Đúng! Rà soát phân bổ dữ liệu kiểm tra cách dữ liệu được chia cho tập huấn luyện, xác thực và kiểm thử để ngăn rò rỉ dữ liệu (chồng lấn hoặc phân tầng không đúng).",
+      "C. Kiểm thử fuzz (Fuzz testing)": "Sai! Kiểm thử fuzz đưa dữ liệu không hợp lệ hoặc ngẫu nhiên vào để kiểm tra lỗi crash.",
+      "D. Kiểm thử khả năng cài đặt (Installability testing)": "Sai! Kiểm thử khả năng cài đặt xác minh các script cài đặt và triển khai."
+    },
+    "src": "967ed36b140d9ee8"
+  },
+  {
+    "id": "99",
+    "question": "KHI NÀO kiểm thử rollback BẮT BUỘC phải được thực hiện trong vòng đời triển khai của hệ thống học máy?",
+    "options": [
+      "A. Chỉ sau khi một sự cố nghiêm trọng đã xảy ra trong môi trường sản xuất.",
+      "B. Trước khi triển khai thực tế, để xác minh khả năng hệ thống quay lại trạng thái vận hành ổn định nếu việc triển khai thất bại.",
+      "C. Trong giai đoạn chuẩn bị dữ liệu ban đầu, trước khi phân tích dữ liệu khám phá.",
+      "D. Liên tục trong các cuộc tấn công đối kháng hộp trắng."
+    ],
+    "explaination": {
+      "A. Chỉ sau khi một sự cố nghiêm trọng đã xảy ra trong môi trường sản xuất.": "Sai! Chờ sự cố thực tế trên môi trường sản xuất sẽ làm mất mục đích chủ động của kiểm thử.",
+      "B. Trước khi triển khai thực tế, để xác minh khả năng hệ thống quay lại trạng thái vận hành ổn định nếu việc triển khai thất bại.": "Đúng! Kiểm thử rollback phải được tiến hành trước khi phát hành để đảm bảo hạ tầng có thể tự động và an toàn quay lại mô hình cơ sở trước đó nếu có lỗi sau triển khai.",
+      "C. Trong giai đoạn chuẩn bị dữ liệu ban đầu, trước khi phân tích dữ liệu khám phá.": "Sai!",
+      "D. Liên tục trong các cuộc tấn công đối kháng hộp trắng.": "Sai!"
+    },
+    "src": "1518ae8f1cb0a9c9"
+  },
+  {
+    "id": "100",
+    "question": "Một nhóm phát triển AI chuyển đổi mô hình PyTorch sang định dạng ONNX để triển khai trên thiết bị di động. Loại kiểm thử nào kiểm tra rõ ràng rằng độ chính xác dự đoán và tốc độ suy luận được duy trì sau khi chuyển đổi định dạng?",
+    "options": [
+      "A. Kiểm thử chuyển đổi mô hình (Model Conversion Testing)",
+      "B. Rà soát tài liệu framework (Framework Documentation Review)",
+      "C. A/B Testing",
+      "D. Kiểm thử mức đồng thuận giữa người gán nhãn (Inter-Annotator Agreement Testing)"
+    ],
+    "explaination": {
+      "A. Kiểm thử chuyển đổi mô hình (Model Conversion Testing)": "Đúng! Kiểm thử chuyển đổi mô hình đánh giá rõ ràng việc tối ưu hóa, lượng tử hóa hoặc chuyển đổi mô hình từ định dạng hoặc framework này sang khác (ví dụ PyTorch sang ONNX, TensorRT) có gây ra sai lệch số học hoặc suy giảm hiệu năng hay không.",
+      "B. Rà soát tài liệu framework (Framework Documentation Review)": "Sai!",
+      "C. A/B Testing": "Sai!",
+      "D. Kiểm thử mức đồng thuận giữa người gán nhãn (Inter-Annotator Agreement Testing)": "Sai!"
+    },
+    "src": "bed820eb4f6feaa9"
+  },
+  {
+    "id": "101",
+    "question": "Một trưởng nhóm QA nhận thấy lập trình viên thường dùng sai các phương thức API phức tạp của PyTorch, gây ra lỗi runtime ẩn trong pipeline mô hình. Hoạt động kiểm thử nào trực tiếp giảm thiểu rủi ro phát triển cụ thể này?",
+    "options": [
+      "A. Kiểm thử shadow (Shadow Testing)",
+      "B. Kiểm thử API (API Testing)",
+      "C. Kiểm thử phân phối Kolmogorov-Smirnov (Kolmogorov-Smirnov Distribution Testing)",
+      "D. Kiểm thử bất biến biến hình (Metamorphic Invariance Testing)"
+    ],
+    "explaination": {
+      "A. Kiểm thử shadow (Shadow Testing)": "Sai!",
+      "B. Kiểm thử API (API Testing)": "Đúng! Kiểm thử API trong phát triển học máy tập trung xác minh rằng các hàm và giao diện của thư viện hoặc framework học máy (như PyTorch hoặc TensorFlow) được gọi đúng theo đặc tả, xử lý các trường hợp biên mà không gây lỗi runtime.",
+      "C. Kiểm thử phân phối Kolmogorov-Smirnov (Kolmogorov-Smirnov Distribution Testing)": "Sai!",
+      "D. Kiểm thử bất biến biến hình (Metamorphic Invariance Testing)": "Sai!"
+    },
+    "src": "6b731b81fc8d8f9b"
+  },
+  {
+    "id": "102",
+    "question": "Tình huống: Một tổ chức tài chính muốn đánh giá một mô hình phát hiện gian lận mới được huấn luyện trên dữ liệu vận hành trực tiếp. Tuy nhiên, quy định tuân thủ nghiêm cấm đưa dự đoán của mô hình chưa được kiểm chứng đến khách hàng thực cho đến khi hiệu năng được chứng minh.\nChiến lược kiểm thử triển khai nào PHÙ HỢP NHẤT cho tình huống này?",
+    "options": [
+      "A. Kiểm thử Canary, vì chỉ 5% người dùng nhận phản hồi từ mô hình mới.",
+      "B. Kiểm thử Shadow, vì mô hình mới chạy song song với lưu lượng thực mà không trả kết quả dự đoán cho người dùng.",
+      "C. Kiểm thử khả năng cài đặt, vì nó xác thực các script cài đặt GPU.",
+      "D. A/B Testing, vì lưu lượng thực được chia ngẫu nhiên 50/50 để đo các chỉ số chuyển đổi."
+    ],
+    "explaination": {
+      "A. Kiểm thử Canary, vì chỉ 5% người dùng nhận phản hồi từ mô hình mới.": "Sai! Canary testing vẫn đưa kết quả của mô hình mới đến một nhóm người dùng thực.",
+      "B. Kiểm thử Shadow, vì mô hình mới chạy song song với lưu lượng thực mà không trả kết quả dự đoán cho người dùng.": "Đúng! Triển khai shadow đưa các yêu cầu thực theo thời gian thực vào mô hình mới song song với mô hình hiện tại mà không gửi phản hồi của nó cho người dùng, cho phép kiểm chứng hiệu năng trong điều kiện thực tế mà không rủi ro về quy định.",
+      "C. Kiểm thử khả năng cài đặt, vì nó xác thực các script cài đặt GPU.": "Sai!",
+      "D. A/B Testing, vì lưu lượng thực được chia ngẫu nhiên 50/50 để đo các chỉ số chuyển đổi.": "Sai! A/B testing trả kết quả cho người dùng thực."
+    },
+    "src": "d241b644d44bf97a"
+  },
+  {
+    "id": "103",
+    "question": "Tình huống: Một công ty thương mại điện tử muốn phát hành một công cụ gợi ý sản phẩm được cập nhật. Nhóm muốn một tỷ lệ nhỏ người mua trực tuyến thật (ví dụ 3%) tương tác tích cực với mô hình mới để theo dõi tỷ lệ chuyển đổi mua hàng và độ trễ hệ thống theo thời gian thực trước khi triển khai đầy đủ.\nCách tiếp cận kiểm thử triển khai nào đáp ứng mục tiêu này?",
+    "options": [
+      "A. Kiểm thử shadow (Shadow Testing)",
+      "B. Kiểm thử canary (Canary Testing)",
+      "C. Kiểm thử rollback (Rollback Testing)",
+      "D. Rà soát mức phù hợp của framework (Framework Suitability Review)"
+    ],
+    "explaination": {
+      "A. Kiểm thử shadow (Shadow Testing)": "Sai! Shadow testing không trả kết quả cho người dùng thực, nên không đo được tỷ lệ chuyển đổi mua hàng thực tế.",
+      "B. Kiểm thử canary (Canary Testing)": "Đúng! Canary testing định tuyến một phần nhỏ (ví dụ 3%) lưu lượng sản xuất thực đến biến thể mô hình mới, trong khi phần lớn vẫn dùng mô hình cơ sở, cho phép đo tương tác thực của người dùng.",
+      "C. Kiểm thử rollback (Rollback Testing)": "Sai!",
+      "D. Rà soát mức phù hợp của framework (Framework Suitability Review)": "Sai!"
+    },
+    "src": "2b5545e5d8d76ab1"
+  },
+  {
+    "id": "104",
+    "question": "Tình huống: Một mô hình thị giác máy tính được huấn luyện trên GPU đám mây và được lượng tử hóa từ số thực dấu phẩy động 32-bit xuống số nguyên 4-bit để triển khai trên camera IoT tiêu thụ điện năng thấp. Trong quá trình kiểm thử thực địa, hệ thống camera gặp lỗi tràn bộ nhớ bất ngờ và tốc độ khung hình giảm trên các model phần cứng camera khác nhau.\nChọn HAI loại kiểm thử có khả năng đã bị bỏ sót hoặc thực hiện chưa đầy đủ trong giai đoạn chuẩn bị triển khai?\n1. Kiểm thử chuyển đổi mô hình (Model Conversion Testing)\n2. Kiểm thử đa thiết bị (Cross-Device Testing)\n3. Kiểm thử tính đúng đắn của nhãn (Label Correctness Testing)\n4. Kiểm thử biến hình (Metamorphic Testing)",
+    "options": [
+      "A. 1 và 2",
+      "B. 2 và 3",
+      "C. 1 và 4",
+      "D. 3 và 4"
+    ],
+    "explaination": {
+      "A. 1 và 2": "Đúng! Kiểm thử chuyển đổi mô hình xác minh tác động của lượng tử hóa, mức sử dụng bộ nhớ và hiệu năng sau khi chuyển đổi hoặc nén mô hình. Kiểm thử đa thiết bị đánh giá hiệu năng trên các phần cứng vật lý mục tiêu khác nhau.",
+      "B. 2 và 3": "Sai!",
+      "C. 1 và 4": "Sai!",
+      "D. 3 và 4": "Sai!"
+    },
+    "src": "b2450af7a6f86e96"
+  },
+  {
+    "id": "105",
+    "question": "Tình huống: Một nhóm khoa học dữ liệu chạy một lượt huấn luyện duy nhất của mô hình học sâu và thu được độ chính xác 91.2%. Họ ngay lập tức khẳng định mô hình đạt tiêu chí chấp nhận. Tuy nhiên, khi nhóm QA huấn luyện lại mô hình với một random seed khác, độ chính xác giảm xuống 82.5%.\nRủi ro nào đã xảy ra, và theo các nguyên tắc kiểm thử phát triển của ISTQB CT-AI, cần xử lý có hệ thống bằng cách nào?",
+    "options": [
+      "A. Rủi ro: Trôi dạt dữ liệu không chấp nhận được; Cách xử lý: chạy kiểm định Chi-squared trên dữ liệu đầu vào thô.",
+      "B. Rủi ro: Diễn giải sai kết quả kiểm thử do tính ngẫu nhiên (stochastic) của quá trình học; Cách xử lý: thực hiện đánh giá thống kê nhiều lần chạy (ví dụ k-fold cross-validation hoặc bootstrap resampling) trong kiểm thử hiệu năng chức năng ML.",
+      "C. Rủi ro: Lựa chọn API chưa tối ưu; Cách xử lý: viết lại các endpoint API của PyTorch.",
+      "D. Rủi ro: Khả năng cài đặt bị lỗi; Cách xử lý: cập nhật driver GPU."
+    ],
+    "explaination": {
+      "A. Rủi ro: Trôi dạt dữ liệu không chấp nhận được; Cách xử lý: chạy kiểm định Chi-squared trên dữ liệu đầu vào thô.": "Sai!",
+      "B. Rủi ro: Diễn giải sai kết quả kiểm thử do tính ngẫu nhiên (stochastic) của quá trình học; Cách xử lý: thực hiện đánh giá thống kê nhiều lần chạy (ví dụ k-fold cross-validation hoặc bootstrap resampling) trong kiểm thử hiệu năng chức năng ML.": "Đúng! Huấn luyện ML vốn mang tính ngẫu nhiên (stochastic). Đánh giá chỉ một lần chạy huấn luyện dẫn đến kết quả gây hiểu lầm; cần huấn luyện nhiều lần, cross-validation hoặc lấy trung bình theo nhiều seed để định lượng độ biến thiên.",
+      "C. Rủi ro: Lựa chọn API chưa tối ưu; Cách xử lý: viết lại các endpoint API của PyTorch.": "Sai!",
+      "D. Rủi ro: Khả năng cài đặt bị lỗi; Cách xử lý: cập nhật driver GPU.": "Sai!"
+    },
+    "src": "3525eeaef4524db7"
+  },
+  {
+    "id": "106",
+    "question": "Tình huống: Bạn đang thiết lập pipeline CI/CD để triển khai một dịch vụ dịch thuật dựa trên ML. Bạn cần đảm bảo rằng nếu một lần triển khai mô hình mới gây crash ngay lập tức hoặc tỷ lệ lỗi cao trên máy chủ, pipeline triển khai sẽ tự động quay lại mô hình ổn định trước đó trong vòng 10 giây.\nQuy trình kiểm thử nào BẮT BUỘC phải được tự động hóa và xác thực trong pipeline CI/CD để đảm bảo lưới an toàn này?",
+    "options": [
+      "A. Kiểm thử rollback (Rollback Testing)",
+      "B. Phân tích tác động không cân xứng (Disparate Impact Analysis)",
+      "C. Kiểm thử mức đồng thuận giữa người gán nhãn (Inter-Annotator Agreement Testing)",
+      "D. Kiểm thử khám phá prompt (Exploratory Prompt Testing)"
+    ],
+    "explaination": {
+      "A. Kiểm thử rollback (Rollback Testing)": "Đúng! Kiểm thử rollback xác minh rõ ràng rằng cơ chế triển khai có thể phát hiện lỗi và nhanh chóng quay lại phiên bản mô hình đang hoạt động trước đó mà không gián đoạn dịch vụ.",
+      "B. Phân tích tác động không cân xứng (Disparate Impact Analysis)": "Sai!",
+      "C. Kiểm thử mức đồng thuận giữa người gán nhãn (Inter-Annotator Agreement Testing)": "Sai!",
+      "D. Kiểm thử khám phá prompt (Exploratory Prompt Testing)": "Sai!"
+    },
+    "src": "65c309010dbc8340"
+  },
+  {
+    "id": "107",
+    "question": "Chọn HAI trong các tình huống sau mô tả rủi ro phát triển học máy có thể được giảm thiểu HIỆU QUẢ bằng cách thực hiện kiểm thử hiệu năng chức năng ML?",
+    "options": [
+      "a) Một nhóm nhận thấy framework phát triển học máy của họ chạy chậm và thậm chí không phản hồi khi xử lý các lô dữ liệu lớn.",
+      "b) Một phiên bản mới của thư viện lõi được framework phát triển học máy sử dụng dường như đang khiến mô hình ML cho kết quả bất ngờ và không chính xác.",
+      "c) Sau khi cài đặt mới, nhóm phát triển cần một bài kiểm thử nhanh để xác định các dịch vụ thiết yếu của framework phát triển học máy có đang chạy đúng hay không.",
+      "d) Một kết quả kiểm thử đơn lẻ khó tái lập trong quá trình đánh giá, cho thấy hiệu năng chức năng ML dao động nhẹ qua mỗi lần thực thi.",
+      "e) Trưởng dự án cần quyết định giữa hai thuật toán tiềm năng dựa trên mức độ phù hợp với mục tiêu của dự án."
+    ],
+    "explaination": {
+      "a) Một nhóm nhận thấy framework phát triển học máy của họ chạy chậm và thậm chí không phản hồi khi xử lý các lô dữ liệu lớn.": "Sai! Đây là vấn đề hiệu năng của chính framework, không phải hiệu năng chức năng của mô hình ML.",
+      "b) Một phiên bản mới của thư viện lõi được framework phát triển học máy sử dụng dường như đang khiến mô hình ML cho kết quả bất ngờ và không chính xác.": "Đúng! Kiểm thử hiệu năng chức năng ML có thể phát hiện các hồi quy hoặc hành vi bất ngờ do thay đổi trong thư viện nền hoặc các phụ thuộc gây ra.",
+      "c) Sau khi cài đặt mới, nhóm phát triển cần một bài kiểm thử nhanh để xác định các dịch vụ thiết yếu của framework phát triển học máy có đang chạy đúng hay không.": "Sai! Đây là kiểm thử khả năng cài đặt hoặc smoke test, không phải kiểm thử hiệu năng chức năng ML.",
+      "d) Một kết quả kiểm thử đơn lẻ khó tái lập trong quá trình đánh giá, cho thấy hiệu năng chức năng ML dao động nhẹ qua mỗi lần thực thi.": "Đúng! Kiểm thử hiệu năng chức năng ML có thể nhận diện sự không nhất quán và biến thiên trong hành vi mô hình khi điều kiện thay đổi.",
+      "e) Trưởng dự án cần quyết định giữa hai thuật toán tiềm năng dựa trên mức độ phù hợp với mục tiêu của dự án.": "Sai! Đây là tình huống ra quyết định, không phải tình huống kiểm thử hiệu năng chức năng."
+    },
+    "src": "738a0fd5bc2b7004"
+  },
+  {
+    "id": "108",
+    "question": "Phát biểu nào MÔ TẢ ĐÚNG cách kiểm thử shadow khác với kiểm thử canary trong triển khai mô hình học máy?",
+    "options": [
+      "a) Kiểm thử shadow ảnh hưởng đến phản hồi của người dùng thực, còn kiểm thử canary không liên quan đến người dùng thực.",
+      "b) Kiểm thử shadow sao chép lưu lượng mà không ảnh hưởng đến người dùng, còn kiểm thử canary cung cấp phản hồi từ mô hình ML mới.",
+      "c) Kiểm thử canary được dùng để kiểm thử hiệu năng, còn kiểm thử shadow chủ yếu dùng để kiểm thử tích hợp thành phần.",
+      "d) Kiểm thử canary so sánh các mô hình ML chạy ngoại tuyến, còn kiểm thử shadow dựa trên dữ liệu người dùng thực."
+    ],
+    "explaination": {
+      "a) Kiểm thử shadow ảnh hưởng đến phản hồi của người dùng thực, còn kiểm thử canary không liên quan đến người dùng thực.": "Sai!",
+      "b) Kiểm thử shadow sao chép lưu lượng mà không ảnh hưởng đến người dùng, còn kiểm thử canary cung cấp phản hồi từ mô hình ML mới.": "Đúng! Kiểm thử shadow nhân bản lưu lượng sản xuất thực đến mô hình mới song song mà không xuất kết quả dự đoán cho người dùng, trong khi kiểm thử canary định tuyến một nhóm người dùng thực nhận phản hồi từ mô hình mới.",
+      "c) Kiểm thử canary được dùng để kiểm thử hiệu năng, còn kiểm thử shadow chủ yếu dùng để kiểm thử tích hợp thành phần.": "Sai!",
+      "d) Kiểm thử canary so sánh các mô hình ML chạy ngoại tuyến, còn kiểm thử shadow dựa trên dữ liệu người dùng thực.": "Sai!"
+    },
+    "src": "f6adc67a8f40981c"
+  },
+  {
+    "id": "109",
+    "question": "Đặc điểm của hệ thống máy tính thông thường (conventional computer system) là gì?",
+    "options": [
+      "1. 1. Tự động học từ dữ liệu mới",
+      "2. 2. Dựa trên xác suất để tạo kết quả",
+      "3. 3. Thực thi các quy tắc đã được lập trình rõ ràng",
+      "4. 4. Không cần kiểm thử oracle"
+    ],
+    "explaination": {
+      "1. 1. Tự động học từ dữ liệu mới": "Sai! Tự động học từ dữ liệu là đặc điểm của hệ thống dựa trên AI, không phải hệ thống thông thường.",
+      "2. 2. Dựa trên xác suất để tạo kết quả": "Sai! Hệ thống thông thường hoạt động có tính xác định (deterministic), không mang tính xác suất.",
+      "3. 3. Thực thi các quy tắc đã được lập trình rõ ràng": "Đúng! Hệ thống máy tính thông thường dựa vào các chỉ thị và quy tắc tường minh được nhà phát triển lập trình sẵn.",
+      "4. 4. Không cần kiểm thử oracle": "Sai! Kiểm thử oracle (biết trước đầu ra mong đợi) thường cần thiết và khả thi với hệ thống thông thường."
+    },
+    "src": "624e47c3bb39acc4"
+  },
+  {
+    "id": "110",
+    "question": "Sự khác biệt chính giữa hệ thống dựa trên AI và hệ thống thông thường là gì?",
+    "options": [
+      "1. 1. Hệ thống dựa trên AI sử dụng nhiều vòng lặp hơn.",
+      "2. 2. Hệ thống dựa trên AI học từ dữ liệu thay vì chỉ dựa vào các quy tắc lập trình.",
+      "3. 3. Hệ thống thông thường không sử dụng dữ liệu.",
+      "4. 4. Hệ thống dựa trên AI luôn chính xác hơn."
+    ],
+    "explaination": {
+      "1. 1. Hệ thống dựa trên AI sử dụng nhiều vòng lặp hơn.": "Sai! Sự khác biệt cơ bản mang tính kiến trúc và khái niệm, không nằm ở số lượng vòng lặp.",
+      "2. 2. Hệ thống dựa trên AI học từ dữ liệu thay vì chỉ dựa vào các quy tắc lập trình.": "Đúng! Hệ thống AI suy ra các mẫu và logic quyết định từ dữ liệu huấn luyện thay vì chỉ dựa vào các luật IF-THEN được mã hóa cứng.",
+      "3. 3. Hệ thống thông thường không sử dụng dữ liệu.": "Sai! Hệ thống thông thường vẫn xử lý dữ liệu đầu vào; chỉ là chúng không học từ dữ liệu để thay đổi logic nội tại.",
+      "4. 4. Hệ thống dựa trên AI luôn chính xác hơn.": "Sai! Hệ thống AI có thể mắc lỗi và không phải lúc nào cũng chính xác hơn các hệ thống dựa trên luật."
+    },
+    "src": "c879c8eb96a7d84e"
+  },
+  {
+    "id": "111",
+    "question": "Thuật ngữ nào mô tả tình huống mà cùng một đầu vào luôn cho cùng một đầu ra?",
+    "options": [
+      "1. 1. Thích ứng (Adaptive)",
+      "2. 2. Minh bạch (Transparent)",
+      "3. 3. Xác suất (Probabilistic)",
+      "4. 4. Tất định (Deterministic)"
+    ],
+    "explaination": {
+      "1. 1. Thích ứng (Adaptive)": "Sai! Tính thích ứng là khả năng thay đổi hoặc học theo thời gian.",
+      "2. 2. Minh bạch (Transparent)": "Sai! Tính minh bạch là mức độ dễ hiểu của cách hoạt động bên trong hệ thống.",
+      "3. 3. Xác suất (Probabilistic)": "Sai! Hệ thống xác suất có thể cho đầu ra hoặc điểm tin cậy khác nhau với cùng một đầu vào.",
+      "4. 4. Tất định (Deterministic)": "Đúng! Hệ thống tất định đảm bảo rằng các đầu vào giống nhau luôn tạo ra các đầu ra giống nhau, có thể tái lập."
+    },
+    "src": "9f2e89a758c7cf44"
+  },
+  {
+    "id": "112",
+    "question": "Một hệ thống nhận dạng hình ảnh trả về: Mèo = 92%, Chó = 8%. Những đặc tính nào của AI được thể hiện?",
+    "options": [
+      "1. 1. Xử lý tất định",
+      "2. 2. Suy luận xác suất",
+      "3. 3. Hành vi tĩnh",
+      "4. 4. Thực thi quy tắc được mã hóa cứng"
+    ],
+    "explaination": {
+      "1. 1. Xử lý tất định": "Sai! Xử lý tất định sẽ cho kết quả nhị phân hoặc cố định tuyệt đối, không kèm theo phần trăm tin cậy.",
+      "2. 2. Suy luận xác suất": "Đúng! Việc biểu diễn kết quả phân loại dưới dạng phần trăm tin cậy phản ánh suy luận và tạo đầu ra theo xác suất.",
+      "3. 3. Hành vi tĩnh": "Sai! Đầu ra thay đổi linh hoạt tùy theo mức tin cậy.",
+      "4. 4. Thực thi quy tắc được mã hóa cứng": "Sai! Mô hình nhận dạng hình ảnh dựa vào các mẫu đã học, không phải quy tắc mã hóa cứng."
+    },
+    "src": "20eb2fb9119831ae"
+  },
+  {
+    "id": "113",
+    "question": "Vì sao kiểm thử hệ thống dựa trên AI thường khó hơn kiểm thử hệ thống thông thường?",
+    "options": [
+      "1. 1. AI không có đầu vào.",
+      "2. 2. AI không có đầu ra.",
+      "3. 3. AI có thể tạo ra kết quả mang tính xác suất.",
+      "4. 4. AI không có mã nguồn."
+    ],
+    "explaination": {
+      "1. 1. AI không có đầu vào.": "Sai! Hệ thống AI nhận đầu vào giống như phần mềm thông thường.",
+      "2. 2. AI không có đầu ra.": "Sai! Hệ thống AI tạo ra dự đoán, phân loại hoặc nội dung sinh ra.",
+      "3. 3. AI có thể tạo ra kết quả mang tính xác suất.": "Đúng! Tính xác suất và không tất định của AI khiến việc xác định oracle kỳ vọng chặt chẽ và xác thực kiểm thử trở nên khó hơn nhiều.",
+      "4. 4. AI không có mã nguồn.": "Sai! Hệ thống AI có mã nền tảng, framework và trọng số mô hình."
+    },
+    "src": "e0d6c9e99dc55717"
+  },
+  {
+    "id": "114",
+    "question": "\"Bản chất hộp đen\" (Black Box Nature) trong AI có nghĩa là gì?",
+    "options": [
+      "1. 1. AI chạy trong bóng tối.",
+      "2. 2. AI không thể được nâng cấp.",
+      "3. 3. Khó hiểu được AI đưa ra quyết định như thế nào.",
+      "4. 4. AI không thể được kiểm thử."
+    ],
+    "explaination": {
+      "1. 1. AI chạy trong bóng tối.": "Sai! Đây là cách hiểu sai theo nghĩa đen của thuật ngữ.",
+      "2. 2. AI không thể được nâng cấp.": "Sai! Mô hình AI có thể được huấn luyện lại và cập nhật.",
+      "3. 3. Khó hiểu được AI đưa ra quyết định như thế nào.": "Đúng! Phép ẩn dụ “hộp đen” chỉ tính không minh bạch của các mô hình phức tạp (như mạng nơ-ron sâu), nơi các đường suy luận nội bộ khó truy vết.",
+      "4. 4. AI không thể được kiểm thử.": "Sai! AI có thể và cần được kiểm thử bằng các phương pháp kiểm thử AI chuyên biệt."
+    },
+    "src": "e5a1ad5ed7c81b12"
+  },
+  {
+    "id": "115",
+    "question": "Bạn đang kiểm thử một hệ thống AI chẩn đoán bệnh. Yếu tố nào QUAN TRỌNG NHẤT?",
+    "options": [
+      "1. 1. Giao diện đẹp mắt",
+      "2. 2. Khả năng giải thích (Explainability)",
+      "3. 3. Tốc độ mạng",
+      "4. 4. Chế độ tối (Dark mode)"
+    ],
+    "explaination": {
+      "1. 1. Giao diện đẹp mắt": "Sai! Khả năng sử dụng có ý nghĩa, nhưng không phải yếu tố quan trọng nhất đối với chẩn đoán y tế có rủi ro cao.",
+      "2. 2. Khả năng giải thích (Explainability)": "Đúng! Trong các lĩnh vực quan trọng như y tế, bác sĩ và bệnh nhân phải hiểu *vì sao* có chẩn đoán đó để đảm bảo an toàn, niềm tin và tuân thủ quy định.",
+      "3. 3. Tốc độ mạng": "Sai! Tốc độ đứng sau độ chính xác chẩn đoán và tính minh bạch trong suy luận.",
+      "4. 4. Chế độ tối (Dark mode)": "Sai! Đây là tính năng giao diện mang tính thẩm mỹ."
+    },
+    "src": "d3880e892295269d"
+  },
+  {
+    "id": "116",
+    "question": "Tính minh bạch và khả năng giải thích được quan tâm đặc biệt vì lý do nào?",
+    "options": [
+      "1. 1. Giảm kích thước mô hình",
+      "2. 2. Tuân thủ các yêu cầu và quy định liên quan đến AI",
+      "3. 3. Giảm khối lượng dữ liệu",
+      "4. 4. Tăng tốc độ CPU"
+    ],
+    "explaination": {
+      "1. 1. Giảm kích thước mô hình": "Sai! Khả năng giải thích không trực tiếp làm giảm kích thước mô hình.",
+      "2. 2. Tuân thủ các yêu cầu và quy định liên quan đến AI": "Đúng! Các quy định và khuôn khổ đạo đức AI mới nổi (ví dụ Đạo luật AI của EU) yêu cầu tính minh bạch và khả năng giải thích đối với các ứng dụng AI rủi ro cao.",
+      "3. 3. Giảm khối lượng dữ liệu": "Sai! Khả năng giải thích không ảnh hưởng đến khối lượng dữ liệu.",
+      "4. 4. Tăng tốc độ CPU": "Sai! Các cơ chế giải thích thực tế có thể làm tăng chi phí tính toán."
+    },
+    "src": "09c0cf08be2bdf64"
+  },
+  {
+    "id": "117",
+    "question": "Đâu là ví dụ về tính thích ứng (adaptability)?",
+    "options": [
+      "1. 1. Sửa đổi mã nguồn thủ công để thêm quy tắc mới",
+      "2. 2. AI cải thiện hiệu năng với dữ liệu mới",
+      "3. 3. Khởi động lại hệ thống",
+      "4. 4. Chạy kiểm thử hồi quy"
+    ],
+    "explaination": {
+      "1. 1. Sửa đổi mã nguồn thủ công để thêm quy tắc mới": "Sai! Thay đổi mã thủ công thuộc về bảo trì truyền thống, không phải tính thích ứng của hệ thống.",
+      "2. 2. AI cải thiện hiệu năng với dữ liệu mới": "Đúng! Tính thích ứng trong AI là khả năng hệ thống phát triển, học hỏi và cải thiện hiệu năng khi tiếp xúc với dữ liệu huấn luyện hoặc dữ liệu vận hành mới.",
+      "3. 3. Khởi động lại hệ thống": "Sai! Đây là một thao tác vận hành thông thường.",
+      "4. 4. Chạy kiểm thử hồi quy": "Sai! Đây là một hoạt động xác minh."
+    },
+    "src": "69d23277147d5330"
+  },
+  {
+    "id": "118",
+    "question": "Hệ thống nào có khả năng cao nhất là một hệ thống dựa trên AI?",
+    "options": [
+      "1. 1. Máy tính bỏ túi",
+      "2. 2. Chương trình tính thuế VAT dựa trên công thức cố định",
+      "3. 3. Hệ thống nhận diện khuôn mặt",
+      "4. 4. Chương trình chuyển đổi nhiệt độ từ °C sang °F"
+    ],
+    "explaination": {
+      "1. 1. Máy tính bỏ túi": "Sai! Máy tính bỏ túi sử dụng các quy tắc số học tất định.",
+      "2. 2. Chương trình tính thuế VAT dựa trên công thức cố định": "Sai! Chương trình sử dụng công thức toán học tường minh, được mã hóa cứng.",
+      "3. 3. Hệ thống nhận diện khuôn mặt": "Đúng! Nhận diện khuôn mặt dựa vào thuật toán học máy và nhận dạng mẫu từ dữ liệu hình ảnh.",
+      "4. 4. Chương trình chuyển đổi nhiệt độ từ °C sang °F": "Sai! Chương trình sử dụng một phương trình toán học cố định."
+    },
+    "src": "471b22ac40265c49"
+  },
+  {
+    "id": "119",
+    "question": "Một tester quan sát thấy cùng một email được đưa qua bộ lọc thư rác AI hai lần, nhưng xác suất là thư rác lần đầu là 91% và lần thứ hai là 89%. Đặc tính nào của hệ thống dựa trên AI được phản ánh ở đây?",
+    "options": [
+      "1. 1. Khả năng giải thích (Explainability)",
+      "2. 2. Tính tất định (Determinism)",
+      "3. 3. Hành vi xác suất (Probabilistic behavior)",
+      "4. 4. Quy tắc tĩnh (Static rules)"
+    ],
+    "explaination": {
+      "1. 1. Khả năng giải thích (Explainability)": "Sai! Khả năng giải thích liên quan đến việc hiểu cơ sở của quyết định.",
+      "2. 2. Tính tất định (Determinism)": "Sai! Tính tất định sẽ có nghĩa là xác suất giống hệt nhau ở cả hai lần chạy.",
+      "3. 3. Hành vi xác suất (Probabilistic behavior)": "Đúng! Sự khác biệt nhỏ về điểm xác suất qua các lần thực thi làm nổi bật tính xác suất và tính động của một số mô hình AI.",
+      "4. 4. Quy tắc tĩnh (Static rules)": "Sai! Các mô hình AI không dựa vào quy tắc tĩnh."
+    },
+    "src": "42c23df6da817dbf"
+  },
+  {
+    "id": "120",
+    "question": "Phát biểu nào là ĐÚNG?",
+    "options": [
+      "1. 1. Hệ thống AI luôn chính xác hơn hệ thống thông thường.",
+      "2. 2. Hệ thống AI luôn có khả năng giải thích tốt.",
+      "3. 3. Hệ thống thông thường cần học từ dữ liệu để hoạt động.",
+      "4. 4. Hệ thống AI thường học các mẫu từ dữ liệu."
+    ],
+    "explaination": {
+      "1. 1. Hệ thống AI luôn chính xác hơn hệ thống thông thường.": "Sai! Hệ thống AI có thể mắc lỗi và tạo ra ảo giác (hallucination).",
+      "2. 2. Hệ thống AI luôn có khả năng giải thích tốt.": "Sai! Nhiều mô hình AI tiên tiến (như mạng nơ-ron sâu) có khả năng giải thích rất thấp.",
+      "3. 3. Hệ thống thông thường cần học từ dữ liệu để hoạt động.": "Sai! Hệ thống thông thường hoạt động dựa trên các quy tắc được lập trình, không phải học từ dữ liệu.",
+      "4. 4. Hệ thống AI thường học các mẫu từ dữ liệu.": "Đúng! Các mô hình học máy xây dựng logic dự đoán bằng cách khám phá các mẫu trong tập dữ liệu huấn luyện."
+    },
+    "src": "2538c638755ba047"
+  }
+]
